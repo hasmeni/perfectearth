@@ -7,6 +7,9 @@ It's an unofficial fan project, built on the Perfect Dark PC port ([Dab's Mod](h
 ## Map Maker
 <img width="1337" height="481" alt="pd map" src="https://github.com/user-attachments/assets/c59060f3-1068-456f-a85b-136b515f5870" />
 
+## Promo Demo Video
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Jg4Vtug7xi0?si=TYT_bva_zzQAeANo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 ## Bring your own ROM
 
 **No game data is included here, and none will be sent to you.** You need your own copy of the Perfect Dark ROM:
