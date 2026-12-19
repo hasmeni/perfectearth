@@ -4,6 +4,9 @@ Perfect Earth turns real places into Combat Simulator arenas for Perfect Dark, o
 
 It's an unofficial fan project, built on the Perfect Dark PC port ([Dab's Mod](https://github.com/DabDavis/perfect-dark-dabs-mod) v3.15.1) and the Earth 64 map tools. It's free and not for sale.
 
+## Map Maker
+<img width="1337" height="481" alt="pd map" src="https://github.com/user-attachments/assets/c59060f3-1068-456f-a85b-136b515f5870" />
+
 ## Bring your own ROM
 
 **No game data is included here, and none will be sent to you.** You need your own copy of the Perfect Dark ROM:
