@@ -53,6 +53,16 @@ From the [Releases](https://github.com/hasmeni/perfectearth/releases) page:
 - **Android with Android:** host from the LAN menu, and the others see the room and join.
 - **Windows PCs** can join too with [Dab's Mod v3.15.1](https://github.com/DabDavis/perfect-dark-dabs-mod/releases/tag/v3.15.1), exactly that version. Unzip each map zip and copy its `pdearth5_...` folder into the game's `mods` folder.
 
+### Make the maps better: join OpenStreetMap
+
+If a map doesn't look like the real place, you can help fix it. Most of what the map maker builds comes from [OpenStreetMap](https://www.openstreetmap.org), the free world map anyone can edit: buildings and their heights, streets, trees and parks.
+
+1. Make a free account at [openstreetmap.org](https://www.openstreetmap.org) with **Sign Up**.
+2. Find your area, choose **Edit**, and fix what's wrong or missing. Adding the number of floors to buildings makes the biggest difference in the game.
+3. After a week or two, build the map again in the map maker, and share the new zip with everyone you play with.
+
+Map only what's really there, and trace only from the editor's own aerial photos, never from Google. The step-by-step guide is [PERFECT_EARTH_IMPROVE_MAPS_WITH_OPENSTREETMAP_2026-12-19_125945.md](PERFECT_EARTH_IMPROVE_MAPS_WITH_OPENSTREETMAP_2026-12-19_125945.md), also as [PDF](PERFECT_EARTH_IMPROVE_MAPS_WITH_OPENSTREETMAP_2026-12-19_125945.pdf). Your edits improve every app that uses OpenStreetMap, not only this game.
+
 ### How well it runs
 
 | Device | Result |

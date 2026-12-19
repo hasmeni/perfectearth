@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Perfect Earth: make your maps better with OpenStreetMap</title>
+<style>
+  @page { size: A4; margin: 15mm 14mm; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #fff; color: #1c2230; font: 10.5pt/1.5 "Segoe UI", system-ui, sans-serif; }
+  main { max-width: 860px; margin: 0 auto; padding: 26px 22px 44px; }
+  h1 { font-size: 21pt; margin: 0 0 6px; color: #b3261e; }
+  h2 { font-size: 14pt; margin: 22px 0 8px; color: #1c2230; page-break-after: avoid; }
+  h3 { font-size: 11.5pt; margin: 14px 0 6px; color: #3a4357; }
+  hr { border: 0; border-top: 2px solid #e4e7ee; margin: 18px 0; }
+  p { margin: 6px 0; }
+  ul, ol { padding-left: 22px; margin: 6px 0; }
+  li { margin: 3px 0; }
+  table { width: 100%; border-collapse: collapse; margin: 8px 0; font-size: 9.5pt; }
+  tr { page-break-inside: avoid; }
+  th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid #e4e7ee; vertical-align: top; }
+  th { background: #f4f6fa; color: #3a4357; }
+  code { background: #f0f2f6; padding: 1px 4px; border-radius: 3px; font: 9pt Consolas, ui-monospace, monospace; }
+  pre { background: #f0f2f6; padding: 10px 12px; border-radius: 4px; overflow-x: auto; white-space: pre-wrap; page-break-inside: avoid; }
+  pre code { background: none; padding: 0; font-size: 8.5pt; }
+  em { color: #5b6476; }
+</style>
+</head>
+<body>
+<main>
+<h1>Perfect Earth: make your maps better with OpenStreetMap</h1>
+<p><strong>Written:</strong> Saturday 19 December 2026, 12:59 PM</p>
+<p>Most of what the Perfect Earth map maker builds comes from <strong>OpenStreetMap</strong> (OSM), a free map of the world made by volunteers, like a Wikipedia for maps. If a map doesn't look like the real place, you can usually fix it: correct the area in OpenStreetMap, wait for the change to reach the map maker, and build the map again.</p>
+<p>Your edits also improve every other app and website that uses OpenStreetMap, so please keep them true to the real world.</p>
+<h2>What you can fix</h2>
+<table><thead><tr><th>In the game</th><th>What to fix in OpenStreetMap</th></tr></thead><tbody><tr><td><strong>A building is missing, or the wrong shape</strong></td><td>Draw or correct the building's outline</td></tr><tr><td><strong>A building is too tall or too short</strong></td><td>Add the number of floors, or the height in metres. This makes the biggest difference: without either, the map maker has to guess</td></tr><tr><td><strong>Streets are wrong or missing</strong></td><td>Draw or correct the road and set its type. Street lamps and parked cars follow the streets</td></tr><tr><td><strong>No trees where there should be</strong></td><td>Add single trees, or mark the area as a park, wood or grass</td></tr><tr><td><strong>A square or plaza looks wrong</strong></td><td>Draw its paths and pedestrian areas</td></tr></tbody></table>
+<h2>What you can't fix</h2>
+<ul><li><strong>The photos on the ground and the roofs</strong> are Google satellite photos. You can't change them, even if they're old or cloudy.</li><li><strong>Land cover outside OpenStreetMap</strong> comes from ESA WorldCover, and <strong>the shape of the ground</strong> from AWS Terrain Tiles. Neither can be edited. Parks and woods mapped in OpenStreetMap mostly take over from the land cover where they exist.</li><li><strong>How the map maker uses the data</strong>, such as the building styles and where the rooftop ramps go.</li></ul>
+<h2>1. Make an account</h2>
+<ol><li>Go to <strong>openstreetmap.org</strong> and choose <strong>Sign Up</strong>.</li><li>Choose a user name, then enter your email and a password. Your user name is public, and so are your edits. Your email isn't.</li><li>Confirm your email from the message OpenStreetMap sends you.</li></ol>
+<p>It's free, and there are no ads.</p>
+<h2>2. Find your area and start editing</h2>
+<ol><li>On openstreetmap.org, search for the place, then zoom in close.</li><li>Choose <strong>Edit</strong>. This opens the editor in your browser, called <strong>iD</strong>. The first time, it offers a short walkthrough. It's worth taking: it takes about ten minutes.</li><li>The editor shows aerial photos you can trace over. Use <strong>only</strong> the photos the editor offers, from its <strong>Background</strong> panel. <strong>Don't copy from Google Maps or Google satellite photos.</strong> That isn't allowed in OpenStreetMap, even though the game itself uses Google photos.</li></ol>
+<h2>3. Common fixes</h2>
+<h3>Building heights (the most useful fix)</h3>
+<ol><li>Select a building.</li><li>In the panel on the left, find <strong>Levels</strong> and type the number of floors above the ground, counting the ground floor. For example, type 4 for a ground floor plus three above.</li><li>If you know the height in metres, fill in <strong>Height</strong> too.</li></ol>
+<p>Count the floors from the street, or from photos you took yourself.</p>
+<h3>A missing building</h3>
+<ol><li>Choose <strong>Area</strong> at the top, then click around the building's corners on the aerial photo. Click the first corner again to finish.</li><li>Choose <strong>Building</strong> as the type.</li><li>Add its <strong>Levels</strong> as above.</li></ol>
+<h3>Trees, parks and grass</h3>
+<ul><li><strong>A single tree:</strong> choose <strong>Point</strong>, put it on the tree and choose <strong>Tree</strong>.</li><li><strong>A park, wood or lawn:</strong> choose <strong>Area</strong>, draw around it and choose <strong>Park</strong>, <strong>Wood</strong> or <strong>Grass</strong>.</li></ul>
+<h3>Streets</h3>
+<p>Select a road to check its type, such as <strong>Residential Road</strong> or <strong>Pedestrian Street</strong>. Draw a missing one with <strong>Line</strong>.</p>
+<h2>4. Save your changes</h2>
+<ol><li>Choose <strong>Save</strong> at the top right.</li><li>Write a short note on what you changed, for example "Added building levels on Main Street".</li><li>Choose <strong>Upload</strong>.</li></ol>
+<p>Your edit is on OpenStreetMap within minutes. Other volunteers may check it and get in touch through OpenStreetMap's messages if something needs looking at.</p>
+<h2>Building heights from your phone</h2>
+<p><strong>StreetComplete</strong> is a free Android app. It asks you simple questions about the places around you, such as "How many levels does this building have?", and saves your answers to OpenStreetMap for you. It's the easiest way to add heights while walking around. It's on Google Play and F-Droid, and you sign in with your OpenStreetMap account.</p>
+<h2>5. Get the changes into your map</h2>
+<p>The map maker doesn't read OpenStreetMap directly. It reads it through two services, <strong>OpenFreeMap</strong> and <strong>Overture Maps</strong>, which take in new OpenStreetMap data from time to time.</p>
+<ul><li><strong>Roads, trees, parks and building heights:</strong> expect about <strong>a week or two</strong>.</li><li><strong>Building outlines from Overture Maps:</strong> they're updated about <strong>once a month</strong>.</li></ul>
+<p>These times are approximate.</p>
+<p>Once the changes are in:</p>
+<ol><li>Open the map maker and build the map again: same area, same name.</li><li>Choose <strong>Save zip</strong>, and add the new zip with <strong>Add maps</strong>.</li><li><strong>Send the new zip to everyone you play with.</strong> A rebuilt map is different, so LAN games need everyone on the same copy.</li></ol>
+<h2>Rules to keep in mind</h2>
+<ul><li><strong>Map what's really there.</strong> Don't add buildings, trees or walls just to make a better arena. OpenStreetMap is used by maps, navigation and emergency services.</li><li><strong>Trace only from the editor's own photos</strong>, or from your own knowledge and photos. Never from Google.</li><li><strong>Don't delete what you can't see</strong> in the photos, such as a path under trees. Someone may have mapped it on the ground.</li><li><strong>If you're not sure, ask.</strong> The OpenStreetMap community forum is at community.openstreetmap.org.</li></ul>
+<h2>Learn more</h2>
+<ul><li><strong>learnosm.org:</strong> beginner's guides to editing.</li><li><strong>wiki.openstreetmap.org:</strong> what each kind of map feature means and how to tag it.</li><li><strong>StreetComplete:</strong> streetcomplete.app.</li></ul>
+<p>OpenStreetMap data is © OpenStreetMap contributors, available under the Open Database Licence (ODbL).</p>
+</main>
+</body>
+</html>
