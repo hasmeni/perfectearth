@@ -1,0 +1,99 @@
+{
+  "v": 1, "iso2": "CD", "name": "DR Congo",
+  "languages": [
+    { "code": "fr", "name": "French", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "ln", "name": "Lingala", "script": "Latn", "dir": "ltr", "role": "secondary" },
+    { "code": "sw", "name": "Swahili", "script": "Latn", "dir": "ltr", "role": "secondary" },
+    { "code": "kg", "name": "Kikongo", "script": "Latn", "dir": "ltr", "role": "secondary" },
+    { "code": "lua", "name": "Tshiluba", "script": "Latn", "dir": "ltr", "role": "secondary" }
+  ],
+  "regions": [
+    { "name": "Kinshasa", "bbox": [15.1, -4.6, 15.6, -4.25], "languages": ["fr", "ln"], "bilingual": "none", "notes": "Lingala slogans and place words (nganda, malewa, ligablo); yellow taxis and 207 minibuses; traffic robots" },
+    { "name": "Kongo Central", "bbox": [12.2, -6.1, 16.0, -4.4], "languages": ["fr", "kg"], "bilingual": "none", "notes": "Matadi port on hills, Boma" },
+    { "name": "East (Kivu, Ituri, Maniema, Tanganyika)", "bbox": [25.0, -8.0, 31.3, 3.5], "languages": ["fr", "sw"], "bilingual": "none", "notes": "Swahili words on signs (Duka, Karibu); chukudu wooden scooters in Goma; UN and NGO white vehicles; volcanic black stone in Goma" },
+    { "name": "Haut-Katanga / Lualaba (copper belt)", "bbox": [22.0, -13.5, 29.0, -8.0], "languages": ["fr", "sw"], "bilingual": "none", "notes": "Lubumbashi, Kolwezi; Katanga Swahili; yellow public transport ordered by the mayor" },
+    { "name": "Kasaï", "bbox": [19.5, -8.0, 25.0, -3.5], "languages": ["fr", "lua"], "bilingual": "none", "notes": "Kananga, Mbuji-Mayi; diamond trading 'comptoirs'" }
+  ],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": {
+    "shape": "rect", "mount": "wall",
+    "pattern": "{prefix} {name}",
+    "prefixes": ["Avenue", "Av.", "Boulevard", "Bd", "Rue", "Route"],
+    "suffixes": [],
+    "notes": "Name signs are rare; no verified standard colour. Nearly every Kinshasa street is an 'Avenue'. Addresses: 'Av. X n° 12, Q/quartier, C/commune'. Leave bg/fg unset.",
+    "houseNumber": { "shape": "rect", "notes": "small painted metal parcel plates on compound gates; colours differed by commune (yellow in Gombe, green in Kingabwa); Zaire-era 'Zone de ...' plates survive" }
+  },
+  "traffic": {
+    "convention": "vienna", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh",
+    "drivingSide": "right", "centreLine": "white", "crosswalk": "zebra",
+    "notes": "Belgian-legacy Vienna signs, sparse outside Gombe. Kinshasa traffic robots: 2.5 m aluminium humanoids with a solar panel above the head, lights in the chest, arms that rise (Boulevard Triomphal, Boulevard Lumumba/Limete, one in Lubumbashi). Roulage police at junctions. Most side streets unpaved sand or laterite with erosion gullies."
+  },
+  "shops": {
+    "density": 0.75,
+    "styles": ["hand-painted fascia with pictures", "painted wall advert", "operator-colour painted shop", "green-cross pharmacy lightbox", "tarp-roofed nganda"],
+    "blade": 0.05, "neon": 0.02,
+    "colors": ["#f2c200", "#2f5fd0", "#d52b1e", "#ff6600", "#00a651", "#ffffff"],
+    "notes": "Pictorial hand-painted signs (Kinshasa popular painting); many pharmacies named '... Pharma'; Lingala and religious slogans; church revival banners."
+  },
+  "vocab": {
+    "pharmacy": ["Pharmacie", "Pharma"], "bakery": ["Boulangerie"], "butcher": ["Boucherie"],
+    "restaurant": ["Restaurant", "Malewa"], "cafe": ["Café"], "bar": ["Nganda", "Bar", "Terrasse"],
+    "supermarket": ["Supermarché", "Mart"], "convenience": ["Alimentation", "Ligablo", "Duka"], "hotel": ["Hôtel", "Guest House"],
+    "bank": ["Banque"], "atm": ["Guichet automatique", "ATM"], "post": ["Poste"], "police": ["Police", "PNC"],
+    "hospital": ["Hôpital", "Clinique", "Centre de santé"], "school": ["École", "Complexe scolaire", "Institut"], "toilet": ["Toilettes"],
+    "exit": ["Sortie"], "entrance": ["Entrée"], "open": ["Ouvert"], "closed": ["Fermé"],
+    "parking": ["Parking"], "taxi": ["Taxi"], "bus_stop": ["Arrêt"], "metro": [],
+    "station": ["Gare"], "market": ["Marché"], "barber": ["Coiffure Hommes", "Salon de coiffure"],
+    "hairdresser": ["Salon de coiffure", "Salon de beauté"], "clothes": ["Boutique", "Couture"], "shoes": ["Chaussures"],
+    "kiosk": ["Ligablo", "Cabine"], "pub": ["Nganda"], "fast_food": ["Malewa", "Snack"], "laundry": ["Pressing"],
+    "phone_shop": ["Cabine", "Phone shop", "Transfert"], "car_repair": ["Garage"], "fuel": ["Station"],
+    "mosque": ["Mosquée"], "church": ["Église", "Paroisse", "Temple"], "temple": ["Temple"], "town_hall": ["Hôtel de ville", "Maison communale"],
+    "museum": ["Musée"], "no_parking": ["Stationnement interdit"], "one_way": ["Sens unique"], "sale": ["Promo"],
+    "for_rent": ["À louer"]
+  },
+  "shopNames": ["Pharmacie Bon Samaritain", "Nazareth Pharma", "Grâce Pharma", "Alimentation Mama Nzinga", "Dépôt Matonge", "Nganda Chez Jess", "Malewa Maman Marie", "Ets Mbuyi et Fils", "Boulangerie La Victoire", "Salon de coiffure Bel Ami", "Quincaillerie Bondeko", "Nzambe Azali Malamu Shop", "Cabine Kalamu", "Garage Mapasa", "Pressing Élégance", "Couture La Sape", "Terrasse Bon Marché", "Ets Kabila Commerce", "Duka la Amani", "Hoteli Karibu", "Dépôt de boissons Lingwala"],
+  "streetNames": ["Boulevard du 30 Juin", "Boulevard Lumumba", "Boulevard Triomphal", "Avenue de la Justice", "Avenue Kasa-Vubu", "Avenue des Batetela", "Avenue Wagenia", "Avenue de l'Université", "Avenue du Commerce", "Avenue Victoire", "Avenue de la Paix", "Avenue Kimwenza", "Avenue Tshatshi", "Avenue des Huileries", "Avenue Bokasa", "Avenue Kato", "Avenue Mushie", "Avenue de l'École", "Avenue Kiwele", "Avenue Mama Yemo"],
+  "brandsGeneric": ["green cross pharmacy lightbox", "operator-red painted shop", "operator-orange painted shop", "beer billboards", "church crusade banners", "money transfer signs"],
+  "props": [
+    { "id": "traffic_light", "desc": "Kinshasa traffic robot: silver aluminium humanoid 2.5 m on a plinth, solar panel above the head, red/green lights in the chest, arms raise", "where": "a few big junctions in Kinshasa (Bd Triomphal, Bd Lumumba)", "per100m": 0.02, "colors": ["#c0c4c8", "#d52b1e", "#00a651"], "size": [1.0, 0.6, 3.5], "priority": 2 },
+    { "id": "umbrella_stall", "desc": "ligablo: tiny table or wooden box-stall with cigarettes, sweets, phone credit, often under a parasol", "where": "every street corner", "per100m": 3, "colors": ["#2f5fd0", "#d52b1e", "#f2c200"], "size": [1.5, 1.5, 2.0], "priority": 1 },
+    { "id": "market_stall", "desc": "malewa: brazier, pots, bench and plastic chairs under a tarp", "where": "near offices, taxi ranks, markets", "per100m": 1, "colors": ["#2a6fd6", "#888888"], "size": [3, 3, 2.2], "priority": 2 },
+    { "id": "wire_tangle", "desc": "wooden and concrete poles with loose cable bundles", "where": "everywhere", "per100m": 3, "colors": ["#6e6e66", "#1a1a1a"], "size": [0.3, 0.3, 9], "priority": 1 },
+    { "id": "pharmacy_sign", "desc": "green cross lightbox over a painted 'Pharmacie' or '... Pharma' fascia", "where": "every block in Kinshasa", "per100m": 0.5, "colors": ["#00a651", "#ffffff"], "size": [0.8, 0.2, 0.8], "priority": 1 },
+    { "id": "billboard", "desc": "beer, telecom and church billboards on steel legs", "where": "boulevards", "per100m": 0.4, "colors": ["#f2c200", "#d52b1e"], "size": [6, 0.4, 5], "priority": 2 },
+    { "id": "kerb_paint", "desc": "red-white or black-white painted kerbs on boulevards", "where": "Gombe boulevards, roundabouts", "per100m": 1, "colors": ["#c8102e", "#ffffff", "#000000"], "size": [1.0, 0.3, 0.25], "priority": 2 },
+    { "id": "water_tank", "desc": "blue or black plastic tank on a stand in compounds", "where": "residential compounds", "per100m": 1, "colors": ["#2a6fd6", "#1a1a1a"], "size": [1.2, 1.2, 1.5], "priority": 3 },
+    { "id": "container_shop", "desc": "shipping container converted into a shop or phone-credit stand, painted in operator colours", "where": "main roads, markets", "per100m": 0.4, "colors": ["#d52b1e", "#ff6600"], "size": [6, 2.4, 2.6], "priority": 3 }
+  ],
+  "vehicles": {
+    "taxi": "#f2c200 (all yellow by city rule; old Toyota saloons and estates, some with blue roofs, city number on doors)",
+    "bus": "yellow Mercedes 207 vans converted to minibuses ('207', 'esprit de mort'); 'Esprit de vie' and Transco state buses",
+    "twoWheelers": 0.35,
+    "iconic": ["yellow 207 minibus with open sliding door", "yellow taxis", "wewa moto-taxis", "chukudu wooden scooter (Goma)", "white UN and NGO 4x4s (east)", "traffic robots"],
+    "plate": "since 2009: EU-style 480x112 mm, DRC flag at left, 'CGO' + four digits + two letters, hologram background (colour not verified); diplomatic red on yellow, FARDC white on black"
+  },
+  "lively": [
+    { "id": "plastic_chairs", "desc": "nganda terraces: plastic chairs, beer crates, speakers, tarps", "where": "every quartier, evenings and weekends", "per100m": 4 },
+    { "id": "head_porters", "desc": "women with basins of bread, chikwangue, fried fish, fruit", "where": "markets, junctions", "per100m": 2 },
+    { "id": "hand_painted_signs", "desc": "pictorial hand-painted signs (haircut grids, cows, beer bottles), Lingala slogans", "where": "small shops", "per100m": 5 },
+    { "id": "posters", "desc": "church crusade banners and political posters", "where": "walls, junctions", "per100m": 2 },
+    { "id": "parked_scooters", "desc": "wewa moto-taxis waiting", "where": "junctions, markets", "per100m": 4 },
+    { "id": "market_crowd", "desc": "Marché Central / Gambela style dense stalls under umbrellas", "where": "market quarters", "per100m": 10 }
+  ],
+  "groundFloor": { "shutters": 0.45, "awnings": 0.3, "grilles": 0.5, "notes": "Walled compounds with painted metal gates; painted concrete shopfronts with roll-up shutters and grilles; colonial villas and modernist blocks in Gombe; strong wall colours with painted ads." },
+  "palette": ["#f2c200", "#d8c39a", "#b0552e", "#2f5fd0", "#e07aa8", "#4c9a4a", "#7b4a2b", "#a3a39a"],
+  "flag": ["#007fff", "#ce1021", "#f7d618"],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_Democratic_Republic_of_the_Congo",
+    "https://b-onetv.cd/kinshasa-lhotel-de-ville-rappelle-lobligation-de-la-couleur-jaune-pour-les-transports-publics/",
+    "https://lepotentiel.cd/2025/03/07/kinshasa-interdiction-de-circulation-pour-les-vehicules-de-transport-public-non-peints-en-jaune/",
+    "https://www.africa-infos.cd/2024/05/17/kinshasa-une-dizaine-de-morts-vers-laeroport-international-de-ndjili-suite-a-une-collision-entre-deux-auto-mobiles/",
+    "https://www.petitfute.com/v46937-kinshasa/guide-touristique/c124401-lexique.html",
+    "https://en.wikipedia.org/wiki/Th%C3%A9r%C3%A8se_Kirongozi",
+    "https://www.lalanguefrancaise.com/dictionnaire/definition/ligablo",
+    "https://fr.vikidia.org/wiki/Malewa",
+    "https://congoprofond.net/kinshasa-bientot-1-240-220-parcelles-seront-dotees-des-plaques-didentification/",
+    "https://commons.wikimedia.org/wiki/Category:Taxis_in_the_Democratic_Republic_of_the_Congo"
+  ]
+}

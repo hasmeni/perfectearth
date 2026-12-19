@@ -1,0 +1,71 @@
+{
+  "v": 1, "iso2": "NZ", "name": "New Zealand",
+  "languages": [
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "mi", "name": "Māori", "script": "Latn", "dir": "ltr", "role": "co-official" }
+  ],
+  "scripts": ["Latn"],
+  "textFeatures": ["stacked-bilingual"],
+  "fontFeel": { "Latn": "Highway Gothic-like on road signs; macrons ā ē ī ō ū required for Māori" },
+  "regions": [
+    { "name": "Auckland", "bbox": [174.5, -37.1, 175.0, -36.6], "languages": ["en", "mi"], "bilingual": "stacked", "notes": "Māori station names (Waitematā), Chinese and Korean shop signs on Dominion Road and in Northcote, Pasifika churches and shops." }
+  ],
+  "bilingual": "stacked",
+  "numerals": "western",
+  "streetSign": { "bg": "#1f4e9c", "fg": "#ffffff", "border": "#ffffff", "shape": "rect", "mount": "corner post",
+                  "pattern": "{name} {suffix}", "prefixes": [], "suffixes": ["Street", "Road", "Avenue", "Terrace", "Crescent", "Place", "Drive", "Parade", "Quay", "Lane", "Way"],
+                  "notes": "Blue or green with white text; council-specific.",
+                  "houseNumber": { "shape": "number on the letterbox at the gate; rural RAPID number plate" } },
+  "traffic": { "convention": "australia-nz", "stop": "STOP", "warning": "diamond", "speedUnit": "kmh", "drivingSide": "left", "centreLine": "white", "crosswalk": "zebra",
+               "notes": "Solid yellow no-overtaking lines; GIVE WAY with red text and a white triangle painted on the road; red state-highway shields on green direction signs; ONE LANE BRIDGE signs with red and white priority arrows; KURA/SCHOOL bilingual school signs; white edge posts with a red band; zebra poles with orange discs." },
+  "shops": { "density": 0.4, "styles": ["verandah fascia sign", "under-verandah blade", "sandwich board", "painted wall sign"], "blade": 0.2, "neon": 0.02,
+             "colors": ["#c8102e", "#000000", "#ffffff", "#00843d", "#1f4e9c"] },
+  "vocab": {
+    "pharmacy": ["Pharmacy", "Chemist"], "bakery": ["Bakery"], "butcher": ["Butchery"], "restaurant": ["Restaurant", "Wharekai"], "cafe": ["Café"], "bar": ["Bar", "Tavern"],
+    "supermarket": ["Supermarket"], "convenience": ["Dairy"], "hotel": ["Motel", "Hotel"], "bank": ["Bank"], "atm": ["ATM"], "post": ["NZ Post"], "police": ["Police", "Pirihimana"],
+    "hospital": ["Hospital", "Hōhipera"], "school": ["Kura", "School"], "toilet": ["Wharepaku", "Toilets"], "exit": ["Exit", "Putanga"], "entrance": ["Entrance", "Tomokanga"],
+    "open": ["Open"], "closed": ["Closed"], "parking": ["Parking"], "taxi": ["Taxi"], "bus_stop": ["Bus Stop"], "station": ["Station"], "market": ["Market"], "barber": ["Barber"],
+    "hairdresser": ["Hair Salon"], "fast_food": ["Fish 'n' Chips", "Takeaways"], "laundry": ["Laundromat"], "car_repair": ["Mechanic", "WOF"], "fuel": ["Fuel"],
+    "church": ["Church"], "town_hall": ["Council", "Town Hall"], "museum": ["Museum", "Whare Taonga"], "no_parking": ["No Parking", "No Stopping"], "one_way": ["One Way"],
+    "for_sale": ["For Sale"], "for_rent": ["For Rent", "To Let"], "liquor": ["Bottle Store"], "welcome": ["Haere mai", "Welcome"], "charity_shop": ["Op Shop"]
+  },
+  "shopNames": ["Corner Dairy", "Kiwi Fish 'n' Chips", "Main Street Bakery", "Harbourside Café", "Te Aroha Pharmacy", "Southern Alps Motel", "The Coffee Cart", "Pōhutukawa Op Shop",
+                "Mount Eden Butchery", "Kauri Hardware", "Bay Takeaways", "Rimu Hair Studio", "Totara Tavern", "Waka Surf Shop", "High Country Bottle Store"],
+  "streetNames": ["Queen Street", "High Street", "Victoria Street", "Ponsonby Road", "Karangahape Road", "Te Atatū Road", "Marine Parade", "Lambton Quay", "Kowhai Avenue", "Pōhutukawa Drive",
+                  "Rimu Road", "Totara Street", "Church Street", "Beach Road", "Station Road", "Tui Crescent", "Kauri Place", "Main Road"],
+  "brandsGeneric": ["corner dairy with ice-cream and soft-drink boards", "red small-town grocery sign", "green cross pharmacy"],
+  "props": [
+    { "id": "letterbox_post", "desc": "home-made letterbox at the gate (steel box, timber, novelty shapes) with number", "where": "every house", "per100m": 6, "colors": ["#c8102e", "#ffffff", "#5d5f5c", "#8b5a2b"], "size": [0.4, 0.4, 1.1], "priority": 1 },
+    { "id": "post_box", "desc": "NZ Post red pedestal posting box with white lettering", "where": "shopping strips", "per100m": 0.15, "colors": ["#c8102e", "#ffffff"], "size": [0.5, 0.4, 1.2], "priority": 2 },
+    { "id": "utility_pole", "desc": "concrete or wooden pole with a silver or white metal band", "where": "berms", "per100m": 2.5, "colors": ["#9c9a92", "#c0c0c0"], "size": [0.3, 0.3, 10], "priority": 1 },
+    { "id": "bollard", "desc": "white edge-marker post with a red band near the top", "where": "road edges", "per100m": 2, "colors": ["#ffffff", "#c8102e"], "size": [0.1, 0.1, 1.0], "priority": 2 },
+    { "id": "bin", "desc": "wheelie bins at the kerb", "where": "kerb on bin day", "per100m": 4, "colors": ["#2f3b33", "#ffcd00", "#c8102e"], "size": [0.58, 0.73, 1.07], "priority": 2 },
+    { "id": "pou_whenua", "desc": "carved wooden pou (post) with red-ochre and paua-shell eyes", "where": "marae, parks, entrances", "per100m": 0.05, "colors": ["#8b1a1a", "#3a2a1a"], "size": [0.6, 0.6, 4], "priority": 1 },
+    { "id": "marae_gate", "desc": "waharoa carved gateway in kōkōwai red", "where": "marae entrances", "per100m": 0.02, "colors": ["#8b1a1a", "#000000", "#ffffff"], "size": [4, 0.6, 4], "priority": 2 },
+    { "id": "sandwich_board", "desc": "A-frame sign on the footpath", "where": "shop fronts", "per100m": 2, "colors": ["#000000", "#ffffff"], "size": [0.6, 0.6, 1.0], "priority": 2 },
+    { "id": "shop_verandah", "desc": "verandah over the footpath on posts, small-town main streets", "where": "main streets", "per100m": 25, "colors": ["#e5e5e5", "#2f3b33"], "size": [6, 3, 3], "priority": 1 },
+    { "id": "rain_tank", "desc": "plastic or concrete water tank on rural properties", "where": "rural", "per100m": 0.5, "colors": ["#2f5e3a", "#9c9a92"], "size": [3, 3, 2.2], "priority": 3 }
+  ],
+  "vehicles": { "taxi": "company colours with roof lights", "bus": "city buses in regional liveries", "twoWheelers": 0.02,
+                "iconic": ["Japanese import station wagon", "ute with farm dogs", "campervan", "logging truck"], "plate": "black text on white" },
+  "lively": [
+    { "id": "sheep", "desc": "sheep in paddocks beside roads", "where": "rural", "per100m": 5 },
+    { "id": "pukeko", "desc": "pūkeko (blue swamphen) in grass and ditches", "where": "rural verges", "per100m": 0.3 },
+    { "id": "cafe_tables", "desc": "café tables on footpaths", "where": "town centres", "per100m": 2 },
+    { "id": "pohutukawa", "desc": "pōhutukawa trees with red flowers", "where": "coast, parks", "per100m": 0.5 },
+    { "id": "cabbage_tree", "desc": "cabbage trees and flax clumps", "where": "gardens, verges", "per100m": 1 }
+  ],
+  "groundFloor": { "shutters": 0.02, "awnings": 0.6, "grilles": 0.05, "notes": "Weatherboard villas with verandahs and painted corrugated-iron roofs; small-town verandah shops; Art Deco in Napier." },
+  "palette": ["#5f8f3a", "#2e5e3a", "#f4f1e8", "#9b2b23", "#87b6d8", "#8b1a1a", "#1a1a1a", "#7a7a7a"],
+  "flag": ["#012169", "#ffffff", "#c8102e"],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Road_signs_in_New_Zealand",
+    "https://geometas.com/metas/countries/new_zealand/",
+    "https://www.nzta.govt.nz/assets/resources/rules/docs/land-transport-traffic-control-devices-kura-school-signs-amendment-summary-of-submissions.pdf",
+    "https://www.nzta.govt.nz/media-releases/next-set-of-bilingual-signs-released-for-public-consultation",
+    "https://www.1news.co.nz/2023/05/29/consultation-open-on-englishte-reo-maori-road-signs/",
+    "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_New_Zealand",
+    "https://en.wikipedia.org/wiki/M%C4%81ori_language",
+    "https://en.wikipedia.org/wiki/Britomart_Transport_Centre"
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "v": 1, "iso2": "SL", "name": "Sierra Leone",
+  "languages": [
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "kri", "name": "Krio", "script": "Latn", "dir": "ltr", "role": "secondary", "notes": "slogans, poda poda mottos, names" }
+  ],
+  "regions": [
+    { "name": "Freetown old quarters (Krio board houses)", "bbox": [-13.30, 8.45, -13.18, 8.50], "languages": ["en", "kri"], "bilingual": "none", "notes": "wooden clapboard houses on stone ground floors with verandas; colonial grid down to the Cotton Tree" }
+  ],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": {
+    "shape": "rect", "mount": "pole",
+    "pattern": "{name} {suffix}", "prefixes": [], "suffixes": ["Street", "Road", "Lane", "Drive"],
+    "notes": "Colours not documented; place few."
+  },
+  "traffic": {
+    "convention": "vienna", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh", "drivingSide": "right",
+    "notes": "Right-hand traffic since 1971; few signs; police at junctions; steep streets, deep gutters."
+  },
+  "shops": {
+    "density": 0.65,
+    "styles": ["painted wall lettering", "painted metal board", "operator-coloured shop", "vinyl banner"],
+    "blade": 0.05, "neon": 0.01,
+    "colors": ["#ffffff", "#1eb53a", "#0072c6", "#ff7900", "#f2c200", "#c8102e"]
+  },
+  "vocab": {
+    "pharmacy": ["Pharmacy"], "restaurant": ["Cookery", "Restaurant"], "bar": ["Bar"], "supermarket": ["Supermarket"],
+    "convenience": ["Provisions", "Provision Store"], "hotel": ["Hotel", "Guest House"], "bank": ["Bank"], "post": ["Post Office"],
+    "police": ["Police"], "hospital": ["Hospital", "Clinic"], "school": ["School"], "market": ["Market"],
+    "barber": ["Barber Shop"], "hairdresser": ["Hair Salon"], "clothes": ["Tailor", "Fashion"], "phone_shop": ["Mobile Money"],
+    "car_repair": ["Garage", "Spare Parts"], "fuel": ["Filling Station"], "mosque": ["Mosque"], "church": ["Church"],
+    "taxi": ["Taxi"]
+  },
+  "shopNames": ["Mama's Cookery", "God Is Good Provisions", "Blessed Pharmacy", "Freetown Barber Shop", "Unity Spare Parts", "Lumley Hair Salon", "Salone Tailoring", "Mobile Money Agent", "Kissy Road Cookery", "Peace Guest House"],
+  "streetNames": ["Siaka Stevens Street", "Wilberforce Street", "Wellington Street", "Waterloo Street", "Walpole Street", "Howe Street", "Lamina Sankoh Street", "Kissy Road", "Lumley Beach Road", "Pademba Road", "Circular Road"],
+  "brandsGeneric": ["operator-coloured shop wall", "mobile money board", "painted poda poda motto"],
+  "props": [
+    { "id": "umbrella_stall", "desc": "table under a big umbrella with credit or snacks", "where": "corners, roadside", "per100m": 2, "colors": ["#ff7900", "#f2c200"], "size": [1.2, 0.8, 2.2], "priority": 1 },
+    { "id": "wire_tangle", "desc": "sagging cables on wooden and concrete poles", "where": "everywhere", "per100m": 4, "colors": ["#222222"], "size": [0.3, 0.3, 8], "priority": 1 },
+    { "id": "market_stall", "desc": "wooden tables with produce along side streets", "where": "side streets, markets", "per100m": 3, "colors": ["#7a5a3a"], "size": [1.5, 1.0, 0.9], "priority": 1 },
+    { "id": "generator", "desc": "small generator by shop fronts", "where": "shops", "per100m": 0.6, "colors": ["#c8102e"], "size": [0.7, 0.5, 0.5], "priority": 2 },
+    { "id": "water_sachet_seller", "desc": "cool box or head pan with water sachets", "where": "junctions", "per100m": 1, "colors": ["#2a6db0", "#ffffff"], "size": [0.5, 0.4, 0.4], "priority": 3 }
+  ],
+  "vehicles": {
+    "taxi": "yellow #f2c200 shared saloons, often with coloured stripes",
+    "bus": "poda poda: 12-15 seat minibuses, brightly painted with mottos",
+    "twoWheelers": 0.35,
+    "iconic": ["poda poda", "okada motorbike taxis", "keke tricycles", "yellow taxis"],
+    "plate": "white with black characters and frame, flag (SL/SLE) on the left, 'ABC 123', office code over PR or COM at the right; trucks red on white"
+  },
+  "lively": [
+    { "id": "market_crowd", "desc": "traders and tarps filling side streets", "where": "central Freetown", "per100m": 1 },
+    { "id": "head_porters", "desc": "head pans of goods", "where": "roads, markets", "per100m": 3 },
+    { "id": "laundry_line", "desc": "washing on lines and fences", "where": "residential hills", "per100m": 2 },
+    { "id": "plastic_chairs", "desc": "chairs in front of shops", "where": "streets", "per100m": 2 }
+  ],
+  "groundFloor": { "shutters": 0.5, "awnings": 0.3, "grilles": 0.4, "notes": "Block shops with steel doors, rusty zinc roofs; Krio board houses with verandas and wooden shutters in old quarters." },
+  "palette": ["#8a5a3c", "#a8502e", "#e2d6b8", "#5a7fa6", "#f2c200", "#3c7a38"],
+  "flag": ["#1eb53a", "#ffffff", "#0072c6"],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Freetown",
+    "https://blogs.worldbank.org/en/transport/from-teetering-to-thriving--transforming-public-transportation-i",
+    "https://second.wiki/wiki/kfz-kennzeichen_sierra_leone",
+    "https://ayvnews.com/street-trading-banned-on-23-streets-in-freetown/",
+    "https://exodus.africa/history/history-of-sierra-leone"
+  ]
+}

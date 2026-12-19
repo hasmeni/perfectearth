@@ -1,0 +1,46 @@
+{
+  "v": 1, "iso2": "MN", "name": "Mongolia",
+  "languages": [
+    { "code": "mn", "name": "Mongolian (Cyrillic)", "script": "Cyrl", "dir": "ltr", "role": "primary" },
+    { "code": "mn-Mong", "name": "Mongolian (traditional script)", "script": "Mong", "dir": "ttb", "role": "secondary" },
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "tourist" },
+    { "code": "ko", "name": "Korean", "script": "Kore", "dir": "ltr", "role": "tourist" }
+  ],
+  "scripts": ["Cyrl", "Mong", "Latn"],
+  "textFeatures": ["mongolian-vertical"],
+  "fontFeel": { "Cyrl": "bold sans on shop boards", "Mong": "traditional vertical script as a column beside Cyrillic on official signs" },
+  "bilingual": "side",
+  "numerals": "western",
+  "streetSign": { "bg": "#ffffff", "fg": "#111111", "shape": "rect", "mount": "wall or post", "pattern": "{name} {suffix}", "prefixes": [], "suffixes": ["гудамж", "өргөн чөлөө", "тойруу", "хороолол"],
+    "notes": "Street-name sign design not verified; addresses mostly district/khoroo/building number." },
+  "traffic": { "convention": "vienna", "stop": "ЗОГС", "warning": "triangle", "speedUnit": "kmh", "drivingSide": "right", "centreLine": "white", "crosswalk": "zebra",
+    "notes": "Post-Soviet sign family; many right-hand-drive Japanese imports." },
+  "shops": { "density": 0.5, "styles": ["Cyrillic fascia board", "lightbox", "painted kiosk"], "blade": 0.05, "neon": 0.03, "colors": ["#c8102e", "#1f5fbf", "#ffd400", "#2e8b57", "#ffffff"] },
+  "vocab": {
+    "pharmacy": ["Эмийн сан"], "bakery": ["Талх"], "butcher": ["Мах"], "restaurant": ["Ресторан", "Гуанз", "Хоолны газар"], "cafe": ["Кофе шоп"],
+    "bar": ["Баар"], "supermarket": ["Супермаркет", "Дэлгүүр"], "convenience": ["ТҮЦ", "Дэлгүүр"], "hotel": ["Зочид буудал"], "bank": ["Банк"],
+    "atm": ["АТМ"], "post": ["Шуудан"], "police": ["Цагдаа"], "hospital": ["Эмнэлэг"], "school": ["Сургууль"], "toilet": ["00", "Ариун цэврийн өрөө"],
+    "exit": ["Гарц"], "entrance": ["Орц"], "open": ["Нээлттэй"], "closed": ["Хаалттай"], "parking": ["Зогсоол"], "taxi": ["Такси"],
+    "bus_stop": ["Автобусны буудал"], "market": ["Зах"], "barber": ["Үсчин"], "hairdresser": ["Үсчин", "Гоо сайхан"], "clothes": ["Хувцас"],
+    "shoes": ["Гутал"], "kiosk": ["ТҮЦ"], "pub": ["Пааб"], "laundry": ["Угаалга"], "phone_shop": ["Гар утас"], "car_repair": ["Засвар"],
+    "fuel": ["ШТС"], "temple": ["Хийд", "Сүм"], "church": ["Сүм"], "museum": ["Музей"], "sale": ["Хямдрал"], "for_rent": ["Түрээслүүлнэ"]
+  },
+  "translit": { "pharmacy": "emiin san", "restaurant": "guanz", "kiosk": "TÜTs", "stop": "zogs" },
+  "shopNames": ["Гуанз Буузны газар", "Номин дэлгүүр", "Алтан тал ресторан", "Эрдэнэ эмийн сан", "Хангай хүнс", "Од үсчин", "Мөнх засвар", "Тэнгэр зочид буудал", "Сайхан ТҮЦ", "Хүслэн хувцас"],
+  "streetNames": ["Энхтайвны өргөн чөлөө", "Чингисийн өргөн чөлөө", "Сөүлийн гудамж", "Их тойруу", "Бага тойруу", "Жамъян гүний гудамж", "Олимпийн гудамж", "Токиогийн гудамж"],
+  "brandsGeneric": ["Korean-style convenience store", "green-cross pharmacy", "guanz canteen with buuz pictures"],
+  "props": [
+    { "id": "ger", "desc": "white felt round tent with orange-painted door and stovepipe", "where": "ger districts, countryside", "per100m": 2, "colors": ["#f2efe6", "#d9822b", "#5a5a5a"], "size": [5.5, 5.5, 2.6], "priority": 1 },
+    { "id": "plank_fence", "desc": "khashaa: 2 m wooden plank fence around each plot, unpainted or painted", "where": "ger districts", "per100m": 80, "colors": ["#8a6a4a", "#3a8a4a", "#2f6fb0"], "size": [2.0, 0.05, 2.0], "priority": 1 },
+    { "id": "ovoo", "desc": "stone cairn with blue khadag scarves and prayer flags", "where": "passes and hilltops outside towns", "per100m": 0.01, "colors": ["#8a8a80", "#3a7fd0"], "size": [3.0, 3.0, 2.5], "priority": 2 },
+    { "id": "kiosk", "desc": "ТҮЦ kiosk / small shop booth", "where": "pavements, block courtyards", "per100m": 0.6, "colors": ["#2f6fb0", "#ffffff", "#c8102e"], "size": [3.0, 2.0, 2.6], "priority": 2 },
+    { "id": "heating_pipe", "desc": "insulated district-heating pipes above ground, crossing roads on arches", "where": "Ulaanbaatar", "per100m": 10, "colors": ["#c0c0c0", "#8a8a80"], "size": [1.0, 0.6, 0.6], "priority": 2 },
+    { "id": "water_kiosk", "desc": "small water distribution booth", "where": "ger districts", "per100m": 0.1, "colors": ["#2f6fb0", "#ffffff"], "size": [2.5, 2.5, 2.8], "priority": 3 }
+  ],
+  "vehicles": { "taxi": "any car with a roof sign; official taxis", "bus": "city buses in operator colours", "twoWheelers": 0.05, "iconic": ["Prius hybrid", "UAZ van", "motorbike with wrapped rider"], "plate": "white with black text, 4 digits + 3 Cyrillic letters (verify)" },
+  "lively": [ { "id": "coal_smoke", "desc": "chimney smoke from gers and houses in winter", "where": "ger districts", "per100m": 2 }, { "id": "street_dog", "desc": "dogs in ger districts", "where": "ger districts", "per100m": 0.5 }, { "id": "horses", "desc": "tethered horses", "where": "countryside", "per100m": 0.5 } ],
+  "groundFloor": { "shutters": 0.1, "awnings": 0.05, "grilles": 0.2, "notes": "Soviet blocks with shops on the ground floor and steel entrance porches; ger district plots behind fences." },
+  "palette": ["#f2efe6", "#d9822b", "#3a8a4a", "#b0322a", "#2f6fb0", "#8a6a4a", "#d6c9ae", "#b9b07a"],
+  "flag": ["#c4272f", "#015197", "#f9cf02"],
+  "sources": ["https://montsame.mn/en/read/358879", "https://en.wikipedia.org/wiki/Mongolian_script", "https://en.wikipedia.org/wiki/Mongolian_Cyrillic_alphabet", "https://en.wikipedia.org/wiki/Stop_sign", "https://en.wikipedia.org/wiki/Ger_district", "https://en.wikipedia.org/wiki/Ovoo"]
+}

@@ -1,0 +1,684 @@
+{
+ "v": 1,
+ "iso2": "TN",
+ "name": "Tunisia",
+ "languages": [
+  {
+   "code": "ar",
+   "name": "Arabic",
+   "script": "Arab",
+   "dir": "rtl",
+   "role": "primary"
+  },
+  {
+   "code": "fr",
+   "name": "French",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "secondary"
+  },
+  {
+   "code": "en",
+   "name": "English",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "tourist"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Sidi Bou Said",
+   "bbox": [
+    10.33,
+    36.86,
+    10.36,
+    36.88
+   ],
+   "languages": [
+    "ar",
+    "fr",
+    "en"
+   ],
+   "bilingual": "stacked",
+   "notes": "all white walls with blue doors, shutters and grilles (#1f5aa6); tourist cafés"
+  },
+  {
+   "name": "Djerba",
+   "bbox": [
+    10.7,
+    33.6,
+    11.1,
+    33.95
+   ],
+   "languages": [
+    "ar",
+    "fr"
+   ],
+   "bilingual": "stacked",
+   "notes": "white domed houses (menzels), palm gardens"
+  }
+ ],
+ "bilingual": "stacked",
+ "numerals": "western",
+ "streetSign": {
+  "bg": "#1f5aa6",
+  "fg": "#ffffff",
+  "border": "#ffffff",
+  "shape": "rect",
+  "mount": "wall",
+  "pattern": "{prefix} {name}",
+  "prefixes": [
+   "نهج",
+   "شارع",
+   "ساحة",
+   "زنقة",
+   "طريق",
+   "Rue",
+   "Avenue",
+   "Place",
+   "Impasse",
+   "Route"
+  ],
+  "suffixes": [],
+  "size": [
+   0.6,
+   0.3
+  ],
+  "notes": "Corner wall plates, Arabic on top, French below; blue with white text in Tunis centre, also white plaques with blue text. Photo-based; no standard found. 'نهج' = Rue (Tunisian).",
+  "houseNumber": {
+   "bg": "#1f5aa6",
+   "fg": "#ffffff",
+   "shape": "rect",
+   "notes": "painted or small blue plates; medina door numbers painted"
+  }
+ },
+ "traffic": {
+  "convention": "vienna",
+  "warning": "triangle",
+  "speedUnit": "kmh",
+  "drivingSide": "right",
+  "centreLine": "white",
+  "crosswalk": "zebra",
+  "stop": "قف",
+  "stopSecond": "STOP",
+  "notes": "Red octagon 'قف' + 'STOP'. Kerbs and chevrons painted light blue and white (#3fa9dd/white); red-white no-parking kerbs. National guard checkpoints with red-white barrels."
+ },
+ "shops": {
+  "density": 0.6,
+  "styles": [
+   "lightbox",
+   "painted board",
+   "French-Arabic fascia"
+  ],
+  "blade": 0.2,
+  "neon": 0.1,
+  "colors": [
+   "#e70013",
+   "#1f5aa6",
+   "#ffffff",
+   "#00843d",
+   "#f2c300"
+  ]
+ },
+ "vocab": {
+  "pharmacy": [
+   "صيدلية",
+   "Pharmacie"
+  ],
+  "bakery": [
+   "مخبزة",
+   "Boulangerie"
+  ],
+  "butcher": [
+   "جزار",
+   "Boucherie"
+  ],
+  "restaurant": [
+   "مطعم",
+   "Restaurant"
+  ],
+  "cafe": [
+   "قهوة",
+   "مقهى",
+   "Café"
+  ],
+  "bar": [],
+  "supermarket": [
+   "مغازة",
+   "Supermarché"
+  ],
+  "convenience": [
+   "عطرية",
+   "Épicerie"
+  ],
+  "hotel": [
+   "فندق",
+   "Hôtel"
+  ],
+  "bank": [
+   "بنك",
+   "مصرف",
+   "Banque"
+  ],
+  "atm": [
+   "صراف آلي",
+   "Guichet automatique"
+  ],
+  "post": [
+   "بريد",
+   "Poste"
+  ],
+  "police": [
+   "شرطة",
+   "Police"
+  ],
+  "hospital": [
+   "مستشفى",
+   "Hôpital"
+  ],
+  "school": [
+   "مدرسة",
+   "École"
+  ],
+  "toilet": [
+   "مراحيض",
+   "Toilettes"
+  ],
+  "exit": [
+   "خروج",
+   "مخرج",
+   "Sortie"
+  ],
+  "entrance": [
+   "دخول",
+   "مدخل",
+   "Entrée"
+  ],
+  "open": [
+   "مفتوح",
+   "Ouvert"
+  ],
+  "closed": [
+   "مغلق",
+   "Fermé"
+  ],
+  "parking": [
+   "موقف سيارات",
+   "Parking"
+  ],
+  "taxi": [
+   "تاكسي",
+   "Taxi"
+  ],
+  "bus_stop": [
+   "محطة الحافلات",
+   "Arrêt de bus"
+  ],
+  "metro": [
+   "المترو الخفيف",
+   "Métro léger"
+  ],
+  "station": [
+   "محطة",
+   "Gare"
+  ],
+  "market": [
+   "سوق",
+   "Marché"
+  ],
+  "barber": [
+   "حلاق",
+   "صالون حلاقة",
+   "Coiffeur"
+  ],
+  "hairdresser": [
+   "صالون تجميل",
+   "كوافير",
+   "Coiffure Dames"
+  ],
+  "clothes": [
+   "ملابس",
+   "ألبسة",
+   "Prêt-à-porter"
+  ],
+  "shoes": [
+   "أحذية",
+   "Chaussures"
+  ],
+  "kiosk": [
+   "كشك",
+   "Kiosque"
+  ],
+  "pub": [],
+  "fast_food": [
+   "فاست فود",
+   "لبلابي",
+   "فطائري",
+   "Snack",
+   "Fast Food"
+  ],
+  "laundry": [
+   "مصبغة",
+   "Pressing"
+  ],
+  "phone_shop": [
+   "موبايلات",
+   "هواتف",
+   "Téléphonie"
+  ],
+  "car_repair": [
+   "ورشة",
+   "ميكانيك",
+   "Garage",
+   "Mécanique"
+  ],
+  "fuel": [
+   "محطة وقود",
+   "Station-service"
+  ],
+  "mosque": [
+   "مسجد",
+   "جامع",
+   "Mosquée"
+  ],
+  "church": [
+   "كنيسة",
+   "Église"
+  ],
+  "temple": [
+   "معبد"
+  ],
+  "town_hall": [
+   "البلدية",
+   "Commune"
+  ],
+  "museum": [
+   "متحف",
+   "Musée"
+  ],
+  "no_parking": [
+   "ممنوع الوقوف",
+   "Stationnement interdit"
+  ],
+  "one_way": [
+   "اتجاه واحد",
+   "Sens interdit"
+  ],
+  "sale": [
+   "تخفيضات",
+   "عروض",
+   "Soldes"
+  ],
+  "for_rent": [
+   "للكراء",
+   "À louer"
+  ]
+ },
+ "translit": {
+  "pharmacy": [
+   "saydaliyya"
+  ],
+  "bakery": [
+   "makhbaza"
+  ],
+  "butcher": [
+   "jazzar"
+  ],
+  "restaurant": [
+   "mat'am"
+  ],
+  "cafe": [
+   "qahwa"
+  ],
+  "supermarket": [
+   "maghaza"
+  ],
+  "convenience": [
+   "'attriya"
+  ],
+  "hotel": [
+   "funduq"
+  ],
+  "bank": [
+   "bank",
+   "masraf"
+  ],
+  "atm": [
+   "sarraf ali"
+  ],
+  "post": [
+   "barid"
+  ],
+  "police": [
+   "shurta"
+  ],
+  "hospital": [
+   "mustashfa"
+  ],
+  "school": [
+   "madrasa"
+  ],
+  "toilet": [
+   "dawrat miyah",
+   "hammamat"
+  ],
+  "exit": [
+   "khuruj",
+   "makhraj"
+  ],
+  "entrance": [
+   "dukhul",
+   "madkhal"
+  ],
+  "open": [
+   "maftuh"
+  ],
+  "closed": [
+   "mughlaq"
+  ],
+  "parking": [
+   "mawqif sayyarat"
+  ],
+  "taxi": [
+   "taksi",
+   "ujra"
+  ],
+  "bus_stop": [
+   "mawqif hafilat"
+  ],
+  "market": [
+   "suq"
+  ],
+  "barber": [
+   "hallaq",
+   "salun hilaqa"
+  ],
+  "kiosk": [
+   "kushk"
+  ],
+  "mosque": [
+   "masjid",
+   "jami'"
+  ],
+  "town_hall": [
+   "al-baladiyya"
+  ],
+  "museum": [
+   "mathaf"
+  ],
+  "no_parking": [
+   "mamnu' al-wuquf"
+  ],
+  "one_way": [
+   "ittijah wahid"
+  ],
+  "sale": [
+   "takhfidat",
+   "'urud"
+  ],
+  "for_rent": [
+   "lil-kira'"
+  ],
+  "fast_food": [
+   "fast food",
+   "lablabi",
+   "fta'iri"
+  ]
+ },
+ "shopNames": [
+  "صيدلية الياسمين",
+  "مخبزة النجمة",
+  "جزار الحبيب",
+  "قهوة الشابي",
+  "مغازة الأمان",
+  "حماص قرطاج",
+  "فطائري الأمل",
+  "Pharmacie Jasmin",
+  "Pâtisserie Carthage",
+  "Boucherie Habib",
+  "Café Chabbi",
+  "Taxiphone Amel",
+  "Librairie El Manar",
+  "Droguerie Moderne",
+  "Fast Food Bardo",
+  "Hammam Essalem"
+ ],
+ "streetNames": [
+  "شارع الحبيب بورقيبة",
+  "شارع الجمهورية",
+  "شارع فرحات حشاد",
+  "نهج ابن خلدون",
+  "نهج مرسيليا",
+  "نهج جمال عبد الناصر",
+  "شارع الحرية",
+  "نهج المنجي سليم",
+  "ساحة الاستقلال",
+  "شارع 14 جانفي",
+  "Avenue Habib Bourguiba",
+  "Avenue de la République",
+  "Rue Ibn Khaldoun",
+  "Rue de Marseille",
+  "Avenue Farhat Hached"
+ ],
+ "brandsGeneric": [
+  "yellow city taxi",
+  "white louage with a red, blue or yellow stripe",
+  "blue-white painted kerb",
+  "green crescent pharmacy",
+  "white walls with blue shutters"
+ ],
+ "props": [
+  {
+   "id": "kerb_paint",
+   "desc": "light-blue and white striped kerbs and chevron signs (also red-white)",
+   "where": "kerbs, medians, junction corners",
+   "per100m": 6,
+   "colors": [
+    "#3fa9dd",
+    "#ffffff",
+    "#e70013"
+   ],
+   "size": [
+    1,
+    0.15,
+    0.2
+   ],
+   "priority": 1
+  },
+  {
+   "id": "utility_pole",
+   "desc": "lattice steel poles with a mesh pattern and concrete poles",
+   "where": "roadsides",
+   "per100m": 2,
+   "colors": [
+    "#8a8a86"
+   ],
+   "size": [
+    0.4,
+    0.4,
+    9
+   ],
+   "priority": 2
+  },
+  {
+   "id": "post_box",
+   "desc": "yellow wall or pillar box of the national post (photo-based)",
+   "where": "near post offices",
+   "per100m": 0.1,
+   "colors": [
+    "#f7c600",
+    "#1f5aa6"
+   ],
+   "size": [
+    0.4,
+    0.3,
+    0.5
+   ],
+   "priority": 3
+  },
+  {
+   "id": "flag_pole",
+   "desc": "red Tunisian flags (white disc, red crescent and star) on public buildings and lamp posts",
+   "where": "public buildings, roundabouts, lamp posts",
+   "per100m": 0.5,
+   "colors": [
+    "#e70013",
+    "#ffffff"
+   ],
+   "size": [
+    0.15,
+    0.15,
+    8
+   ],
+   "priority": 2
+  },
+  {
+   "id": "kiosk",
+   "desc": "tobacco and newspaper kiosk (kiosque)",
+   "where": "corners",
+   "per100m": 0.3,
+   "colors": [
+    "#1f5aa6",
+    "#ffffff"
+   ],
+   "size": [
+    1.5,
+    1.5,
+    2.4
+   ],
+   "priority": 2
+  },
+  {
+   "id": "satellite_dish",
+   "desc": "white or grey dishes 0.6-1.2 m on roofs, balconies and facades, many per building",
+   "where": "roofs, balconies",
+   "per100m": 4,
+   "colors": [
+    "#e8e8e4",
+    "#9a9a96"
+   ],
+   "size": [
+    0.9,
+    0.4,
+    0.9
+   ],
+   "priority": 1
+  },
+  {
+   "id": "whitewashed_trunk",
+   "desc": "street tree or palm trunks painted white up to 1-1.5 m",
+   "where": "avenues, medians",
+   "per100m": 2,
+   "colors": [
+    "#f4f4f0"
+   ],
+   "size": [
+    0.4,
+    0.4,
+    1.3
+   ],
+   "priority": 3
+  },
+  {
+   "id": "pharmacy_sign",
+   "desc": "green crescent or cross neon, 'صيدلية PHARMACIE'; 'Pharmacie de nuit'",
+   "where": "pharmacy fronts",
+   "per100m": 0.4,
+   "colors": [
+    "#00a651",
+    "#ffffff"
+   ],
+   "size": [
+    0.7,
+    0.15,
+    0.7
+   ],
+   "priority": 1
+  },
+  {
+   "id": "minaret_speaker",
+   "desc": "four-way horn loudspeakers on the minaret balcony or a pole by the mosque",
+   "where": "mosques",
+   "per100m": 0.2,
+   "colors": [
+    "#d8d8d0"
+   ],
+   "size": [
+    0.6,
+    0.6,
+    0.5
+   ],
+   "priority": 3
+  }
+ ],
+ "vehicles": {
+  "taxi": "#f5c400 yellow metered petit taxi with a 'TAXI' roof sign; white 'taxi touristique' in resorts; yellow 'taxi collectif' vans",
+  "bus": "Transtu city buses; Tunis light rail (green-white)",
+  "twoWheelers": 0.15,
+  "iconic": [
+   "white louage minibus with coloured stripe (red interstate, blue intra-governorate, yellow rural)",
+   "Renault Symbol",
+   "Peugeot 206/301",
+   "Kia Picanto"
+  ],
+  "plate": "black plate with white characters '123 تونس 4567', تونس in the middle; rear 520 x 110 mm, front 450 x 100 mm; rental white on blue"
+ },
+ "lively": [
+  {
+   "id": "cafe_tables",
+   "desc": "café chairs facing the street",
+   "where": "main streets",
+   "per100m": 3
+  },
+  {
+   "id": "street_animals",
+   "desc": "street cats on steps, bins and car bonnets",
+   "where": "everywhere",
+   "per100m": 2
+  },
+  {
+   "id": "shop_display",
+   "desc": "jasmine bouquet sellers and doughnut (bambalouni) stands",
+   "where": "tourist streets",
+   "per100m": 0.5
+  },
+  {
+   "id": "potted_plants",
+   "desc": "bougainvillea over white walls, pots at blue doors",
+   "where": "residential lanes",
+   "per100m": 2
+  },
+  {
+   "id": "laundry_line",
+   "desc": "washing on balcony railings, roof terraces and lines across alleys",
+   "where": "balconies, roofs",
+   "per100m": 1
+  }
+ ],
+ "groundFloor": {
+  "shutters": 0.6,
+  "awnings": 0.3,
+  "grilles": 0.6,
+  "notes": "White walls with blue doors, shutters and window grilles; studded doors with black nail patterns; tiled door frames. New towns: white or cream concrete blocks with blue or green shutters."
+ },
+ "palette": [
+  "#f6f4ef",
+  "#1f5aa6",
+  "#3fa9dd",
+  "#d8c29a",
+  "#7a7f45",
+  "#e70013"
+ ],
+ "flag": [
+  "#e70013",
+  "#ffffff"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Tunisia",
+  "https://www.amideastedabroad.org/home/ronnkvist-blog7",
+  "https://www.tunisiatourism.org/getting-around-tunisia/",
+  "https://en.wikipedia.org/wiki/Share_taxi",
+  "https://geopinning.space/en/rule/africa/tunisia/",
+  "https://en.wikipedia.org/wiki/Stop_sign"
+ ]
+}

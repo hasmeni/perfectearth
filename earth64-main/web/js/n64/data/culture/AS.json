@@ -1,0 +1,209 @@
+{
+ "v": 1,
+ "iso2": "AS",
+ "name": "American Samoa",
+ "languages": [
+  {
+   "code": "en",
+   "name": "English",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "primary"
+  },
+  {
+   "code": "sm",
+   "name": "Samoan",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "co-official"
+  }
+ ],
+ "scripts": [
+  "Latn"
+ ],
+ "bilingual": "none",
+ "numerals": "western",
+ "streetSign": {
+  "shape": "rect",
+  "mount": "pole",
+  "pattern": "{name}",
+  "prefixes": [],
+  "suffixes": [
+   "Road",
+   "Street"
+  ],
+  "notes": "Few street signs; villages along one main road."
+ },
+ "traffic": {
+  "convention": "mutcd",
+  "stop": "STOP",
+  "warning": "diamond",
+  "speedUnit": "mph",
+  "drivingSide": "right",
+  "centreLine": "yellow",
+  "crosswalk": "continental",
+  "notes": "US MUTCD signs, mph."
+ },
+ "shops": {
+  "density": 0.3,
+  "styles": [
+   "painted board"
+  ],
+  "blade": 0.0,
+  "neon": 0.0,
+  "colors": [
+   "#002b7f",
+   "#bf0a30",
+   "#ffffff"
+  ]
+ },
+ "vocab": {
+  "welcome": [
+   "Talofa",
+   "Welcome"
+  ],
+  "hospital": [
+   "Hospital",
+   "Falema'i"
+  ],
+  "church": [
+   "Church",
+   "Ekalesia"
+  ],
+  "post": [
+   "Post Office"
+  ],
+  "convenience": [
+   "Store",
+   "Fale'oloa"
+  ]
+ },
+ "shopNames": [
+  "Pago Store",
+  "Tafuna Mart",
+  "Fagatogo Trading",
+  "Leone Bakery",
+  "Aiga Kitchen"
+ ],
+ "streetNames": [
+  "Route 1",
+  "Pago Pago Harbour Road",
+  "Airport Road",
+  "Fagatogo Road"
+ ],
+ "props": [
+  {
+   "id": "fale",
+   "desc": "open fale on posts",
+   "where": "villages",
+   "per100m": 2,
+   "colors": [
+    "#b08d57",
+    "#c0c0c0"
+   ],
+   "size": [
+    8,
+    6,
+    5
+   ],
+   "priority": 1
+  },
+  {
+   "id": "yard_grave",
+   "desc": "tiled or painted family tomb in the front yard with flower wreaths",
+   "where": "front yards",
+   "per100m": 1.5,
+   "colors": [
+    "#ffffff",
+    "#68bfe5"
+   ],
+   "size": [
+    2.2,
+    1.2,
+    1.0
+   ],
+   "priority": 1
+  },
+  {
+   "id": "church",
+   "desc": "large church with a bell tower, white or pastel",
+   "where": "every village",
+   "per100m": 0.2,
+   "colors": [
+    "#ffffff"
+   ],
+   "size": [
+    12,
+    25,
+    15
+   ],
+   "priority": 1
+  },
+  {
+   "id": "post_box",
+   "desc": "blue USPS collection box",
+   "where": "post office",
+   "per100m": 0.05,
+   "colors": [
+    "#1f4e9c"
+   ],
+   "size": [
+    0.5,
+    0.5,
+    1.2
+   ],
+   "priority": 3
+  }
+ ],
+ "vehicles": {
+  "taxi": "sedans",
+  "bus": "aiga buses: painted wooden-bodied pickups with names and music",
+  "twoWheelers": 0.02,
+  "iconic": [
+   "aiga bus"
+  ],
+  "plate": "American Samoa plate with 'Motu o Fiafiaga'"
+ },
+ "lively": [
+  {
+   "id": "chicken",
+   "desc": "free-range chickens",
+   "where": "village roads",
+   "per100m": 3
+  },
+  {
+   "id": "street_dog",
+   "desc": "village dogs",
+   "where": "everywhere",
+   "per100m": 1.5
+  },
+  {
+   "id": "palm_tree",
+   "desc": "coconut palms",
+   "where": "everywhere",
+   "per100m": 6
+  }
+ ],
+ "groundFloor": {
+  "shutters": 0.2,
+  "awnings": 0.3,
+  "grilles": 0.1,
+  "notes": "Fale and painted concrete."
+ },
+ "palette": [
+  "#002b7f",
+  "#bf0a30",
+  "#ffffff",
+  "#2e7d32"
+ ],
+ "flag": [
+  "#002b7f",
+  "#bf0a30",
+  "#ffffff"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/American_Samoa",
+  "https://en.wikipedia.org/wiki/Fale",
+  "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_American_Samoa"
+ ]
+}

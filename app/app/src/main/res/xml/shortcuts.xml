@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- press and hold the app's icon -->
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="maps"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/add_maps">
+        <intent
+            android:action="android.intent.action.MAIN"
+            android:targetPackage="com.perfectearth.game"
+            android:targetClass="com.pdearth.game.MapsActivity" />
+    </shortcut>
+</shortcuts>

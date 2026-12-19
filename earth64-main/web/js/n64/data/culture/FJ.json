@@ -1,0 +1,299 @@
+{
+ "v": 1,
+ "iso2": "FJ",
+ "name": "Fiji",
+ "languages": [
+  {
+   "code": "en",
+   "name": "English",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "primary"
+  },
+  {
+   "code": "fj",
+   "name": "Fijian (iTaukei)",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "co-official"
+  },
+  {
+   "code": "hif",
+   "name": "Fiji Hindi",
+   "script": "Deva",
+   "dir": "ltr",
+   "role": "co-official"
+  }
+ ],
+ "scripts": [
+  "Latn",
+  "Deva"
+ ],
+ "textFeatures": [
+  "indic-shaping"
+ ],
+ "bilingual": "separate-signs",
+ "numerals": "western",
+ "streetSign": {
+  "shape": "rect",
+  "mount": "pole",
+  "pattern": "{name} {suffix}",
+  "prefixes": [],
+  "suffixes": [
+   "Street",
+   "Road",
+   "Avenue",
+   "Parade"
+  ],
+  "notes": "English names in Suva and Nadi."
+ },
+ "traffic": {
+  "convention": "uk-derived",
+  "stop": "STOP",
+  "warning": "triangle",
+  "speedUnit": "kmh",
+  "drivingSide": "left",
+  "centreLine": "white",
+  "crosswalk": "zebra",
+  "notes": "Speed humps everywhere; signs mostly English."
+ },
+ "shops": {
+  "density": 0.6,
+  "styles": [
+   "painted fascia",
+   "verandah shop sign",
+   "lightbox"
+  ],
+  "blade": 0.1,
+  "neon": 0.02,
+  "colors": [
+   "#68bfe5",
+   "#002868",
+   "#ce1126",
+   "#f2c14e",
+   "#ffffff"
+  ]
+ },
+ "vocab": {
+  "hospital": [
+   "Hospital",
+   "Valenibula"
+  ],
+  "school": [
+   "School",
+   "Koronivuli"
+  ],
+  "church": [
+   "Church",
+   "Valenilotu"
+  ],
+  "convenience": [
+   "Store",
+   "Sitoa"
+  ],
+  "market": [
+   "Market",
+   "Makete"
+  ],
+  "welcome": [
+   "Bula",
+   "Welcome"
+  ],
+  "temple": [
+   "Mandir"
+  ],
+  "mosque": [
+   "Mosque"
+  ],
+  "restaurant": [
+   "Restaurant",
+   "Curry House"
+  ]
+ },
+ "shopNames": [
+  "Bula Curry House",
+  "Suva Central Store",
+  "Nadi Hardware & Timber",
+  "Patel & Sons Trading",
+  "Vinaka Kava Shop",
+  "Coral Coast Bakery",
+  "Viti Fashions",
+  "Lautoka Supermarket"
+ ],
+ "streetNames": [
+  "Victoria Parade",
+  "Cumming Street",
+  "Waimanu Road",
+  "Queens Road",
+  "Kings Road",
+  "Main Street",
+  "Rodwell Road",
+  "Marks Street"
+ ],
+ "brandsGeneric": [
+  "Indo-Fijian curry house",
+  "yaqona (kava) shop"
+ ],
+ "props": [
+  {
+   "id": "church",
+   "desc": "large church with a bell tower, white or pastel",
+   "where": "every village",
+   "per100m": 0.2,
+   "colors": [
+    "#ffffff",
+    "#68bfe5"
+   ],
+   "size": [
+    12,
+    25,
+    15
+   ],
+   "priority": 1
+  },
+  {
+   "id": "food_stall",
+   "desc": "roadside produce stall: timber table under an iron or thatch roof with coconuts, taro, bananas",
+   "where": "roadsides",
+   "per100m": 0.8,
+   "colors": [
+    "#8b5a2b",
+    "#2e7d32",
+    "#f2c14e"
+   ],
+   "size": [
+    2,
+    1.2,
+    2.2
+   ],
+   "priority": 1
+  },
+  {
+   "id": "rain_tank",
+   "desc": "poly or concrete water tank beside houses",
+   "where": "houses",
+   "per100m": 2,
+   "colors": [
+    "#2f5e3a",
+    "#1f2a44",
+    "#c0c0c0"
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "priority": 2
+  },
+  {
+   "id": "utility_pole",
+   "desc": "wooden power pole with few wires",
+   "where": "roadside",
+   "per100m": 2,
+   "colors": [
+    "#7d7064"
+   ],
+   "size": [
+    0.3,
+    0.3,
+    9
+   ],
+   "priority": 2
+  },
+  {
+   "id": "temple_gate",
+   "desc": "Hindu temple with colourful gopuram-style tower",
+   "where": "Indo-Fijian towns",
+   "per100m": 0.05,
+   "colors": [
+    "#ce1126",
+    "#f2c14e",
+    "#2e7d32"
+   ],
+   "size": [
+    8,
+    8,
+    10
+   ],
+   "priority": 2
+  },
+  {
+   "id": "bure",
+   "desc": "thatched or iron-roofed bure house",
+   "where": "villages",
+   "per100m": 1,
+   "colors": [
+    "#b08d57",
+    "#6b4f2a"
+   ],
+   "size": [
+    6,
+    5,
+    4
+   ],
+   "priority": 1
+  }
+ ],
+ "vehicles": {
+  "taxi": "white or various sedans with roof sign; taxi plates begin 'LT'",
+  "bus": "open-sided buses with roll-down canvas curtains instead of glass, colourful company liveries",
+  "twoWheelers": 0.03,
+  "iconic": [
+   "open-window bus with canvas curtains",
+   "carrier minivan"
+  ],
+  "plate": "unverified"
+ },
+ "lively": [
+  {
+   "id": "chicken",
+   "desc": "free-range chickens",
+   "where": "village roads",
+   "per100m": 3
+  },
+  {
+   "id": "street_dog",
+   "desc": "village dogs",
+   "where": "everywhere",
+   "per100m": 1.5
+  },
+  {
+   "id": "palm_tree",
+   "desc": "coconut palms",
+   "where": "everywhere",
+   "per100m": 6
+  },
+  {
+   "id": "kava_circle",
+   "desc": "men around a tanoa kava bowl",
+   "where": "villages, shop verandahs",
+   "per100m": 0.3
+  }
+ ],
+ "groundFloor": {
+  "shutters": 0.3,
+  "awnings": 0.7,
+  "grilles": 0.3,
+  "notes": "Colonial verandah shops in Levuka and Suva; concrete with corrugated roofs."
+ },
+ "palette": [
+  "#68bfe5",
+  "#002868",
+  "#ce1126",
+  "#f2c14e",
+  "#2e7d32",
+  "#ffffff"
+ ],
+ "flag": [
+  "#68bfe5",
+  "#002868",
+  "#ce1126",
+  "#ffffff"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Languages_of_Fiji",
+  "https://en.wikipedia.org/wiki/Fiji_Hindi",
+  "https://en.wikipedia.org/wiki/Bure",
+  "https://en.wikipedia.org/wiki/Kava"
+ ]
+}

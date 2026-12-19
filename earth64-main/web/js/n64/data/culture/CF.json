@@ -1,0 +1,396 @@
+{
+ "v": 1,
+ "iso2": "CF",
+ "name": "Central African Republic",
+ "languages": [
+  {
+   "code": "fr",
+   "name": "French",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "primary"
+  },
+  {
+   "code": "sg",
+   "name": "Sango",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "co-official"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Bangui",
+   "bbox": [
+    18.45,
+    4.3,
+    18.65,
+    4.45
+   ],
+   "languages": [
+    "fr",
+    "sg"
+   ],
+   "bilingual": "none",
+   "notes": "French signs; red-white kerbs on central roundabouts; PK5 market; taxi-motos"
+  }
+ ],
+ "bilingual": "none",
+ "numerals": "western",
+ "streetSign": {
+  "shape": "rect",
+  "mount": "pole",
+  "pattern": "{prefix} {name}",
+  "prefixes": [
+   "Avenue",
+   "Rue",
+   "Boulevard",
+   "Place",
+   "PK"
+  ],
+  "suffixes": [],
+  "notes": "rare; no verified colour; quarters and PK kilometre points used for directions"
+ },
+ "traffic": {
+  "convention": "vienna",
+  "stop": "STOP",
+  "warning": "triangle",
+  "speedUnit": "kmh",
+  "drivingSide": "right",
+  "centreLine": "white",
+  "crosswalk": "zebra",
+  "notes": "Red-white painted kerbs and flower beds on central roundabouts; laterite side streets."
+ },
+ "shops": {
+  "density": 0.45,
+  "styles": [
+   "painted fascia",
+   "hand-painted board"
+  ],
+  "blade": 0.03,
+  "neon": 0.01,
+  "colors": [
+   "#ffffff",
+   "#2a6fb8",
+   "#00a651",
+   "#f2c200"
+  ],
+  "notes": "French wording, hand-painted."
+ },
+ "vocab": {
+  "pharmacy": [
+   "Pharmacie"
+  ],
+  "bakery": [
+   "Boulangerie"
+  ],
+  "butcher": [
+   "Boucherie"
+  ],
+  "restaurant": [
+   "Restaurant"
+  ],
+  "cafe": [
+   "Café"
+  ],
+  "bar": [
+   "Bar",
+   "Bar Dancing"
+  ],
+  "supermarket": [
+   "Supermarché"
+  ],
+  "convenience": [
+   "Alimentation",
+   "Boutique"
+  ],
+  "hotel": [
+   "Hôtel",
+   "Auberge"
+  ],
+  "bank": [
+   "Banque"
+  ],
+  "atm": [
+   "Guichet automatique"
+  ],
+  "post": [
+   "Poste"
+  ],
+  "police": [
+   "Police",
+   "Gendarmerie"
+  ],
+  "hospital": [
+   "Hôpital",
+   "Centre de santé"
+  ],
+  "school": [
+   "École",
+   "Lycée"
+  ],
+  "toilet": [
+   "Toilettes"
+  ],
+  "exit": [
+   "Sortie"
+  ],
+  "entrance": [
+   "Entrée"
+  ],
+  "open": [
+   "Ouvert"
+  ],
+  "closed": [
+   "Fermé"
+  ],
+  "parking": [
+   "Parking"
+  ],
+  "taxi": [
+   "Taxi"
+  ],
+  "bus_stop": [
+   "Arrêt"
+  ],
+  "metro": [],
+  "station": [
+   "Gare routière"
+  ],
+  "market": [
+   "Marché"
+  ],
+  "barber": [
+   "Coiffure Hommes"
+  ],
+  "hairdresser": [
+   "Salon de coiffure"
+  ],
+  "clothes": [
+   "Boutique",
+   "Couture"
+  ],
+  "shoes": [
+   "Chaussures"
+  ],
+  "kiosk": [
+   "Kiosque"
+  ],
+  "pub": [
+   "Bar"
+  ],
+  "fast_food": [
+   "Snack"
+  ],
+  "laundry": [
+   "Pressing"
+  ],
+  "phone_shop": [
+   "Téléphonie",
+   "Transfert"
+  ],
+  "car_repair": [
+   "Garage"
+  ],
+  "fuel": [
+   "Station-service"
+  ],
+  "mosque": [
+   "Mosquée"
+  ],
+  "church": [
+   "Église",
+   "Paroisse"
+  ],
+  "temple": [
+   "Temple"
+  ],
+  "town_hall": [
+   "Mairie"
+  ],
+  "museum": [
+   "Musée"
+  ],
+  "no_parking": [
+   "Stationnement interdit"
+  ],
+  "one_way": [
+   "Sens unique"
+  ],
+  "sale": [
+   "Promo"
+  ],
+  "for_rent": [
+   "À louer"
+  ]
+ },
+ "shopNames": [
+  "Pharmacie de l'Oubangui",
+  "Alimentation La Paix",
+  "Boulangerie Centrale",
+  "Quincaillerie du PK5",
+  "Bar Dancing Le Ngoulou",
+  "Coiffure Moderne",
+  "Transfert Express",
+  "Ets Ngaïkoïsset",
+  "Restaurant La Coquette",
+  "Couture Bangui"
+ ],
+ "streetNames": [
+  "Avenue Barthélemy Boganda",
+  "Avenue des Martyrs",
+  "Avenue de l'Indépendance",
+  "Avenue David Dacko",
+  "Rue de la Kouanga",
+  "Place de la République",
+  "Rue du Marché",
+  "PK 12",
+  "Avenue de France",
+  "Rue de l'Oubangui"
+ ],
+ "brandsGeneric": [
+  "green cross pharmacy",
+  "UN-white vehicles and posts"
+ ],
+ "props": [
+  {
+   "id": "kerb_paint",
+   "desc": "red and white painted kerbs at roundabouts and medians",
+   "where": "main roads, roundabouts",
+   "per100m": 1.5,
+   "colors": [
+    "#c8102e",
+    "#ffffff"
+   ],
+   "size": [
+    1.0,
+    0.3,
+    0.25
+   ],
+   "priority": 2
+  },
+  {
+   "id": "umbrella_stall",
+   "desc": "table under a big parasol selling phone credit, snacks or cigarettes",
+   "where": "junctions, markets",
+   "per100m": 2,
+   "colors": [
+    "#ffcc00",
+    "#ff6600"
+   ],
+   "size": [
+    2.0,
+    2.0,
+    2.2
+   ],
+   "priority": 1
+  },
+  {
+   "id": "wire_tangle",
+   "desc": "wooden or concrete poles with loose cable bundles",
+   "where": "everywhere in town",
+   "per100m": 2.5,
+   "colors": [
+    "#6e6e66",
+    "#1a1a1a"
+   ],
+   "size": [
+    0.3,
+    0.3,
+    9
+   ],
+   "priority": 1
+  },
+  {
+   "id": "pharmacy_sign",
+   "desc": "green cross lightbox over the pharmacy fascia",
+   "where": "every few blocks",
+   "per100m": 0.3,
+   "colors": [
+    "#00a651",
+    "#ffffff"
+   ],
+   "size": [
+    0.8,
+    0.2,
+    0.8
+   ],
+   "priority": 1
+  },
+  {
+   "id": "billboard",
+   "desc": "roadside billboards (beer, telecom, government)",
+   "where": "main roads",
+   "per100m": 0.3,
+   "colors": [
+    "#ffcc00",
+    "#d52b1e",
+    "#ffffff"
+   ],
+   "size": [
+    6,
+    0.4,
+    5
+   ],
+   "priority": 2
+  }
+ ],
+ "vehicles": {
+  "taxi": "#f2c200 (yellow, now rare)",
+  "bus": "green minibuses (rare)",
+  "twoWheelers": 0.55,
+  "iconic": [
+   "taxi-motos",
+   "yellow taxis",
+   "green minibuses",
+   "white UN vehicles"
+  ],
+  "plate": "CEMAC black on white, two letters + three digits + prefecture letters (BG = Bangui); temporary white on red; diplomatic green"
+ },
+ "lively": [
+  {
+   "id": "parked_scooters",
+   "desc": "taxi-motos waiting at junctions",
+   "where": "junctions, markets",
+   "per100m": 5
+  },
+  {
+   "id": "head_porters",
+   "desc": "head-porters with basins",
+   "where": "markets",
+   "per100m": 2
+  },
+  {
+   "id": "market_crowd",
+   "desc": "PK5 and Marché Central stalls",
+   "where": "markets",
+   "per100m": 8
+  }
+ ],
+ "groundFloor": {
+  "shutters": 0.4,
+  "awnings": 0.3,
+  "grilles": 0.3,
+  "notes": "Single-storey colonial and concrete shops with arcades and roll-up doors; mud-brick houses with corrugated roofs."
+ },
+ "palette": [
+  "#b5562b",
+  "#3f6b2a",
+  "#e8e2d4",
+  "#f2c200",
+  "#2e7d32"
+ ],
+ "flag": [
+  "#003082",
+  "#ffffff",
+  "#289728",
+  "#ffce00",
+  "#d21034"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_Central_African_Republic",
+  "https://thinkingafrica.org/innovation-dans-le-transport-et-la-mobilite-urbaine/",
+  "https://oubanguimedias.com/2024/05/29/enquete-exclusive-disparition-des-taxis-urbains-a-bangui-nous-roulons-a-perte/",
+  "https://commons.wikimedia.org/wiki/Category:Streets_in_Bangui"
+ ]
+}

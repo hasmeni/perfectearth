@@ -1,0 +1,478 @@
+{
+ "v": 1,
+ "iso2": "PA",
+ "name": "Panama",
+ "languages": [
+  {
+   "code": "es",
+   "name": "Spanish",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "primary"
+  },
+  {
+   "code": "en",
+   "name": "English",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "secondary"
+  }
+ ],
+ "scripts": [
+  "Latn"
+ ],
+ "regions": [
+  {
+   "name": "Guna Yala comarca",
+   "bbox": [
+    -79.1,
+    8.6,
+    -77.4,
+    9.6
+   ],
+   "languages": [
+    "cuk",
+    "es"
+   ],
+   "bilingual": "none",
+   "notes": "Guna island villages: dense bamboo-and-thatch houses, mola textiles, dugout canoes."
+  },
+  {
+   "name": "Casco Viejo (Panama City)",
+   "bbox": [
+    -79.54,
+    8.948,
+    -79.53,
+    8.957
+   ],
+   "languages": [
+    "es",
+    "en"
+   ],
+   "bilingual": "none",
+   "notes": "Restored colonial/French-era balconied buildings in pastel colours, plazas, cathedral."
+  }
+ ],
+ "bilingual": "none",
+ "numerals": "western",
+ "streetSign": {
+  "bg": "#00704a",
+  "fg": "#ffffff",
+  "shape": "rect",
+  "mount": "plates on building corners at 2.5-3 m, often missing",
+  "pattern": "{prefix} {name}",
+  "prefixes": [
+   "Calle",
+   "Avenida",
+   "Vía",
+   "Paseo"
+  ],
+  "suffixes": [],
+  "houseNumber": {
+   "bg": "#00704a",
+   "fg": "#ffffff",
+   "shape": "rect",
+   "notes": "hand-painted on walls or small tiles; many houses unnumbered"
+  },
+  "notes": "Panama City: green MUTCD-like blades on arterials; neighbourhoods use landmarks; Colón/Calidonia numbered calles."
+ },
+ "traffic": {
+  "convention": "latam",
+  "stop": "ALTO",
+  "warning": "diamond",
+  "speedUnit": "kmh",
+  "drivingSide": "right",
+  "centreLine": "yellow",
+  "crosswalk": "zebra",
+  "notes": "US-influenced: yellow diamonds, green guide signs, \"ALTO\" octagons."
+ },
+ "shops": {
+  "density": 0.6,
+  "styles": [
+   "hand-painted lettering on the wall",
+   "soft-drink/beer sponsored painted fascia",
+   "vinyl banner",
+   "lightbox in capitals",
+   "Chinese-run abarroterías (\"chinitos\") with red signs"
+  ],
+  "blade": 0.1,
+  "neon": 0.03,
+  "colors": [
+   "#e4002b",
+   "#ffd100",
+   "#0055a5",
+   "#00843d",
+   "#ffffff"
+  ]
+ },
+ "vocab": {
+  "pharmacy": [
+   "Farmacia"
+  ],
+  "bakery": [
+   "Panadería"
+  ],
+  "butcher": [
+   "Carnicería"
+  ],
+  "restaurant": [
+   "Fonda",
+   "Restaurante"
+  ],
+  "cafe": [
+   "Café",
+   "Cafetería"
+  ],
+  "bar": [
+   "Bar",
+   "Cantina"
+  ],
+  "supermarket": [
+   "Supermercado"
+  ],
+  "convenience": [
+   "Abarrotería",
+   "Minisúper"
+  ],
+  "hotel": [
+   "Hotel",
+   "Hospedaje"
+  ],
+  "bank": [
+   "Banco"
+  ],
+  "atm": [
+   "Cajero Automático",
+   "Cajero"
+  ],
+  "post": [
+   "Correos"
+  ],
+  "police": [
+   "Policía"
+  ],
+  "hospital": [
+   "Hospital",
+   "Urgencias"
+  ],
+  "school": [
+   "Escuela"
+  ],
+  "toilet": [
+   "Sanitarios",
+   "Baños"
+  ],
+  "exit": [
+   "Salida"
+  ],
+  "entrance": [
+   "Entrada"
+  ],
+  "open": [
+   "Abierto"
+  ],
+  "closed": [
+   "Cerrado"
+  ],
+  "parking": [
+   "Estacionamiento"
+  ],
+  "taxi": [
+   "Taxi"
+  ],
+  "bus_stop": [
+   "Parada"
+  ],
+  "station": [
+   "Estación",
+   "Terminal"
+  ],
+  "market": [
+   "Mercado"
+  ],
+  "barber": [
+   "Barbería"
+  ],
+  "hairdresser": [
+   "Salón de Belleza",
+   "Estética"
+  ],
+  "clothes": [
+   "Ropa",
+   "Boutique"
+  ],
+  "shoes": [
+   "Zapatería",
+   "Calzado"
+  ],
+  "kiosk": [
+   "Kiosco"
+  ],
+  "fast_food": [
+   "Comida Rápida",
+   "Pollo Frito"
+  ],
+  "laundry": [
+   "Lavandería"
+  ],
+  "phone_shop": [
+   "Celulares",
+   "Recargas"
+  ],
+  "car_repair": [
+   "Taller Mecánico",
+   "Llantera"
+  ],
+  "fuel": [
+   "Gasolinera"
+  ],
+  "church": [
+   "Iglesia",
+   "Parroquia"
+  ],
+  "temple": [
+   "Templo"
+  ],
+  "town_hall": [
+   "Alcaldía"
+  ],
+  "museum": [
+   "Museo"
+  ],
+  "no_parking": [
+   "NO ESTACIONARSE",
+   "PROHIBIDO ESTACIONARSE"
+  ],
+  "sale": [
+   "OFERTA",
+   "REBAJAS"
+  ],
+  "for_rent": [
+   "SE ALQUILA"
+  ],
+  "metro": [
+   "Metro"
+  ]
+ },
+ "shopNames": [
+  "Abarrotería Wong",
+  "Fonda La Chorrerana",
+  "Minisúper El Dorado",
+  "Farmacia San Judas",
+  "Ferretería Panamericana",
+  "Lavamático Express",
+  "Barbería El Patrón",
+  "Panadería La Moderna",
+  "Restaurante Mi Pueblito",
+  "Casa de Empeño"
+ ],
+ "streetNames": [
+  "Vía España",
+  "Avenida Balboa",
+  "Calle 50",
+  "Avenida Central",
+  "Vía Argentina",
+  "Calle Uruguay",
+  "Avenida Perú",
+  "Calle Primera"
+ ],
+ "brandsGeneric": [
+  "chinito corner shop with red fascia",
+  "diablo rojo painted bus"
+ ],
+ "props": [
+  {
+   "id": "utility_pole",
+   "desc": "concrete utility pole with sagging cables, often painted in political-party colours at the base",
+   "where": "every 30-40 m",
+   "per100m": 3,
+   "colors": [
+    "#a8a59c",
+    "#1c1c1c"
+   ],
+   "size": [
+    0.3,
+    0.3,
+    10
+   ],
+   "priority": 1
+  },
+  {
+   "id": "rooftop_water_tank",
+   "desc": "black or blue polyethylene water tank on the roof",
+   "where": "roofs",
+   "per100m": 6,
+   "colors": [
+    "#1c1c1c",
+    "#1f5aa6"
+   ],
+   "size": [
+    1.1,
+    1.1,
+    1.2
+   ],
+   "priority": 2
+  },
+  {
+   "id": "church",
+   "desc": "whitewashed or pastel colonial church with bell towers on the parque central",
+   "where": "main plaza",
+   "per100m": 0,
+   "colors": [
+    "#f5efe0",
+    "#e8c36a"
+   ],
+   "size": [
+    18,
+    40,
+    22
+   ],
+   "priority": 1
+  },
+  {
+   "id": "bandstand",
+   "desc": "kiosko/glorieta in the parque central",
+   "where": "main plaza",
+   "per100m": 0,
+   "colors": [
+    "#ffffff",
+    "#2e6b3f"
+   ],
+   "size": [
+    7,
+    7,
+    6
+   ],
+   "priority": 2
+  },
+  {
+   "id": "speed_bump",
+   "desc": "concrete speed bump painted yellow-black",
+   "where": "town streets, village entrances",
+   "per100m": 0.8,
+   "colors": [
+    "#ffd100",
+    "#1c1c1c"
+   ],
+   "size": [
+    7,
+    1.2,
+    0.12
+   ],
+   "priority": 1
+  },
+  {
+   "id": "street_vendor_cart",
+   "desc": "fruit/ice-cream push cart with an umbrella; tricycle vendors",
+   "where": "parque central, corners",
+   "per100m": 1,
+   "colors": [
+    "#ffd100",
+    "#e4002b",
+    "#c0c0c0"
+   ],
+   "size": [
+    1.5,
+    0.8,
+    2.2
+   ],
+   "priority": 2
+  },
+  {
+   "id": "gate_grille",
+   "desc": "iron grilles on every window and steel gates on doorways",
+   "where": "house fronts",
+   "per100m": 8,
+   "colors": [
+    "#1c1c1c",
+    "#2e6b3f"
+   ],
+   "size": [
+    1.2,
+    0.05,
+    1.4
+   ],
+   "priority": 1
+  },
+  {
+   "id": "diablo_rojo",
+   "desc": "diablo rojo: ex-US school bus painted with airbrushed portraits, chrome and lights (being phased out)",
+   "where": "Colón, interior towns",
+   "per100m": 0.1,
+   "colors": [
+    "#c8102e",
+    "#ffd100",
+    "#1f5aa6"
+   ],
+   "size": [
+    2.5,
+    11,
+    3.2
+   ],
+   "priority": 2
+  }
+ ],
+ "vehicles": {
+  "taxi": "yellow sedans",
+  "bus": "white/blue MetroBus; legacy diablos rojos",
+  "twoWheelers": 0.05,
+  "iconic": [
+   "yellow taxi",
+   "diablo rojo",
+   "Metro de Panamá"
+  ],
+  "plate": "unverified"
+ },
+ "lively": [
+  {
+   "id": "plastic_chairs",
+   "desc": "plastic chairs outside corner shops",
+   "where": "sidewalks",
+   "per100m": 2
+  },
+  {
+   "id": "street_dog",
+   "desc": "street dogs",
+   "where": "everywhere",
+   "per100m": 1
+  },
+  {
+   "id": "laundry_line",
+   "desc": "laundry on lines in yards and on roofs",
+   "where": "residential",
+   "per100m": 3
+  },
+  {
+   "id": "murals",
+   "desc": "political paint on walls and kerbs, religious murals",
+   "where": "walls",
+   "per100m": 0.5
+  }
+ ],
+ "groundFloor": {
+  "shutters": 0.5,
+  "awnings": 0.3,
+  "grilles": 0.6,
+  "notes": "Panama City: towers plus older 2-4 storey concrete buildings with balconies and shopfronts; Casco Viejo: wrought-iron balconies, shutters, pastel stucco."
+ },
+ "palette": [
+  "#ffd100",
+  "#ffffff",
+  "#da121a",
+  "#072357",
+  "#8ac5c9"
+ ],
+ "flag": [
+  "#da121a",
+  "#ffffff",
+  "#072357"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Stop_sign",
+  "https://hablarydecir.com/alto-pare-o-stop/",
+  "https://www.sieca.int/",
+  "https://en.wikipedia.org/wiki/Diablo_rojo",
+  "https://en.wikipedia.org/wiki/Guna_Yala",
+  "https://en.wikipedia.org/wiki/Casco_Viejo,_Panama"
+ ]
+}

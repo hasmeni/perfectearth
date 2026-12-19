@@ -1,0 +1,98 @@
+{
+  "v": 1, "iso2": "TW", "name": "Taiwan",
+  "languages": [
+    { "code": "zh-Hant-TW", "name": "Mandarin (traditional)", "script": "Hant", "dir": "ltr", "role": "primary" },
+    { "code": "zh-Latn-pinyin", "name": "Hanyu Pinyin", "script": "Latn", "dir": "ltr", "role": "secondary" },
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "tourist" }
+  ],
+  "scripts": ["Hant", "Latn"],
+  "textFeatures": ["vertical-cjk", "stacked-bilingual"],
+  "fontFeel": { "Hant": "heavy 黑體 on signs; brush and Ming on temple boards", "Latn": "plain sans pinyin, abbreviations Rd./St./Sec./Ln./Aly." },
+  "regions": [
+    { "name": "Hakka hills (Hsinchu, Miaoli)", "bbox": [120.75, 24.3, 121.3, 24.95], "languages": ["zh-Hant-TW", "hak"], "bilingual": "stacked", "notes": "Hakka names on some signs; tile-roofed courtyard houses, tung blossoms." },
+    { "name": "East coast and indigenous townships", "bbox": [121.2, 22.0, 121.9, 24.5], "languages": ["zh-Hant-TW", "ami"], "bilingual": "stacked", "notes": "Indigenous-language place names in Latin script beside Chinese; lower density, betel-nut stalls, tribal motifs on bus shelters and bridges." },
+    { "name": "Kinmen and Matsu", "bbox": [118.2, 24.35, 120.6, 26.4], "languages": ["zh-Hant-TW"], "bilingual": "none", "notes": "Minnan swallowtail-roof stone houses (Kinmen), granite and military slogans; Matsu stone houses on slopes." }
+  ],
+  "bilingual": "stacked",
+  "numerals": "western",
+  "streetSign": {
+    "bg": "#006b3f", "fg": "#ffffff", "border": "#ffffff", "shape": "rect", "mount": "signal pole arm or own post at junctions",
+    "pattern": "{name}{section} / Sec. {n}, {pinyin} {suffix}", "prefixes": [], "suffixes": ["路", "街", "大道", "段", "巷", "弄", "Rd.", "St.", "Blvd.", "Ln.", "Aly."],
+    "notes": "National rule 指25: green, white text and border. Some cities differ (Taipei colour not verified). Lane/alley plates at lane entrances.",
+    "houseNumber": { "bg": "#1f4e9c", "fg": "#ffffff", "shape": "rect" }
+  },
+  "traffic": {
+    "convention": "taiwan", "stop": "停", "warning": "triangle", "speedUnit": "kmh", "drivingSide": "right",
+    "centreLine": "double-yellow", "crosswalk": "zebra",
+    "notes": "Warning: white triangle with red border. Red kerb line = no stopping, yellow = no parking. Scooter waiting boxes and two-stage left-turn boxes at signals; 慢 and 停 painted on the road; animated green walking-man countdown signals."
+  },
+  "shops": {
+    "density": 0.9, "styles": ["vertical flat/projecting signboards", "arcade fascia board", "LED lightbox", "red LED scroll", "betel-nut neon kiosk", "red paper for-rent notice"],
+    "blade": 0.6, "neon": 0.08,
+    "colors": ["#d7000f", "#ffd400", "#ffffff", "#1f4e9c", "#006b3f", "#111111", "#ff4fa0"]
+  },
+  "vocab": {
+    "pharmacy": ["藥局", "藥房"], "bakery": ["麵包店", "烘焙坊"], "butcher": ["豬肉攤", "肉舖"], "restaurant": ["餐廳", "小吃", "便當"],
+    "cafe": ["咖啡"], "bar": ["酒吧"], "supermarket": ["超市"], "convenience": ["便利商店"], "hotel": ["飯店", "旅社", "汽車旅館"],
+    "bank": ["銀行"], "atm": ["提款機", "ATM"], "post": ["郵局"], "police": ["派出所", "警察局"], "hospital": ["醫院", "診所"],
+    "school": ["國小", "國中", "學校"], "toilet": ["廁所", "洗手間"], "exit": ["出口", "Exit"], "entrance": ["入口", "Entrance"],
+    "open": ["營業中"], "closed": ["休息", "公休"], "parking": ["停車場", "P"], "taxi": ["計程車"], "bus_stop": ["公車站"],
+    "metro": ["捷運", "MRT"], "station": ["車站", "火車站"], "market": ["市場", "夜市"], "barber": ["理髮"], "hairdresser": ["美髮", "髮廊"],
+    "clothes": ["服飾"], "shoes": ["鞋店"], "kiosk": ["檳榔", "雜貨店"], "pub": ["熱炒", "酒吧"], "fast_food": ["早餐", "便當", "滷味", "鹹酥雞", "麵店"],
+    "laundry": ["自助洗衣", "洗衣店"], "phone_shop": ["通訊行"], "car_repair": ["機車行", "汽車修理"], "fuel": ["加油站"],
+    "mosque": ["清真寺"], "church": ["教會"], "temple": ["宮", "廟", "寺"], "town_hall": ["區公所", "市政府"], "museum": ["博物館"],
+    "no_parking": ["禁止停車"], "one_way": ["單行道"], "sale": ["特價", "大拍賣"], "for_rent": ["吉屋出租", "店面出租"],
+    "drinks": ["飲料", "茶飲"], "lottery": ["彩券"]
+  },
+  "translit": { "pharmacy": "yàojú", "convenience": "biànlì shāngdiàn", "metro": "jiéyùn", "stop": "tíng" },
+  "shopNames": [
+    "美味早餐店", "阿明便當", "老張牛肉麵", "古早味豆花", "阿嬤滷味", "阿德鹹酥雞", "永和豆漿", "正宗台南擔仔麵",
+    "建成藥局", "仁愛診所", "金鋒機車行", "順發五金行", "新潮髮廊", "好運彩券行", "小林檳榔", "茶之鄉飲料",
+    "福德宮", "大成電器行", "阿財熱炒", "幸福自助洗衣", "天天通訊行", "芳鄰雜貨店"
+  ],
+  "streetNames": [
+    "中山路", "中正路", "民生路", "民權路", "民族路", "復興路", "和平東路", "忠孝東路", "仁愛路", "信義路", "光復路",
+    "成功路", "建國路", "自由路", "中華路", "博愛路", "文化路", "大同路", "公園路", "林森北路", "長安東路"
+  ],
+  "brandsGeneric": ["convenience store with green-orange-red stripes", "betel-nut kiosk with neon tube outline", "bubble-tea shop counter", "scooter repair shop with tyres stacked", "lottery shop in red and yellow"],
+  "props": [
+    { "id": "parked_motorbikes", "desc": "rows of 125cc scooters with top boxes in white-painted kerb bays and arcades", "where": "kerbs, arcades, everywhere", "per100m": 40, "colors": ["#ffffff", "#1a1a1a", "#c0c0c0", "#d7000f", "#2f63b0"], "size": [0.7, 1.8, 1.15], "priority": 1 },
+    { "id": "arcade", "desc": "qilou covered walkway under the first floor with changing floor tiles and levels", "where": "shop streets in all older towns", "per100m": 50, "colors": ["#d2c2a5", "#a2a4a3", "#7c3b33"], "size": [4.0, 3.5, 3.5], "priority": 1 },
+    { "id": "post_box", "desc": "pair of post boxes: green (ordinary) and red (express/airmail), Chunghwa Post emblem", "where": "post offices, convenience stores, main streets", "per100m": 0.2, "colors": ["#00843d", "#d71920", "#ffffff"], "size": [0.5, 0.45, 1.1], "priority": 1 },
+    { "id": "blade_sign", "desc": "tall vertical signboards on facades, 0.8-1.2 m wide, several floors high", "where": "shop streets", "per100m": 10, "colors": ["#d7000f", "#ffd400", "#ffffff", "#1f4e9c"], "size": [1.0, 0.3, 5.0], "priority": 1 },
+    { "id": "betel_nut_kiosk", "desc": "small glass kiosk with flashing multicolour neon tube outline and 檳榔 sign", "where": "provincial roads, town edges", "per100m": 0.2, "colors": ["#ff4fa0", "#00e5ff", "#7cff00", "#ffd400"], "size": [3.0, 2.5, 3.0], "priority": 1 },
+    { "id": "joss_paper_burner", "desc": "red or stainless steel bin with lid for burning paper money", "where": "outside shops and temples", "per100m": 0.6, "colors": ["#c8102e", "#b8b8b8"], "size": [0.6, 0.6, 0.8], "priority": 2 },
+    { "id": "shrine", "desc": "small earth-god shrine with red tiles, swallowtail roof, red lanterns and incense", "where": "alley ends, field edges, under banyan trees", "per100m": 0.1, "colors": ["#c8102e", "#d4a017", "#e6e3da"], "size": [1.5, 1.5, 2.2], "priority": 2 },
+    { "id": "window_cage", "desc": "iron window cages on lower floors, often rusted, with potted plants", "where": "residential buildings", "per100m": 10, "colors": ["#8c8f91", "#5d7a8c"], "size": [1.5, 0.4, 1.6], "priority": 2 },
+    { "id": "rooftop_water_tank", "desc": "stainless steel cylindrical water tank on rooftop frames", "where": "every older roof", "per100m": 8, "colors": ["#c8c8c8"], "size": [1.2, 1.2, 1.5], "priority": 2 },
+    { "id": "utility_pole", "desc": "concrete pole with cable bundles and transformer cans", "where": "most streets outside central Taipei", "per100m": 3, "colors": ["#a2a4a3", "#1a1a1a"], "size": [0.35, 0.35, 11.0], "priority": 2 },
+    { "id": "convex_mirror", "desc": "round orange-framed traffic mirror", "where": "lane exits", "per100m": 0.5, "colors": ["#ff6a00"], "size": [0.6, 0.2, 3.0], "priority": 2 },
+    { "id": "lantern_string", "desc": "red lanterns with black characters, strings at temples and night markets", "where": "temples, night markets", "per100m": 3, "colors": ["#d0021b", "#111111"], "size": [0.5, 0.5, 0.7], "priority": 2 },
+    { "id": "plastic_chairs", "desc": "plastic stools and folding tables outside eateries and in arcades", "where": "arcades, night markets", "per100m": 4, "colors": ["#d0021b", "#2f63b0", "#ffffff"], "size": [0.4, 0.4, 0.45], "priority": 2 },
+    { "id": "aircon_unit", "desc": "window and split aircon units", "where": "every building", "per100m": 15, "colors": ["#ecebe7"], "size": [0.7, 0.6, 0.45], "priority": 2 }
+  ],
+  "vehicles": {
+    "taxi": "#f7c600 yellow", "bus": "city liveries, many blue/white or green; LED arrival displays at Taipei stops",
+    "twoWheelers": 0.6, "iconic": ["125cc scooter with top box", "yellow taxi", "garbage truck with music", "blue light truck"],
+    "plate": "white with black characters ABC-1234 (private); red characters for commercial/taxi; green for electric"
+  },
+  "lively": [
+    { "id": "offering_table", "desc": "folding table with fruit, snacks and incense on the pavement on the 2nd/16th of the lunar month", "where": "shop fronts", "per100m": 1 },
+    { "id": "night_market", "desc": "food stalls, lanterns, plastic stools, crowds", "where": "market streets at night", "per100m": 15 },
+    { "id": "laundry_line", "desc": "laundry on balcony racks behind cages", "where": "residential", "per100m": 4 },
+    { "id": "street_dog", "desc": "temple and street dogs", "where": "towns, temples", "per100m": 0.4 },
+    { "id": "potted_plants", "desc": "pots along arcade edges and on roofs", "where": "residential streets", "per100m": 5 }
+  ],
+  "groundFloor": { "shutters": 0.7, "awnings": 0.2, "grilles": 0.4, "notes": "Arcaded tiled shophouses with roller shutters, scooters parked in the arcade, iron window cages above." },
+  "palette": ["#e6e3da", "#d2c2a5", "#7c3b33", "#a2a4a3", "#8c5a3c", "#d7000f", "#ffd400", "#f7c600", "#006b3f", "#d4a017"],
+  "flag": ["#fe0000", "#000095", "#ffffff"],
+  "sources": [
+    "https://laws.gov.taipei/Law/LawSearch/LawChapterArticle/FL012456?date=20220819&chapterno=2",
+    "https://zh.wikipedia.org/zh-tw/臺北市道路列表",
+    "https://en.wikipedia.org/wiki/Road_signs_in_Taiwan",
+    "https://en.wikipedia.org/wiki/Stop_sign",
+    "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Taiwan",
+    "https://en.wikipedia.org/wiki/Betel_nut_beauty",
+    "https://en.wikipedia.org/wiki/Qilou"
+  ]
+}

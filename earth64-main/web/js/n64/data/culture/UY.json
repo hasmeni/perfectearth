@@ -1,0 +1,32 @@
+{
+  "v": 1, "iso2": "UY", "name": "Uruguay",
+  "languages": [ { "code": "es", "name": "Spanish", "script": "Latn", "dir": "ltr", "role": "primary" } ],
+  "scripts": ["Latn"],
+  "regions": [ { "name": "Rivera border", "bbox": [-55.6, -31.0, -55.4, -30.8], "languages": ["es", "pt"], "bilingual": "side", "notes": "border runs along a street; portuñol shops" } ],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": { "bg": "#1f3f7a", "fg": "#ffffff", "border": "#ffffff", "shape": "rect", "mount": "wall corner or post", "pattern": "{name}", "prefixes": ["Av.", "Bv.", "Rambla", "Pasaje"], "suffixes": [], "notes": "colours not verified; addresses '18 de Julio esq. Ejido'" },
+  "traffic": { "convention": "latam", "stop": "PARE", "warning": "diamond", "speedUnit": "kmh", "drivingSide": "right", "centreLine": "yellow", "crosswalk": "continental", "notes": "'LOMADA' speed humps" },
+  "shops": { "density": 0.6, "styles": ["painted fascia", "enamel sign", "lightbox"], "blade": 0.2, "neon": 0.04, "colors": ["#0038a8", "#ffffff", "#fcd116", "#c62828"] },
+  "vocab": {
+    "pharmacy": ["Farmacia"], "bakery": ["Panadería"], "butcher": ["Carnicería"], "restaurant": ["Restaurante", "Parrillada"], "cafe": ["Café", "Confitería"], "bar": ["Bar"], "supermarket": ["Supermercado"],
+    "convenience": ["Almacén", "Autoservice", "Kiosco"], "hotel": ["Hotel"], "bank": ["Banco"], "police": ["Policía", "Seccional"], "hospital": ["Hospital"], "school": ["Escuela", "Liceo"],
+    "toilet": ["Baños"], "exit": ["Salida"], "entrance": ["Entrada"], "open": ["Abierto"], "closed": ["Cerrado"], "parking": ["Estacionamiento", "Garaje"], "taxi": ["Taxi"], "bus_stop": ["Parada"],
+    "market": ["Mercado", "Feria"], "barber": ["Peluquería", "Barbería"], "car_repair": ["Taller", "Gomería"], "fuel": ["Estación de Servicio"], "church": ["Iglesia"], "town_hall": ["Intendencia"],
+    "museum": ["Museo"], "no_parking": ["No Estacionar"], "for_rent": ["Se Alquila"]
+  },
+  "shopNames": ["Almacén Don Pepe", "Autoservice El Vecino", "Panadería La Nueva", "Parrillada El Fogón", "Bar La Esquina", "Farmacia Pocitos", "Barraca El Tablón", "Heladería La Cigala", "Rotisería La Familia", "Quiniela La Suerte"],
+  "streetNames": ["Av. 18 de Julio", "Rambla República de Chile", "Sarandí", "Rincón", "Colonia", "Av. Artigas", "Rivera", "Bulevar Artigas", "Treinta y Tres", "Florida", "Paysandú", "Ejido", "Av. Italia"],
+  "brandsGeneric": ["Mercosur blue-band plate 'URUGUAY'", "mate thermos under the arm"],
+  "props": [
+    { "id": "bin", "desc": "large green wheeled kerbside container", "where": "every block, parking lane", "per100m": 1, "colors": ["#2e7d32"], "size": [1.6, 1.2, 1.4], "priority": 2 },
+    { "id": "promenade_wall", "desc": "Rambla seafront low wall with people sitting", "where": "Montevideo coast", "per100m": 0, "colors": ["#cfc6b4"], "size": [100, 0.6, 0.6], "priority": 1 },
+    { "id": "vintage_car", "desc": "parked 1930s-60s cars", "where": "interior towns, Colonia", "per100m": 0.3, "colors": ["#3e2723", "#1565c0", "#b71c1c"], "size": [1.8, 4.5, 1.6], "priority": 2 }
+  ],
+  "vehicles": { "taxi": "livery not verified", "bus": "CUTCSA city buses", "twoWheelers": 0.1, "iconic": ["vintage cars", "horse cart of recyclers"], "plate": "Mercosur: white, blue band 'URUGUAY'" },
+  "lively": [ { "id": "mate_people", "desc": "people with thermos and mate", "where": "everywhere", "per100m": 2 }, { "id": "candombe_drums", "desc": "candombe drum groups", "where": "Barrio Sur, weekends", "per100m": 0 } ],
+  "groundFloor": { "shutters": 0.7, "awnings": 0.2, "grilles": 0.5, "notes": "European eclectic facades, ironwork" },
+  "palette": ["#d8cdb8", "#9e9e9e", "#ffffff", "#7fa7d8", "#4f7942"],
+  "flag": ["#ffffff", "#0038a8", "#fcd116"],
+  "sources": ["https://en.wikipedia.org/wiki/Mercosur_vehicle_registration_plate", "https://en.wikipedia.org/wiki/Stop_sign", "https://en.wikipedia.org/wiki/Rambla_of_Montevideo"]
+}

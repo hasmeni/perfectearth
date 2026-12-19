@@ -1,0 +1,83 @@
+{
+  "v": 1, "iso2": "IS", "name": "Iceland",
+  "languages": [
+    { "code": "is", "name": "Icelandic", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "tourist" }
+  ],
+  "regions": [
+    { "name": "Capital Region (Reykjavík, Kópavogur, Hafnarfjörður)", "bbox": [-22.1, 63.95, -21.6, 64.2], "languages": ["is", "en"], "bilingual": "none", "notes": "direction signs blue on white; dense colourful shop fronts and murals on Laugavegur" },
+    { "name": "Rest of Iceland", "bbox": [-24.6, 63.3, -13.4, 66.6], "languages": ["is"], "bilingual": "none", "notes": "direction signs black on yellow; gravel roads, single-lane bridges ('Einbreið brú')" }
+  ],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": {
+    "pattern": "{name}", "prefixes": [],
+    "suffixes": ["gata", "vegur", "stígur", "braut", "torg", "stræti", "tún", "holt", "hæð", "teigur", "sund", "bakki", "hlíð", "ás", "mýri"],
+    "font": "modified Transport with æ ð þ",
+    "notes": "Reykjavík street-plate design not found in a source; colours left out on purpose. Road-sign style name signs follow direction-sign colours (blue on white in the Capital Region, black on yellow elsewhere)."
+  },
+  "traffic": {
+    "convention": "vienna", "stop": "STOPP", "warning": "triangle", "speedUnit": "kmh",
+    "drivingSide": "right", "centreLine": "white", "crosswalk": "zebra",
+    "notes": "Warning and prohibition signs yellow-field with red border. Direction signs blue on white in the Capital Region, black on yellow elsewhere. Text Icelandic only. Yellow text signs 'Einbreið brú', 'Blindhæð', 'Malbik endar'. Yellow edge posts. STOP wording 'STOPP' from field knowledge, not confirmed by a source."
+  },
+  "shops": {
+    "density": 0.35,
+    "styles": ["individual letters", "hand-painted wooden sign", "mural fronts", "lightbox"],
+    "blade": 0.2, "neon": 0.03,
+    "colors": ["#ffffff", "#b43a2d", "#02529c", "#e2b13c", "#2b2b2b"],
+    "notes": "Laugavegur in Reykjavík dense and colourful; elsewhere a few shops at the petrol station and the co-op. Sjoppa kiosks and hot-dog stands."
+  },
+  "vocab": {
+    "pharmacy": ["Apótek"], "bakery": ["Bakarí"], "butcher": ["Kjötbúð"],
+    "restaurant": ["Veitingastaður", "Veitingahús"], "cafe": ["Kaffihús"], "bar": ["Bar", "Krá"],
+    "supermarket": ["Matvöruverslun"], "convenience": ["Sjoppa"], "hotel": ["Hótel", "Gistiheimili"],
+    "bank": ["Banki"], "atm": ["Hraðbanki"], "post": ["Pósthús", "Pósturinn"], "police": ["Lögreglan"],
+    "hospital": ["Sjúkrahús", "Heilsugæsla"], "school": ["Skóli"], "toilet": ["Salerni", "Snyrting"],
+    "exit": ["Útgangur"], "entrance": ["Inngangur"], "open": ["Opið"], "closed": ["Lokað"],
+    "parking": ["Bílastæði"], "taxi": ["Leigubílar", "Taxi"], "bus_stop": ["Stoppistöð", "Biðstöð"], "metro": [],
+    "station": ["Umferðarmiðstöð"], "market": ["Markaður"], "barber": ["Rakarastofa"],
+    "hairdresser": ["Hárgreiðslustofa"], "clothes": ["Fatabúð", "Föt"], "shoes": ["Skór"], "kiosk": ["Sjoppa"],
+    "pub": ["Krá", "Bar"], "fast_food": ["Pylsur", "Grill"], "laundry": ["Þvottahús"],
+    "phone_shop": [], "car_repair": ["Bílaverkstæði"], "fuel": ["Bensínstöð"],
+    "mosque": ["Moska"], "church": ["Kirkja"], "temple": ["Hof"], "town_hall": ["Ráðhús"], "museum": ["Safn"],
+    "no_parking": ["Bannað að leggja"], "one_way": ["Einstefna"], "sale": ["Útsala", "Tilboð"],
+    "for_rent": ["Til leigu"],
+    "single_lane_bridge": ["Einbreið brú"], "blind_summit": ["Blindhæð"], "asphalt_ends": ["Malbik endar"], "swimming_pool": ["Sundlaug"]
+  },
+  "shopNames": ["Bakarí Brauðhúsið", "Kaffihúsið Kisa", "Sjoppan", "Pylsuvagninn", "Kjötbúð Jóns", "Fiskbúðin", "Rakarastofa Guðmundar", "Hárgreiðslustofan Lokkar", "Bókabúð Máls", "Gistiheimilið Lind", "Hótel Fjörður", "Krá Víkingsins", "Lopapeysubúðin", "Veitingastaðurinn Höfnin", "Ísbúðin", "Blómabúð Rósu", "Bílaverkstæði Sigga", "Apótek Bæjarins"],
+  "streetNames": ["Aðalgata", "Hafnargata", "Kirkjuvegur", "Skólavegur", "Strandgata", "Austurvegur", "Hringbraut", "Laugavegur", "Hverfisgata", "Bankastræti", "Skólavörðustígur", "Túngata", "Brekkugata", "Hlíðarvegur", "Sólvallagata", "Norðurgata", "Bakkavegur", "Lindargata", "Garðastræti", "Ægisgata"],
+  "brandsGeneric": ["red post box 'Pósturinn'", "black-on-yellow direction signs", "yellow 'Einbreið brú' sign", "hot-dog stand", "super-jeep", "corrugated-iron coloured houses"],
+  "props": [
+    { "id": "post_box", "desc": "red box with 'Pósturinn' and post horn, on a wall or post", "where": "outside post offices and shops", "per100m": 0.05, "colors": ["#c8102e", "#ffffff"], "size": [0.4, 0.3, 0.5], "priority": 2 },
+    { "id": "bollard", "desc": "yellow road edge posts with a top edge band", "where": "rural road edges", "per100m": 2, "colors": ["#ffd200", "#1a1a1a"], "size": [0.1, 0.1, 1.0], "priority": 2 },
+    { "id": "street_vendor_cart", "desc": "hot-dog stand: small kiosk with a hatch and a queue", "where": "Reykjavík centre, petrol stations", "per100m": 0.03, "colors": ["#ffffff", "#c8102e"], "size": [3, 2, 2.5], "priority": 2 },
+    { "id": "flag_pole", "desc": "white pole with the Icelandic flag at houses and farms", "where": "houses, farms", "per100m": 0.3, "colors": ["#ffffff", "#02529c", "#dc1e35"], "size": [0.1, 0.1, 7], "priority": 3 },
+    { "id": "geothermal_steam", "desc": "white steam plumes from vents, pipes and pool buildings; insulated hot-water pipelines along roads", "where": "towns near geothermal areas, pools", "per100m": 0.1, "colors": ["#f2f2f2", "#9a9a9a"], "size": [1, 1, 4], "priority": 3 },
+    { "id": "street_lamp", "desc": "grey poles", "where": "every 30-40 m in towns", "per100m": 2.5, "colors": ["#6d6d6d"], "size": [0.2, 0.2, 7], "priority": 1 },
+    { "id": "bench", "desc": "wooden bench", "where": "squares, harbours", "per100m": 0.3, "colors": ["#7a5a3a"], "size": [1.8, 0.6, 0.8], "priority": 3 }
+  ],
+  "vehicles": {
+    "taxi": "any colour with a roof sign",
+    "bus": "Reykjavík city buses yellow (field knowledge)",
+    "twoWheelers": 0.01,
+    "iconic": ["super-jeeps with huge tyres", "camper vans", "4x4 rental cars", "Icelandic horses"],
+    "plate": "white with blue frame and blue characters, Icelandic flag and 'IS'; new 'ABC12', old 'AB 123'"
+  },
+  "lively": [
+    { "id": "graffiti", "desc": "large colourful murals on Reykjavík walls", "where": "Reykjavík centre", "per100m": 1 },
+    { "id": "street_animals", "desc": "cats in Reykjavík; sheep and Icelandic horses near rural roads", "where": "towns; rural", "per100m": 0.5 },
+    { "id": "potted_plants", "desc": "few; window plants and candles", "where": "windows", "per100m": 1 }
+  ],
+  "groundFloor": { "shutters": 0.0, "awnings": 0.05, "grilles": 0.0, "notes": "Corrugated-iron clad houses in strong colours, white concrete houses, white churches with red roofs; shop windows, no shutters." },
+  "palette": ["#b43a2d", "#f2f2ef", "#e2b13c", "#3f6f8f", "#3f6b4a", "#2b2b2b", "#7a8a4a", "#02529c"],
+  "flag": ["#02529c", "#ffffff", "#dc1e35"],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Road_signs_in_Iceland",
+    "https://www.carsiceland.com/blog/iceland-road-signs",
+    "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Iceland",
+    "https://geometas.com/metas/regions/nordics/",
+    "https://www.arrivalguides.com/en/Travelguide/REYKJAVIK/essentialinformation/post-126092",
+    "https://atlantbib.org/da/nordens-postkasser"
+  ]
+}

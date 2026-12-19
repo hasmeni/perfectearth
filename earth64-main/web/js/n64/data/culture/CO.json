@@ -1,0 +1,58 @@
+{
+  "v": 1, "iso2": "CO", "name": "Colombia",
+  "languages": [ { "code": "es", "name": "Spanish", "script": "Latn", "dir": "ltr", "role": "primary" } ],
+  "scripts": ["Latn"],
+  "regions": [
+    { "name": "San Andrés y Providencia", "bbox": [-81.8, 12.4, -81.3, 13.5], "languages": ["es", "en"], "bilingual": "side", "notes": "Creole English, wooden Caribbean houses" },
+    { "name": "Caribbean coast", "admin1": ["Bolívar", "Atlántico", "Magdalena", "Córdoba", "Sucre", "La Guajira"], "languages": ["es"], "bilingual": "none", "notes": "colourful colonial (Cartagena), mototaxis, hammocks; Wayuu in La Guajira" },
+    { "name": "Coffee region (paisa)", "admin1": ["Antioquia", "Caldas", "Risaralda", "Quindío"], "languages": ["es"], "bilingual": "none", "notes": "white houses with colourful balconies and doors, Willys jeeps, painted zócalos (Guatapé)" }
+  ],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": { "bg": "#ffffff", "fg": "#111111", "border": "#111111", "shape": "rect", "mount": "wall corner or post, four per intersection",
+    "pattern": "{type} {number}", "prefixes": ["Calle", "Cl.", "Carrera", "Cra.", "Transversal", "Diagonal", "Avenida", "AC", "AK"], "suffixes": ["A", "B", "Bis", "Sur", "Este"],
+    "notes": "colours not verified (placeholder white/black); address pattern 'Calle 72 # 10-34'; Bogotá signs carry the district coat of arms in relief",
+    "houseNumber": { "bg": "#ffffff", "fg": "#111111", "shape": "rect" } },
+  "traffic": { "convention": "latam", "stop": "PARE", "warning": "diamond", "speedUnit": "kmh", "drivingSide": "right", "centreLine": "yellow", "crosswalk": "continental",
+    "notes": "'policía acostado' speed humps; 'Pico y placa' restriction signs; Sunday ciclovía" },
+  "shops": { "density": 0.85, "styles": ["painted fascia", "printed vinyl", "lightbox", "hand-painted wall", "open-front with roll-up shutter"], "blade": 0.2, "neon": 0.03,
+    "colors": ["#fcd116", "#003893", "#ce1126", "#00a651", "#ffffff", "#ff6f00"] },
+  "vocab": {
+    "pharmacy": ["Droguería", "Farmacia"], "bakery": ["Panadería", "Panadería y Cafetería"], "butcher": ["Carnicería", "Famas"], "restaurant": ["Restaurante", "Asadero", "Corrientazo"], "cafe": ["Cafetería", "Café"],
+    "bar": ["Bar", "Licorera"], "supermarket": ["Supermercado"], "convenience": ["Tienda", "Miscelánea", "Autoservicio"], "hotel": ["Hotel", "Hostal", "Residencias"], "bank": ["Banco"], "atm": ["Cajero"],
+    "post": ["Correo"], "police": ["Policía", "Estación de Policía", "CAI"], "hospital": ["Hospital", "Clínica", "Centro de Salud"], "school": ["Colegio", "Institución Educativa", "Escuela"],
+    "toilet": ["Baños"], "exit": ["Salida"], "entrance": ["Entrada"], "open": ["Abierto"], "closed": ["Cerrado"], "parking": ["Parqueadero"], "taxi": ["Taxi"], "bus_stop": ["Paradero"],
+    "metro": ["Metro"], "station": ["Estación"], "market": ["Plaza de Mercado", "Mercado"], "barber": ["Barbería", "Peluquería"], "hairdresser": ["Peluquería", "Salón de Belleza"],
+    "clothes": ["Ropa", "Boutique"], "shoes": ["Calzado", "Zapatería"], "kiosk": ["Kiosco"], "pub": ["Bar", "Taberna"], "fast_food": ["Comidas Rápidas"], "laundry": ["Lavandería"],
+    "phone_shop": ["Celulares", "Minutos"], "car_repair": ["Taller", "Montallantas"], "fuel": ["Estación de Servicio", "Bomba"], "church": ["Iglesia", "Parroquia"], "town_hall": ["Alcaldía"],
+    "museum": ["Museo"], "no_parking": ["Prohibido Parquear", "No Parquear"], "sale": ["Promoción", "Remate", "Oferta"], "for_rent": ["Se Arrienda"]
+  },
+  "shopNames": ["Droguería La Economía", "Droguería San Jorge", "Tienda Don Pacho", "Miscelánea El Surtidor", "Panadería y Cafetería La Esperanza", "Asadero El Pollo Dorado", "Corrientazo Doña Mery",
+    "Piqueteadero El Paisa", "Frutería Tropical", "Cigarrería El Paraíso", "Papelería El Estudiante", "Ferretería La Llave", "Montallantas El Rápido", "Parqueadero Central", "Peluquería Estilo y Belleza",
+    "Billares La Bola 8", "Licorera El Brindis", "Calzado Paso Firme", "Restaurante Sabor Costeño", "Remates La Ganga"],
+  "streetNames": ["Calle 72", "Carrera 7", "Calle 26", "Carrera 15", "Calle 45A", "Carrera 10 Bis", "Calle 13 Sur", "Avenida Boyacá", "Avenida Caracas", "Avenida El Dorado", "Transversal 23",
+    "Diagonal 40", "Calle 10", "Carrera 43A", "Calle del Coliseo", "Calle de la Media Luna", "Avenida Primero de Mayo", "Calle Real"],
+  "brandsGeneric": ["yellow taxi with black 'TAXI'", "chiva painted bus", "TransMilenio red articulated bus", "lottery 'chance' booth"],
+  "props": [
+    { "id": "kiosk", "desc": "chance/apuestas lottery booth, bright painted box with a seat and window", "where": "pavements, corners", "per100m": 0.4, "colors": ["#00a651", "#fcd116", "#ce1126"], "size": [1.2, 1.0, 2.2], "priority": 2 },
+    { "id": "street_vendor_cart", "desc": "fruit cart with glass case of cut mango/papaya and umbrella; arepa grill cart", "where": "corners, plazas", "per100m": 1, "colors": ["#ffffff", "#fcd116", "#ce1126"], "size": [1.5, 0.8, 2.0], "priority": 1 },
+    { "id": "minutos_seller", "desc": "street seller with a chair, phones on chains and a sign 'MINUTOS'", "where": "busy streets", "per100m": 0.3, "colors": ["#fcd116", "#111111"], "size": [0.8, 0.6, 1.5], "priority": 2 },
+    { "id": "plastic_chairs", "desc": "tienda plastic tables and chairs under a beer-branded shade", "where": "outside tiendas", "per100m": 2, "colors": ["#ffffff", "#d32f2f", "#1565c0"], "size": [0.7, 0.7, 0.75], "priority": 1 },
+    { "id": "utility_pole", "desc": "concrete pole with cable tangles", "where": "all streets", "per100m": 3, "colors": ["#9e9e9e"], "size": [0.3, 0.3, 10], "priority": 2 },
+    { "id": "bus_shelter", "desc": "TransMilenio glass tube station in the median (Bogotá)", "where": "trunk avenues", "per100m": 0.1, "colors": ["#c62828", "#cfd8dc"], "size": [60, 5, 4], "priority": 3 },
+    { "id": "speed_bump", "desc": "'policía acostado' painted yellow-black", "where": "residential streets", "per100m": 0.3, "colors": ["#fcd116", "#111111"], "size": [6, 1, 0.12], "priority": 2 },
+    { "id": "painted_zocalo", "desc": "colourful painted relief panels along house plinths (Guatapé)", "where": "Antioquia towns", "per100m": 10, "colors": ["#e53935", "#fdd835", "#1e88e5", "#43a047"], "size": [1.5, 0.05, 1.0], "priority": 3 }
+  ],
+  "vehicles": { "taxi": "#fcd116 yellow small hatchback, black 'TAXI' and number", "bus": "TransMilenio red articulated; SITP blue; rural chivas painted wood", "twoWheelers": 0.35,
+    "iconic": ["chiva bus", "Willys jeep (coffee region)", "yellow taxi", "mototaxi", "Metrocable gondola (Medellín)"], "plate": "yellow with black characters (private), white (public), city name below" },
+  "lively": [
+    { "id": "music_shop", "desc": "speakers outside shops playing vallenato/reggaetón", "where": "commercial streets", "per100m": 1 },
+    { "id": "tinto_seller", "desc": "coffee seller with thermos cart", "where": "corners", "per100m": 0.5 },
+    { "id": "street_dog", "desc": "dogs and cats", "where": "everywhere", "per100m": 0.5 },
+    { "id": "lantern_string", "desc": "elaborate Christmas light installations (December)", "where": "streets, parks", "per100m": 2 }
+  ],
+  "groundFloor": { "shutters": 0.8, "awnings": 0.3, "grilles": 0.7, "notes": "open fronts with roll-up shutters, barred windows; red brick in Bogotá/Medellín" },
+  "palette": ["#a4422b", "#d9d2c5", "#ffffff", "#fcd116", "#e26d5a", "#2e7d32", "#3f6fb5"],
+  "flag": ["#fcd116", "#003893", "#ce1126"],
+  "sources": ["https://bogota.gov.co/mi-ciudad/hacienda/nomenclatura-vial-y-domiciliaria-en-bogota-que-es-y-mas-informacion", "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=45153", "https://conducircolombia.com/cea/tipos-placas-vehiculos-colombia/", "https://en.wikipedia.org/wiki/Stop_sign", "https://en.wikipedia.org/wiki/Chiva_bus"]
+}

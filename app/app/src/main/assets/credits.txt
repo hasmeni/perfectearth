@@ -1,0 +1,29 @@
+Perfect Earth 0.5.1 turns real places into Combat Simulator arenas. It is a fan project. It is free, it is not for sale, and it contains no game data: you supply your own Perfect Dark ROM.
+
+PERFECT DARK
+Perfect Dark is © Rare, published by Microsoft. Every texture, model, sound and piece of music in the game comes from your own ROM. This project is not affiliated with, endorsed by, or connected to Rare, Microsoft or Nintendo.
+
+THE CODE THIS IS BUILT ON
+• The Perfect Dark decompilation: Ryan Dwyer and contributors. github.com/n64decomp/perfect_dark (MIT licence)
+• The Perfect Dark PC port, including its LAN play: fgsfds and its 38 contributors, among them Raf, Catherine Reprobate, Matthew Coppola, Jonaeru, Phnod, MaikelChan, joshuarwood, AL2009man, Florian Piesche and Bobby Lovell. github.com/perfect-dark-pc-port/perfect_dark (MIT licence)
+• Dab's Mod, the version of the PC port this app runs: DabDavis. github.com/DabDavis/perfect-dark-dabs-mod (MIT licence)
+• Earth 64, which turns map data into game levels and on which the map maker is based: supermochi64 and the Earth 64 contributors. (MIT licence)
+
+MAP DATA
+• Streets, buildings and parks © OpenStreetMap contributors (ODbL), served by OpenFreeMap (OpenMapTiles schema)
+• Building footprints: Overture Maps Foundation (ODbL)
+• Land cover: ESA WorldCover 2021 (CC BY 4.0), through Overture Maps
+• Satellite imagery © Google
+• Terrain: AWS Terrain Tiles (Mapzen; SRTM, USGS 3DEP, GMTED, EU-DEM and others)
+
+LIBRARIES
+• SDL 2: Sam Lantinga and contributors (zlib licence)
+• ENet: Lee Salzman, Vladyslav Hrytsenko, Dominik Madarász, Stanislav Denisov (MIT licence)
+• Recast Navigation: Mikko Mononen (zlib licence)
+• HDiffPatch: housisong (MIT licence)
+• stb_image: Sean Barrett (public domain)
+• minimp3: lieff (CC0)
+• LZMA SDK: Igor Pavlov (public domain)
+• UnRAR: © Alexander Roshal. UnRAR source code may be used in any software to handle RAR archives without limitations free of charge, but cannot be used to develop RAR (WinRAR) compatible archiver and to re-create RAR compression algorithm, which is proprietary. Distribution of modified UnRAR source code in separate form or as a part of other software is permitted, provided that full text of this paragraph, starting from "UnRAR source code" words, is included in license, or in documentation if license is not available, and in source code comments of resulting package.
+
+Thank you to everyone above. None of this would exist without your work.

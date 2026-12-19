@@ -1,0 +1,36 @@
+{
+  "v": 1, "iso2": "TL", "name": "Timor-Leste",
+  "languages": [
+    { "code": "tet", "name": "Tetum", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "pt", "name": "Portuguese", "script": "Latn", "dir": "ltr", "role": "co-official" },
+    { "code": "id", "name": "Indonesian", "script": "Latn", "dir": "ltr", "role": "secondary" },
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "secondary" }
+  ],
+  "scripts": ["Latn"],
+  "bilingual": "side",
+  "numerals": "western",
+  "streetSign": { "bg": "#ffffff", "fg": "#111111", "shape": "rect", "mount": "post or wall", "pattern": "{generic} {name}", "prefixes": ["Rua", "Avenida", "Travessa", "Bairro"], "suffixes": [],
+    "notes": "Many streets unsigned; sign design not verified." },
+  "traffic": { "convention": "mixed", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh", "drivingSide": "left", "centreLine": "white", "crosswalk": "zebra",
+    "notes": "Left-hand traffic. STOP wording and warning-sign shape not verified." },
+  "shops": { "density": 0.4, "styles": ["painted board", "kios corrugated kiosk", "vinyl banner"], "blade": 0.0, "neon": 0.0, "colors": ["#dc241f", "#ffc726", "#1f4fa0", "#2e7d4f", "#ffffff"] },
+  "vocab": {
+    "pharmacy": ["Farmácia", "Apotek"], "restaurant": ["Restaurante", "Warung"], "cafe": ["Café", "Kafé"], "supermarket": ["Supermercado"], "convenience": ["Kios", "Loja"],
+    "hotel": ["Hotel"], "bank": ["Banco", "Banku"], "post": ["Correios"], "police": ["Polícia", "PNTL"], "hospital": ["Hospital"], "school": ["Escola", "Eskola"],
+    "market": ["Mercado", "Merkadu"], "church": ["Igreja", "Igreja Katólika"], "fuel": ["Bomba de gasolina"], "welcome": ["Bemvindu", "Bem-vindo"]
+  },
+  "shopNames": ["Kios Maun Alin", "Loja Esperança", "Restaurante Timor Lorosa'e", "Farmácia Santa Cruz", "Warung Ibu Maria", "Loja Mana Rosa"],
+  "streetNames": ["Avenida de Portugal", "Rua de Caicoli", "Avenida Presidente Nicolau Lobato", "Rua de Colmera", "Rua dos Mártires da Pátria", "Travessa do Mercado"],
+  "brandsGeneric": ["phone-credit kios in network colours"],
+  "props": [
+    { "id": "kiosk", "desc": "kios: small corrugated-iron kiosk with phone credit, betel nut and snacks", "where": "roadsides, every few hundred metres", "per100m": 1, "colors": ["#9a9ea1", "#dc241f", "#ffc726"], "size": [2.5, 2.0, 2.4], "priority": 1 },
+    { "id": "wayside_cross", "desc": "roadside Catholic shrine or cross", "where": "junctions, hills", "per100m": 0.1, "colors": ["#ffffff", "#2f63b0"], "size": [1.0, 1.0, 2.5], "priority": 2 },
+    { "id": "uma_lulik", "desc": "sacred house with very tall thatched roof on stilts", "where": "Lospalos and the interior", "per100m": 0.05, "colors": ["#a08a5a", "#6b4a2e"], "size": [5.0, 5.0, 10.0], "priority": 2 }
+  ],
+  "vehicles": { "taxi": "not verified", "bus": "brightly decorated microlet minibuses", "twoWheelers": 0.4, "iconic": ["decorated microlet", "4x4", "motorbike"], "plate": "not verified" },
+  "lively": [ { "id": "pig", "desc": "pigs, goats and chickens wandering", "where": "suburbs, villages", "per100m": 1 }, { "id": "fruit_seller", "desc": "roadside fruit and fish sellers with bamboo poles", "where": "roadsides", "per100m": 0.5 } ],
+  "groundFloor": { "shutters": 0.3, "awnings": 0.4, "grilles": 0.3, "notes": "Portuguese colonial whites with red roofs, Indonesian-era concrete houses, corrugated kiosks." },
+  "palette": ["#f2f0ea", "#b23a2a", "#9a9ea1", "#c2a56a", "#3f7a3a", "#3fb8c0", "#dc241f", "#ffc726"],
+  "flag": ["#dc241f", "#ffc726", "#000000", "#ffffff"],
+  "sources": ["https://en.wikipedia.org/wiki/Languages_of_Timor-Leste", "https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic", "https://en.wikipedia.org/wiki/Dili", "https://en.wikipedia.org/wiki/Uma_Lulik"]
+}

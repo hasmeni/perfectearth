@@ -1,0 +1,446 @@
+{
+ "v": 1,
+ "iso2": "CG",
+ "name": "Republic of the Congo",
+ "languages": [
+  {
+   "code": "fr",
+   "name": "French",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "primary"
+  },
+  {
+   "code": "ln",
+   "name": "Lingala",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "secondary"
+  },
+  {
+   "code": "ktu",
+   "name": "Kituba",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "secondary"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Brazzaville",
+   "bbox": [
+    15.15,
+    -4.35,
+    15.35,
+    -4.15
+   ],
+   "languages": [
+    "fr",
+    "ln"
+   ],
+   "bilingual": "none",
+   "notes": "green taxis with white roofs; Poto-Poto, Bacongo (sapeurs)"
+  },
+  {
+   "name": "Pointe-Noire",
+   "bbox": [
+    11.8,
+    -4.85,
+    11.95,
+    -4.7
+   ],
+   "languages": [
+    "fr",
+    "ktu"
+   ],
+   "bilingual": "none",
+   "notes": "blue and white taxis; oil port"
+  },
+  {
+   "name": "Dolisie",
+   "bbox": [
+    12.6,
+    -4.25,
+    12.72,
+    -4.15
+   ],
+   "languages": [
+    "fr",
+    "ktu"
+   ],
+   "bilingual": "none",
+   "notes": "red and white taxis (photo)"
+  }
+ ],
+ "bilingual": "none",
+ "numerals": "western",
+ "streetSign": {
+  "shape": "rect",
+  "mount": "pole",
+  "pattern": "{prefix} {name}",
+  "prefixes": [
+   "Avenue",
+   "Rue",
+   "Boulevard"
+  ],
+  "suffixes": [],
+  "notes": "no verified colour"
+ },
+ "traffic": {
+  "convention": "vienna",
+  "stop": "STOP",
+  "warning": "triangle",
+  "speedUnit": "kmh",
+  "drivingSide": "right",
+  "centreLine": "white",
+  "crosswalk": "zebra",
+  "notes": "Boulevards with tall curved lamp posts and paved medians."
+ },
+ "shops": {
+  "density": 0.5,
+  "styles": [
+   "painted fascia",
+   "hand-painted board"
+  ],
+  "blade": 0.03,
+  "neon": 0.02,
+  "colors": [
+   "#ffffff",
+   "#009543",
+   "#fbde4a",
+   "#dc241f",
+   "#2a6fd6"
+  ],
+  "notes": "French wording; Lingala/Kituba slogans."
+ },
+ "vocab": {
+  "pharmacy": [
+   "Pharmacie"
+  ],
+  "bakery": [
+   "Boulangerie"
+  ],
+  "butcher": [
+   "Boucherie"
+  ],
+  "restaurant": [
+   "Restaurant"
+  ],
+  "cafe": [
+   "Café"
+  ],
+  "bar": [
+   "Bar",
+   "Nganda"
+  ],
+  "supermarket": [
+   "Supermarché"
+  ],
+  "convenience": [
+   "Alimentation",
+   "Boutique"
+  ],
+  "hotel": [
+   "Hôtel",
+   "Auberge"
+  ],
+  "bank": [
+   "Banque"
+  ],
+  "atm": [
+   "Guichet automatique"
+  ],
+  "post": [
+   "Poste"
+  ],
+  "police": [
+   "Police",
+   "Gendarmerie"
+  ],
+  "hospital": [
+   "Hôpital",
+   "Centre de santé"
+  ],
+  "school": [
+   "École",
+   "Lycée"
+  ],
+  "toilet": [
+   "Toilettes"
+  ],
+  "exit": [
+   "Sortie"
+  ],
+  "entrance": [
+   "Entrée"
+  ],
+  "open": [
+   "Ouvert"
+  ],
+  "closed": [
+   "Fermé"
+  ],
+  "parking": [
+   "Parking"
+  ],
+  "taxi": [
+   "Taxi"
+  ],
+  "bus_stop": [
+   "Arrêt"
+  ],
+  "metro": [],
+  "station": [
+   "Gare routière"
+  ],
+  "market": [
+   "Marché"
+  ],
+  "barber": [
+   "Coiffure Hommes"
+  ],
+  "hairdresser": [
+   "Salon de coiffure"
+  ],
+  "clothes": [
+   "Boutique",
+   "Couture"
+  ],
+  "shoes": [
+   "Chaussures"
+  ],
+  "kiosk": [
+   "Kiosque"
+  ],
+  "pub": [
+   "Bar"
+  ],
+  "fast_food": [
+   "Snack"
+  ],
+  "laundry": [
+   "Pressing"
+  ],
+  "phone_shop": [
+   "Téléphonie",
+   "Transfert"
+  ],
+  "car_repair": [
+   "Garage"
+  ],
+  "fuel": [
+   "Station-service"
+  ],
+  "mosque": [
+   "Mosquée"
+  ],
+  "church": [
+   "Église",
+   "Paroisse"
+  ],
+  "temple": [
+   "Temple"
+  ],
+  "town_hall": [
+   "Mairie"
+  ],
+  "museum": [
+   "Musée"
+  ],
+  "no_parking": [
+   "Stationnement interdit"
+  ],
+  "one_way": [
+   "Sens unique"
+  ],
+  "sale": [
+   "Promo"
+  ],
+  "for_rent": [
+   "À louer"
+  ]
+ },
+ "shopNames": [
+  "Pharmacie Mavré",
+  "Alimentation Poto-Poto",
+  "Boulangerie du Plateau",
+  "Quincaillerie Moungali",
+  "Bar La Sape",
+  "Couture Bacongo Élégance",
+  "Coiffure Ya Mado",
+  "Pressing du Fleuve",
+  "Ets Malonga et Fils",
+  "Restaurant Mami Wata",
+  "Cabine Ouenzé"
+ ],
+ "streetNames": [
+  "Avenue de la Paix",
+  "Rue Mbaka",
+  "Avenue Matsoua",
+  "Boulevard Denis Sassou Nguesso",
+  "Avenue de l'OUA",
+  "Rue Bayardelle",
+  "Avenue des Trois Martyrs",
+  "Rue Moussana",
+  "Avenue Félix Éboué",
+  "Rue Mfoa"
+ ],
+ "brandsGeneric": [
+  "green cross pharmacy",
+  "green-white taxis"
+ ],
+ "props": [
+  {
+   "id": "umbrella_stall",
+   "desc": "table under a big parasol selling phone credit, snacks or cigarettes",
+   "where": "junctions, markets",
+   "per100m": 2,
+   "colors": [
+    "#ffcc00",
+    "#d52b1e"
+   ],
+   "size": [
+    2.0,
+    2.0,
+    2.2
+   ],
+   "priority": 1
+  },
+  {
+   "id": "wire_tangle",
+   "desc": "wooden or concrete poles with loose cable bundles",
+   "where": "everywhere in town",
+   "per100m": 2.5,
+   "colors": [
+    "#6e6e66",
+    "#1a1a1a"
+   ],
+   "size": [
+    0.3,
+    0.3,
+    9
+   ],
+   "priority": 1
+  },
+  {
+   "id": "kerb_paint",
+   "desc": "red and white painted kerbs at roundabouts and medians",
+   "where": "main roads, roundabouts",
+   "per100m": 1.5,
+   "colors": [
+    "#c8102e",
+    "#ffffff"
+   ],
+   "size": [
+    1.0,
+    0.3,
+    0.25
+   ],
+   "priority": 2
+  },
+  {
+   "id": "pharmacy_sign",
+   "desc": "green cross lightbox over the pharmacy fascia",
+   "where": "every few blocks",
+   "per100m": 0.3,
+   "colors": [
+    "#00a651",
+    "#ffffff"
+   ],
+   "size": [
+    0.8,
+    0.2,
+    0.8
+   ],
+   "priority": 1
+  },
+  {
+   "id": "billboard",
+   "desc": "roadside billboards (beer, telecom, government)",
+   "where": "main roads",
+   "per100m": 0.3,
+   "colors": [
+    "#ffcc00",
+    "#d52b1e",
+    "#ffffff"
+   ],
+   "size": [
+    6,
+    0.4,
+    5
+   ],
+   "priority": 2
+  },
+  {
+   "id": "water_tank",
+   "desc": "plastic tanks on stands",
+   "where": "compounds",
+   "per100m": 0.8,
+   "colors": [
+    "#2a6fd6",
+    "#1a1a1a"
+   ],
+   "size": [
+    1.2,
+    1.2,
+    1.5
+   ],
+   "priority": 3
+  }
+ ],
+ "vehicles": {
+  "taxi": "Brazzaville #1f7a4a green with white roof; Pointe-Noire blue and white; Dolisie red and white",
+  "bus": "green-white minibuses in Brazzaville; foula-foula / cent-cent private minibuses",
+  "twoWheelers": 0.15,
+  "iconic": [
+   "green-white Brazzaville taxis",
+   "foula-foula minibuses",
+   "old Toyotas"
+  ],
+  "plate": "CEMAC black on white, 123AB4 (last digit area: 4 Brazzaville, 6 Pointe-Noire); NGO black on green with IT; diplomatic orange on green"
+ },
+ "lively": [
+  {
+   "id": "plastic_chairs",
+   "desc": "bar terraces with plastic chairs and beer crates",
+   "where": "every quarter",
+   "per100m": 3
+  },
+  {
+   "id": "market_crowd",
+   "desc": "Marché Total and Poto-Poto stalls",
+   "where": "markets",
+   "per100m": 8
+  },
+  {
+   "id": "hand_painted_signs",
+   "desc": "hand-painted shop signs",
+   "where": "small shops",
+   "per100m": 3
+  }
+ ],
+ "groundFloor": {
+  "shutters": 0.4,
+  "awnings": 0.3,
+  "grilles": 0.4,
+  "notes": "Single-storey painted concrete houses with corrugated roofs and walled yards; arcaded shops in the centres."
+ },
+ "palette": [
+  "#1f7a4a",
+  "#f4f4f0",
+  "#b0552e",
+  "#e8c6a0",
+  "#3f6b2a"
+ ],
+ "flag": [
+  "#009543",
+  "#fbde4a",
+  "#dc241f"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Taxis_by_country",
+  "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_Republic_of_the_Congo",
+  "https://www.bdlp.org/fiche/11014",
+  "https://commons.wikimedia.org/wiki/Category:Taxis_in_the_Republic_of_the_Congo"
+ ]
+}

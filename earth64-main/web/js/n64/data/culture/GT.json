@@ -1,0 +1,517 @@
+{
+ "v": 1,
+ "iso2": "GT",
+ "name": "Guatemala",
+ "languages": [
+  {
+   "code": "es",
+   "name": "Spanish",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "primary"
+  },
+  {
+   "code": "quc",
+   "name": "K'iche'",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "secondary"
+  },
+  {
+   "code": "cak",
+   "name": "Kaqchikel",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "secondary"
+  }
+ ],
+ "scripts": [
+  "Latn"
+ ],
+ "regions": [
+  {
+   "name": "Western Highlands (Maya)",
+   "bbox": [
+    -92.25,
+    14.4,
+    -90.5,
+    15.9
+   ],
+   "languages": [
+    "es",
+    "quc",
+    "cak",
+    "mam"
+   ],
+   "bilingual": "stacked",
+   "notes": "Mayan languages (K'iche', Kaqchikel, Mam, Tz'utujil) on some school, municipal and health-post signs; huipil textiles and market stalls; Chichicastenango/Sololá markets."
+  },
+  {
+   "name": "Antigua Guatemala",
+   "bbox": [
+    -90.75,
+    14.54,
+    -90.72,
+    14.57
+   ],
+   "languages": [
+    "es",
+    "en"
+   ],
+   "bilingual": "none",
+   "notes": "Colonial grid with cobbles, one-storey façades in ochre, red, yellow, black wrought-iron window grilles, carved wooden name plaques; signs kept discreet by heritage rules."
+  }
+ ],
+ "bilingual": "none",
+ "numerals": "western",
+ "streetSign": {
+  "bg": "#ffffff",
+  "fg": "#1c1c1c",
+  "shape": "rect",
+  "mount": "plates on building corners at 2.5-3 m, often missing",
+  "pattern": "{prefix} {name}",
+  "prefixes": [
+   "Calle",
+   "Avenida",
+   "Calzada",
+   "Bulevar",
+   "Diagonal",
+   "Callejón"
+  ],
+  "suffixes": [],
+  "houseNumber": {
+   "bg": "#ffffff",
+   "fg": "#1c1c1c",
+   "shape": "rect",
+   "notes": "numbers as \"12-34\" (cross street-house) painted by the door"
+  },
+  "notes": "Guatemala City numbered grid by zonas: \"6a Avenida\", \"12 Calle\" + \"Zona 1\"; addresses \"6a Av. 12-34, Zona 1\"."
+ },
+ "traffic": {
+  "convention": "latam",
+  "stop": "ALTO",
+  "warning": "diamond",
+  "speedUnit": "kmh",
+  "drivingSide": "right",
+  "centreLine": "yellow",
+  "crosswalk": "zebra",
+  "notes": "SIECA manual: yellow diamonds, \"ALTO\" octagon, \"TÚMULO\" speed-bump warnings. PNC police pickups."
+ },
+ "shops": {
+  "density": 0.6,
+  "styles": [
+   "hand-painted lettering on the wall",
+   "soft-drink/beer sponsored painted fascia",
+   "vinyl banner",
+   "lightbox in capitals"
+  ],
+  "blade": 0.1,
+  "neon": 0.03,
+  "colors": [
+   "#e4002b",
+   "#ffd100",
+   "#0055a5",
+   "#00843d",
+   "#ffffff"
+  ]
+ },
+ "vocab": {
+  "pharmacy": [
+   "Farmacia"
+  ],
+  "bakery": [
+   "Panadería"
+  ],
+  "butcher": [
+   "Carnicería"
+  ],
+  "restaurant": [
+   "Comedor",
+   "Restaurante"
+  ],
+  "cafe": [
+   "Café",
+   "Cafetería"
+  ],
+  "bar": [
+   "Bar",
+   "Cantina"
+  ],
+  "supermarket": [
+   "Supermercado"
+  ],
+  "convenience": [
+   "Tienda",
+   "Abarrotería"
+  ],
+  "hotel": [
+   "Hotel",
+   "Hospedaje"
+  ],
+  "bank": [
+   "Banco"
+  ],
+  "atm": [
+   "Cajero Automático",
+   "Cajero"
+  ],
+  "police": [
+   "Policía"
+  ],
+  "hospital": [
+   "Hospital",
+   "Urgencias"
+  ],
+  "school": [
+   "Escuela"
+  ],
+  "toilet": [
+   "Sanitarios",
+   "Baños"
+  ],
+  "exit": [
+   "Salida"
+  ],
+  "entrance": [
+   "Entrada"
+  ],
+  "open": [
+   "Abierto"
+  ],
+  "closed": [
+   "Cerrado"
+  ],
+  "parking": [
+   "Parqueo"
+  ],
+  "taxi": [
+   "Taxi"
+  ],
+  "bus_stop": [
+   "Parada"
+  ],
+  "station": [
+   "Estación",
+   "Terminal"
+  ],
+  "market": [
+   "Mercado"
+  ],
+  "barber": [
+   "Barbería"
+  ],
+  "hairdresser": [
+   "Salón de Belleza",
+   "Estética"
+  ],
+  "clothes": [
+   "Ropa",
+   "Boutique"
+  ],
+  "shoes": [
+   "Zapatería",
+   "Calzado"
+  ],
+  "fast_food": [
+   "Pollo Frito",
+   "Shucos"
+  ],
+  "laundry": [
+   "Lavandería"
+  ],
+  "phone_shop": [
+   "Celulares",
+   "Recargas"
+  ],
+  "car_repair": [
+   "Taller",
+   "Pinchazo"
+  ],
+  "fuel": [
+   "Gasolinera"
+  ],
+  "church": [
+   "Iglesia",
+   "Parroquia"
+  ],
+  "temple": [
+   "Templo"
+  ],
+  "town_hall": [
+   "Municipalidad"
+  ],
+  "museum": [
+   "Museo"
+  ],
+  "no_parking": [
+   "NO ESTACIONARSE",
+   "PROHIBIDO ESTACIONARSE"
+  ],
+  "sale": [
+   "OFERTA",
+   "REBAJAS"
+  ],
+  "for_rent": [
+   "SE ALQUILA"
+  ]
+ },
+ "shopNames": [
+  "Tienda Doña Rosita",
+  "Comedor La Bendición",
+  "Panadería San Antonio",
+  "Farmacia El Ángel",
+  "Abarrotería El Progreso",
+  "Ferretería La Fe",
+  "Librería y Papelería Escolar",
+  "Barbería Los Amigos",
+  "Pollo Frito El Rico",
+  "Taller Mecánico Hermanos López",
+  "Tortillería La Chapina",
+  "Agropecuaria El Campo",
+  "Pinchazo y Lavado",
+  "Cafetería Antigüeña"
+ ],
+ "streetNames": [
+  "6a Avenida",
+  "12 Calle",
+  "Calle Real",
+  "Avenida Reforma",
+  "Calzada Roosevelt",
+  "5a Avenida Norte",
+  "Calle del Arco",
+  "4a Calle Oriente",
+  "Avenida Las Américas",
+  "Calle Principal"
+ ],
+ "brandsGeneric": [
+  "tienda with painted soft-drink façade and a barred counter window",
+  "chicken-restaurant chain with red-yellow fascia",
+  "evangelical church with hand-painted name (\"Iglesia de Dios Evangelio Completo\")"
+ ],
+ "props": [
+  {
+   "id": "utility_pole",
+   "desc": "concrete utility pole with sagging cables, often painted in political-party colours at the base",
+   "where": "every 30-40 m",
+   "per100m": 3,
+   "colors": [
+    "#a8a59c",
+    "#1c1c1c"
+   ],
+   "size": [
+    0.3,
+    0.3,
+    10
+   ],
+   "priority": 1
+  },
+  {
+   "id": "rooftop_water_tank",
+   "desc": "black or blue polyethylene water tank on the roof",
+   "where": "roofs",
+   "per100m": 6,
+   "colors": [
+    "#1c1c1c",
+    "#1f5aa6"
+   ],
+   "size": [
+    1.1,
+    1.1,
+    1.2
+   ],
+   "priority": 2
+  },
+  {
+   "id": "church",
+   "desc": "whitewashed or pastel colonial church with bell towers on the parque central",
+   "where": "main plaza",
+   "per100m": 0,
+   "colors": [
+    "#f5efe0",
+    "#e8c36a"
+   ],
+   "size": [
+    18,
+    40,
+    22
+   ],
+   "priority": 1
+  },
+  {
+   "id": "bandstand",
+   "desc": "kiosko/glorieta in the parque central",
+   "where": "main plaza",
+   "per100m": 0,
+   "colors": [
+    "#ffffff",
+    "#2e6b3f"
+   ],
+   "size": [
+    7,
+    7,
+    6
+   ],
+   "priority": 2
+  },
+  {
+   "id": "speed_bump",
+   "desc": "concrete speed bump painted yellow-black",
+   "where": "town streets, village entrances",
+   "per100m": 0.8,
+   "colors": [
+    "#ffd100",
+    "#1c1c1c"
+   ],
+   "size": [
+    7,
+    1.2,
+    0.12
+   ],
+   "priority": 1
+  },
+  {
+   "id": "street_vendor_cart",
+   "desc": "fruit/ice-cream push cart with an umbrella; tricycle vendors",
+   "where": "parque central, corners",
+   "per100m": 1,
+   "colors": [
+    "#ffd100",
+    "#e4002b",
+    "#c0c0c0"
+   ],
+   "size": [
+    1.5,
+    0.8,
+    2.2
+   ],
+   "priority": 2
+  },
+  {
+   "id": "gate_grille",
+   "desc": "iron grilles on every window and steel gates on doorways",
+   "where": "house fronts",
+   "per100m": 8,
+   "colors": [
+    "#1c1c1c",
+    "#2e6b3f"
+   ],
+   "size": [
+    1.2,
+    0.05,
+    1.4
+   ],
+   "priority": 1
+  },
+  {
+   "id": "textile_stall",
+   "desc": "market stall hung with woven huipiles and blankets in red, purple, blue and green stripes",
+   "where": "highland markets",
+   "per100m": 3,
+   "colors": [
+    "#c8102e",
+    "#6a1b9a",
+    "#1f5aa6",
+    "#00843d"
+   ],
+   "size": [
+    3,
+    2,
+    2.5
+   ],
+   "priority": 1,
+   "region": "Western Highlands"
+  },
+  {
+   "id": "tuk_tuk",
+   "desc": "red or blue three-wheel mototaxi (tuk-tuk) with a fabric roof",
+   "where": "towns",
+   "per100m": 1,
+   "colors": [
+    "#c8102e",
+    "#1f5aa6"
+   ],
+   "size": [
+    1.3,
+    2.7,
+    1.8
+   ],
+   "priority": 2
+  }
+ ],
+ "vehicles": {
+  "taxi": "varied colours, rotulado \"TAXI\"; tuk-tuks in towns",
+  "bus": "chicken buses (camionetas): ex-US school buses painted in bright stripes and chrome with names on the windscreen, roof racks",
+  "twoWheelers": 0.3,
+  "iconic": [
+   "chicken bus",
+   "tuk-tuk",
+   "pickup with people standing in the bed"
+  ],
+  "plate": "white with blue \"GUATEMALA\", prefix letter for use (P particular, C commercial, A alquiler/taxi, M motorcycle)"
+ },
+ "lively": [
+  {
+   "id": "plastic_chairs",
+   "desc": "plastic chairs outside corner shops",
+   "where": "sidewalks",
+   "per100m": 2
+  },
+  {
+   "id": "street_dog",
+   "desc": "street dogs",
+   "where": "everywhere",
+   "per100m": 1
+  },
+  {
+   "id": "laundry_line",
+   "desc": "laundry on lines in yards and on roofs",
+   "where": "residential",
+   "per100m": 3
+  },
+  {
+   "id": "murals",
+   "desc": "political paint on walls and kerbs, religious murals",
+   "where": "walls",
+   "per100m": 0.5
+  },
+  {
+   "id": "cemetery_colours",
+   "desc": "cemeteries with tombs painted in bright pastels",
+   "where": "town edges",
+   "per100m": 0
+  },
+  {
+   "id": "women_huipil",
+   "desc": "women in huipiles carrying baskets",
+   "where": "highland towns",
+   "per100m": 3
+  }
+ ],
+ "groundFloor": {
+  "shutters": 0.5,
+  "awnings": 0.1,
+  "grilles": 0.7,
+  "notes": "One-storey block or adobe houses, painted plinth bands, tile or zinc roofs; Antigua: thick colonial walls, big wooden doors, ornate black iron window cages."
+ },
+ "palette": [
+  "#e8c36a",
+  "#c8102e",
+  "#4997d0",
+  "#f5efe0",
+  "#7a4a2a",
+  "#00843d"
+ ],
+ "flag": [
+  "#4997d0",
+  "#ffffff"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Stop_sign",
+  "https://hablarydecir.com/alto-pare-o-stop/",
+  "https://www.sieca.int/",
+  "https://en.wikipedia.org/wiki/Chicken_bus",
+  "https://en.wikipedia.org/wiki/Languages_of_Guatemala",
+  "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Guatemala",
+  "https://en.wikipedia.org/wiki/Antigua_Guatemala"
+ ]
+}

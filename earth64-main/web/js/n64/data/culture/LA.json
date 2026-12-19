@@ -1,0 +1,39 @@
+{
+  "v": 1, "iso2": "LA", "name": "Laos",
+  "languages": [
+    { "code": "lo", "name": "Lao", "script": "Laoo", "dir": "ltr", "role": "primary" },
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "secondary" },
+    { "code": "fr", "name": "French", "script": "Latn", "dir": "ltr", "role": "secondary" }
+  ],
+  "scripts": ["Laoo", "Latn"],
+  "textFeatures": ["brahmic-shaping", "stacked-bilingual"],
+  "fontFeel": { "Laoo": "bold Lao display on shop boards; Phetsarath-like on official signs", "Latn": "plain sans" },
+  "bilingual": "stacked",
+  "numerals": "western",
+  "streetSign": { "bg": "#1f4fa0", "fg": "#ffffff", "shape": "rect", "mount": "post", "pattern": "ຖະໜົນ{name} / Thanon {roman}", "prefixes": ["ຖະໜົນ", "Thanon", "Rue", "Avenue"], "suffixes": [],
+    "notes": "Colour not verified; villages (ບ້ານ Ban) are the address unit." },
+  "traffic": { "convention": "mixed", "stop": "ຢຸດ STOP", "warning": "triangle", "speedUnit": "kmh", "drivingSide": "right", "centreLine": "white", "crosswalk": "zebra",
+    "notes": "Stop sign shows Lao and STOP. Warning sign shape not verified." },
+  "shops": { "density": 0.6, "styles": ["shophouse board", "beer-sponsored sign", "painted board"], "blade": 0.05, "neon": 0.02, "colors": ["#ffd200", "#2e7d4f", "#ce1126", "#002868", "#ffffff"] },
+  "vocab": {
+    "pharmacy": ["ຮ້ານຂາຍຢາ", "Pharmacie"], "restaurant": ["ຮ້ານອາຫານ", "Restaurant"], "cafe": ["ກາເຟ", "Café"], "hotel": ["ໂຮງແຮມ", "Hotel"],
+    "bank": ["ທະນາຄານ", "Bank"], "post": ["ໄປສະນີ"], "police": ["ຕຳຫຼວດ", "Police"], "hospital": ["ໂຮງໝໍ", "Hospital"], "school": ["ໂຮງຮຽນ"],
+    "toilet": ["ຫ້ອງນ້ຳ", "Toilet"], "market": ["ຕະຫຼາດ", "Market"], "temple": ["ວັດ"], "fast_food": ["ເຝີ"], "bakery": ["Boulangerie"]
+  },
+  "translit": { "pharmacy": "han khai ya", "restaurant": "han ahan", "market": "talat", "temple": "vat", "stop": "yut" },
+  "shopNames": ["ຮ້ານເຝີ ນາງມາລີ", "ຮ້ານອາຫານ ສີສະຫວ່າງ", "ຮ້ານຂາຍຢາ ສຸກສະບາຍ", "ກາເຟ ລາວ", "ໂຮງແຮມ ຈຳປາ", "Boulangerie Vientiane", "ຮ້ານສ້ອມລົດ ທອງດີ"],
+  "streetNames": ["ຖະໜົນ ເສດຖາທິລາດ / Thanon Setthathirath", "ຖະໜົນ ສາມແສນໄທ / Thanon Samsenthai", "ຖະໜົນ ລ້ານຊ້າງ / Thanon Lane Xang", "ຖະໜົນ ສີສະຫວ່າງວົງ / Thanon Sisavangvong", "ຖະໜົນ ຟ້າງຸ່ມ / Thanon Fa Ngum"],
+  "brandsGeneric": ["yellow-and-green beer-sponsored shop board", "baguette sandwich stall"],
+  "props": [
+    { "id": "flag_pole", "desc": "national flag and red hammer-and-sickle party flag side by side", "where": "houses, shops, poles", "per100m": 3, "colors": ["#ce1126", "#002868", "#ffffff", "#ffd200"], "size": [1.0, 0.05, 3.0], "priority": 1 },
+    { "id": "spirit_house", "desc": "spirit house on a pillar", "where": "house and shop fronts", "per100m": 1, "colors": ["#d4a017", "#ffffff"], "size": [0.8, 0.8, 2.0], "priority": 2 },
+    { "id": "temple_gate", "desc": "temple with sweeping tiered roofs and golden gables", "where": "every village and town", "per100m": 0.05, "colors": ["#d4a017", "#b8322a", "#ffffff"], "size": [10.0, 20.0, 12.0], "priority": 2 },
+    { "id": "street_vendor_cart", "desc": "baguette (khao jee) stall or noodle cart", "where": "pavements", "per100m": 1, "colors": ["#c0c0c0", "#ce1126"], "size": [1.2, 0.6, 1.5], "priority": 2 }
+  ],
+  "vehicles": { "taxi": "few; tuk-tuks and jumbos", "bus": "older Asian buses", "twoWheelers": 0.7, "iconic": ["tuk-tuk", "jumbo", "motorbike", "pickup"], "plate": "not verified" },
+  "lively": [ { "id": "monks", "desc": "monks and morning alms rounds", "where": "temple towns", "per100m": 0.5 }, { "id": "chicken", "desc": "chickens and roosters", "where": "villages", "per100m": 1 }, { "id": "water_buffalo", "desc": "water buffalo", "where": "rural", "per100m": 0.2 } ],
+  "groundFloor": { "shutters": 0.5, "awnings": 0.4, "grilles": 0.3, "notes": "French-colonial shophouses with shutters; wooden stilt houses." },
+  "palette": ["#d4a017", "#b8322a", "#e0b450", "#f2f0ea", "#6b4a2e", "#3f7a3a", "#ce1126", "#002868"],
+  "flag": ["#ce1126", "#002868", "#ffffff"],
+  "sources": ["https://en.wikipedia.org/wiki/Stop_sign", "https://en.wikipedia.org/wiki/Lao_script", "https://en.wikipedia.org/wiki/Flag_of_Laos", "https://geometas.com/metas/categories/street_sign/"]
+}

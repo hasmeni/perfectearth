@@ -1,0 +1,487 @@
+{
+ "v": 1,
+ "iso2": "TG",
+ "name": "Togo",
+ "languages": [
+  {
+   "code": "fr",
+   "name": "French",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "primary"
+  },
+  {
+   "code": "ee",
+   "name": "Ewe",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "secondary",
+   "notes": "names and slogans in the south; ɖ ɛ ɔ ŋ ʋ ƒ"
+  },
+  {
+   "code": "kbp",
+   "name": "Kabiyè",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "secondary",
+   "notes": "north names"
+  },
+  {
+   "code": "ar",
+   "name": "Arabic",
+   "script": "Arab",
+   "dir": "rtl",
+   "role": "secondary",
+   "notes": "mosques in the north and Zongo quarters"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Lomé",
+   "bbox": [
+    1.1,
+    6.1,
+    1.35,
+    6.25
+   ],
+   "languages": [
+    "fr",
+    "ee"
+   ],
+   "bilingual": "none",
+   "notes": "yellow taxis, zémidjans, coastal boulevard with palms, Grand Marché cloth traders, Akodessewa fetish market"
+  },
+  {
+   "name": "Centre and north (Sokodé, Kara, Dapaong)",
+   "bbox": [
+    0.0,
+    8.3,
+    1.8,
+    11.2
+   ],
+   "languages": [
+    "fr",
+    "kbp",
+    "ar"
+   ],
+   "bilingual": "none",
+   "notes": "Sahel fabric (sahel_markets.md) further north; mosques; Koutammakou tata mud tower houses"
+  }
+ ],
+ "bilingual": "none",
+ "numerals": "western",
+ "streetSign": {
+  "shape": "rect",
+  "mount": "pole",
+  "pattern": "{prefix} {name}",
+  "prefixes": [
+   "Rue",
+   "Avenue",
+   "Boulevard",
+   "Route de",
+   "Place"
+  ],
+  "suffixes": [],
+  "notes": "named streets in central Lomé only; plate colour not documented; navigation by carrefours and rond-points",
+  "houseNumber": {
+   "shape": "painted",
+   "notes": "numbers painted on gates where present"
+  }
+ },
+ "traffic": {
+  "convention": "vienna",
+  "stop": "STOP",
+  "warning": "triangle",
+  "speedUnit": "kmh",
+  "drivingSide": "right",
+  "centreLine": "white",
+  "crosswalk": "zebra",
+  "notes": "French-style signs; coastal Boulevard du Mono; heavy truck corridors north from Lomé port."
+ },
+ "shops": {
+  "density": 0.65,
+  "styles": [
+   "painted board",
+   "painted wall",
+   "vinyl banner",
+   "umbrella table"
+  ],
+  "blade": 0.03,
+  "neon": 0.01,
+  "colors": [
+   "#ffffff",
+   "#ffcc00",
+   "#006a4e",
+   "#d21034",
+   "#1f4e9c"
+  ],
+  "notes": "Christian names in Ewe (Mawuli, Mawuena) and French religious names."
+ },
+ "vocab": {
+  "pharmacy": [
+   "Pharmacie"
+  ],
+  "bakery": [
+   "Boulangerie"
+  ],
+  "butcher": [
+   "Boucherie"
+  ],
+  "restaurant": [
+   "Restaurant",
+   "Maquis"
+  ],
+  "cafe": [
+   "Café"
+  ],
+  "bar": [
+   "Buvette",
+   "Bar",
+   "Maquis"
+  ],
+  "supermarket": [
+   "Supermarché"
+  ],
+  "convenience": [
+   "Boutique",
+   "Alimentation"
+  ],
+  "hotel": [
+   "Hôtel",
+   "Auberge"
+  ],
+  "bank": [
+   "Banque"
+  ],
+  "atm": [
+   "GAB",
+   "Distributeur"
+  ],
+  "post": [
+   "La Poste"
+  ],
+  "police": [
+   "Commissariat",
+   "Police",
+   "Gendarmerie"
+  ],
+  "hospital": [
+   "CHU",
+   "Hôpital",
+   "Centre de santé"
+  ],
+  "school": [
+   "École primaire",
+   "CEG",
+   "Lycée"
+  ],
+  "toilet": [
+   "Toilettes"
+  ],
+  "exit": [
+   "Sortie"
+  ],
+  "entrance": [
+   "Entrée"
+  ],
+  "open": [
+   "Ouvert"
+  ],
+  "closed": [
+   "Fermé"
+  ],
+  "parking": [
+   "Parking"
+  ],
+  "taxi": [
+   "Taxi"
+  ],
+  "bus_stop": [
+   "Arrêt"
+  ],
+  "metro": [],
+  "station": [
+   "Gare routière"
+  ],
+  "market": [
+   "Marché",
+   "Grand Marché"
+  ],
+  "barber": [
+   "Coiffure Hommes",
+   "Salon de coiffure"
+  ],
+  "hairdresser": [
+   "Coiffure Dames",
+   "Salon de beauté"
+  ],
+  "clothes": [
+   "Couture",
+   "Boutique"
+  ],
+  "shoes": [
+   "Chaussures"
+  ],
+  "kiosk": [
+   "Kiosque",
+   "Cabine"
+  ],
+  "pub": [
+   "Buvette"
+  ],
+  "fast_food": [
+   "Fast-Food",
+   "Snack"
+  ],
+  "laundry": [
+   "Pressing"
+  ],
+  "phone_shop": [
+   "Cabine",
+   "Transfert"
+  ],
+  "car_repair": [
+   "Garage",
+   "Mécanique",
+   "Vulcanisateur"
+  ],
+  "fuel": [
+   "Station"
+  ],
+  "mosque": [
+   "Mosquée"
+  ],
+  "church": [
+   "Église",
+   "Paroisse"
+  ],
+  "temple": [
+   "Temple"
+  ],
+  "town_hall": [
+   "Mairie"
+  ],
+  "museum": [
+   "Musée"
+  ],
+  "no_parking": [
+   "Stationnement interdit"
+  ],
+  "one_way": [
+   "Sens unique"
+  ],
+  "sale": [
+   "Promo",
+   "Soldes"
+  ],
+  "for_rent": [
+   "À louer"
+  ]
+ },
+ "shopNames": [
+  "Ets Mawuli",
+  "Boutique Grâce Divine",
+  "Maquis Chez Ablavi",
+  "Pharmacie du Grand Marché",
+  "Couture Mawuena",
+  "Buvette La Détente",
+  "Quincaillerie Akpédo",
+  "Salon de coiffure Belle Vue",
+  "Cabine Dieu Merci",
+  "Alimentation Sénamé",
+  "Vulcanisateur du Carrefour",
+  "Garage Kodjo et Fils",
+  "Pressing Le Lys",
+  "Boulangerie de la Plage"
+ ],
+ "streetNames": [
+  "Boulevard du 13 Janvier",
+  "Boulevard du Mono",
+  "Avenue de la Libération",
+  "Rue du Commerce",
+  "Avenue du 24 Janvier",
+  "Rue de la Gare",
+  "Route d'Atakpamé",
+  "Avenue de la Chance",
+  "Rue de l'Église",
+  "Carrefour Déckon",
+  "Rue Akodessewa",
+  "Boulevard de la Kara",
+  "Rue du Grand Marché",
+  "Route d'Aného"
+ ],
+ "brandsGeneric": [
+  "yellow taxi",
+  "zémidjan rider in numbered vest",
+  "operator umbrella",
+  "green cross pharmacy",
+  "fuel bottles on a bench"
+ ],
+ "props": [
+  {
+   "id": "umbrella_stall",
+   "desc": "credit and mobile-money table under an operator umbrella",
+   "where": "junctions, markets",
+   "per100m": 2.5,
+   "colors": [
+    "#ffcc00",
+    "#1f4e9c"
+   ],
+   "size": [
+    2.0,
+    2.0,
+    2.2
+   ],
+   "priority": 1
+  },
+  {
+   "id": "fuel_bottle_stand",
+   "desc": "bench with glass bottles and jerrycans of petrol",
+   "where": "roadsides",
+   "per100m": 0.8,
+   "colors": [
+    "#c99a2e",
+    "#8a5a2b"
+   ],
+   "size": [
+    1.0,
+    0.5,
+    0.8
+   ],
+   "priority": 1
+  },
+  {
+   "id": "shrine",
+   "desc": "vodun Legba mound or clay figure under a small roof with offerings",
+   "where": "house gates, village entrances",
+   "per100m": 0.1,
+   "colors": [
+    "#7a4a2a",
+    "#d9b48a"
+   ],
+   "size": [
+    0.6,
+    0.6,
+    0.8
+   ],
+   "priority": 2
+  },
+  {
+   "id": "wire_tangle",
+   "desc": "wooden or concrete poles with cable bundles",
+   "where": "all streets",
+   "per100m": 2.5,
+   "colors": [
+    "#6e6e66",
+    "#1a1a1a"
+   ],
+   "size": [
+    0.3,
+    0.3,
+    9
+   ],
+   "priority": 1
+  },
+  {
+   "id": "market_stall",
+   "desc": "timber stall with tin roof, wax-print cloth stacks and basins",
+   "where": "markets",
+   "per100m": 3,
+   "colors": [
+    "#6b4a2b",
+    "#b8bcbf"
+   ],
+   "size": [
+    2.5,
+    2.0,
+    2.3
+   ],
+   "priority": 2
+  },
+  {
+   "id": "water_sachet_seller",
+   "desc": "head pan of water sachets",
+   "where": "traffic, stations",
+   "per100m": 1.5,
+   "colors": [
+    "#1f5aa6",
+    "#ffffff"
+   ],
+   "size": [
+    0.6,
+    0.6,
+    0.3
+   ],
+   "priority": 3
+  }
+ ],
+ "vehicles": {
+  "taxi": "#f2c200 yellow (yellow and black / yellow bonnet per guides), no meters",
+  "bus": "minibuses and bush taxis; few city buses",
+  "twoWheelers": 0.5,
+  "iconic": [
+   "zémidjan motorbike taxis (riders in numbered yellow or green vests)",
+   "yellow taxis",
+   "overloaded trucks to the Sahel"
+  ],
+  "plate": "white with dark blue or black characters, flag and 'TG' at left, '1234-AB' (two-line 'AB / 1234'); commercial red on yellow; government white on light green"
+ },
+ "lively": [
+  {
+   "id": "parked_scooters",
+   "desc": "zémidjans waiting at a junction",
+   "where": "junctions, markets",
+   "per100m": 5
+  },
+  {
+   "id": "head_porters",
+   "desc": "women with head pans",
+   "where": "markets, roads",
+   "per100m": 3
+  },
+  {
+   "id": "hand_painted_signs",
+   "desc": "painted shop and maquis boards",
+   "where": "every street",
+   "per100m": 3
+  },
+  {
+   "id": "street_animals",
+   "desc": "goats and chickens",
+   "where": "residential streets",
+   "per100m": 1
+  },
+  {
+   "id": "market_crowd",
+   "desc": "Grand Marché and Hédzranawoé market",
+   "where": "markets",
+   "per100m": 10
+  }
+ ],
+ "groundFloor": {
+  "shutters": 0.4,
+  "awnings": 0.2,
+  "grilles": 0.5,
+  "notes": "concrete houses behind walls with painted steel gates; shops with steel doors; mud and thatch in the north"
+ },
+ "palette": [
+  "#b5562b",
+  "#f2c200",
+  "#9a9a92",
+  "#7d4a2a",
+  "#3f6b2a",
+  "#006a4e"
+ ],
+ "flag": [
+  "#006a4e",
+  "#ffce00",
+  "#d21034",
+  "#ffffff"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Togo",
+  "https://togo-tourisme.fr/les-modes-de-transport-a-lome/",
+  "https://www.expat.com/fr/guide/afrique/togo/15918-moyens-de-transport-au-togo.html",
+  "https://en.wikipedia.org/wiki/Z%C3%A9midjan"
+ ]
+}

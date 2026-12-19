@@ -1,0 +1,808 @@
+{
+ "v": 1,
+ "iso2": "IL",
+ "name": "Israel",
+ "languages": [
+  {
+   "code": "he",
+   "name": "Hebrew",
+   "script": "Hebr",
+   "dir": "rtl",
+   "role": "primary"
+  },
+  {
+   "code": "ar",
+   "name": "Arabic",
+   "script": "Arab",
+   "dir": "rtl",
+   "role": "co-official"
+  },
+  {
+   "code": "en",
+   "name": "English",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "secondary"
+  },
+  {
+   "code": "ru",
+   "name": "Russian",
+   "script": "Cyrl",
+   "dir": "ltr",
+   "role": "secondary"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Nazareth",
+   "bbox": [
+    35.27,
+    32.68,
+    35.34,
+    32.73
+   ],
+   "languages": [
+    "ar",
+    "he",
+    "en"
+   ],
+   "bilingual": "stacked",
+   "notes": "Arab city: Arabic first on shops, Levant street life (see levant.md); churches"
+  },
+  {
+   "name": "Umm al-Fahm / Wadi Ara",
+   "bbox": [
+    35.05,
+    32.45,
+    35.2,
+    32.56
+   ],
+   "languages": [
+    "ar",
+    "he"
+   ],
+   "bilingual": "stacked",
+   "notes": "Arab towns: Arabic shops, rebar roofs, black water tanks"
+  },
+  {
+   "name": "Rahat and Negev Bedouin towns",
+   "bbox": [
+    34.7,
+    31.2,
+    34.95,
+    31.45
+   ],
+   "languages": [
+    "ar",
+    "he"
+   ],
+   "bilingual": "stacked",
+   "notes": "Bedouin town, unrecognised villages with tin houses"
+  },
+  {
+   "name": "East Jerusalem and the Old City",
+   "bbox": [
+    35.21,
+    31.75,
+    35.27,
+    31.82
+   ],
+   "languages": [
+    "ar",
+    "he",
+    "en"
+   ],
+   "bilingual": "stacked",
+   "notes": "Arabic shops, souqs, ka'ak carts; trilingual municipal signs"
+  },
+  {
+   "name": "Jerusalem (Jerusalem-stone rule)",
+   "bbox": [
+    35.15,
+    31.72,
+    35.27,
+    31.86
+   ],
+   "languages": [
+    "he",
+    "ar",
+    "en"
+   ],
+   "bilingual": "stacked",
+   "notes": "all facades cream limestone (#e3d2b0); ceramic street plaques on stone walls; Haredi districts"
+  },
+  {
+   "name": "Bnei Brak / Mea Shearim (Haredi)",
+   "bbox": [
+    34.82,
+    32.07,
+    34.85,
+    32.1
+   ],
+   "languages": [
+    "he",
+    "yi"
+   ],
+   "bilingual": "none",
+   "notes": "wall posters (pashkevilim), black-coated crowds, Shabbat closures"
+  },
+  {
+   "name": "Golan Druze villages (Majdal Shams)",
+   "bbox": [
+    35.73,
+    33.25,
+    35.79,
+    33.3
+   ],
+   "languages": [
+    "ar",
+    "he"
+   ],
+   "bilingual": "stacked",
+   "notes": "Druze five-colour flags"
+  },
+  {
+   "name": "Ashdod / Bat Yam / Haifa Russian-speaking areas",
+   "bbox": [
+    34.6,
+    31.75,
+    34.8,
+    32.05
+   ],
+   "languages": [
+    "he",
+    "ru"
+   ],
+   "bilingual": "stacked",
+   "notes": "Russian on many shop signs"
+  }
+ ],
+ "bilingual": "stacked",
+ "numerals": "western",
+ "trilingualOrder": [
+  "he",
+  "ar",
+  "en"
+ ],
+ "streetSign": {
+  "bg": "#ffffff",
+  "fg": "#111111",
+  "border": "#111111",
+  "shape": "rect",
+  "mount": "wall",
+  "pattern": "{name}",
+  "prefixes": [
+   "רחוב",
+   "רח'",
+   "שדרות",
+   "שד'",
+   "דרך",
+   "סמטת",
+   "כיכר",
+   "מעלה"
+  ],
+  "suffixes": [],
+  "size": [
+   0.6,
+   0.3
+  ],
+  "font": "Hebrew Tamrurim-like sans; Arabic Medina; Latin Helvetica-like",
+  "notes": "Trilingual: Hebrew largest on top, Arabic and English below. Tel Aviv: white plastic plates, black letters (historic deep-blue ceramic Eisenberg plaques survive). Jerusalem: ceramic plaques on stone walls. Other cities have their own designs.",
+  "houseNumber": {
+   "bg": "#1d4f91",
+   "fg": "#ffffff",
+   "shape": "rect",
+   "notes": "small square plate, often lit from behind at night, with the street name above the number"
+  }
+ },
+ "traffic": {
+  "convention": "vienna-like",
+  "warning": "triangle",
+  "speedUnit": "kmh",
+  "drivingSide": "right",
+  "centreLine": "white",
+  "crosswalk": "zebra",
+  "stop": "",
+  "stopSymbol": "raised-hand",
+  "stopNotes": "red octagon with a white raised hand, no text",
+  "notes": "Not a Vienna signatory but similar. Parking: white P on blue inside a Hebrew ח. Direction signs blue (freeway), green (main), white (local), brown (tourist); route shields blue/red/green/black. Painted kerbs: red-white no stopping, blue-white paid parking (yellow time plates), red-yellow bus/public transport. Camel signs in the Negev."
+ },
+ "shops": {
+  "density": 0.65,
+  "styles": [
+   "plastic lightbox",
+   "painted board",
+   "individual letters"
+  ],
+  "blade": 0.15,
+  "neon": 0.08,
+  "colors": [
+   "#0038b8",
+   "#ffffff",
+   "#d62828",
+   "#00843d",
+   "#f2c300"
+  ],
+  "notes": "Hebrew with English; kosher certificates ('כשר') in restaurant windows; 24h 'פיצוציה' kiosks."
+ },
+ "vocab": {
+  "pharmacy": [
+   "בית מרקחת",
+   "פארם"
+  ],
+  "bakery": [
+   "מאפייה"
+  ],
+  "butcher": [
+   "אטליז"
+  ],
+  "restaurant": [
+   "מסעדה"
+  ],
+  "cafe": [
+   "בית קפה",
+   "קפה"
+  ],
+  "bar": [
+   "בר",
+   "פאב"
+  ],
+  "supermarket": [
+   "סופרמרקט",
+   "סופר"
+  ],
+  "convenience": [
+   "מכולת",
+   "פיצוציה"
+  ],
+  "hotel": [
+   "מלון"
+  ],
+  "bank": [
+   "בנק"
+  ],
+  "atm": [
+   "כספומט"
+  ],
+  "post": [
+   "דואר"
+  ],
+  "police": [
+   "משטרה"
+  ],
+  "hospital": [
+   "בית חולים"
+  ],
+  "school": [
+   "בית ספר"
+  ],
+  "toilet": [
+   "שירותים"
+  ],
+  "exit": [
+   "יציאה"
+  ],
+  "entrance": [
+   "כניסה"
+  ],
+  "open": [
+   "פתוח"
+  ],
+  "closed": [
+   "סגור"
+  ],
+  "parking": [
+   "חניה",
+   "חניון"
+  ],
+  "taxi": [
+   "מונית"
+  ],
+  "bus_stop": [
+   "תחנת אוטובוס"
+  ],
+  "metro": [
+   "רכבת קלה"
+  ],
+  "station": [
+   "תחנת רכבת"
+  ],
+  "market": [
+   "שוק"
+  ],
+  "barber": [
+   "מספרה"
+  ],
+  "hairdresser": [
+   "מספרה",
+   "עיצוב שיער"
+  ],
+  "clothes": [
+   "אופנה",
+   "בגדים"
+  ],
+  "shoes": [
+   "נעליים"
+  ],
+  "kiosk": [
+   "קיוסק",
+   "פיצוציה"
+  ],
+  "pub": [
+   "פאב"
+  ],
+  "fast_food": [
+   "פלאפל",
+   "שווארמה",
+   "פיצה"
+  ],
+  "laundry": [
+   "מכבסה"
+  ],
+  "phone_shop": [
+   "סלולר"
+  ],
+  "car_repair": [
+   "מוסך"
+  ],
+  "fuel": [
+   "תחנת דלק"
+  ],
+  "mosque": [
+   "מסגד"
+  ],
+  "church": [
+   "כנסייה"
+  ],
+  "temple": [
+   "בית כנסת"
+  ],
+  "town_hall": [
+   "עירייה"
+  ],
+  "museum": [
+   "מוזיאון"
+  ],
+  "no_parking": [
+   "אין חניה"
+  ],
+  "one_way": [
+   "חד סטרי"
+  ],
+  "sale": [
+   "מבצע",
+   "סייל"
+  ],
+  "for_rent": [
+   "להשכרה"
+  ],
+  "shelter": [
+   "מקלט"
+  ],
+  "kosher": [
+   "כשר"
+  ]
+ },
+ "vocabArabic": {
+  "pharmacy": [
+   "صيدلية"
+  ],
+  "street": [
+   "شارع"
+  ],
+  "parking": [
+   "موقف"
+  ],
+  "exit": [
+   "مخرج"
+  ]
+ },
+ "translit": {
+  "pharmacy": [
+   "beit mirkahat",
+   "pharm"
+  ],
+  "bakery": [
+   "ma'afiya"
+  ],
+  "butcher": [
+   "itliz"
+  ],
+  "restaurant": [
+   "mis'ada"
+  ],
+  "cafe": [
+   "beit kafe",
+   "kafe"
+  ],
+  "convenience": [
+   "makolet",
+   "pitzutziya"
+  ],
+  "hotel": [
+   "malon"
+  ],
+  "atm": [
+   "kaspomat"
+  ],
+  "post": [
+   "do'ar"
+  ],
+  "police": [
+   "mishtara"
+  ],
+  "hospital": [
+   "beit holim"
+  ],
+  "school": [
+   "beit sefer"
+  ],
+  "toilet": [
+   "sherutim"
+  ],
+  "exit": [
+   "yetzi'a"
+  ],
+  "entrance": [
+   "knisa"
+  ],
+  "open": [
+   "patuah"
+  ],
+  "closed": [
+   "sagur"
+  ],
+  "parking": [
+   "hanaya",
+   "hanyon"
+  ],
+  "taxi": [
+   "monit"
+  ],
+  "bus_stop": [
+   "tahanat otobus"
+  ],
+  "market": [
+   "shuk"
+  ],
+  "barber": [
+   "mispara"
+  ],
+  "laundry": [
+   "mikhbasa"
+  ],
+  "car_repair": [
+   "musakh"
+  ],
+  "fuel": [
+   "tahanat delek"
+  ],
+  "town_hall": [
+   "iriya"
+  ],
+  "no_parking": [
+   "ein hanaya"
+  ],
+  "one_way": [
+   "had sitri"
+  ],
+  "sale": [
+   "mivtza"
+  ],
+  "for_rent": [
+   "lehaskara"
+  ],
+  "shelter": [
+   "miklat"
+  ],
+  "kosher": [
+   "kasher"
+  ]
+ },
+ "shopNames": [
+  "פלאפל הכרמל",
+  "שווארמה מסובין",
+  "מאפיית לחם הארץ",
+  "מכולת שלום",
+  "פיצוציה 24/7",
+  "בית קפה לילית",
+  "מספרת יוסי",
+  "סלולר פלוס",
+  "מוסך אחים כהן",
+  "מכבסת השרון",
+  "אטליז בשר טוב",
+  "חומוס אליהו",
+  "בית מרקחת מרכז",
+  "פרחי ורד",
+  "נעלי אביב",
+  "מסעדת הים",
+  "סופר העיר",
+  "קיוסק השדרה"
+ ],
+ "shopNamesTranslit": [
+  "Falafel HaCarmel",
+  "Shawarma Mesubin",
+  "Ma'afiyat Lehem HaAretz",
+  "Makolet Shalom",
+  "Pitzutziya 24/7",
+  "Beit Kafe Lilit",
+  "Misperet Yossi",
+  "Cellular Plus",
+  "Musakh Ahim Cohen",
+  "Mikhbasat HaSharon",
+  "Itliz Basar Tov",
+  "Hummus Eliyahu",
+  "Beit Mirkahat Merkaz",
+  "Pirhei Vered",
+  "Na'alei Aviv",
+  "Mis'edet HaYam",
+  "Super HaIr",
+  "Kiosk HaSdera"
+ ],
+ "streetNames": [
+  "רחוב הרצל",
+  "שדרות רוטשילד",
+  "רחוב בן גוריון",
+  "רחוב ז'בוטינסקי",
+  "רחוב ויצמן",
+  "רחוב אלנבי",
+  "רחוב דיזנגוף",
+  "רחוב יפו",
+  "רחוב הנביאים",
+  "רחוב בן יהודה",
+  "דרך בגין",
+  "רחוב העצמאות",
+  "רחוב הרב קוק",
+  "שדרות ירושלים",
+  "רחוב הגפן",
+  "רחוב הזית",
+  "סמטת השקמה",
+  "כיכר רבין",
+  "רחוב סוקולוב",
+  "רחוב ביאליק"
+ ],
+ "brandsGeneric": [
+  "white taxi with yellow roof sign",
+  "red post box",
+  "raised-hand STOP sign",
+  "red-white / blue-white painted kerbs",
+  "rooftop solar water heater",
+  "yellow plate with IL band"
+ ],
+ "props": [
+  {
+   "id": "kerb_paint",
+   "desc": "red-white (no stopping), blue-white (paid parking), red-yellow (bus) kerbs",
+   "where": "kerbs, medians, junction corners",
+   "per100m": 8,
+   "colors": [
+    "#d62828",
+    "#ffffff",
+    "#1d4f91",
+    "#f2c300"
+   ],
+   "size": [
+    1,
+    0.15,
+    0.2
+   ],
+   "priority": 1
+  },
+  {
+   "id": "solar_heater",
+   "desc": "tilted flat solar collector with a white horizontal tank on a steel frame",
+   "where": "flat roofs",
+   "per100m": 3,
+   "colors": [
+    "#2a3440",
+    "#f0efe9"
+   ],
+   "size": [
+    2,
+    1.2,
+    1.5
+   ],
+   "priority": 2
+  },
+  {
+   "id": "post_box",
+   "desc": "red Israel Post box (and yellow box for express local mail)",
+   "where": "corners, post offices",
+   "per100m": 0.15,
+   "colors": [
+    "#d62828",
+    "#f2c300"
+   ],
+   "size": [
+    0.45,
+    0.4,
+    1.2
+   ],
+   "priority": 2
+  },
+  {
+   "id": "bus_shelter",
+   "desc": "metal bus shelter with LED arrival display, bench and advertising panel; concrete blast shelters near Gaza",
+   "where": "bus routes",
+   "per100m": 0.3,
+   "colors": [
+    "#9aa0a6",
+    "#ffffff"
+   ],
+   "size": [
+    3.5,
+    1.5,
+    2.5
+   ],
+   "priority": 1
+  },
+  {
+   "id": "security_booth",
+   "desc": "guard booth at mall, station and school entrances, with a metal detector",
+   "where": "public buildings",
+   "per100m": 0.1,
+   "colors": [
+    "#e6e2d6"
+   ],
+   "size": [
+    1.5,
+    1.5,
+    2.4
+   ],
+   "priority": 2
+  },
+  {
+   "id": "kiosk",
+   "desc": "boulevard café kiosk with tables (Tel Aviv)",
+   "where": "boulevards",
+   "per100m": 0.3,
+   "colors": [
+    "#ffffff",
+    "#3f6b3a"
+   ],
+   "size": [
+    3,
+    3,
+    3
+   ],
+   "priority": 2
+  },
+  {
+   "id": "recycling_container",
+   "desc": "wire-mesh cage for plastic bottles, and large green/orange recycling bins",
+   "where": "street corners",
+   "per100m": 0.5,
+   "colors": [
+    "#2f7d4a",
+    "#f08a24"
+   ],
+   "size": [
+    1,
+    1,
+    1.5
+   ],
+   "priority": 2
+  },
+  {
+   "id": "bike_share_dock",
+   "desc": "green bike-share docks",
+   "where": "Tel Aviv streets",
+   "per100m": 0.3,
+   "colors": [
+    "#2f7d4a"
+   ],
+   "size": [
+    8,
+    1,
+    1.2
+   ],
+   "priority": 3
+  },
+  {
+   "id": "flag_pole",
+   "desc": "blue-white Israeli flags on balconies, cars and lamp posts",
+   "where": "public buildings, roundabouts, lamp posts",
+   "per100m": 0.8,
+   "colors": [
+    "#0038b8",
+    "#ffffff"
+   ],
+   "size": [
+    0.15,
+    0.15,
+    8
+   ],
+   "priority": 2
+  },
+  {
+   "id": "ac_unit",
+   "desc": "split or window AC boxes on facades, rust streaks and drip stains below",
+   "where": "facades, every flat",
+   "per100m": 3,
+   "colors": [
+    "#e6e4de",
+    "#a8a49a"
+   ],
+   "size": [
+    0.8,
+    0.3,
+    0.6
+   ],
+   "priority": 2
+  }
+ ],
+ "vehicles": {
+  "taxi": "#f5f5f5 white with a yellow roof sign 'מונית'; sherut shared vans (some yellow front, blue sides, white rear; many white Mercedes Sprinters)",
+  "bus": "Egged green-white and other operators; Tel Aviv red-line and Jerusalem light rail",
+  "twoWheelers": 0.25,
+  "iconic": [
+   "white taxi",
+   "Egged bus",
+   "e-scooters and e-bikes (Tel Aviv)",
+   "Kia and Hyundai",
+   "Škoda Octavia"
+  ],
+  "plate": "yellow (#f7d117) with black digits '123-45-678', blue IL band with flag, 'ישראל' and 'إسرائيل', 520 x 110 mm"
+ },
+ "lively": [
+  {
+   "id": "cafe_tables",
+   "desc": "café tables on pavements",
+   "where": "Tel Aviv, city centres",
+   "per100m": 4
+  },
+  {
+   "id": "parked_scooters",
+   "desc": "e-scooters and e-bikes on pavements",
+   "where": "Tel Aviv",
+   "per100m": 4
+  },
+  {
+   "id": "street_animals",
+   "desc": "street cats on steps, bins and car bonnets",
+   "where": "everywhere",
+   "per100m": 3
+  },
+  {
+   "id": "posters",
+   "desc": "wall posters (pashkevilim) in Haredi districts",
+   "where": "Bnei Brak, Mea Shearim",
+   "per100m": 3
+  },
+  {
+   "id": "potted_plants",
+   "desc": "balcony plants and ficus trees",
+   "where": "residential streets",
+   "per100m": 2
+  }
+ ],
+ "groundFloor": {
+  "shutters": 0.5,
+  "awnings": 0.2,
+  "grilles": 0.3,
+  "notes": "Tel Aviv white Bauhaus blocks on pilotis with strip balconies; Jerusalem cream limestone (mandated); Haifa terraces; plastic roll shutters (trissim); solar heaters on every roof."
+ },
+ "palette": [
+  "#f2f0ea",
+  "#e3d2b0",
+  "#b3ada3",
+  "#0038b8",
+  "#f5f5f5",
+  "#f7d117",
+  "#3f6b3a"
+ ],
+ "flag": [
+  "#0038b8",
+  "#ffffff"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Road_signs_in_Israel",
+  "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Israel",
+  "https://en.wikipedia.org/wiki/Taxi_livery",
+  "https://en.wikipedia.org/wiki/Taxis_by_country",
+  "https://www.itsbaba.com/israeli-curb-colors-guide",
+  "https://www.jpost.com/israel-news/article-714474",
+  "https://en.wikipedia.org/wiki/Jacob_Eisenberg",
+  "https://loveoftheland.substack.com/p/the-saga-of-the-signage-40a"
+ ]
+}

@@ -1,0 +1,62 @@
+{
+  "v": 1, "iso2": "KE", "name": "Kenya",
+  "languages": [
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "sw", "name": "Swahili", "script": "Latn", "dir": "ltr", "role": "co-official" }
+  ],
+  "scripts": ["Latn"],
+  "regions": [
+    { "name": "Swahili coast (Mombasa, Lamu, Malindi)", "admin1": ["Mombasa", "Lamu", "Kilifi", "Kwale"], "languages": ["sw", "en", "ar"], "bilingual": "side", "scripts": ["Latn", "Arab"],
+      "notes": "coral-stone houses, carved wooden doors, mosques, tuk-tuks, more Swahili on signs" },
+    { "name": "Kibera and informal settlements", "bbox": [36.77, -1.325, 36.80, -1.30], "languages": ["sw", "en"], "bilingual": "none", "notes": "rusty corrugated iron and mud houses, dense lanes, small shops" }
+  ],
+  "bilingual": "side",
+  "numerals": "western",
+  "fontFeel": { "Latn": "road signs Transport-like sans; shop signs hand-painted bold block letters in red, blue and black on white boards" },
+  "streetSign": { "bg": "#ffffff", "fg": "#111111", "border": "#111111", "shape": "rect", "mount": "two posts at corners, sometimes with sponsor panel",
+    "pattern": "{name} {suffix}", "prefixes": [], "suffixes": ["Road", "Street", "Avenue", "Lane", "Drive", "Close", "Way", "Crescent"], "notes": "national routes white on green, county boundaries white on brown" },
+  "traffic": { "convention": "uk-derived", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh", "drivingSide": "left", "centreLine": "white", "crosswalk": "zebra",
+    "notes": "mandatory signs blue, prohibitory red, informatory black/white (DMRB); speed bumps everywhere; yellow edge lines on highways" },
+  "shops": { "density": 0.8, "styles": ["hand-painted signboard", "whole wall painted in brand colour", "lightbox", "painted pictures (barbers, butcheries)"], "blade": 0.1, "neon": 0.02,
+    "colors": ["#00a651", "#e30613", "#ffd200", "#0072bc", "#ff7f00", "#7b1fa2", "#ffffff"] },
+  "vocab": {
+    "pharmacy": ["Chemist", "Pharmacy"], "bakery": ["Bakery"], "butcher": ["Butchery", "Nyama Choma"], "restaurant": ["Hotel", "Hoteli", "Restaurant"], "cafe": ["Cafe"], "bar": ["Bar", "Pub", "Wines & Spirits"],
+    "supermarket": ["Supermarket"], "convenience": ["Shop", "Duka", "Kiosk"], "hotel": ["Hotel", "Lodging", "Guest House"], "bank": ["Bank"], "atm": ["ATM"], "post": ["Posta", "Post Office"],
+    "police": ["Police Station", "Polisi"], "hospital": ["Hospital", "Dispensary", "Clinic"], "school": ["Primary School", "Secondary School", "Academy"], "toilet": ["Toilets", "Choo"],
+    "exit": ["Exit", "Toka"], "entrance": ["Entrance", "Ingia"], "open": ["Open"], "closed": ["Closed"], "parking": ["Parking"], "taxi": ["Taxi"], "bus_stop": ["Bus Stop", "Stage"], "station": ["Station"],
+    "market": ["Market", "Soko"], "barber": ["Kinyozi", "Barber Shop"], "hairdresser": ["Salon", "Beauty Parlour"], "clothes": ["Boutique", "Mitumba"], "shoes": ["Shoes", "Viatu"], "kiosk": ["Kiosk", "Kibanda"],
+    "pub": ["Pub", "Bar & Restaurant"], "fast_food": ["Fast Food", "Chips"], "laundry": ["Dry Cleaners"], "phone_shop": ["Phone Repair", "Electronics"], "car_repair": ["Garage", "Fundi"],
+    "fuel": ["Petrol Station"], "mosque": ["Masjid", "Msikiti"], "church": ["Church", "Kanisa"], "temple": ["Temple"], "town_hall": ["County Offices", "City Hall"], "museum": ["Museum"],
+    "no_parking": ["No Parking"], "sale": ["Offer", "Bei Poa"], "for_rent": ["To Let"], "welcome": ["Karibu"], "mobile_money": ["Agent"]
+  },
+  "shopNames": ["Mama Mboga Shop", "Baraka Butchery & Nyama Choma", "Neema Chemist", "Faraja Hotel", "Upendo Kinyozi", "Wanjiku Salon", "Amani Hardware", "Mwangi Wines & Spirits", "Jamii Cyber Café",
+    "Neema Mitumba", "Tumaini Agrovet", "Kamau Garage", "Blessed Fashion Boutique", "Shalom Lodging", "Bidii Cereals Shop", "Rehema Tailoring", "Sunrise Supermarket", "Karibu Fast Food"],
+  "streetNames": ["Kenyatta Avenue", "Moi Avenue", "Kimathi Street", "Tom Mboya Street", "Haile Selassie Avenue", "Ngong Road", "Muindi Mbingu Street", "Biashara Street", "Luthuli Avenue", "River Road",
+    "Mama Ngina Street", "Wabera Street", "Jogoo Road", "Waiyaki Way", "Thika Road", "Ronald Ngala Street", "Digo Road", "Kaunda Street"],
+  "brandsGeneric": ["green-and-white mobile money agent kiosk", "airbrushed matatu with LED lights", "whole shop wall painted in telecom/paint brand colour", "white front / yellow rear plate"],
+  "props": [
+    { "id": "mobile_money_kiosk", "desc": "small booth painted green and white (or network red/yellow) listing services, with a counter window", "where": "every shop row, markets", "per100m": 1.5, "colors": ["#00a651", "#ffffff", "#e30613"], "size": [1.5, 1.2, 2.2], "priority": 1 },
+    { "id": "kiosk", "desc": "kibanda: timber-and-tin box with hatch selling airtime and sweets", "where": "roadsides, estates", "per100m": 2, "colors": ["#8d6e63", "#9e9e9e", "#00a651"], "size": [2.0, 1.5, 2.2], "priority": 1 },
+    { "id": "painted_wall", "desc": "entire shop wall painted in one brand colour with big lettering (generic, no logos)", "where": "shop rows, rural centres", "per100m": 3, "colors": ["#00a651", "#e30613", "#ffd200", "#0072bc", "#7b1fa2"], "size": [6, 0.05, 3.5], "priority": 1 },
+    { "id": "utility_pole", "desc": "creosoted timber or concrete pole, sagging cables, pole-top transformers", "where": "all roads", "per100m": 2.5, "colors": ["#5d4037", "#9e9e9e"], "size": [0.25, 0.25, 9], "priority": 2 },
+    { "id": "market_tarp", "desc": "roadside market: tables under umbrellas, mitumba clothes on lines, tomatoes on sacks", "where": "markets, road junctions", "per100m": 6, "colors": ["#ff7f00", "#0072bc", "#ffffff"], "size": [2, 2, 2.2], "priority": 1 },
+    { "id": "speed_bump", "desc": "unpainted or yellow-black hump with 'BUMPS' sign", "where": "every few hundred metres on through roads", "per100m": 0.4, "colors": ["#ffd200", "#111111"], "size": [7, 2, 0.15], "priority": 2 },
+    { "id": "storm_drain", "desc": "open concrete storm drain along the road with slab crossings", "where": "road edges", "per100m": 0, "colors": ["#9e9e9e"], "size": [0.8, 100, 0.6], "priority": 2 },
+    { "id": "guard_booth", "desc": "watchman's chair or small booth at a painted steel gate with razor wire", "where": "residential estates", "per100m": 1, "colors": ["#0072bc", "#9e9e9e"], "size": [1.2, 1.2, 2.2], "priority": 2 },
+    { "id": "boda_stage", "desc": "boda-boda riders waiting on motorbikes under a tree or shade", "where": "junctions, estate entrances", "per100m": 0.5, "colors": ["#e30613", "#111111", "#ffd200"], "size": [3, 2, 1.2], "priority": 1 }
+  ],
+  "vehicles": { "taxi": "varied cars; licensed taxis yellow stripe (not verified everywhere)", "bus": "matatus: airbrushed art minibuses with LED lights, route band; Citi Hoppa-style buses", "twoWheelers": 0.35,
+    "iconic": ["matatu (Nairobi art minibus)", "boda-boda motorbike taxi", "tuk-tuk (coast)", "mkokoteni hand cart", "Toyota Probox", "safari Land Cruiser"],
+    "plate": "white front, yellow rear, black characters, format KDA 123A" },
+  "lively": [
+    { "id": "hawkers", "desc": "hawkers with goods on sacks and arms", "where": "town centres, matatu stages", "per100m": 3 },
+    { "id": "goats", "desc": "goats and chickens on verges", "where": "estates, rural", "per100m": 1 },
+    { "id": "marabou", "desc": "marabou storks nesting in city trees", "where": "Nairobi trees", "per100m": 0.2 },
+    { "id": "school_kids", "desc": "children in bright uniform sweaters", "where": "mornings, afternoons", "per100m": 2 },
+    { "id": "roast_maize", "desc": "roast maize vendor with a charcoal brazier", "where": "roadsides", "per100m": 0.4 }
+  ],
+  "groundFloor": { "shutters": 0.6, "awnings": 0.5, "grilles": 0.7, "notes": "verandah shop rows, steel doors painted, grilles; unfinished upper floors" },
+  "palette": ["#a0522d", "#c9a27e", "#8a8a8a", "#00a651", "#e30613", "#ffd200", "#7e57c2", "#3e6b2a"],
+  "flag": ["#000000", "#bb0000", "#006600", "#ffffff"],
+  "sources": ["https://transport.go.ke/sites/default/files/2023-07/Part%205a%20-%20Road%20Signs.pdf", "https://nairobi.go.ke/wp-content/uploads/OUTDOOR-ADVERTERSING-AND-SIGNAGE-POLICY.pdf", "https://en.wikipedia.org/wiki/Matatu", "https://en.wikipedia.org/wiki/Boda_boda", "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Kenya", "https://en.wikipedia.org/wiki/Kibera"]
+}

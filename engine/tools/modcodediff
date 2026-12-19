@@ -1,0 +1,1135 @@
+#!/usr/bin/env python3
+
+# Shows what a console mod changed in the game's code, so it can be written
+# again in C.
+#
+# The port runs decomp code rather than the ROM's, so importmod's asset import
+# leaves a mod's code changes behind entirely. This is the other half: it pulls
+# the MIPS binary out of both ROMs, finds where they differ, and disassembles
+# each difference side by side. What comes out is a list of functions and the
+# instructions that changed in them - which is the thing you need in front of
+# you to make the same change in the port's C.
+#
+# Two kinds of mod come through here and only one of them can be read this way:
+#
+#   patched   the stock binary with instructions overwritten in place. Nothing
+#             moves, so a word that differs is a change somebody made. GE-X is
+#             one of these: 2187 of 452216 words.
+#
+#   rebuilt   compiled from source, so every address is its own. Diffing says
+#             everything changed and means nothing. The performance mod is one
+#             of these - its binary is 500KB smaller than stock.
+#
+# The report says which it is before it says anything else.
+
+import argparse
+import importlib.machinery
+import importlib.util
+import os
+import math
+import re
+import shutil
+import struct
+import subprocess
+import sys
+import tempfile
+import zlib
+
+# The game binary is paged in at this address; see VM_VIRTUAL_ADDR in
+# src/include/lib/vm.h. Every address in the report is one you can look up.
+GAME_VRAM = 0x7f000000
+
+# Table of compressed chunks for the game binary, per romid, as tools/extract
+# has them. Mods move it, and it is found by its shape when it is not here.
+GAME_TABLE = {
+    'ntsc-final': 0x4fc40,
+    'pal-final':  0x4fc40,
+    'jpn-final':  0x4fc40,
+}
+
+# Where the N64 tools were put; see the symbol file section in CLAUDE.md.
+TOOLCHAIN = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(
+        os.path.abspath(__file__)))), 'n64-toolchain')
+
+PD_DIFF_SH = r"""#!/bin/sh
+# Read one function of this mod's changes with asm-differ, which aligns the two
+# instruction streams rather than pairing them by address - what a rewritten
+# function needs.
+#
+#   ./pd-diff shieldhit_health_to_rgb
+#   ./pd-diff 0x295f8 0x29700
+#
+# The N64 toolchain lives outside the repo; DIFF_PY, DIFF_PYTHON and SYMS
+# override where this looks for it.
+set -e
+cd "$(dirname "$0")"
+DIFF_PY="${DIFF_PY:-%s}"
+DIFF_PYTHON="${DIFF_PYTHON:-%s}"
+SYMS="${SYMS:-%s}"
+
+case "$1" in
+    '') echo "usage: $0 <function|start [end]>" >&2; exit 1 ;;
+    0x*) exec "$DIFF_PYTHON" "$DIFF_PY" --no-pager "$@" ;;
+esac
+
+# a name: its address comes from the symbol file, its end from the next symbol
+addr=$(awk -v n="$1" '$2 == n { print $1; exit }' "$SYMS")
+if [ -z "$addr" ]; then
+    echo "$1 is not in $SYMS" >&2
+    exit 1
+fi
+next=$(awk -v a="$addr" '$1 > a { print $1; exit }' "$SYMS")
+shift
+
+start=$(printf '0x%%x' $(( 0x$addr - %#x )))
+end=$(printf '0x%%x' $(( 0x${next:-7f1b99e0} - %#x )))
+
+exec "$DIFF_PYTHON" "$DIFF_PY" --no-pager "$start" "$end" "$@"
+"""
+
+OBJDUMPS = ('mips-linux-gnu-objdump', 'mips64-linux-gnuabi64-objdump',
+            'mipsel-linux-gnu-objdump', 'mips64-elf-objdump', 'mips-elf-objdump')
+
+MIPS_JR_RA = 0x03e00008
+
+# Above this share of differing words the binary was rebuilt rather than patched
+# and a diff of it says nothing.
+REBUILT_THRESHOLD = 0.25
+
+# Constants worth fingerprinting on. 0 and 1 are everywhere and say nothing;
+# anything past 16 bits is usually an address rather than a value.
+CONST_MIN = 1
+CONST_MAX = 0x10000
+
+# A name is only offered when the best match is this good and this far ahead of
+# the next one.
+IDENT_MIN_SCORE = 20.0
+IDENT_MIN_MARGIN = 1.25
+
+# A region this much of which objdump could not decode is a table, not a
+# function, and is reported as words rather than instructions.
+DATA_THRESHOLD_PCT = 30
+
+# beq, bne, blez, bgtz, regimm (bltz/bgez), beql..bgtzl
+BRANCH_OPS = { 0x01, 0x04, 0x05, 0x06, 0x07, 0x14, 0x15, 0x16, 0x17 }
+
+
+def die(msg):
+    sys.stderr.write('error: %s\n' % msg)
+    sys.exit(1)
+
+
+def load_importmod():
+    """importmod already knows how to apply a patch and read a ROM header."""
+    path = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'importmod')
+    loader = importlib.machinery.SourceFileLoader('importmod', path)
+    spec = importlib.util.spec_from_loader('importmod', loader)
+    mod = importlib.util.module_from_spec(spec)
+    loader.exec_module(mod)
+    return mod
+
+
+def be32(buf, ofs):
+    return int.from_bytes(buf[ofs:ofs + 4], 'big')
+
+
+def inflate(buf):
+    return zlib.decompressobj(wbits=-15).decompress(buf[5:])
+
+
+def find_game_table(rom, expected):
+    """The chunk table is a run of offsets, each landing on a 1173 header a
+    couple of bytes along. Distinctive enough to find when a mod has moved it."""
+    def valid(at):
+        for i in range(4):
+            v = be32(rom, at + i * 4)
+            if not 0 < v < 0x400000:
+                return False
+            if rom[at + v + 2:at + v + 4] != b'\x11\x73':
+                return False
+        return True
+
+    if expected and valid(expected):
+        return expected
+
+    for at in range(0x20000, 0x200000, 4):
+        if valid(at):
+            return at
+
+    return None
+
+
+def extract_game(rom, table):
+    """The binary, inflated from its chunks. Mirrors tools/extract."""
+    out = b''
+    i = table
+
+    while True:
+        ofs = table + be32(rom, i) + 2
+        if rom[ofs:ofs + 2] != b'\x11\x73':
+            break
+        part = inflate(rom[ofs:ofs + 0x1000])
+        out += part
+        if len(part) != 0x1000:
+            break
+        i += 4
+
+    return out
+
+
+def find_objdump():
+    for name in OBJDUMPS:
+        try:
+            subprocess.run([name, '--version'], capture_output=True, check=True)
+            return name
+        except (OSError, subprocess.CalledProcessError):
+            pass
+    die('no MIPS objdump found. Install one of: %s\n'
+        '       (debian/ubuntu: apt install binutils-mips-linux-gnu)' % ', '.join(OBJDUMPS))
+
+
+def disassemble(objdump, path):
+    """Address -> instruction text, for the whole binary in one pass."""
+    out = subprocess.run(
+        [objdump, '-D', '-b', 'binary', '-m', 'mips:4300', '-EB',
+         '--adjust-vma=%#x' % GAME_VRAM, path],
+        capture_output=True)
+
+    if out.returncode != 0:
+        die('objdump failed: %s' % out.stderr.decode('utf-8', 'replace').strip())
+
+    lines = {}
+    for line in out.stdout.decode('utf-8', 'replace').splitlines():
+        m = re.match(r'\s+([0-9a-f]+):\t[0-9a-f ]+\t(.*)', line)
+        if m:
+            lines[int(m.group(1), 16)] = ' '.join(m.group(2).split())
+
+    return lines
+
+
+def function_starts(code):
+    """Where each run of code begins, taken as the instruction after a
+    `jr ra` and its delay slot.
+
+    A guess, and an honest one: the ROM carries no symbols, and a function with
+    more than one return comes out as more than one block. It is enough to group
+    a scattering of changed words into the handful of places they belong to,
+    which is what the report is for. Pass --map if you have built the decomp and
+    want real names.
+    """
+    starts = [0]
+
+    for i in range(0, len(code) - 8, 4):
+        if be32(code, i) == MIPS_JR_RA:
+            starts.append(i + 8)
+
+    return starts
+
+
+def port_functions(path):
+    """Every function in the port's own binary, with the constants it mentions.
+
+    The port is this same code compiled for x86 with symbols, so a function that
+    carries distinctive numbers - a list of stage ids, a table of weapon flags -
+    carries the same ones on both sides. That is enough to put a name to a MIPS
+    function without a symbol table for the ROM, when the numbers are unusual
+    enough to be worth anything. See identify().
+    """
+    out = subprocess.run(['objdump', '-d', '--no-show-raw-insn', path], capture_output=True)
+
+    if out.returncode != 0:
+        die('could not disassemble %s' % path)
+
+    funcs = {}
+    cur = None
+
+    for line in out.stdout.decode('utf-8', 'replace').splitlines():
+        m = re.match(r'^[0-9a-f]+ <(.+)>:', line)
+        if m:
+            cur = m.group(1)
+            funcs[cur] = set()
+            continue
+        if cur is None:
+            continue
+        for v in re.findall(r'\$0x([0-9a-f]+)', line):
+            n = int(v, 16)
+            if CONST_MIN < n < CONST_MAX:
+                funcs[cur].add(n)
+
+    return funcs
+
+
+def identify(funcs, document, consts):
+    """The port function whose constants best match this MIPS one.
+
+    Scored the way a search engine scores a rare word: a constant that only two
+    functions in the binary mention says far more than one that four hundred do.
+    Only answered when the best is well clear of the second best, because a
+    function with nothing distinctive in it matches everything equally badly.
+    """
+    if not consts:
+        return None
+
+    scored = []
+
+    for name, have in funcs.items():
+        score = 0.0
+        for c in consts:
+            if c in have:
+                score += math.log(len(funcs) / (1 + document.get(c, 0)))
+        if score:
+            scored.append((score, name))
+
+    if not scored:
+        return None
+
+    scored.sort(reverse=True)
+    best = scored[0]
+    second = scored[1][0] if len(scored) > 1 else 0.0
+
+    if best[0] < IDENT_MIN_SCORE or best[0] < second * IDENT_MIN_MARGIN:
+        return None
+
+    return best[1], best[0]
+
+
+def looks_like_data(dis, lo, hi):
+    """The game binary carries its tables as well as its code, and a table read
+    as instructions is nonsense. objdump says so itself: a word it cannot decode
+    comes out as `.word`, and a run of those is data."""
+    words = 0
+    undecoded = 0
+
+    for addr in range(lo, min(hi, lo + 0x400), 4):
+        text = dis.get(addr)
+        if text is None:
+            continue
+        words += 1
+        if text.startswith('.word') or text.startswith('.byte') or text.startswith('.short'):
+            undecoded += 1
+
+    return words > 0 and undecoded * 100 // words >= DATA_THRESHOLD_PCT
+
+
+def mips_constants(dis, lo, hi):
+    consts = set()
+
+    for addr in range(lo, hi, 4):
+        text = dis.get(addr, '')
+        for v in re.findall(r'(?:li|addiu|ori|slti|sltiu|andi|xori)\s+[^,]+,(?:[^,]+,)?(-?\d+)', text):
+            n = abs(int(v))
+            if CONST_MIN < n < CONST_MAX:
+                consts.add(n)
+
+    return consts
+
+
+def default_symbols(romid):
+    """The symbol file kept beside this script, if there is one for this ROM.
+
+    It was cut from a matching decomp build's ld map. The game segment sits at a
+    fixed address, so its symbols are exact even though the rest of that build
+    was not - see the note at the top of the file.
+    """
+    path = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'pd.%s.sym' % romid)
+
+    return path if os.path.exists(path) else None
+
+
+def default_files(romid):
+    """The source file map kept beside this script, if there is one."""
+    path = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'pd.%s.files' % romid)
+
+    return path if os.path.exists(path) else None
+
+
+def read_files(path):
+    """`<addr> <size> <section> <source file>` per object, cut from the same ld
+    map. Which file a change lands in is the thing you actually need - it is the
+    file to open in the port - and the section says whether it is code at all,
+    which beats guessing from whether objdump could decode it."""
+    ranges = []
+
+    with open(path, 'r', errors='replace') as fd:
+        for line in fd:
+            parts = line.split()
+            if len(parts) == 4:
+                try:
+                    ranges.append((int(parts[0], 16), int(parts[1], 16), parts[2], parts[3]))
+                except ValueError:
+                    pass
+
+    ranges.sort()
+
+    return ranges
+
+
+def range_for(ranges, ofs):
+    lo, hi = 0, len(ranges)
+    while lo < hi:
+        mid = (lo + hi) // 2
+        if ranges[mid][0] <= ofs:
+            lo = mid + 1
+        else:
+            hi = mid
+    if not lo:
+        return None
+    start, size, section, name = ranges[lo - 1]
+    return ranges[lo - 1] if ofs < start + size else None
+
+
+def file_for(ranges, ofs):
+    got = range_for(ranges, ofs)
+    return got[3] if got else None
+
+
+def classify(a, b, offsets):
+    """What kind of change this is, which is what says how much work porting it
+    is. A region where only the immediates moved is a list of numbers somebody
+    edited; one where the opcodes moved is code that was rewritten."""
+    kinds = set()
+
+    for ofs in offsets:
+        x = int.from_bytes(a[ofs:ofs + 4], 'big')
+        y = int.from_bytes(b[ofs:ofs + 4], 'big')
+        if (x >> 16) != (y >> 16):
+            return 'rewritten'
+        op = x >> 26
+        kinds.add('branches' if op in BRANCH_OPS else 'constants')
+
+    return 'branches' if 'branches' in kinds else 'constants'
+
+
+def read_map(path):
+    """Symbols from an ld map or from a plain `<addr> <name>` list, for the game
+    segment. Anything of that shape counts, which is what ld writes too."""
+    syms = []
+
+    with open(path, 'r', errors='replace') as fd:
+        for line in fd:
+            m = re.match(r'\s*(?:0x)?([0-9a-f]+)\s+([A-Za-z_][\w.]*)\s*$', line)
+            if m:
+                addr = int(m.group(1), 16)
+                if GAME_VRAM <= addr < GAME_VRAM + 0x400000:
+                    syms.append((addr - GAME_VRAM, m.group(2)))
+
+    syms.sort()
+
+    return syms
+
+
+def enclosing(sorted_starts, ofs):
+    lo, hi = 0, len(sorted_starts)
+    while lo < hi:
+        mid = (lo + hi) // 2
+        if sorted_starts[mid] <= ofs:
+            lo = mid + 1
+        else:
+            hi = mid
+    return sorted_starts[lo - 1] if lo else sorted_starts[0]
+
+
+def prepare_diff(outdir, a, b, args):
+    """Set up asm-differ against these two binaries.
+
+    The side-by-side in this report pairs instructions by address, which is
+    right for a region where only the numbers moved and wrong for one that was
+    rewritten: a single inserted instruction makes everything after it look
+    changed. asm-differ aligns the two sequences instead, and is what you want
+    for those. It takes file offsets, so the wrapper converts a name for you.
+    """
+    os.makedirs(outdir, exist_ok=True)
+
+    with open(os.path.join(outdir, 'stock.bin'), 'wb') as fd:
+        fd.write(a)
+    with open(os.path.join(outdir, 'mod.bin'), 'wb') as fd:
+        fd.write(b)
+
+    with open(os.path.join(outdir, 'diff_settings.py'), 'w') as fd:
+        fd.write("""def apply(config, args):
+    config['arch'] = 'mips'
+    config['baseimg'] = 'stock.bin'
+    config['myimg'] = 'mod.bin'
+    config['objdump_executable'] = '%s'
+    config['build_command'] = ['true']
+""" % find_objdump())
+
+    syms = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'pd.%s.sym' % args.romid)
+    wrapper = os.path.join(outdir, 'pd-diff')
+
+    with open(wrapper, 'w') as fd:
+        fd.write(PD_DIFF_SH % (os.path.join(TOOLCHAIN, 'diff.py'),
+                               os.path.join(TOOLCHAIN, 'venv', 'bin', 'python'),
+                               syms, GAME_VRAM, GAME_VRAM))
+
+    os.chmod(wrapper, 0o755)
+
+    sys.stderr.write('wrote %s: stock.bin, mod.bin, diff_settings.py, pd-diff\n' % outdir)
+
+
+# -- the data segment -------------------------------------------------------
+#
+# The code is half of a mod. The other half is the tables the code reads: the
+# weapon definitions, which weapon number points at which of them, the Combat
+# Simulator's weapon list, the stage table, the heads and bodies. None of that
+# is in the game code segment. It is .data, and .data is its own segment in the
+# ROM - one compressed blob at ROMDATA_DATA_OFS - so a diff of the code alone
+# misses it entirely. GE-X, for one, renumbers its whole weapon set there.
+#
+# tools/mkdatasym cuts the segment's symbols out of a decomp build's map, and
+# with them a change lands on a name; and for the tables whose layout is known
+# it is read back as fields rather than words, which is the form a modconfig
+# block wants it in.
+
+DATA_REBUILT_THRESHOLD = 0.5
+
+
+def default_datasym(romid):
+    path = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'pd.%s.datasym' % romid)
+    return path if os.path.exists(path) else None
+
+
+def read_datasym(path):
+    """`<addr> <name>` per symbol, at the real ROM's addresses."""
+    syms = []
+    with open(path, 'r', errors='replace') as fd:
+        for line in fd:
+            m = re.match(r'\s*(?:0x)?([0-9a-f]+)\s+([A-Za-z_][\w.]*)\s*$', line)
+            if m:
+                addr = int(m.group(1), 16)
+                if 0x80000000 <= addr < 0x80100000:
+                    syms.append((addr, m.group(2)))
+    syms.sort()
+    return syms
+
+
+def port_header(name):
+    here = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    path = os.path.join(here, 'src', 'include', name)
+    return path if os.path.exists(path) else None
+
+
+def header_defines(header, prefix):
+    """`#define PREFIX_X value` from one of the port's headers, value -> X, so a
+    table reads back with the names the port uses. Empty outside the tree."""
+    names = {}
+    path = port_header(header)
+    if not path:
+        return names
+    with open(path, errors='replace') as fd:
+        for line in fd:
+            m = re.match(r'#define\s+%s_(\w+)\s+(0x[0-9a-fA-F]+|-?\d+)\b' % prefix, line)
+            if m:
+                names.setdefault(int(m.group(2), 0), m.group(1))
+    return names
+
+
+def weapon_enum():
+    """enum weaponnum in order, from constants.h."""
+    names = []
+    path = port_header('constants.h')
+    if not path:
+        return names
+    inside = False
+    with open(path, errors='replace') as fd:
+        for line in fd:
+            if line.startswith('enum weaponnum'):
+                inside = True
+                continue
+            if inside:
+                if line.startswith('}'):
+                    break
+                m = re.search(r'\bWEAPON_(\w+)', line)
+                if m:
+                    names.append(m.group(1))
+    return names
+
+
+# (offset, size, signed, field, kind) - the N64 layouts, pointers being 4 bytes
+STRUCT_WEAPON = [
+    (0x00, 2, 0, 'hi_model', 'file'), (0x02, 2, 0, 'lo_model', 'file'),
+    (0x04, 4, 0, 'equip_animation', 'ptr'), (0x08, 4, 0, 'unequip_animation', 'ptr'),
+    (0x0c, 4, 0, 'pritosec_animation', 'ptr'), (0x10, 4, 0, 'sectopri_animation', 'ptr'),
+    (0x14, 4, 0, 'functions[0]', 'ptr'), (0x18, 4, 0, 'functions[1]', 'ptr'),
+    (0x1c, 4, 0, 'ammos[0]', 'ptr'), (0x20, 4, 0, 'ammos[1]', 'ptr'),
+    (0x24, 4, 0, 'aimsettings', 'ptr'),
+    (0x28, 4, 0, 'muzzlez', 'f32'), (0x2c, 4, 0, 'posx', 'f32'),
+    (0x30, 4, 0, 'posy', 'f32'), (0x34, 4, 0, 'posz', 'f32'), (0x38, 4, 0, 'sway', 'f32'),
+    (0x3c, 4, 0, 'gunviscmds', 'ptr'), (0x40, 4, 0, 'partvisibility', 'ptr'),
+    (0x44, 2, 0, 'shortname', 'text'), (0x46, 2, 0, 'name', 'text'),
+    (0x48, 2, 0, 'manufacturer', 'text'), (0x4a, 2, 0, 'description', 'text'),
+    (0x4c, 4, 0, 'flags', 'hex'),
+]
+STRUCT_WEAPONFUNC = [
+    (0x00, 4, 1, 'type', 'hex'), (0x04, 2, 0, 'name', 'text'), (0x07, 1, 1, 'ammoindex', 'int'),
+    (0x08, 4, 0, 'noisesettings', 'ptr'), (0x0c, 4, 0, 'fire_animation', 'ptr'), (0x10, 4, 0, 'flags', 'hex'),
+]
+STRUCT_AMMO = [
+    (0x00, 4, 0, 'type', 'ammotype'), (0x04, 4, 0, 'casingeject', 'int'), (0x08, 2, 1, 'clipsize', 'int'),
+    (0x0c, 4, 0, 'reload_animation', 'ptr'), (0x10, 1, 0, 'flags', 'hex'),
+]
+STRUCT_MPWEAPON = [
+    (0, 1, 0, 'weapon', 'weapon'), (1, 1, 1, 'priammotype', 'ammotype'), (2, 1, 0, 'priammoqty', 'int'),
+    (3, 1, 1, 'secammotype', 'ammotype'), (4, 1, 0, 'secammoqty', 'int'), (5, 1, 0, 'hasweapon:1/unlockfeature:7', 'mpfeature'),
+    (6, 2, 1, 'model', 'model'), (8, 2, 1, 'extrascale', 'int'),
+]
+STRUCT_MPWEAPONSET = [(0, 2, 0, 'name', 'text')] + \
+    [(2 + i, 1, 0, 'slots[%d]' % i, 'int') for i in range(6)] + \
+    [(8 + i, 1, 0, 'requirefeatures[%d]' % i, 'mpfeature') for i in range(4)] + \
+    [(0x0c + i, 1, 0, 'unk%02x' % (0x0c + i), 'int') for i in range(6)]
+STRUCT_MPARENA = [(0, 2, 1, 'stagenum', 'stage'), (2, 1, 0, 'requirefeature', 'mpfeature'), (4, 2, 0, 'name', 'text')]
+STRUCT_MPHEAD = [(0, 2, 1, 'headnum', 'int'), (2, 1, 0, 'requirefeature', 'mpfeature')]
+STRUCT_MPBODY = [(0, 2, 1, 'bodynum', 'int'), (2, 2, 1, 'name', 'text'), (4, 2, 1, 'headnum', 'int'), (6, 1, 0, 'requirefeature', 'mpfeature')]
+STRUCT_MPTRACK = [(0, 2, 0, 'musicnum:7/duration:9', 'hex'), (2, 2, 1, 'name', 'text'), (4, 2, 1, 'unlockstage', 'stage')]
+STRUCT_STAGE = [
+    (0x00, 2, 1, 'id', 'stage'), (0x08, 2, 0, 'bgfileid', 'file'), (0x0a, 2, 0, 'tilefileid', 'file'),
+    (0x0c, 2, 0, 'padsfileid', 'file'), (0x0e, 2, 0, 'setupfileid', 'file'), (0x10, 2, 0, 'mpsetupfileid', 'file'),
+    (0x38, 2, 1, 'alarm', 'int'), (0x3a, 2, 0, 'extragunmem', 'int'),
+]
+STRUCT_STAGEMUSIC = [(0, 2, 1, 'stagenum', 'stage'), (2, 2, 1, 'primarytrack', 'int'), (4, 2, 1, 'ambienttrack', 'int'), (6, 2, 1, 'xtrack', 'int')]
+
+# tables: symbol -> (layout or 'ptrtable', element size, what the index is)
+TABLES = {
+    'g_Weapons':      ('ptrtable', 4, 'weapon'),
+    'g_TvCmdlists':   ('ptrtable', 4, None),
+    'g_MpWeapons':    (STRUCT_MPWEAPON, 10, None),
+    'g_MpWeaponSets': (STRUCT_MPWEAPONSET, 0x12, None),
+    'g_MpArenas':     (STRUCT_MPARENA, 6, None),
+    'g_MpHeads':      (STRUCT_MPHEAD, 4, None),
+    'g_MpBodies':     (STRUCT_MPBODY, 8, None),
+    'g_MpTracks':     (STRUCT_MPTRACK, 6, None),
+    'g_Stages':       (STRUCT_STAGE, 0x3c, None),
+    'g_StageTracks':  (STRUCT_STAGEMUSIC, 8, None),
+}
+
+# single structs, by symbol prefix
+STRUCTS = [
+    ('invitem_', STRUCT_WEAPON, 'struct weapon'),
+    ('invfunc_', STRUCT_WEAPONFUNC, 'struct weaponfunc'),
+    ('invammo_', STRUCT_AMMO, 'struct inventory_ammo'),
+]
+
+
+class DataNames:
+    """Turns raw field values into the names the port uses for them."""
+
+    def __init__(self, syms, filenames):
+        self.syms = syms
+        self.starts = [s[0] for s in syms]
+        self.bysym = dict(syms)
+        self.filenames = filenames or []
+        self.weapons = weapon_enum()
+        self.ammotypes = header_defines('constants.h', 'AMMOTYPE')
+        self.models = header_defines('constants.h', 'MODEL')
+        self.features = header_defines('constants.h', 'MPFEATURE')
+        self.stages = header_defines('constants.h', 'STAGE')
+        self.banks = header_defines('lang.h', 'LANGBANK')
+
+    def symbol(self, addr):
+        if not self.syms or addr < self.starts[0] or addr >= self.starts[-1] + 0x10000:
+            return None
+        start = enclosing(self.starts, addr)
+        name = self.bysym[start]
+        return name if addr == start else '%s+%x' % (name, addr - start)
+
+    def pointer(self, v):
+        if (v >> 24) not in (0x80, 0x7f) or v & 3 or not self.syms:
+            return None
+        if v < self.starts[0] or v >= self.starts[-1] + 0x10000:
+            return None
+        start = enclosing(self.starts, v)
+        if v - start >= 0x400:
+            return None
+        return self.symbol(v)
+
+    def fmt(self, kind, v):
+        if kind == 'ptr':
+            if v == 0:
+                return 'NULL'
+            return self.symbol(v) or '%08x' % v
+        if kind == 'f32':
+            return '%g' % struct.unpack('>f', struct.pack('>I', v & 0xffffffff))[0]
+        if kind == 'hex':
+            return '0x%x' % (v & 0xffffffff)
+        if kind == 'text':
+            bank, index = v >> 9, v & 0x1ff
+            return '%s:%03d' % (self.banks.get(bank, 'bank%02x' % bank), index)
+        if kind == 'file':
+            if 0 < v < len(self.filenames) and self.filenames[v]:
+                return self.filenames[v]
+            return 'file %d' % v
+        if kind == 'weapon':
+            return self.weapons[v] if 0 <= v < len(self.weapons) else 'weapon %d' % v
+        if kind == 'ammotype':
+            return self.ammotypes.get(v, 'ammo %d' % v) if v else 'none'
+        if kind == 'model':
+            return self.models.get(v, 'model 0x%x' % v)
+        if kind == 'stage':
+            return self.stages.get(v, 'stage 0x%x' % v)
+        if kind == 'mpfeature':
+            has = 'has ' if v & 0x80 else ''
+            f = v & 0x7f
+            return has + (self.features.get(f, 'feature %d' % f) if f else 'always')
+        return str(v)
+
+
+def field_diff(a, b, base, layout, names):
+    """Which fields of one struct differ, as `field old -> new` strings, then
+    any differing words the layout does not cover."""
+    out = []
+    covered = set()
+    for ofs, size, signed, field, kind in layout:
+        covered.update(range(base + ofs, base + ofs + size))
+        x = int.from_bytes(a[base + ofs:base + ofs + size], 'big', signed=bool(signed))
+        y = int.from_bytes(b[base + ofs:base + ofs + size], 'big', signed=bool(signed))
+        if x != y:
+            out.append('%s %s -> %s' % (field, names.fmt(kind, x), names.fmt(kind, y)))
+    return out, covered
+
+
+def data_diff(stock, mod, romid, args):
+    """The data segment of both ROMs, and where they differ, with names."""
+    im = load_importmod()
+    _, a, filesofs = im.find_data_segment(stock, im.ROMS[romid]['data'])
+    _, b, _ = im.find_data_segment(mod, im.ROMS[romid]['data'])
+    if a is None or b is None:
+        return None
+
+    syms = read_datasym(args.datasym) if args.datasym else []
+    base = None
+    for addr, name in syms:
+        if name == 'g_FileTable':
+            base = addr - filesofs  # the segment header says where the table is
+            break
+
+    _, filenames = im.read_file_table(stock, a, filesofs)
+
+    n = min(len(a), len(b)) & ~3
+    changed = [i for i in range(0, n, 4) if a[i:i + 4] != b[i:i + 4]]
+
+    d = {
+        'a': a, 'b': b, 'base': base, 'syms': syms, 'changed': changed, 'n': n,
+        'names': DataNames(syms, filenames),
+        'rebuilt': len(a) != len(b) or len(changed) / max(1, n // 4) > DATA_REBUILT_THRESHOLD,
+    }
+
+    # group by enclosing symbol; without symbols, by 64-byte run
+    groups = {}
+    if syms and base is not None:
+        starts = [s[0] for s in syms]
+        for ofs in changed:
+            groups.setdefault(enclosing(starts, base + ofs), []).append(ofs)
+        d['symnames'] = dict(syms)
+        d['ends'] = { starts[i]: (starts[i + 1] if i + 1 < len(starts) else starts[-1] + 0x10000)
+                      for i in range(len(starts)) }
+    else:
+        run = None
+        for ofs in changed:
+            if run is None or ofs - run > 64:
+                run = ofs
+            groups.setdefault(run, []).append(ofs)
+        d['symnames'] = {}
+        d['ends'] = {}
+    d['groups'] = groups
+    return d
+
+
+def data_summary(say, d, ranges):
+    a, b = d['a'], d['b']
+    changed, n = d['changed'], d['n']
+    say('=' * 72)
+    say('Data segment: %d of %d words differ (%.1f%%)%s.'
+        % (len(changed), n // 4, 100.0 * len(changed) / max(1, n // 4),
+           '' if len(a) == len(b) else ', and it is %+d bytes' % (len(b) - len(a))))
+    if d['rebuilt']:
+        say('That is a rebuilt segment, not a patched one; the changes below are not')
+        say('individually meaningful.')
+        say()
+        return
+    if not changed:
+        say()
+        return
+    if not d['syms']:
+        say('No data symbols (tools/pd.<romid>.datasym); see tools/mkdatasym.')
+        say()
+        return
+    say('The tables the code reads - what a weapon number is, what the Combat Simulator')
+    say('offers, which stage is which - live here rather than in the code.')
+    say()
+
+    groups, base, symnames = d['groups'], d['base'], d['symnames']
+    byfile = {}
+    for start in groups:
+        byfile.setdefault(file_for(ranges, start) or '(unattributed)', []).append(start)
+
+    say('%d source file%s:' % (len(byfile), '' if len(byfile) == 1 else 's'))
+    say()
+    for path in sorted(byfile, key=lambda p: -sum(len(groups[s]) for s in byfile[p])):
+        words = sum(len(groups[s]) for s in byfile[path])
+        say('  %-34s %4d word%s in %d symbol%s'
+            % (path, words, '' if words == 1 else 's',
+               len(byfile[path]), '' if len(byfile[path]) == 1 else 's'))
+        shown = sorted(byfile[path], key=lambda s: -len(groups[s]))
+        for start in shown[:12]:
+            say('      %-36s %4d  at %08x' % (symnames.get(start, 'data_%08x' % start), len(groups[start]), start))
+        if len(shown) > 12:
+            say('      ... and %d more' % (len(shown) - 12))
+        say()
+
+
+def data_details(say, d):
+    if d['rebuilt'] or not d['changed'] or not d['syms']:
+        return
+    a, b, base, names = d['a'], d['b'], d['base'], d['names']
+    groups, symnames, ends = d['groups'], d['symnames'], d['ends']
+
+    say()
+    say('=' * 72)
+    say('DATA SEGMENT')
+    say('=' * 72)
+
+    for start in sorted(groups):
+        sym = symnames.get(start, 'data_%08x' % start)
+        ofs = start - base
+        size = ends.get(start, start + 4) - start
+        offsets = groups[start]
+        say()
+
+        table = TABLES.get(sym)
+        layout = next((l for p, l, _ in STRUCTS if sym.startswith(p)), None)
+        kind = next((k for p, _, k in STRUCTS if sym.startswith(p)), None)
+
+        if table:
+            layout, elem, indexkind = table
+            count = size // elem
+            hit = sorted(set((o - ofs) // elem for o in offsets if 0 <= o - ofs < count * elem))
+            say('%s   (%08x, %d entries of %d bytes, %d changed)' % (sym, start, count, elem, len(hit)))
+            say('-' * 72)
+            for i in hit:
+                label = '[%d]' % i if indexkind is None else '[%d %s]' % (i, names.fmt(indexkind, i))
+                at = ofs + i * elem
+                if layout == 'ptrtable':
+                    x = int.from_bytes(a[at:at + 4], 'big')
+                    y = int.from_bytes(b[at:at + 4], 'big')
+                    say('  %-24s %s -> %s' % (label, names.fmt('ptr', x), names.fmt('ptr', y)))
+                else:
+                    fields, _ = field_diff(a, b, at, layout, names)
+                    say('  %-24s %s' % (label, ', '.join(fields) if fields else '(padding)'))
+            continue
+
+        if layout:
+            fields, covered = field_diff(a, b, ofs, layout, names)
+            say('%s   (%08x, %s, %d changed)' % (sym, start, kind, len(offsets)))
+            say('-' * 72)
+            for f in fields:
+                say('  ' + f)
+            extra = [o for o in offsets if o not in covered]
+            for o in extra[:8]:
+                say('  +0x%02x  %08x -> %08x' % (o - ofs, int.from_bytes(a[o:o + 4], 'big'), int.from_bytes(b[o:o + 4], 'big')))
+            if len(extra) > 8:
+                say('  ... and %d more words' % (len(extra) - 8))
+            continue
+
+        say('%s   (%08x, %d of %d words changed)' % (sym, start, len(offsets), size // 4))
+        say('-' * 72)
+        for o in offsets[:16]:
+            x = int.from_bytes(a[o:o + 4], 'big')
+            y = int.from_bytes(b[o:o + 4], 'big')
+            # a word that lands on a symbol, aligned, is probably a pointer to it;
+            # one that lands 0xf6 bytes into a pointer table is packed data
+            px = names.pointer(x)
+            py = names.pointer(y)
+            say('  +0x%04x  %08x -> %08x%s' % (o - ofs, x, y, '   %s -> %s' % (px or '', py or '') if px or py else ''))
+        if len(offsets) > 16:
+            say('  ... and %d more words' % (len(offsets) - 16))
+
+
+
+def main():
+    ap = argparse.ArgumentParser(
+        description="Disassemble what a console mod changed in the game's code.")
+    ap.add_argument('--rom', required=True, help='the stock ROM')
+    ap.add_argument('--patch', help='the mod patch (xdelta, BPS or IPS)')
+    ap.add_argument('--patched-rom', help='an already patched ROM, instead of --patch')
+    ap.add_argument('--out', help='write the report here (default: stdout)')
+    ap.add_argument('--map', dest='mapfile',
+                    help='an ld map or symbol list for real names (default: tools/pd.<romid>.sym)')
+    ap.add_argument('--no-symbols', action='store_true', help='ignore the bundled symbol and source file lists')
+    ap.add_argument('--files', dest='filesfile', help='a source file list (default: tools/pd.<romid>.files)')
+    ap.add_argument('--port-binary', help="the port's own executable, to guess names from its symbols")
+    ap.add_argument('--context', type=int, default=2, help='unchanged instructions to show around a change')
+    ap.add_argument('--summary', action='store_true', help='list the changed functions and stop')
+    ap.add_argument('--prepare-diff', metavar='DIR',
+                    help='write both binaries and an asm-differ setup here, for reading a rewritten function')
+    ap.add_argument('--datasym', help='data segment symbols (default: tools/pd.<romid>.datasym)')
+    args = ap.parse_args()
+
+    if bool(args.patch) == bool(args.patched_rom):
+        die('pass exactly one of --patch or --patched-rom.')
+
+    im = load_importmod()
+
+    with open(args.rom, 'rb') as fd:
+        stock = fd.read()
+
+    romid = im.identify_rom(stock)
+    if romid is None:
+        die('%s is not a supported Perfect Dark ROM.' % args.rom)
+
+    workdir = tempfile.mkdtemp(prefix='modcodediff')
+
+    try:
+        if args.patch:
+            mod, kind = im.apply_patch(args.rom, stock, args.patch, workdir)
+        else:
+            with open(args.patched_rom, 'rb') as fd:
+                mod = fd.read()
+            kind = 'pre-patched ROM'
+
+        report(stock, mod, romid, kind, workdir, args)
+    finally:
+        shutil.rmtree(workdir, ignore_errors=True)
+
+
+def report(stock, mod, romid, kind, workdir, args):
+    args.romid = romid
+    out = open(args.out, 'w') if args.out else sys.stdout
+
+    def say(msg=''):
+        print(msg, file=out)
+
+    stocktab = find_game_table(stock, GAME_TABLE.get(romid))
+    modtab = find_game_table(mod, GAME_TABLE.get(romid))
+
+    if stocktab is None or modtab is None:
+        die('could not find the game binary in the %s ROM.'
+            % ('stock' if stocktab is None else 'patched'))
+
+    a = extract_game(stock, stocktab)
+    b = extract_game(mod, modtab)
+
+    say('stock ROM:  %s (%s), game binary at %06x, %d bytes' % (args.rom, romid, stocktab, len(a)))
+    say('patched:    %s (%s), game binary at %06x, %d bytes' % (args.patch or args.patched_rom, kind, modtab, len(b)))
+    say('loaded at:  %08x' % GAME_VRAM)
+    say()
+    if not args.datasym and not args.no_symbols:
+        args.datasym = default_datasym(romid)
+    if not args.filesfile and not args.no_symbols:
+        args.filesfile = default_files(romid)
+    data = data_diff(stock, mod, romid, args)
+    dataranges = read_files(args.filesfile) if args.filesfile else []
+
+    n = min(len(a), len(b))
+    changed = [i for i in range(0, n & ~3, 4) if a[i:i + 4] != b[i:i + 4]]
+    share = len(changed) / max(1, (n // 4))
+
+    if len(a) != len(b) or share > REBUILT_THRESHOLD:
+        say('%d of %d words differ (%.1f%%), and the binary is %+d bytes.'
+            % (len(changed), n // 4, share * 100, len(b) - len(a)))
+        say()
+        say('This mod was rebuilt from source rather than patched in place, so every')
+        say('address in it is its own and a diff against the stock binary says nothing.')
+        say('What it changed can only come from its own source, or from watching it run.')
+        say()
+        if data:
+            data_summary(say, data, dataranges)
+        if out is not sys.stdout:
+            out.close()
+        return
+
+    say('%d of %d words differ (%.2f%%). Same length, so this mod was patched in'
+        % (len(changed), n // 4, share * 100))
+    say('place: every differing word is an instruction somebody changed.')
+    say()
+
+    if not changed:
+        if out is not sys.stdout:
+            out.close()
+        return
+
+    if not args.mapfile and not args.no_symbols:
+        args.mapfile = default_symbols(romid)
+
+    if not args.filesfile and not args.no_symbols:
+        args.filesfile = default_files(romid)
+
+    ranges = dataranges
+
+    if args.mapfile:
+        syms = read_map(args.mapfile)
+        starts = [s[0] for s in syms]
+        names = dict(syms)
+    else:
+        starts = function_starts(a)
+        names = {}
+
+    groups = {}
+    for ofs in changed:
+        groups.setdefault(enclosing(starts, ofs), []).append(ofs)
+
+    if args.prepare_diff:
+        prepare_diff(args.prepare_diff, a, b, args)
+
+    apath = os.path.join(workdir, 'stock.bin')
+    bpath = os.path.join(workdir, 'mod.bin')
+    with open(apath, 'wb') as fd:
+        fd.write(a)
+    with open(bpath, 'wb') as fd:
+        fd.write(b)
+
+    objdump = find_objdump()
+    da = disassemble(objdump, apath)
+    db = disassemble(objdump, bpath)
+
+    ends = {}
+    for i, start in enumerate(starts):
+        ends[start] = starts[i + 1] if i + 1 < len(starts) else len(a)
+
+    # the section a region is in when the map knows it, and objdump's opinion
+    # of whether it decodes when it does not
+    isdata = {}
+    for start in groups:
+        got = range_for(ranges, GAME_VRAM + start) if ranges else None
+        if got:
+            isdata[start] = got[2] != 'text'
+        else:
+            isdata[start] = looks_like_data(da, GAME_VRAM + start, GAME_VRAM + ends.get(start, start + 0x400))
+
+    for start in groups:
+        if isdata[start] and start not in names:
+            names[start] = 'data_%08x' % (GAME_VRAM + start)
+
+    guessed = {}
+
+    if args.port_binary and not args.mapfile:
+        funcs = port_functions(args.port_binary)
+        document = {}
+        for have in funcs.values():
+            for c in have:
+                document[c] = document.get(c, 0) + 1
+
+        for start in groups:
+            if isdata[start]:
+                continue  # a table's numbers are its content, not its fingerprint
+            consts = mips_constants(da, GAME_VRAM + start, GAME_VRAM + ends.get(start, start + 0x400))
+            guess = identify(funcs, document, consts)
+            if guess:
+                guessed[start] = guess
+
+        # one name, one region: where two regions want the same name only the
+        # better match keeps it, the other having matched on nothing particular
+        best = {}
+        for start, (name, score) in guessed.items():
+            if name not in best or score > guessed[best[name]][1]:
+                best[name] = start
+
+        for name, start in best.items():
+            names[start] = name + '?'
+
+    ndata = sum(1 for s in groups if isdata[s])
+    nnamed = sum(1 for s in groups if s in names and not isdata[s])
+
+    kinds = { start: ('data' if isdata[start] else classify(a, b, groups[start])) for start in groups }
+
+    say('%d region%s changed - %d code, %d data%s.'
+        % (len(groups), '' if len(groups) == 1 else 's', len(groups) - ndata, ndata,
+           ', %d named from the port binary' % nnamed if args.port_binary else ''))
+
+    counts = {}
+    for start in groups:
+        counts[kinds[start]] = counts.get(kinds[start], 0) + 1
+    say('Of the code: %s.' % ', '.join('%d %s' % (counts[k], k)
+                                       for k in ('constants', 'branches', 'rewritten') if k in counts))
+    say()
+    say('constants  only the numbers changed - usually a table to edit, not code to write')
+    say('branches   the same tests, jumping elsewhere')
+    say('rewritten  different instructions')
+    say()
+
+    if ranges:
+        byfile = {}
+        for start in groups:
+            byfile.setdefault(file_for(ranges, GAME_VRAM + start) or '(unattributed)', []).append(start)
+
+        say('%d source file%s:' % (len(byfile), '' if len(byfile) == 1 else 's'))
+        say()
+
+        here = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+        for path in sorted(byfile, key=lambda p: -sum(len(groups[s]) for s in byfile[p])):
+            words = sum(len(groups[s]) for s in byfile[path])
+            gone = '' if path == '(unattributed)' or os.path.exists(os.path.join(here, path)) \
+                    else '   [not in this tree]'
+            say('  %-34s %4d word%s in %d region%s%s'
+                % (path, words, '' if words == 1 else 's',
+                   len(byfile[path]), '' if len(byfile[path]) == 1 else 's', gone))
+
+            for start in sorted(byfile[path], key=lambda s: -len(groups[s])):
+                say('      %-30s %4d  %s at %08x'
+                    % (names.get(start, 'func_%08x' % (GAME_VRAM + start)),
+                       len(groups[start]), kinds[start], GAME_VRAM + groups[start][0]))
+            say()
+    else:
+        for start in sorted(groups, key=lambda s: -len(groups[s])):
+            say('  %-34s %4d %s  %s at %08x'
+                % (names.get(start, 'func_%08x' % (GAME_VRAM + start)),
+                   len(groups[start]), 'words' if isdata[start] else 'instructions',
+                   kinds[start], GAME_VRAM + groups[start][0]))
+
+    if data:
+        data_summary(say, data, ranges)
+
+    if args.summary:
+        if out is not sys.stdout:
+            out.close()
+        return
+
+    say()
+    say('=' * 72)
+
+    for start in sorted(groups):
+        offsets = groups[start]
+        say()
+        say('%s   (%08x, %d changed, %s%s)'
+            % (names.get(start, 'func_%08x' % (GAME_VRAM + start)),
+               GAME_VRAM + start, len(offsets), kinds[start],
+               ' in %s' % file_for(ranges, GAME_VRAM + start)
+               if ranges and file_for(ranges, GAME_VRAM + start) else ''))
+        say('-' * 72)
+
+        wanted = set()
+        for ofs in offsets:
+            for k in range(-args.context, args.context + 1):
+                wanted.add(ofs + k * 4)
+
+        prev = None
+        for ofs in sorted(wanted):
+            if ofs < 0 or ofs >= n:
+                continue
+            addr = GAME_VRAM + ofs
+            if prev is not None and ofs != prev + 4:
+                say('        ...')
+            prev = ofs
+            if isdata[start]:
+                # words, because that is what a table is
+                if a[ofs:ofs + 4] == b[ofs:ofs + 4]:
+                    say('        %08x  %08x' % (addr, int.from_bytes(a[ofs:ofs + 4], 'big')))
+                else:
+                    say('      - %08x  %08x' % (addr, int.from_bytes(a[ofs:ofs + 4], 'big')))
+                    say('      + %08x  %08x' % (addr, int.from_bytes(b[ofs:ofs + 4], 'big')))
+            elif a[ofs:ofs + 4] == b[ofs:ofs + 4]:
+                say('        %08x  %s' % (addr, da.get(addr, '?')))
+            else:
+                say('      - %08x  %s' % (addr, da.get(addr, '?')))
+                say('      + %08x  %s' % (addr, db.get(addr, '?')))
+
+    if data:
+        data_details(say, data)
+
+    if out is not sys.stdout:
+        out.close()
+        print('wrote %s' % args.out)
+
+
+if __name__ == '__main__':
+    main()

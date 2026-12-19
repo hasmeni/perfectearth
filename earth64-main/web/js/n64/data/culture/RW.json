@@ -1,0 +1,34 @@
+{
+  "v": 1, "iso2": "RW", "name": "Rwanda",
+  "languages": [
+    { "code": "rw", "name": "Kinyarwanda", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "co-official" },
+    { "code": "fr", "name": "French", "script": "Latn", "dir": "ltr", "role": "co-official" }
+  ],
+  "scripts": ["Latn"],
+  "regions": [],
+  "bilingual": "side",
+  "numerals": "western",
+  "streetSign": { "bg": "#1f5fae", "fg": "#ffffff", "border": "#ffffff", "shape": "rect", "mount": "pole", "pattern": "{district} {number} {suffix}", "prefixes": ["KN", "KG", "KK"], "suffixes": ["Ave", "Rd", "St"], "notes": "Kigali codes like 'KN 3 Ave'; colour not verified" },
+  "traffic": { "convention": "sadc", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh", "drivingSide": "right", "centreLine": "white", "crosswalk": "zebra", "notes": "own system resembling SADC" },
+  "shops": { "density": 0.5, "styles": ["painted board", "brand-colour wall"], "blade": 0.05, "neon": 0.01, "colors": ["#20603d", "#fad201", "#00a1de", "#ffffff"] },
+  "vocab": {
+    "pharmacy": ["Farumasi", "Pharmacie", "Pharmacy"], "restaurant": ["Resto", "Restaurant"], "bar": ["Cabaret", "Bar"], "convenience": ["Alimentation", "Boutique"], "hotel": ["Hotel", "Lodge"],
+    "school": ["Ishuri", "School"], "hospital": ["Ibitaro", "Hospital"], "market": ["Isoko", "Market"], "hairdresser": ["Salon de Coiffure"], "bus_stop": ["Gare"], "bank": ["Banki", "Bank"],
+    "police": ["Police"], "church": ["Kiliziya", "Église"], "welcome": ["Murakaza neza", "Welcome"]
+  },
+  "shopNames": ["Alimentation Ubumwe", "Resto Amahoro", "Salon de Coiffure Beauté", "Pharmacie Igihozo", "Boutique Imena", "Cabaret Inzozi", "Hotel Isimbi"],
+  "streetNames": ["KN 3 Ave", "KG 7 Ave", "KK 15 Rd", "KN 4 Ave", "KG 11 Ave", "KN 82 St", "KG 9 Ave"],
+  "brandsGeneric": ["moto-taxi rider in numbered vest", "imigongo geometric panels"],
+  "props": [
+    { "id": "flower_roundabout", "desc": "tidy roundabout with flower beds and trimmed hedges", "where": "Kigali junctions", "per100m": 0.05, "colors": ["#2e7d32", "#e91e63"], "size": [20, 20, 1], "priority": 2 },
+    { "id": "mural", "desc": "imigongo black-red-white geometric panels", "where": "craft shops, hotels", "per100m": 0.2, "colors": ["#111111", "#b71c1c", "#ffffff"], "size": [1.2, 0.05, 1.2], "priority": 3 },
+    { "id": "boda_stage", "desc": "moto riders in numbered vests with spare helmet", "where": "junctions", "per100m": 1, "colors": ["#2e7d32", "#fad201"], "size": [3, 2, 1.2], "priority": 1 }
+  ],
+  "vehicles": { "taxi": "moto-taxis; car taxis various", "bus": "Coaster minibuses, city buses", "twoWheelers": 0.3, "iconic": ["moto-taxi with numbered vest", "bicycle carrying goods"], "plate": "format RAx 123 A; colours not verified" },
+  "lively": [ { "id": "head_loads", "desc": "people carrying loads on heads", "where": "roadsides", "per100m": 2 } ],
+  "groundFloor": { "shutters": 0.5, "awnings": 0.3, "grilles": 0.4, "notes": "brick shop rows, tidy" },
+  "palette": ["#a0522d", "#2e7d32", "#b5523b", "#f5f5f5", "#00a1de"],
+  "flag": ["#00a1de", "#fad201", "#20603d"],
+  "sources": ["https://en.wikipedia.org/wiki/Kigali", "https://en.wikipedia.org/wiki/Umuganda", "https://en.wikipedia.org/wiki/Road_signs_in_South_Africa", "https://en.wikipedia.org/wiki/Imigongo"]
+}

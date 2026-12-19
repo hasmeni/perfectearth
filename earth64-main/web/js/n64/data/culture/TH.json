@@ -1,0 +1,101 @@
+{
+  "v": 1, "iso2": "TH", "name": "Thailand",
+  "languages": [
+    { "code": "th", "name": "Thai", "script": "Thai", "dir": "ltr", "role": "primary" },
+    { "code": "en", "name": "English (RTGS romanisation)", "script": "Latn", "dir": "ltr", "role": "secondary" },
+    { "code": "zh-Hans", "name": "Chinese", "script": "Hans", "dir": "ltr", "role": "tourist" }
+  ],
+  "scripts": ["Thai", "Latn"],
+  "textFeatures": ["brahmic-shaping", "stacked-bilingual"],
+  "fontFeel": { "Thai": "looped Thai (TS Lopburi / Thang Luang) on road signs; loopless modern sans on new shop signs; ornate display faces on temple and gold-shop signs", "Latn": "Highway Gothic-like on road signs" },
+  "regions": [
+    { "name": "Deep South (Pattani, Yala, Narathiwat)", "bbox": [100.8, 5.6, 102.1, 7.0], "admin1": ["Pattani", "Yala", "Narathiwat"], "languages": ["th", "ms-Arab"], "bilingual": "stacked", "scripts": ["Thai", "Arab"],
+      "notes": "Malay in Jawi on government and shop signs with Thai; mosques with green domes, Malay dress, fewer temples." },
+    { "name": "Lanna North (Chiang Mai, Chiang Rai)", "bbox": [97.9, 17.8, 100.6, 20.5], "languages": ["th", "en"], "bilingual": "stacked",
+      "notes": "Lanna (Tai Tham) script as decorative line on some signs and temples; red songthaews in Chiang Mai; teak wooden shophouses; kalae crossed gable tips." }
+  ],
+  "bilingual": "stacked",
+  "numerals": "western",
+  "streetSign": {
+    "bg": "#1f4fa0", "fg": "#ffffff", "border": "#ffffff", "shape": "rect", "mount": "post at soi mouths and junctions; ornamental kanok outline for municipal soi signs",
+    "pattern": "ถนน{name} / Thanon {roman}  |  ซอย{name} {n} / Soi {roman} {n}", "prefixes": ["ถนน", "ซอย", "ตรอก", "Thanon", "Soi", "Trok"], "suffixes": ["Rd.", "แยก"],
+    "notes": "Highways Dept road-name sign น.29: blue, white text/border, 1.8 x 0.3-0.45 m. Kanok soi signs 0.25 x 0.75 m or 0.3 x 1.0 m.",
+    "houseNumber": { "bg": "#ffffff", "fg": "#111111", "shape": "rect" }
+  },
+  "traffic": {
+    "convention": "mixed", "stop": "หยุด", "warning": "diamond", "speedUnit": "kmh", "drivingSide": "left",
+    "centreLine": "yellow", "crosswalk": "zebra",
+    "notes": "Yellow diamond warnings (MUTCD-like), European-style round regulatory signs. Kerbs: red-white = no stopping, yellow-white = short stop, black-white at junctions/bridges. Steel footbridges over major roads."
+  },
+  "shops": {
+    "density": 0.85, "styles": ["printed vinyl fascia", "painted board", "lightbox", "food-cart sign", "big vinyl banner on steel frame"],
+    "blade": 0.15, "neon": 0.05,
+    "colors": ["#e2231a", "#ffd200", "#1f4fa0", "#2fae4b", "#ffffff", "#d4a017"]
+  },
+  "vocab": {
+    "pharmacy": ["ร้านขายยา", "Pharmacy"], "bakery": ["เบเกอรี่"], "butcher": ["ร้านขายเนื้อ", "หมู"], "restaurant": ["ร้านอาหาร", "ข้าวแกง"],
+    "cafe": ["กาแฟ", "Coffee"], "bar": ["บาร์", "Bar"], "supermarket": ["ซูเปอร์มาร์เก็ต"], "convenience": ["มินิมาร์ท", "ร้านสะดวกซื้อ"],
+    "hotel": ["โรงแรม", "Hotel"], "bank": ["ธนาคาร"], "atm": ["ATM"], "post": ["ไปรษณีย์"], "police": ["สถานีตำรวจ", "ตำรวจ", "Police"],
+    "hospital": ["โรงพยาบาล", "Hospital"], "school": ["โรงเรียน"], "toilet": ["ห้องน้ำ", "สุขา", "Toilet"], "exit": ["ทางออก", "Exit"],
+    "entrance": ["ทางเข้า", "Entrance"], "open": ["เปิด", "OPEN"], "closed": ["ปิด", "CLOSED"], "parking": ["ที่จอดรถ", "P"], "taxi": ["แท็กซี่", "TAXI-METER"],
+    "bus_stop": ["ป้ายรถเมล์"], "metro": ["รถไฟฟ้า"], "station": ["สถานี"], "market": ["ตลาด"], "barber": ["ร้านตัดผม"], "hairdresser": ["ร้านเสริมสวย"],
+    "clothes": ["เสื้อผ้า"], "shoes": ["รองเท้า"], "kiosk": ["ร้านค้า", "ร้านขายของชำ"], "pub": ["ผับ", "ร้านเหล้า"], "fast_food": ["ก๋วยเตี๋ยว", "ข้าวมันไก่", "ส้มตำ", "ไก่ย่าง", "หมูปิ้ง"],
+    "laundry": ["ซักรีด", "ร้านซักผ้า"], "phone_shop": ["มือถือ"], "car_repair": ["อู่ซ่อมรถ", "ซ่อมรถ"], "fuel": ["ปั๊มน้ำมัน"], "mosque": ["มัสยิด"],
+    "church": ["โบสถ์คริสต์"], "temple": ["วัด"], "town_hall": ["ที่ว่าการอำเภอ", "สำนักงานเขต", "เทศบาล"], "museum": ["พิพิธภัณฑ์"],
+    "no_parking": ["ห้ามจอด"], "one_way": ["เดินรถทางเดียว"], "sale": ["ลดราคา", "SALE"], "for_rent": ["ให้เช่า"], "for_sale": ["ขาย"],
+    "gold_shop": ["ห้างทอง"], "massage": ["นวดแผนไทย", "Thai Massage"], "motorbike_taxi": ["วินมอเตอร์ไซค์"]
+  },
+  "translit": { "pharmacy": "ran khai ya", "restaurant": "ran ahan", "temple": "wat", "market": "talat", "toilet": "hong nam", "stop": "yut", "open": "poet", "closed": "pit" },
+  "shopNames": [
+    "ร้านป้าแดง", "ก๋วยเตี๋ยวเรือ ลุงชัย", "ข้าวมันไก่ เฮียเปี๊ยก", "ส้มตำ ยายหวาน", "ร้านขายยา สุขภาพดี", "ห้างทอง เยาวราช 99", "นวดแผนไทย สบายดี",
+    "ร้านตัดผม ช่างเอก", "ร้านเสริมสวย สวยใส", "ร้านซักรีด แม่บ้าน", "อู่ช่างหนึ่ง", "กาแฟโบราณ ลุงสม", "ร้านข้าวแกง แม่ศรี", "หมูกระทะ หนองคาย",
+    "มินิมาร์ท โชคดี", "ร้านโชห่วย ชัยมงคล", "ไก่ย่าง วิเชียรบุรี", "ร้านอาหาร ครัวคุณยาย", "น้ำปั่น ใจดี", "โรงแรม สยามสุข"
+  ],
+  "streetNames": [
+    "ถนนสุขุมวิท", "ถนนพหลโยธิน", "ถนนเพชรบุรี", "ถนนเจริญกรุง", "ถนนพระราม 4", "ถนนราชดำเนิน", "ถนนมิตรภาพ", "ถนนเทศบาล 1",
+    "ถนนหน้าเมือง", "ถนนศรีสุริยวงศ์", "ซอยสุขุมวิท 11", "ซอยลาดพร้าว 101", "ถนนประชาราษฎร์", "ถนนสุขาภิบาล 1", "ถนนมหาราช", "ตรอกข้าวสาร"
+  ],
+  "brandsGeneric": ["convenience store with green-orange-red stripes and white light", "Chinese gold shop in red and gold", "pharmacy with green cross", "Thai massage shop with foot chart and loungers", "mobile top-up kiosk"],
+  "props": [
+    { "id": "spirit_house", "desc": "miniature gilded Thai temple on a pillar with garlands, figurines, drinks and incense; a lower ground-level shrine beside it", "where": "in front of nearly every building, shop, hotel", "per100m": 3, "colors": ["#d4a017", "#ffffff", "#b8322a", "#2f7a4f"], "size": [0.9, 0.9, 2.4], "priority": 1 },
+    { "id": "utility_pole", "desc": "square concrete pole with giant black cable bundles and coils, transformers on two-pole platforms", "where": "every 30-40 m along roads", "per100m": 3, "colors": ["#a8a69f", "#111111"], "size": [0.3, 0.3, 11.0], "priority": 1 },
+    { "id": "food_stall", "desc": "stainless or glass-case food cart with gas burner and a big parasol, plastic stools", "where": "pavements, soi mouths, markets", "per100m": 4, "colors": ["#c0c0c0", "#e2231a", "#1f4fa0", "#ffd200"], "size": [1.4, 0.7, 1.7], "priority": 1 },
+    { "id": "royal_portrait", "desc": "large framed royal portrait with yellow cloth drapes and garlands on a stand", "where": "government buildings, junctions, roads", "per100m": 0.1, "colors": ["#d4a017", "#ffd200", "#ffffff"], "size": [2.5, 0.5, 4.0], "priority": 1 },
+    { "id": "flag_pole", "desc": "national tricolour with yellow royal and Buddhist flags on poles along roads", "where": "main roads, temples, schools", "per100m": 1.5, "colors": ["#a51931", "#f4f5f8", "#2d2a4a", "#ffd200"], "size": [0.1, 0.1, 5.0], "priority": 2 },
+    { "id": "painted_kerb", "desc": "kerb painted in red-white or yellow-white stripes (or black-white at junctions)", "where": "kerbs near junctions, bus stops, bridges", "per100m": 30, "colors": ["#e2231a", "#ffffff", "#ffd200", "#111111"], "size": [1.0, 0.15, 0.2], "priority": 1 },
+    { "id": "motorbike_taxi_stand", "desc": "shelter or bench at a soi mouth with drivers in numbered orange vests and a price board", "where": "soi entrances", "per100m": 0.3, "colors": ["#ff7a00", "#1f4fa0"], "size": [3.0, 1.5, 2.4], "priority": 2 },
+    { "id": "post_box", "desc": "Thailand Post red box with white logo", "where": "post offices, main roads", "per100m": 0.1, "colors": ["#e2231a", "#ffffff"], "size": [0.45, 0.4, 1.2], "priority": 3 },
+    { "id": "plastic_chairs", "desc": "plastic stools and stainless tables under umbrellas", "where": "pavements outside eateries", "per100m": 6, "colors": ["#e2231a", "#1f4fa0", "#ffffff", "#c0c0c0"], "size": [0.4, 0.4, 0.45], "priority": 1 },
+    { "id": "rooftop_water_tank", "desc": "blue or white plastic water tank on a steel stand", "where": "beside townhouses, rooftops", "per100m": 4, "colors": ["#1f6fbf", "#ffffff", "#c0c0c0"], "size": [1.0, 1.0, 1.4], "priority": 2 },
+    { "id": "temple_gate", "desc": "whitewashed temple gate with multi-tiered red/green roof and gold finials", "where": "wat entrances", "per100m": 0.05, "colors": ["#ffffff", "#b8322a", "#2f7a4f", "#d4a017"], "size": [6.0, 2.0, 7.0], "priority": 2 },
+    { "id": "police_box", "desc": "small white police booth with blue/red trim", "where": "big junctions", "per100m": 0.05, "colors": ["#ffffff", "#1f4fa0", "#e2231a"], "size": [2.0, 2.0, 2.6], "priority": 3 },
+    { "id": "footbridge", "desc": "steel pedestrian footbridge over a main road with ad banners", "where": "arterials every 500 m", "per100m": 0.2, "colors": ["#7a8a99", "#1f4fa0"], "size": [30.0, 2.5, 6.0], "priority": 3 }
+  ],
+  "vehicles": {
+    "taxi": "#e9418a pink, #2fae4b/#ffd200 green-yellow, #1f6fbf blue, #ff7a00 orange, red-blue two-tone; TAXI-METER roof sign; yellow plates",
+    "bus": "BMTA red/cream, orange and blue, electric buses",
+    "twoWheelers": 0.5,
+    "iconic": ["tuk-tuk with fringed roof", "songthaew pickup", "pink taxi", "motorbike taxi with orange vest", "pickup truck"],
+    "plate": "white with black Thai characters and province name; yellow for taxis/commercial"
+  },
+  "lively": [
+    { "id": "monks", "desc": "monks in saffron robes on the morning alms round", "where": "residential streets at dawn", "per100m": 0.3 },
+    { "id": "street_dog", "desc": "soi dogs sleeping in shade", "where": "everywhere", "per100m": 1 },
+    { "id": "garlands", "desc": "jasmine and marigold garlands on spirit houses and vehicle mirrors", "where": "shrines, taxis", "per100m": 3 },
+    { "id": "potted_plants", "desc": "pots, bougainvillea, small trees in tins in front of shophouses", "where": "residential sois", "per100m": 6 },
+    { "id": "lantern_string", "desc": "light strings and lanterns at night markets and temple fairs", "where": "markets", "per100m": 6 }
+  ],
+  "groundFloor": { "shutters": 0.5, "awnings": 0.5, "grilles": 0.5, "notes": "Accordion steel gates and roll-up shutters on shophouses, folded open by day; canvas or metal awnings; tiled floors; barred townhouse windows." },
+  "palette": ["#a8a69f", "#e5dcc3", "#e6d28a", "#6b4a2e", "#d4a017", "#b8322a", "#2f7a4f", "#ffd200", "#1f4fa0", "#e9418a"],
+  "flag": ["#a51931", "#f4f5f8", "#2d2a4a"],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Road_signs_in_Thailand",
+    "https://wiki.aaroads.com/wiki/Road_signs_in_Thailand",
+    "https://www.siamtraffic.org/27992/",
+    "https://www.phayan.com/blog/thai-warning-and-prohibition-signs",
+    "https://en.wikipedia.org/wiki/Stop_sign",
+    "https://en.wikipedia.org/wiki/Spirit_house",
+    "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Thailand",
+    "https://en.wikipedia.org/wiki/Songthaew"
+  ]
+}

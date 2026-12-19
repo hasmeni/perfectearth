@@ -1,0 +1,29 @@
+{
+  "v": 1, "iso2": "SC", "name": "Seychelles",
+  "languages": [
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "crs", "name": "Seychellois Creole", "script": "Latn", "dir": "ltr", "role": "co-official" },
+    { "code": "fr", "name": "French", "script": "Latn", "dir": "ltr", "role": "co-official" }
+  ],
+  "scripts": ["Latn"],
+  "regions": [],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": { "bg": "#ffffff", "fg": "#111111", "border": "#111111", "shape": "rect", "mount": "post", "pattern": "{name} {suffix}", "prefixes": [], "suffixes": ["Street", "Avenue", "Road"] },
+  "traffic": { "convention": "uk-derived", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh", "drivingSide": "left", "centreLine": "white", "crosswalk": "zebra", "notes": "narrow mountain roads with deep drains" },
+  "shops": { "density": 0.3, "styles": ["painted signboard"], "blade": 0.05, "neon": 0.01, "colors": ["#003f87", "#fcd856", "#d62828", "#007a3d"] },
+  "vocab": { "pharmacy": ["Pharmacy"], "restaurant": ["Restaurant", "Take Away"], "convenience": ["Shop", "Boutik"], "hotel": ["Hotel", "Guesthouse"], "police": ["Police Station"], "hospital": ["Hospital"], "market": ["Market"], "church": ["Church"], "welcome": ["Byenveni", "Welcome"] },
+  "shopNames": ["Boutik Patel", "Take Away Lakaz", "Victoria General Store", "Kreol Snack"],
+  "streetNames": ["Independence Avenue", "Albert Street", "Market Street", "Francis Rachel Street", "5th June Avenue", "State House Avenue"],
+  "brandsGeneric": [],
+  "props": [
+    { "id": "creole_house", "desc": "timber Creole house with verandah and red or green tin roof", "where": "villages", "per100m": 4, "colors": ["#ffffff", "#c62828", "#2e7d32"], "size": [8, 10, 6], "priority": 1 },
+    { "id": "granite_boulder", "desc": "huge smooth granite boulders", "where": "beaches, hills", "per100m": 0.5, "colors": ["#a1887f", "#8d8378"], "size": [6, 6, 5], "priority": 1 }
+  ],
+  "vehicles": { "taxi": "not verified", "bus": "public buses (blue, not verified)", "twoWheelers": 0.05, "iconic": [], "plate": "not verified" },
+  "lively": [ { "id": "fruit_bat", "desc": "fruit bats flying at dusk", "where": "everywhere", "per100m": 0.2 } ],
+  "groundFloor": { "shutters": 0.5, "awnings": 0.3, "grilles": 0.3, "notes": "" },
+  "palette": ["#a1887f", "#40c4c4", "#2e7d32", "#c62828", "#ffffff"],
+  "flag": ["#003f87", "#fcd856", "#d62828", "#ffffff", "#007a3d"],
+  "sources": ["https://en.wikipedia.org/wiki/Languages_of_Seychelles", "https://en.wikipedia.org/wiki/Victoria,_Seychelles"]
+}

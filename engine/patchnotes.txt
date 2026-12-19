@@ -1,0 +1,1143 @@
+# Dab's Mod patch notes: what got fixed, and who reported it.
+#
+# The game shows these on Check for Updates (what an update brings, or what is
+# new in the running build) and, once after an update, on the main menu. The
+# build carries its own copy from when it was configured; the release job
+# uploads this file next to update.txt, and Check for Updates fetches it from
+# there. See port/src/patchnotes.c.
+#
+# HOW TO ADD AN ENTRY (at each merge onto dabs-mod that fixes something):
+#
+#   1. Add a new "notes" line ABOVE the newest entry:
+#          notes <number> <date>
+#      The number is one more than the highest one in the file, the date is
+#      YYYY-MM-DD. A build knows which notes it already has by that number, so
+#      every batch that gets pushed needs its own number. Never renumber, and
+#      never add lines to an entry that has already been pushed: a player who
+#      has that build has seen it, and will not be shown what was added.
+#   2. Under it, one line per fix, in the words a player would use: where it
+#      happens, then what is different now. Short - one line, not a paragraph.
+#          Chicago: the patrol robot's shots no longer freeze in mid-air (thanks Parabolee)
+#   3. Credit the tester with "(thanks Name)" at the end, Name exactly as the
+#      report's "name:" field (or the name they typed into the note) spells
+#      it. A report with no name gets no credit. Never an IP address, a report
+#      stamp or a commit hash - the game drops any line with an IP address in
+#      it, but do not rely on that.
+#   4. One blank line between entries. Lines starting with # are ignored, and
+#      so is anything above the first "notes" line.
+#   5. Plain ASCII only (no curly quotes or dashes: the menu font has none),
+#      and no "|" (the menu uses it to start a heading).
+#
+# CMake reads the newest number when it configures, and configures again by
+# itself when this file changes, so an ordinary rebuild picks up an entry.
+
+notes 68 2026-10-21
+Goldfinger 64: on Windows the one-time conversion no longer freezes at 24/27, and a conversion that stopped part way is cleared from the mod list and runs again on the next start (thanks echoremastered)
+
+notes 67 2026-10-20
+Missions: above 60 FPS the closing cutscene no longer leaves you on a black screen at the end of a mission (Extraction, Defection and every other mission whose ending starts in play) (thanks ClassicAlfredo and GrimShaw245)
+Online: a new page before Name Entry offers Online Lobbies, LAN and Direct Connect; LAN and Direct Connect rooms are served by the host's own game, so they play even when the lobby server is down (Direct Connect needs the host's UDP port forwarded) (thanks dab)
+Online: joining a match in progress now uses your own character and control options, and everyone sees your character (thanks dab and Shockwave S08)
+Online co-op: a client no longer gets a countdown stuck on screen (thanks dblaney1)
+Online: spectating's free camera uses the same controls and speed as the single-player one (thanks Parabolee)
+Online: while you host a campaign room the Perfect Menu says so (Online Game: Hosting), and closing the online pages always takes you fully offline (thanks PCGENE789)
+Online: your remote mines now always go off when you press the detonator (thanks dab)
+Online: the Slayer's fly-by-wire rocket takes your camera along, and you steer it as offline (thanks dab)
+Online: matches on big mod maps no longer crash a few seconds in; the game now makes room for everything the map draws
+Online: lag compensation no longer switches itself off for some players, so your shots and rockets count where you saw your target
+GoldenEye: guards keep moving and shooting while the watch comes up and goes down; the game only stops once the watch face fills the screen, as on the cartridge (thanks Odeyseis)
+GoldenEye: climbing into the tank, the view goes straight down into the seat without dipping and bouncing back (thanks Odeyseis)
+GoldenEye: getting out of the tank leaves you standing on top of it, as in GoldenEye (thanks Odeyseis)
+GoldenEye: Runway's destroyed autoguns stay where they were instead of falling through the level (thanks Odeyseis)
+GoldenEye: firing an empty gun switches to the next gun that has ammo, as in GoldenEye, instead of your fists (thanks Mike D)
+GoldenEye multiplayer: License to Kill kills in one shot again, even without Perfect Dark's One-Hit Kills unlocked, and body armour no longer soaks the first hit (thanks echoremastered)
+GoldenEye multiplayer: the crosshair follows your Always Show Target setting; with it off it only shows while aiming, as on the cartridge (thanks ClassicAlfredo)
+GoldenEye: the watch laser no longer shows a Moonraker Laser in your hand in third person (thanks ClassicAlfredo)
+GoldenEye: the Tank in the All Guns list fires its shells on foot when you have any (Infinite Ammo), as on the cartridge
+GoldenEye (HD look): on Surface 2 the daylit mountains no longer show through the red fog at the edges of the screen (thanks ClassicAlfredo)
+GoldenEye (HD look): the Cradle's ramp railings are drawn as railings again, not as a grey sheet (thanks ClassicAlfredo)
+Goldfinger 64: the guards' blue caps on Plane, and other hats outside the usual set, sit on their heads as on the cartridge (thanks Odeyseis)
+Goldfinger 64, Crab Key: in the ending Bond walks straight down to the grate and the scene ends on its own (thanks Odeyseis)
+Goldfinger 64, Ranch: you start with the Mini-Homer and the Watch Communicator; throwing the Mini-Homer onto Oddjob's car completes objective d (thanks Dyldan)
+Goldfinger 64, Vaults: going down the stairs no longer drops you outside into the street (thanks ClassicAlfredo)
+GoldenEye, Goldfinger 64 and TND64: props are now their exact size, so Crab Key's chair sits on the floor beside the table as on the cartridge (thanks Odeyseis)
+Above 60 FPS the Shotgun's pump and the CMP150's reload no longer jump around or poke through the gun (thanks ClassicAlfredo)
+Third person (HD look): with the camera close, Joanna's hair fades with the rest of her instead of showing the room through her fringe (thanks Parabolee)
+Texture packs made for emulators (named by checksum, like the big GoldenEye HD packs) no longer freeze the game while a level loads; their pictures load in the background (thanks Parabolee)
+Ghost Trials and Accounts: on Steam Deck and 4:3 screens the pages move out from under the Player box, which now fits longer names (thanks Shockwave S08)
+Customize Character: on smaller screens the model stands between the arrows above the options instead of behind them (thanks Shockwave S08)
+The "Checking Controller Pak" flash at start-up is gone (thanks Shockwave S08)
+Combat Simulator: the "Press START!" corner text no longer crashes the game in French on Linux
+
+notes 66 2026-10-14
+Online: players no longer get stuck inside each other; walking among the others where your own screen showed them, new in the last update, is switched off for now (thanks dab)
+
+notes 65 2026-10-14
+Online: running into simulants and other players no longer rubberbands you; the host now walks you among them where your own screen showed them (thanks dab)
+Online: with Quick Weapon Swap on, every second gun you switched to showed as an empty hand to everyone else; your character now always holds the gun you hold (thanks dab)
+Online: the host now hears the other players' guns, from where they stand (thanks dblaney1)
+Online: grenades and rockets that burst on a floor now explode on every player's screen, not only the host's (thanks dab)
+Online: the camera swirl at the start of a match no longer flickers between two places (thanks dab)
+Online: a kill by a thrown Laptop Gun's sentry is listed as the Laptop Gun, not the RC-P45 (thanks dab)
+Online: team names in the Team Ranking no longer end in a question mark (thanks dab)
+Online: a control option you change from the pause menu during a match, such as Reverse Pitch, is kept for your next match (thanks dark reyn)
+Simulants: sims run off catwalks and ledges onto the floor below again (G5 Building, Ravine's bridge) and no longer get stranded by Ravine's lift, while still keeping out of G5's shaft and off the map's edge (thanks dab)
+GoldenEye missions: body armour says "Picked up some body armor." and sounds like GoldenEye's armour, not Perfect Dark's shield (thanks Odeyseis and Mike D)
+GoldenEye: the watch's spinning guns and items, and the watch itself, move at the original speed at high frame rates (thanks ClassicAlfredo)
+GoldenEye: driving the tank no longer bounces or leans with the Camera Tilt options; they apply on foot only (thanks ClassicAlfredo)
+GoldenEye (original graphics): Jungle's watchtower roof no longer shows palm leaves through it (thanks ClassicAlfredo)
+GoldenEye (HD look): side caps sit down on the guards' hair instead of floating above it (thanks Odeyseis)
+GoldenEye: the Farsight and the crosshair show Bond's friends blue - Natalya, Trevelyan as 006 in Facility, Dr. Doak and the scientists; a scientist who pulls a pistol turns red (thanks Casey)
+Goldfinger 64, Knox: in the ending the soldier's shot now kills the guard, as on the cartridge (thanks Odeyseis)
+Goldfinger 64, Crab Key: the vent behind the grate by the Maintenance Shaft sign can be walked into once the grate is open (thanks Odeyseis)
+GoldenEye X: with COD Style Aiming on, a gun reloaded at the sights stays centred instead of sliding after its barrel (the RC-P90 and others)
+Mods: Player page: Akimbo Triggers' buttons only show while Akimbo Triggers is on, so the radial menu's key no longer looks like an akimbo bind; if you cleared it, bind Radial Menu again on Key Bindings (thanks ElmoBear)
+Ghost Trials: on narrower screens or with a long account name the menu uses smaller rows, so the Player and Trial Rules boxes no longer cover it (thanks Shockwave S08)
+Every stage after the first in a session starts from clean memory, so leftovers from the last stage can no longer cause rare, random differences in how guards, lights or the HUD behave
+
+notes 64 2026-10-13
+Online co-op and counter-op: on a mission that gives you a CamSpy (dataDyne Investigation and others) your player no longer rubberbands after a hit or a bump (thanks savantique)
+
+notes 63 2026-10-13
+Online: a Counter-Op Mission room whose host plays on the counter-ops' side no longer ends the moment it starts and crashes the host (thanks dab)
+Offices (Oofjay's mod): the CamSpy flies low enough to get through the vents, as it does on the cartridge (thanks savantique)
+Mods: a level sounds the alarm siren its mod chose, so Suburb in the Offices mod sounds Chicago's
+Mods: your imported console mods are imported again once at the next start, a few seconds, so the fixes above apply to them
+
+notes 62 2026-10-12
+Online: the Briefing Room's right-hand window is titled Room Info and only shows a room while one is highlighted (thanks ElmoBear and dab)
+Online: the room count is in the room list's title, "Rooms (3)", so a long name no longer cuts it off (thanks Shockwave S08 and dab)
+Online: press Select or L2 (P on the keyboard) in the Briefing Room to see who is online and where they are (thanks dab)
+Online: Main Menu Chat and the Game Lobby chat use the whole width of their window (thanks Shockwave S08)
+Online: the chat no longer stops showing new messages, and what you type, after a long chat session (thanks Shockwave S08)
+Online: scroll back through the chat with the right stick, PgUp/PgDn or the mouse wheel (thanks dab)
+Online: each sender's name in the chat has its own colour (thanks dab)
+Online: choosing Chat in the Game Lobby opens the full-length chat line, as T or Space do, and the controller keyboard's text box is wider (thanks dab)
+Online: Player Setup and Team Control show your account name instead of "Player 1" (thanks dab)
+Online: you have your own online player profile (character, controls and options), kept between sessions, with Copy From Offline Player in the online Player Setup (thanks dab)
+Online: Create Room's Create and Back are centred, and the page fits on a Steam Deck's screen (thanks Shockwave S08)
+Online: the co-op and counter-op Mission list scrolls and shows every mission, in all four campaigns (thanks Shockwave S08)
+Online: GoldenEye and Goldfinger 64 rooms say Agent / Secret Agent / 00 Agent, and Tomorrow Never Dies 64 rooms Easy / Normal / Hard (thanks Shockwave S08)
+Online: the Game Lobby shows a ticked box beside each ready player and an empty one for the rest (thanks dab)
+Online: play over long links no longer rubber-bands you after network hiccups (thanks dab)
+Online: walking along a table or a crate no longer jerks you back, so the armour on Bunker 1's table picks up cleanly (thanks dab)
+GoldenEye maps: a Perfect Dark shield sounds like a shield and says so when picked up; GoldenEye's body armour keeps its own sound and words (thanks dab)
+Online: free-for-alls no longer end early when several players' kills add up to the team score limit
+Online co-op: night vision, X-ray and the IR scanner stay on while your menu is open (thanks ElmoBear)
+Combat Simulator: the Arena list has a tab for each game (Perfect Dark, GoldenEye, GE-X, Goldfinger 64, TND64, Mods), switched with the shoulder buttons, Left/Right or the mouse; online rooms' Arena list too (thanks dab)
+Combat Simulator: a free-for-all with more than eight simulants no longer ends early when the extra simulants' kills add up to the team score limit
+Leaving the online pages, or the Combat Simulator after a match, no longer leaves the Combat Simulator's swirl behind the Perfect Menu (thanks dab)
+GoldenEye Bunker and Bunker 2, HD look: the sky no longer shows rings of blue triangles over the clouds (thanks dab)
+GoldenEye: guards climb the steps the conversion had walled off for them, as on the cartridge - Aztec's Jaws follows you up the grated stair instead of waiting at its foot
+GoldenEye Bunker: guards no longer spot you through a shut glass door from the floor above it, as on the cartridge
+GoldenEye Facility, HD look: the scientist wears the XBLA release's own Dr. Rakhmanov face again, or the Community Edition's detailed Dr. Doak face when it is installed
+Fixed a rare crash, or sounds cutting out, in a big firefight with many different sounds playing at once
+Online: lag compensation reaches back 300 ms instead of 200, so shots over long links (Europe to America) count as the shooter saw them (thanks dab)
+Guards that walk in mid-level (Guards Alerted, the Randomizer, reinforcements) no longer sometimes get a random limit on how far up or down they can see you, on any stage after the first of a session
+Online: players joining a room from elsewhere are no longer taken for players on the host's own network, which could leave their join hanging (thanks dab)
+
+notes 61 2026-10-12
+Online: new Counter-Op Mission rooms, for Perfect Dark's, GoldenEye's, Goldfinger 64's and Tomorrow Never Dies 64's missions: everyone picks a side in the Game Lobby with Change Side (thanks dab)
+Counter-Op Mission: the agents play the mission together as in co-op, while each counter-op takes over one of the mission's guards - its body, gun and health - and A, Z or START puts them in the next guard after a death (thanks dab)
+Counter-Op Mission: with Guards Alerted! on, its extra guards are bodies the counter-ops can take too (thanks dab)
+Counter-operative with Guards Alerted!: the extra guards no longer go after the counter-operative
+
+notes 60 2026-10-12
+Automatic guns (yours, guards' and simulants') no longer go quiet in a firefight: their ricochets no longer crowd out the gunfire (thanks dblaney1)
+Randomizer: an arena's music plays as soon as you land, without pausing first (thanks Odeyseis and savantique)
+Recording: the ffmpeg download works again on Windows; the old download link had been taken down (thanks Odeyseis)
+Extended Options > Audio > Mute When Unfocused: the game goes quiet while another window has the focus (thanks Dyldan)
+A mod with a damaged sound bank no longer crashes the game at startup; it plays with the original sounds instead
+Fixed a rare crash when GoldenEye's death music started in a big match
+All in One Mod: its Combat Simulator arenas show their real names, and the ones that dropped you out of the level (dataDyne Central, Air Base, Crash Site and others) now start you on the floor (thanks Brandon)
+A rare "Unknown GBI opcode" graphics error no longer closes the game
+Above 60 FPS at rates such as 73, the shotgun's recoil and the sniper rifle's reload no longer make Joanna's arm twitch; HUD messages and escalators move evenly too (thanks savantique)
+Mission Respawn: dying with nothing under you brings you back where you last stood, instead of over and over at the bottom of the level (thanks ElmoBear)
+Combat Simulator: turning a PerfectSim's or DarkSim's Accuracy and Reaction down now makes it aim worse and fire later (thanks Odeyseis and FroexiaSim)
+TAA: characters moving with the camera no longer leave a fading trail, most visible with HD texture packs (thanks Odeyseis)
+Online: fixed a crash at the start of a co-op mission (seen on GoldenEye's Bunker)
+Online: Bond holds his starting gun in GoldenEye's opening swirl again (thanks dab)
+Online: the Room Preview shows the number of simulants instead of ".." (thanks Shockwave S08)
+Online: Name Entry and the Game Lobby have Player Setup, to pick your character and controls (Reverse Pitch for an inverted look) (thanks dark reyn)
+Online: players standing on top of GoldenEye's tank ride along as it drives and turns, and can climb onto a tank that is already moving (thanks dab)
+Goldfinger 64 Cartel: no more getting stuck in a silo doorway walking out of the silo (thanks Odeyseis)
+Goldfinger 64 Alps: rockets explode, dead guards drop their guns, and Bond sits inside the Aston Martin as on the cartridge
+GoldenEye and Goldfinger 64: the camera gadget zooms in and out while aiming, as on the cartridge (thanks Dyldan)
+With Disable Fog on, GoldenEye, Goldfinger 64 and TND64 levels draw everything in view, so trees and cars on Grounds no longer pop in (thanks Odeyseis)
+GoldenEye multiplayer: the Level page opens on its first page (thanks Shockwave S08)
+GoldenEye multiplayer: PAUSED and press start in GoldenEye's own words and font, and Report a Problem (F3) opens while you are dead (thanks Shockwave S08)
+GoldenEye multiplayer: no more asking to save a player profile after a match (thanks Shockwave S08)
+GoldenEye multiplayer: the SCORES page counts kills (thanks Shockwave S08)
+GoldenEye Temple with the XBLA look: no streaked panel by the sliding stone, and the doors are lit on every side (thanks Shockwave S08)
+Randomizer: no more landing in a room you cannot walk out of (Carrington's firing range) or inside furniture such as the Institute's sofa (thanks Odeyseis)
+Randomizer: Statue Park's gates unlock with the room, so you can leave once the objective is done (thanks Odeyseis)
+Randomizer: Skedars come after you instead of standing where they appeared (thanks Odeyseis)
+Randomizer: you no longer lose your weapons when a dark room moves your landing (thanks Odeyseis)
+Fixed a crash when a GoldenEye gun ran dry in a Perfect Dark level
+Folder screens: letters no longer turn into other letters after switching between the GoldenEye and Goldfinger 64 folders (thanks Dyldan)
+GoldenEye Egyptian: with Infinite Ammo you can take the golden bullets from the Golden Gun's case while the gun reloads, as on the cartridge (thanks Casey)
+GoldenEye missions: guards take GoldenEye's own routes; on Archives the outdoor guards come through the left door (thanks Casey)
+Online: F3 (Report a Problem) on the online pages opens there, instead of popping up later in the next match (thanks dab)
+Online: a match that starts while you are typing in the Game Lobby's Chat no longer leaves your keyboard unable to move you (thanks savantique)
+Online: Team Control works for guests too: in a team Combat Simulator match a guest can order the simulants on their team (Follow, Attack, Defend, Hold and the rest) and they obey (thanks dab)
+Online co-op: fixed a crash for the host when a player came back by Mission Respawn on some Goldfinger 64 missions; a player coming back on a GoldenEye mission now gets the mission's starting kit, as on Perfect Dark's
+Online: your own Reverse Pitch and aim options stay yours for the whole match instead of switching to the host's player's (thanks dark reyn and savantique)
+Online: Skip Death Screen and Third Person are Room Rules set by the host (Third Person off by default, one camera for everyone), and the Spectator free camera is off for players in an online match (thanks dab)
+Online rooms: if a player's game crashes mid-match their seat opens for someone new after the hold, and a player who uses End Game can pick Back Into the Match to rejoin it (thanks dab)
+Online: a thrown Laptop Gun is now seen by everyone - flying, deployed and firing as a sentry (thanks ElmoBear)
+Online: the RC-P120's cloak no longer goes out of step for clients (thanks dab)
+Online: the CamSpy works again: it launches from the Akimbo Triggers radial menu, and guests can launch and fly theirs properly (thanks ElmoBear)
+New kill feed: the last few kills show at the top right of every Combat Simulator and GoldenEye match as Killer [Weapon] Victim, in team colours; on by default online, and for offline matches in Extended Options > Dab's Mod > Display > Kill Feed (thanks dab)
+Online: account and room names that are slurs or obscene are refused, and the lobby chat stars such words out (thanks dab)
+
+notes 59 2026-10-11
+Online: the Main Menu Chat shows only what players say; a message about a join or the lobby shows along the bottom of the Briefing Room instead (thanks dab)
+
+notes 58 2026-10-11
+Online: Space and T now open the Main Menu Chat's line in the Briefing Room, so you can type in it (thanks dab)
+Online: messages from the server show in the match's chat as "Server: ..." in gold, and in the lobby chats; when the lobby server restarts for an update it tells the rooms first (thanks dab)
+
+notes 57 2026-10-11
+Online: new online pages laid out across the whole screen: Name Entry first, then the Briefing Room with the open rooms as cards, the selected room's details and a chat, and the Game Lobby as four windows (thanks dab)
+Online: the online pages carry Perfect Dark's title screen logo in their header (thanks dab)
+Online: Main Menu Chat in the Briefing Room: talk with everyone else looking for a game, press Space or T to type (thanks dab)
+Online: the Game Lobby lists the players in one list, in their team's colour and grouped by team in team games, spectators below (thanks dab)
+Online: smaller text on the online pages and in the chat during a match, so more fits; Extended Options > Advanced > Online Text Size changes it (thanks dab)
+Online: Create Room fits on one page, its dropdowns open next to the setting they change, and the mouse picks a row anywhere along it (thanks dab)
+Online: with the XBLA look, no more blue bar down the screen on the Briefing Room, and no eye piece in the header (thanks dab)
+
+notes 56 2026-10-11
+Online: a guest's rockets, grenades, mines and Phoenix shots now hurt other players where the guest saw them when the blast went off, not where the host had them a moment later (thanks dab)
+Online: explosions and hits no longer arrive late when a packet is lost, and a lost shot or spark no longer holds up anything behind it
+Online: broken glass, crumpled objects, N-bomb storms and gas stay in step for everyone, and a player who joins late sees them as they are
+Online: windowed doors' broken panes and shot-out camera lenses (Perfect Dark's and GoldenEye's) show for every player
+Online: bullet holes and scorch marks show for every player as they are made, and a player who joins late sees the ones already there
+Online: in a match, windows that grow back grow back for every player, not just the host
+Online: a guest sends about 70 to 85 percent less to the host (its controls go as small changes), which helps on slow or busy connections
+Online play needs everyone on this update (protocol 30)
+
+notes 55 2026-10-11
+Online co-op: objectives done by any player count for everyone (collecting, gadgets, consoles, reaching exits), and every guest gets the mission's gear, not just the host and the first guest (thanks dab)
+Online GoldenEye co-op: after a death and a new life (Mission Respawn), reaching Bunker's exit ends the mission again (thanks dab)
+Online: after hosting a game, joining someone else's room no longer leaves you frozen, unable to walk or shoot, or stuck on GoldenEye's opening shot (thanks dab)
+Online: Guards Alerted! guards are the host's on every machine: no more T-posed guards only some players see, and nobody is missing them (thanks dab)
+Guards Alerted!: a guard stuck where he can't reach anyone (Ravine's pit) is replaced, so the waves keep coming (thanks dab)
+Online: only one player can drive GoldenEye's tank at a time (thanks dab)
+Online: Combat Boost wears off for players who joined someone else's game (thanks dab)
+Online: Surface's vent grate falls for everyone, not just the host (thanks dab)
+Online with Akimbo: your left-hand gun no longer reloads over and over; your hands always match what the host has you holding (thanks dab)
+Online: cheats are the host's for everyone, so a cheat turned on only on your machine no longer makes your gun keep switching and reloading (thanks dick)
+Online: Room Rules are the room's own: a new room starts at the standard settings, the host changes them for that room only, and your own settings and Combat Simulator setup are never changed (thanks Parabolee)
+Online: the Game Lobby shows the download of the host's map mod and its progress instead of "waiting for the host" (thanks dab)
+Online: with a very large mod library, the host's map mod is loaded instead of the game asking you to install a mod you already got from the host (thanks dab)
+Online: rejoining a host whose mod changed since it last sent it downloads the new copy instead of refusing (thanks dab)
+Online: the players panel and chat are no longer cut off while a pause menu is open (thanks ElmoBear)
+Online: getting killed while typing a problem report no longer closes the report (thanks Shockwave S08)
+Changing the fire mode of GoldenEye's Golden Gun no longer changes the next player's name (dabba showed as dabbq, open as ope~) (thanks dab and ElmoBear)
+Online: shooting a guard the host could not see no longer crashes the host
+Online: hosting a GoldenEye co-op mission with empty seats no longer crashes when guards spawn
+Opening the weapon menu in a Perfect Dark mod with a nameless weapon or item no longer crashes (Air Force Twenty One)
+GoldenEye: an opening shot whose caption is missing from the mission's text no longer crashes the cinema (Archives)
+New: GoldenEye's multiplayer Control Style page has a Look Up/Down row for each player (left alone it follows the watch, as on the cartridge), and Extended Options, Controller has Invert Right Stick X and Y (thanks Shockwave S08)
+GoldenEye: the Community Edition's fixes are built in for everyone, no zip needed: its fog distances, prop shading, mission cases and Dr. Doak's own face in the HD look (thanks savantique)
+GoldenEye: with the Community Edition's updater zip in added-content, its art (skies, Frigate's sea, pictures, Doak's head) is on by default; Community Edition Art on Mods, Missions turns it off
+GoldenEye, HD look: guards and objects stay visible as far as you can see the level, instead of vanishing at the old N64 distance (thanks savantique)
+GoldenEye Depot, HD look: the patches of old low-detail floor showing through the computer room's carpet (and nine other spots) are gone (thanks echoremastered)
+GoldenEye: the mission timer starts when you get control of Bond and stops during scripted cutscenes, as on the cartridge (thanks Casey)
+GoldenEye: with Infinite Ammo on, the tank's shells stay full (thanks Casey)
+GoldenEye: guards under the Psychosis Gun no longer speak Perfect Dark's guard lines (thanks Casey)
+GoldenEye Statue Park: Janus walks straight to the statue with his guards, as on the cartridge, instead of wandering off and arriving late (thanks savantique)
+GoldenEye Dam: you no longer fall through the tower roof at the top of the stairwell (thanks savantique)
+GoldenEye Frigate: you can walk over the speedboat's seat back, as on the cartridge, so getting off the boat is easy again (thanks savantique)
+GoldenEye Surface 2: walking into the step by the ladder no longer jams you in the corner; you slide along it as on the cartridge (thanks ClassicAlfredo)
+Simulants' GoldenEye automatics (AR33, RC-P90 and the rest) no longer go silent in the middle of a burst when a fight gets loud (thanks dblaney1)
+ROM Hack Guns: Goldfinger 64's and TND64's guns fire with their own game's sounds on Perfect Dark's and GoldenEye's arenas (thanks raffine52)
+Switching away from akimbo Falcon 2s with Quick Weapon Swap no longer leaves a red laser line on the screen (thanks ElmoBear)
+GoldenEye's HD levels build once more on the next start
+Online play needs everyone on this update (protocol 28)
+
+notes 54 2026-10-10
+Above 60 FPS: autoguns fire at the 60 FPS rate (they fired four times as fast at 240) and turn smoothly
+Above 60 FPS: switching and reloading guns take as long as at 60 (they were slightly quicker)
+Above 60 FPS: escalators (and you riding them), hover crates, hover beds and the hoverbike move smoothly
+Above 60 FPS: HUD messages slide, fade and flash smoothly
+Above 60 FPS: the wind in rain and snow turns smoothly, rain streaks change length smoothly, and rain splashes no longer come four times as often
+
+notes 53 2026-10-10
+Above 60 FPS: enemies and simulants out of view also make their decisions and take their steps at the same rate as at 60
+
+notes 52 2026-10-10
+CamSpy: launched beside a wall it no longer gets stuck there, unable to fly on or go up and down; it comes out where it fits, so its objectives can be done again
+Above 60 FPS: alerted enemies make their decisions at the same rate as at 60, and new characters act on the frame they appear, as at 60
+Tomorrow Never Dies 64: Bazaar's jet and Parkhaus's car travel at full speed above 60 FPS
+Smaller updates: the Windows and Linux builds no longer carry their debug information, so Check for Updates downloads well under half as much (Windows 66 MB to 26 MB, Linux 53 MB to 21 MB)
+
+notes 51 2026-10-10
+New: surround sound works again: set Sound Mode to Surround, then pick 5.1 Speakers, Dolby Surround (as the N64 sent it) or Headphone Surround under Surround Output in Extended Audio Options; Auto picks 5.1 when your speakers have six channels
+New: Headphone Surround puts sounds behind you on any stereo headset, with a Headphone Room slider for how much room you hear, and a Subwoofer slider for 5.1 and headphones
+Above 60 FPS: guns, crouching, doors, lifts (and you riding them) and leaning now move smoothly
+Above 60 FPS: holding B to switch modes on classic controls no longer changes modes instantly
+Above 60 FPS: explosion screen shake is back, and the IR scanner sweep moves by time, not framerate
+Above 60 FPS: Helicopters and Interceptors bob, bank, aim and fire at the 60 FPS rate (they fired four times as fast at 240), and shot-down ones and Chicago's cars fall at the right speed
+Above 60 FPS: flying cars no longer lean too hard into turns, and the crossbow bolt wobble is back
+Above 60 FPS: Skedar Ruins doors get stuck as often as at 60 FPS, and Dr. Caroll's faces change at a set speed
+Above 60 FPS: shield shimmer appears at the same rate as at 60, and enemies firing bursts fire the whole burst
+Above 60 FPS: blood and bullet holes grow and fade at the same speed as at 60
+Above 60 FPS: rain and snow fade, the wind changes and lightning strikes at the same rate as at 60
+Above 60 FPS: the random effects during the credits play as often as at 60, menu text and dialogs open at a fixed rate, and after a match the game waits as long before saving
+
+notes 50 2026-10-10
+New: Goldfinger 64 and Tomorrow Never Dies 64 guns in the Combat Simulator: pick ROM Hack Guns on the Weapons page to play any arena with that game's guns and weapon sets; online, everyone plays with the host's choice (thanks raffine52)
+New: GoldenEye's Silver PP7, Gold PP7 and Taser: turn on GoldenEye Cheat Guns on the Weapons page to add them to the weapon lists, with three new GoldenEye weapon sets (off by default) (thanks PCGENE789)
+GoldenEye's All Guns cheat includes the Silver PP7, Gold PP7 and Taser, as on the cartridge, and the Taser zaps like GoldenEye's
+GoldenEye in the XBLA look: windows and glass doors stay see-through from any distance, as in the XBLA release (Control's control room, Facility's labs, the huts on Dam and Surface) (thanks echoremastered)
+Online: hosting a GoldenEye campaign room, a cinema or the credits from the Cinema page plays for everyone in the room, and you're all back in the room for the next mission when it ends
+Online: guests see GoldenEye's on-screen mission lines too
+Goldfinger 64 Plane: the parachute gear hangs over the hold's floor where you can take it, and shooting it no longer drops it out of the level (thanks ClassicAlfredo and Shadowspike74)
+Goldfinger 64 Club: you start with the Knockout Gas and the Phone Tap again, so the first objective can be done (thanks Odeyseis)
+Goldfinger 64 Miami: in the ending Bond walks in, kneels beside Jill, and the mission ends (thanks Odeyseis)
+Goldfinger 64 Vaults: going up or down the stairwell no longer puts you, or Oddjob, out on the street behind invisible walls (thanks ClassicAlfredo)
+Randomizer: landing on a spot where a door stands (Goldfinger 64's China) puts you just beside it, free to move (thanks savantique)
+Goldfinger 64 Bodega: the red blanket stays still as on the cartridge instead of crawling up the bed (thanks N4h)
+GoldenEye, Goldfinger 64 and Tomorrow Never Dies 64 convert once more on the next start
+Online play needs everyone on this update (protocol 27)
+
+notes 49 2026-10-10
+GoldenEye: with Guards Alerted on, the extra guards are the level's own soldiers with its own guns, and no longer fight the other guards (thanks chickensalad and Odeyseis)
+GoldenEye with Mission Respawn: after dying and coming back, reaching the exit ends the mission again (thanks ClassicAlfredo)
+GoldenEye: guards shot in the leg no longer freeze kneeling on the floor; they fall the rest of the way (thanks ClassicAlfredo and Odeyseis)
+GoldenEye Runway: Bond no longer stands on the runway while the plane takes off with him in it (thanks Odeyseis)
+GoldenEye Cradle, HD look: Natalya is at the helicopter's controls again in the ending (thanks echoremastered)
+Tomorrow Never Dies 64 Press and GoldenEye's Dam, Statue Park and Egyptian endings: the camera frames Bond's head and shoulders as on the cartridge, not his waist (thanks Odeyseis)
+GoldenEye: the watch detonator lowers out of view and rises back like any other weapon (thanks Mike D)
+GoldenEye: shooting an object that is already destroyed throws debris instead of exploding again, as on the cartridge (thanks dblaney1)
+GoldenEye, HD look: one shot in a security camera's lens destroys it again (thanks echoremastered and Odeyseis)
+GoldenEye Bunker 2: a thrown knife lies flat on the vault room floor instead of spinning (thanks ClassicAlfredo)
+GoldenEye Surface, HD look: the snow banks by the cabins show their snowy rock, as the XBLA release does (thanks Odeyseis)
+GoldenEye, HD look: switching the XBLA look no longer leaves your hand empty for a moment (thanks dick)
+GoldenEye arenas: simulants pick up GoldenEye's own mines, so a killed player drops GoldenEye's mines, and dropped mines and knives look like GoldenEye's (thanks dblaney1)
+GoldenEye arenas: doors the level's own keys open are open in multiplayer, such as Silo's (thanks dick)
+GoldenEye Surface and Surface 2 arenas: the satellite dish is back on its tower (thanks dick)
+GoldenEye Surface 2 arena: the grate over the ventilation shaft stays shut, so you can't fall in and get stuck (thanks dick)
+GoldenEye Streets arena: the parked jeeps stand on their wheels and are solid (thanks dick)
+GoldenEye arenas: your view is at GoldenEye's eye height, so other players no longer look a head too tall (thanks dick)
+GoldenEye multiplayer: free-for-all matches no longer end early on a hidden team score of 20 (thanks dblaney1)
+GoldenEye multiplayer menu: simulants set up in the Combat Simulator show in GoldenEye's Simulants rows and are kept when you start (thanks ElmoBear)
+Goldfinger 64: bullet holes show again on walls, floors and objects (thanks Odeyseis)
+Goldfinger 64: the M1 Garand's single shots go where you aim instead of scattering (thanks brainycabde)
+Goldfinger 64 Cartel: no more grey bars across the room while the bathroom door is open (thanks Mike D)
+Goldfinger 64 Shipyard: with Disable Fog on, guards no longer pop in and out as you turn, anywhere in the level (thanks Odeyseis)
+Goldfinger 64 and Tomorrow Never Dies 64 arenas: matches with simulants start sooner (thanks Shadowspike74)
+Third person: the detonator no longer blows up the remote mine in your hand (thanks Odeyseis)
+XBLA look: G5 guards, dataDyne snipers and the striped dataDyne guards no longer have hands and feet stretched into spikes (thanks GrimShaw245)
+G5 Building, XBLA look: Beau's N64 ponytail no longer hangs off his HD head (thanks GrimShaw245)
+G5 Building, XBLA look: no cloudy sky where the laser-grid area has no ceiling (thanks ClassicAlfredo)
+XBLA look: the Falcon 2's silencer ends in its HD cap, as in the Xbox 360 release (thanks Odeyseis)
+XBLA look: the game looks deeper inside Perfect Dark XBLA.7z for the release's package
+The All in One Mod's Goldfinger map pack is no longer offered as a whole mod, which drew its textures over Perfect Dark's levels; its maps are still arenas (thanks Parabolee)
+Stage Loader: mod maps such as Dark Noon's Valley use the mod's own props and sky, not stretched crates under a blue sky (thanks savantique)
+A mod whose script shows a missing message no longer crashes the game (thanks to those who sent crash reports)
+Online: playing a cinema from GoldenEye's Cinema page while hosting no longer crashes the game when it ends; the cinema is yours while your guests wait (thanks echoremastered)
+Online: guards GoldenEye spawns mid-mission (Surface's and Bunker's reinforcements) appear on guests' screens, and a guard's dropped gun no longer goes missing there
+Online: a player standing on your spot no longer shows as stray slivers in your view, and GoldenEye's opening shows only your own Bond (thanks echoremastered)
+Online: guests are no longer turned away when the host uses a weapon set their game lists differently, such as a GoldenEye set (thanks dick)
+Online: when a match waits for a player still downloading the map, the screen says who and how far the download has got (thanks dick)
+GoldenEye, Goldfinger 64 and Tomorrow Never Dies 64 convert once more on the next start
+
+notes 48 2026-10-10
+Online: joining a room whose host is on its end screen now says you are in for its next match, and the host is told (thanks dab)
+Online: joins, leaves and chat show over the end screen too
+Online: Defection's dataDyne banners and dropped shields are no longer drawn ten times their size on guests (thanks ElmoBear)
+Online co-op with open seats: A51 Escape's hangar and other mission triggers still work after you die and respawn (thanks ElmoBear)
+GoldenEye Arenas, Train: simulants reach the spots beside the train instead of standing under them (thanks dab)
+GoldenEye, Dam: the truck no longer jams in a yard gate that closes on it (thanks echoremastered)
+GoldenEye: F3 opens over the watch online too (thanks dick)
+Online play needs everyone on this update (protocol 26)
+
+notes 47 2026-10-09
+Perfect Dark Mods: a new Perfect Menu row lists your installed mods; pick one to play it with no restart
+Perfect Dark Mods: Back to Perfect Dark on the Perfect Menu leaves the mod
+Mods that replace sounds, music, animations, textures or fonts (GoldenEye X, Mario, Total Darkness) load without a restart now
+Each mod keeps its own save: the first time you enter one it starts as a copy of yours, then they stay apart
+Online: guests follow the host into its mod with no restart, and a guest without the mod is sent it by the host
+Load Mods is gone from Extended Options: mods are on the Perfect Menu now
+Total Darkness: its textures past the old limit of 3503 load now
+Leaving a mod that edits weapons no longer leaves Perfect Dark's own guns changed
+
+notes 46 2026-10-09
+Online: the Game Over screen no longer freezes on a guest when the host leaves its own first
+Online: Create Room and Room Settings have every Combat Simulator page: Options, Player Handicaps, Teams, Load and Save Settings
+Online: a Room Rules page for the host: jump, combat roll, melee, Start Armed, Akimbo, bodies, guards and the other match rules
+Online: leaving a room after a match goes back to Online Game, not the local Combat Simulator (thanks Shockwave S08)
+Online: a room you cannot play (a mod you do not have, a different build) says why instead of "connecting" forever
+Online co-op: objects a mission's script removes (Villa's dropship after the opening) are gone for guests too
+Combat Simulator: GoldenEye, Goldfinger 64 and TND64 sets and guns are marked [GE], [GF] or [TND] where they share a list with Perfect Dark's (thanks Shockwave S08)
+Goldfinger 64, Island: simulants no longer stand still all match in the hedge maze and at their spawn points
+Online play needs everyone on this update (protocol 24)
+
+notes 45 2026-10-09
+Online: downloading a mod or conversion from the host is about ten times faster
+Online: GoldenEye rooms no longer turn away a player whose Later Revision (JP/PAL) setting differs from the host's - the host's is used for the match
+Online: F3's Report a Problem opens on your own screen when you are not the host
+Online: the texture pack and XBLA on/off messages show on your own screen in a match (thanks dick)
+Online: a controller no longer stops working after a match ends under you or the host leaves (thanks dick)
+Goldfinger 64, Shipyard: with Disable Fog on, guards near you no longer pop in and out as you turn (thanks Odeyseis)
+
+notes 44 2026-10-09
+Combat Simulator: Back on its first page goes to the main menu again instead of opening it again (thanks Odeyseis, savantique)
+Online co-op: guests no longer crash when a guard drops its gun or shield
+Online: a player trying to join while the host's match or mission is ending gets in for the next one, and the game keeps trying while the room is open
+Online: sounds no longer play too fast after leaving a match (thanks ElmoBear)
+Online: GoldenEye's folder keeps its own pictures on a host whose level reloads under it (thanks ElmoBear)
+
+notes 43 2026-10-09
+New: Online Game on the main menu - Combat Simulator matches and co-op missions online, up to 12 players
+Online: make or join a room in the lobby; friends behind home routers reach each other directly or through the lobby's relay
+Online: GoldenEye, Goldfinger 64 and Tomorrow Never Dies 64 play online too; a guest missing a mod or conversion is sent the host's copy
+Online co-op: dead players watch the others until the mission ends, or come back with Mission Respawn on
+Online: if the host leaves, another player takes the room over and the match carries on
+Online: chat with T, hold P for the players, and a player's name shows under your crosshair
+Online: everyone keeps their own look (N64 or HD) and their own settings
+
+notes 42 2026-10-04
+GoldenEye Aztec: the keyboard beside the mainframes can be used again to slide them open (thanks Odeyseis)
+GoldenEye, HD look: guards' side caps and the Dam officer's peaked cap now sit down on the head and cover the hair (thanks Odeyseis)
+GoldenEye: guards who sneeze now make the sneeze sound (thanks Odeyseis)
+GoldenEye arenas: a simulant's slap no longer kills in one hit
+Goldfinger 64 Cartel: stopping in the silo doorway by the swinging door no longer leaves you stuck (thanks savantique)
+Goldfinger 64 Cartel ending: Bond stays on the floor while he checks his watch, even after a GoldenEye mission in the same session (thanks Odeyseis)
+Tomorrow Never Dies 64 City: getting on the motorbike keeps your gun out and no longer gives you tank shells (thanks Odeyseis)
+Tomorrow Never Dies 64 Party: Bond's line now shows when you draw the watch detonator after planting the remote mine (thanks Odeyseis)
+Tomorrow Never Dies 64 Party ending: Tamara no longer falls through the floor when the ending starts (thanks Odeyseis)
+Tomorrow Never Dies 64: the MP5 and MP5A2 show one muzzle flash at the barrel, and the Remington's flash starts at its barrel tip (thanks raffine52)
+Tomorrow Never Dies 64: taking out the Phone Taser no longer draws a flickering card across the screen with the Vulkan renderer (thanks Odeyseis)
+XBLA look: the X-ray scanner shows Pelagic II's screens again (thanks trevor)
+XBLA look: the spinning part of the menu eyepiece no longer cuts through itself (thanks Shockwave S08)
+First start: the conversion screen now says CONVERTING GOLDENEYE (thanks Shockwave S08)
+GoldenEye, Goldfinger 64 and Tomorrow Never Dies 64 convert once more on the next start
+
+notes 41 2026-10-04
+PD Ultimate Plus HD pack, XBLA look: Joanna's combat suit no longer shines on its fabric panels, only on the armour pads (thanks Parabolee)
+Dump All Assets: Perfect Dark's textures now go in texture-dumps/pd-n64 and pd-xbla with an index.csv, laid out like GoldenEye's (thanks Parabolee)
+Dump All Assets: Goldfinger 64 and Tomorrow Never Dies 64 textures are dumped too (gf64-n64, tnd64-n64), and a texture pack can carry those folders to repaint those games
+Texture packs: a ge-n64 folder inside a pack no longer repaints Perfect Dark's own textures, and Goldfinger 64's higher texture numbers can now be replaced
+Goldfinger 64, Tomorrow Never Dies 64 and GoldenEye convert once more on the next start
+
+notes 40 2026-10-04
+GoldenEye Facility and Jungle: you start with the watch detonator again, as on the cartridge (thanks Mike D)
+GoldenEye Facility on 00 Agent: dropping out of the vent no longer fails the double agent objective at high frame rates (thanks REMi)
+GoldenEye: armoured enemies such as Baron Samedi no longer cry out when a shot only makes them twitch, as in GoldenEye (thanks Odeyseis)
+GoldenEye arenas: picking up the same gun from a second spot gives you its ammo instead of a dual-wield pair, as in GoldenEye (thanks dblaney1)
+GoldenEye HD look with a Perfect Dark mod selected: Bond's own hand, the proper PP7 and the Moonraker laser are back instead of Perfect Dark's guns (thanks savantique)
+GoldenEye Monitor Programmes: no Perfect Dark textures on the screens after switching the XBLA look off and on with a texture pack installed (thanks Shockwave S08)
+GoldenEye Monitor Programmes, HD look: the Skateboard screen shows GoldenEye's own skater instead of dark photo stills (thanks Shockwave S08)
+GoldenEye Streets, HD look: the kerb along the bottom of the walls is no longer dotted with dark spots
+Goldfinger 64 and Tomorrow Never Dies 64: completed-difficulty checkmarks show the proper red tick instead of a scrambled picture (thanks N4h, savantique, Odeyseis)
+Tomorrow Never Dies 64 Bazaar: the jet rolls away down the runway when the ending starts (thanks Odeyseis)
+Tomorrow Never Dies 64 Party: the bouncer waits for you and talks, unless you come in holding a gun (thanks Odeyseis)
+Tomorrow Never Dies 64 and Goldfinger 64: shooting walls makes the mod's own impact sounds, as on its cartridge (thanks Odeyseis)
+Tomorrow Never Dies 64: the LAW 80 in your left hand sits on your left shoulder instead of filling the screen
+Tomorrow Never Dies 64 and Goldfinger 64: the MP5A2, the drum-magazine Thompson and the silenced PPKs show a muzzle flash when fired (thanks raffine52)
+Tomorrow Never Dies 64: two looping sound effects no longer crash the game the first time they play (thanks to those who sent crash reports)
+Mods that replace voice lines, such as Uncompressed VOX, no longer crash the game partway through a line
+Perfect Dark with a mod selected: the SuperDragon switches back from its grenade launcher instead of staying stuck in that pose (thanks savantique)
+
+notes 39 2026-10-04
+Goldfinger 64: a shot knocks the guards' hats off as on the cartridge, instead of ringing off them like a steel helmet (thanks Odeyseis)
+Goldfinger 64 Cartel: you no longer get stuck crouching in the second silo's doorway at high frame rates (thanks savantique)
+Goldfinger 64: the Colt M1911 on the watch's mission page no longer shows Bond's fingers on its grip
+GoldenEye Silo, HD look: the hazard arrows are painted on the concrete again, not solid blue squares (thanks Odeyseis)
+GoldenEye Runway, HD look without the Community Edition: the release's own sky, so the peaks no longer meet a flat sky in a hard line (thanks echoremastered)
+GoldenEye All Guns cheat: the Tank is on the list after the Detonator, as on the cartridge (thanks Casey)
+GoldenEye: guards can no longer shoot you through a shut door, such as the windowed door at the foot of Bunker's stairs (thanks echoremastered)
+GoldenEye Dam, HD look: shots just past the convoy truck no longer stop on an invisible wall beside it (thanks echoremastered)
+Tomorrow Never Dies 64 The End: shooting the glass pane no longer crashes the game (thanks a tester)
+Vulkan: more exact depth, so overlapping floor layers (such as Goldfinger 64 Capture's wall shadows) flicker much less
+
+notes 38 2026-10-03
+Tomorrow Never Dies 64: put tnd64.zip in added-content and its 14 missions and 11 arenas are converted at the next start, with its own row on the Perfect Menu
+GE Plus is now just called GoldenEye in the menus and options
+GoldenEye: picking up a gun prints the level's own words for it ("Picked up a silenced PP7.")
+Goldfinger 64: its missions show its own target times
+
+notes 37 2026-10-03
+Goldfinger 64: gunshots are heard; most were cut off the moment they started, leaving only the ricochets
+GE Plus: the pause watch's arm swings in and out at the lower left as in GoldenEye, instead of shrinking into the middle of the screen (thanks Glazier)
+Goldfinger 64: guns on the watch keep their own size and names after playing a GE Plus level first, and the other way round
+Goldfinger 64 Monitor Programmes: the TV sets are the same size as GE Plus's and sit in their cells (thanks Shockwave S08)
+GE Plus Control, XBLA look: the big windows show GoldenEye's reflective glass instead of a flat black wall
+GE Plus Egyptian, XBLA look: the block under the hieroglyph door is stone like its sides, not a squashed picture
+GE Plus Cradle, N64 look: shots stop on the catwalks overhead, as in GoldenEye
+GE Plus: with Perfect Dark death animations on, a guard no longer freezes kneeling halfway through his fall
+GE Plus Control: the glass floor inside the upper-floor railing is drawn, not a hole showing the floor below
+GE Plus, XBLA look: no more brief freezes the first time a guard, prop or gun shows up; their HD models are built while the level loads (thanks Shockwave S08)
+
+notes 36 2026-10-03
+Goldfinger 64: guards' Luger and pistol shots play Goldfinger's own shots, not Perfect Dark's shield-damage sound (thanks Shockwave S08)
+Goldfinger 64: no more constant electric buzz; the MP40 and Luger, yours and guards' (the granny's on Foundry too), play their own shots
+Goldfinger 64: every gun has its firing sound (the M1 Carbine was silent, the MP40 buzzed)
+Goldfinger 64: barrels, crates and vehicles explode, with sound, when destroyed
+Goldfinger 64 Cartel: you can get into the first silo again; a strip of wall-top no longer boxes you in at the doorway (thanks Shockwave S08)
+GE Plus and Goldfinger 64 openings: Bond stands and looks around as in GoldenEye instead of side-stepping backwards
+Goldfinger 64: missions with many characters (Ranch) show Bond in third person, not Joanna
+Goldfinger 64: ammo icons are the hack's own, at its sizes (pistol, rifle, magnum, hat, mines), dual-wielded too (thanks Shockwave S08)
+Goldfinger 64: the watch is yellow like the cartridge's; GE Plus keeps GoldenEye's green (thanks Shockwave S08)
+Goldfinger 64: folder screens no longer use GoldenEye XBLA art when the release is installed (thanks Shockwave S08)
+GE Plus Dam, XBLA look: no dark triangles on the chasm cliffs after a light is shot out (thanks Shockwave S08)
+GE Plus: closing the watch lowers Bond's arm before the view returns, as in GoldenEye (thanks Glazier)
+
+notes 35 2026-10-03
+GE Plus: no invisible wall at one end of some outdoor stairs (Dam's tower) (thanks eCHOREMASTERED)
+GE Plus Cradle: the hatch down to Trevelyan is as easy to drop into as GoldenEye's (thanks eCHOREMASTERED)
+GE Plus: Bond slides off a guard's head instead of standing on it (thanks eCHOREMASTERED)
+GE Plus Egyptian: the sloped tunnels take you down the slope, not out over the roof (thanks dblaney1)
+Mission Respawn: coming back keeps the objective items you carried (Egyptian's Golden Gun)
+GE Plus Caverns: the round doors stop bullets and thrown mines when shut (thanks FireFlame and eCHOREMASTERED)
+GE Plus, XBLA look: bullets hit props where they are drawn (Jungle's trees) (thanks eCHOREMASTERED)
+GE Plus Frigate, XBLA look: open upper-deck doorways no longer show shut doors (thanks eCHOREMASTERED)
+GE Plus: guards no longer shoot you over railings or down stairwells (GoldenEye's can't) (thanks eCHOREMASTERED)
+GE Plus: auto-aim no longer locks onto guards through ceilings or walls (thanks eCHOREMASTERED)
+GE Plus: guards no longer get stuck on wide-open swing doors (Archives) (thanks eCHOREMASTERED)
+GE Plus endings: Bond walks smoothly down stairs, not a step at a time (Surface 2) (thanks eCHOREMASTERED)
+GE Plus tank: dying in it blows the tank up, and the replay shows it, as in GoldenEye (thanks Odeyseis)
+GE Plus tank: shells land where the sight points again (thanks eCHOREMASTERED)
+GE Plus: a guard killed after pulling the pin drops a live grenade (thanks Odeyseis)
+GE Plus: guards' punches no longer kill Bond in one hit (thanks Odeyseis)
+GoldenEye Arenas, Dam: the gates no longer lock you in when a simulant opens the other one (thanks dick)
+GE Plus: the knives come straight after the fist when you cycle weapons, as in GoldenEye (thanks eCHOREMASTERED)
+GE Plus: picking up throwing knives says throwing knives, not combat knives (thanks eCHOREMASTERED)
+GE Plus: the Moonraker Laser is lowered and raised when you switch weapons (thanks raffine52)
+Start Armed: GoldenEye's PP7s and DD44 start with full ammo (thanks raffine52)
+GE Plus Train, XBLA look: the watch laser shows the release's hands (thanks eCHOREMASTERED)
+GE Plus: the Laptop Gun's sentry shoots GoldenEye's guards (thanks Casey and dick)
+GE Plus: shooting an armoured enemy makes GoldenEye's puff, not Perfect Dark's sparks (thanks dblaney1)
+GE Plus: guards no longer die with Perfect Dark's gurgle or cough (thanks eCHOREMASTERED)
+GE Plus: sounds carry as in GoldenEye (far explosions, rocket launches) (thanks eCHOREMASTERED)
+GE Plus: the watch laser's sound plays for as long as it fires (thanks eCHOREMASTERED)
+GE Plus: a throwing knife in a body sounds as in GoldenEye, with no puff (thanks eCHOREMASTERED)
+GE Plus Facility: remote mines have GoldenEye's bigger blast (thanks eCHOREMASTERED)
+GE Plus Surface 2: the starting mine has no detonator, as in GoldenEye (thanks eCHOREMASTERED)
+GE Plus: guards' muzzle flashes no longer pick up stray colours (purple or faint) (thanks Graslu00)
+Report a Problem opens properly over the GE Plus folder after a mission (thanks Shockwave S08)
+GE Plus Monitor Programmes: every monitor is drawn the same way, square in its slot (thanks Shockwave S08)
+GE Plus: the multiplayer map pictures are the right way up in the N64 look (thanks Mike D)
+GE Plus intro: the logo and cast play at the right speed above 60 fps (thanks Casey)
+GE Plus intro, XBLA look: no more streaks down the right edge of the gun barrel (thanks Shockwave S08)
+With jump on, fire-to-use gadgets (GoldenEye's camera) no longer make you jump (thanks eCHOREMASTERED)
+Emulator texture packs made for GoldenEye now apply to GE Plus's own levels (thanks dick)
+Randomizer: a run no longer lands you on the Duel map beside doorways open to the sky (thanks Parabolee)
+Randomizer: landing between laser grids switches them off, so you can get out (thanks Parabolee)
+Randomizer: missions no longer ask you to fetch a gun the level keeps out of reach
+GE Plus: raising a gun with the other hand empty no longer crashes the game
+Mods: a cutscene giving a gun to a character with no body no longer crashes the game
+Mods: a very short voice line no longer crashes the game
+Starting a level after a character preview in the menus no longer crashes the game
+GE Plus Frigate, XBLA look: the deck checker and hull numbers are yellow again, not white
+GE Plus Cradle, XBLA look: the catwalks, stairs and lower floors are drawn again (thanks dblaney1 and eCHOREMASTERED)
+GE Plus intro, XBLA look: Bond in the parka wears his hood in the cast reel (thanks Odeyseis)
+GE Plus Dam, XBLA look: the reservoir water moves at GoldenEye's own speed again (thanks Shockwave S08 and Odeyseis)
+GE Plus Dam, XBLA look: no odd snow patches by the alarms and the manhole (thanks Shockwave S08 and eCHOREMASTERED)
+GE Plus Dam, XBLA look: shooting the reservoir no longer leaves dark marks under the water (thanks dab)
+GE Plus Frigate, XBLA look: no more flicker on the pipe room walls (thanks dab)
+GE Plus Aztec, XBLA look: the guidance computer room has its back wall again (thanks eCHOREMASTERED)
+GE Plus Silo, XBLA look: the steel door's hazard stripes are yellow again (thanks dick)
+GE Plus Bunker, XBLA look: the big monitor wall is black behind its screens (thanks dick and eCHOREMASTERED)
+GE Plus, XBLA look: screens show the release's pictures when it is installed as an archive (thanks eCHOREMASTERED)
+GE Plus Depot, XBLA look: the warehouse doors' arrow is yellow, as in GoldenEye (thanks eCHOREMASTERED)
+GE Plus Egyptian, XBLA look: the Golden Gun's case is clear glass (thanks dab)
+XBLA look: no see-through throat when Bond's head is on a uniform with a lower collar (thanks dab)
+GE Plus Cradle, XBLA look: the ending's helicopter is HD, rotors turning, Natalya at the controls (thanks eCHOREMASTERED)
+
+notes 34 2026-10-02
+Every character, gun and prop in the N64 look is drawn by the graphics card too: a crowded Combat Simulator match takes a fifth to a third less processor time (Video > GPU Vertex Shading)
+
+notes 33 2026-10-02
+Villa's ocean and the other levels' animated water are drawn by the graphics card too (Video > GPU Vertex Shading)
+
+notes 32 2026-10-02
+Every level's rooms are drawn by the graphics card too: GoldenEye's HD levels run about three times lighter on the processor (Video > GPU Vertex Shading)
+
+notes 31 2026-10-02
+XBLA and GoldenEye HD looks: characters, guns and props are posed and drawn by the graphics card, several times faster in big matches (Video > GPU Vertex Shading)
+
+notes 30 2026-10-01
+GE Plus: the KF7, AR33, RC-P90 and sniper rifle muzzle flashes keep a fixed turn lined up with the vents, as in GoldenEye (thanks dblaney1)
+GE Plus: a cutscene that puts your gun away while you are reloading no longer crashes the game
+Linux: leaving the game from fullscreen on Wayland no longer crashes on the way out
+GE Plus Cradle: bullet holes and blood are no longer black, in missions and multiplayer
+GE Plus Frigate: the doorway out to the deck and the doorway down to the pipe room no longer block you, as in GoldenEye
+GE Plus Complex: bullets go through the wall at the end of the dead-end catwalk, so you can hit players on the other side
+Simulants on the GoldenEye arenas (Complex, Cradle and the rest) find their way around instead of standing at their spawn points
+Randomizer: a run no longer lands you in Area 51's hangar on Rescue or Maian SOS, where its lifts and doors only exist in Infiltration (thanks Parabolee)
+Randomizer: Rescue and Maian SOS show Area 51's night sky during a run (thanks Parabolee)
+Randomizer: landing in a room with locked doors (Villa's interrogation room) unlocks the doors inside the area you are sealed in (thanks Parabolee)
+Institute: glass behind the metal-grating floors and ramps no longer shows through the solid metal (thanks Shockwave S08)
+Guards Alerted: the guards it calls in join the level's own guards on Chicago and Carrington Villa instead of attacking them (thanks chickensalad)
+GE Plus Dam, XBLA look: the reservoir banks are snow-covered, fading to rock at the water (thanks dab)
+GE Plus Dam, XBLA look: the chasm cliffs are evenly lit instead of patchy squares (thanks Shockwave S08)
+
+notes 29 2026-10-01
+GE Plus: guards that GoldenEye places at the start of a mission are no longer missing on Facility, Frigate, Caverns and Aztec, and they carry their guns and hats
+GE Plus: Bond's view sits at GoldenEye's eye height, standing and crouching (about 8 units higher than before)
+GE Plus: pads, crates and body armour sit where GoldenEye puts them (Archives, Frigate), and objects belong to the same rooms as in GoldenEye
+GE Plus Frigate: six upper-deck doors no longer hide the rooms behind them when shut, as in GoldenEye
+GE Plus: the Community Edition's fixes now apply only in the XBLA look; the N64 look plays GoldenEye's levels as the cartridge shipped them
+GE Plus Archives and Bunker II: the watch magnet has GoldenEye's 5 charges, counted on the HUD
+GE Plus: destroyed ammo crates drop their box as in GoldenEye
+GE Plus Dam: the truck no longer slips through the first gate or gets stuck in it, and it steers like GoldenEye's (thanks Shockwave S08)
+GE Plus guns: reloads, weapon switches and empty clicks follow GoldenEye's timing, and the automatic shotgun no longer ejects shells
+GE Plus: grenades take GoldenEye's time to throw and to explode, so Bond's own grenades no longer go off early (thanks Graslu00)
+GE Plus: mines are laid one after another while you hold fire, stick with GoldenEye's sound, and no longer all set each other off
+GE Plus: grenade launcher and rocket rounds fly and land as in GoldenEye
+GE Plus: the Moonraker leaves impact marks and the hunting knife makes its swipe sound
+GE Plus Jungle: the RC-P90 and grenade launcher can be held together as in GoldenEye, and switching weapons no longer sticks on the RC-P90 (thanks Graslu00)
+GE Plus: the laptop gun's sentry targets GoldenEye's guards
+Combat Simulator: a mod with its own weapon list (such as GoldenEye X) keeps it - GE Plus no longer adds its sets or shows empty slots as Nothing (thanks ElmoBear)
+GE Plus: the speedrun timer sits in the lower left and no longer pushes pickup text and subtitles up (thanks Shockwave S08)
+GE Plus: Always Show Target shows GoldenEye's sight with the gun lowered; the separate GE Plus crosshair option is gone
+GE Plus, N64 look: fog greys distant ground as on the cartridge (Surface II's snow), Frigate's sea ripples like GoldenEye's, and trees cover Surface's fence as in GoldenEye
+GE Plus, XBLA look: muzzle flashes, monitor screens and the watch's lamp are drawn as in the XBLA release
+GE Plus, XBLA look: guards' necks no longer show under their heads, and spent cartridges use the release's model
+GE Plus, XBLA look: no more flicker on Archives' notice board papers and bullet holes; Control's stripes and stains have the right transparency; Facility's stray hazard stripes are gone (thanks dab, Graslu00)
+GE Plus Aztec, XBLA look: the armour closet under the exhaust hatch is clear again (thanks savantique)
+GE Plus Statue Park, XBLA look: the strings of bulbs are lit (thanks dab)
+GE Plus, XBLA look: the rocket launcher and D5K sit in the hand where the release holds them (thanks dab)
+XBLA look: animated pictures play (Complex's beacon), Frigate's radars sweep and Dam's water moves as in the release
+
+notes 28 2026-10-01
+GoldenEye levels: hitting a body, wall or object now shows GoldenEye's own white impact puff at any range (HD art in the XBLA look) instead of Perfect Dark's sparks, and wall-hit flashes no longer vanish beyond 4 m (thanks Graslu00)
+
+notes 27 2026-10-01
+GE Plus tank: the barrel no longer passes through walls - it stops against them as in GoldenEye (thanks Graslu00)
+GE Plus tank: the engine sound fades out once you climb out instead of running on in the distance (thanks Graslu00)
+GE Plus, HD look: the rocket launcher no longer shows a gap in its middle after firing or when empty (thanks Graslu00)
+GE Plus Depot, HD look: the rockets on the desk can be seen again (thanks Graslu00)
+GE Plus: weapons lying around sit at GoldenEye's height instead of slightly sunk (thanks Graslu00)
+GE Plus: the mission timer uses GoldenEye's font and sits higher on the screen
+Third person: the camera shows your changes live again while you adjust it in the menu (thanks Parabolee)
+GE Plus: shot-out lights no longer darken the whole room, as in GoldenEye; turn it back on with Extended Options > Video > Shot-Out Lights Darken GoldenEye Rooms. No extra glass sound either (thanks dblaney1)
+GE Plus: the psychosis gun works on GoldenEye's guards
+GE Plus: guards' grenades have GoldenEye's 3-second fuse instead of going off early
+GE Plus Streets: Bond climbs in through the windows as in GoldenEye; other levels get the same rule for their low sills (thanks Graslu00)
+Carrington Institute, XBLA look: no more crash when aiming at the monitors
+Customize Character, XBLA look: no more crash after swapping heads many times
+Report a Problem (F3): reports now list the textures of the rooms around you, to help track down missing or wrong textures (thanks Odeyseis)
+
+notes 26 2026-09-30
+GE Plus: GoldenEye's guard clones happen again on Dam, Bunker 1 and 2, Silo, Archives and Jungle - an unseen guard who hears gunfire sends a clone out of sight, with GoldenEye's limit on how many (thanks Graslu00)
+GE Plus: the shotgun and automatic shotgun hide their side shells one by one as your reserve drops below five, in both looks (thanks Graslu00)
+
+notes 25 2026-09-30
+XBLA look: the file select's New Agent picture stays the original one instead of a red-haired Joanna (thanks Graslu00)
+GE Plus tank: the crosshair stays in the middle of the screen, and in the HD look the shell count shows a tank shell (thanks Graslu00)
+GE Plus Bunker 1 and Surface 2: guards no longer appear right beside a guard you have already seen (thanks Graslu00)
+GE Plus, HD look: destroyed crates and machines crumple and blacken as in the N64 look instead of standing whole and black (thanks Graslu00)
+GE Plus: the All Guns cheat lets you dual wield every gun GoldenEye does, including the Moonraker, shotguns, sniper rifle and launchers (thanks Graslu00)
+GE Plus: the watch laser no longer throws out spent shells, plays a draw sound or kicks when fired (thanks Graslu00)
+GE Plus: the throwing knife makes GoldenEye's sounds, silent from the hand and whooshing as it flies (thanks Graslu00)
+GE Plus: bullet holes and marks on walls fade into the fog with the walls (thanks Graslu00)
+Clip Decals at Edges: bullet holes and blood by the edge of a crate or other object are trimmed instead of hanging in the air (thanks Graslu00)
+GE Plus, HD look: Bond's trigger finger is back on the PP7, silenced PP7, Cougar Magnum and the gold and silver PP7s (thanks Graslu00)
+GE Plus, HD look: both shotguns show all five shells when full (thanks Graslu00)
+GE Plus, HD look: the Golden Gun no longer turns Bond's hand orange, and its gold shines with a reflection instead of flat paint (thanks Graslu00)
+GE Plus, HD look: the rocket launcher has its pistol grip back in first person (thanks dab)
+
+notes 24 2026-09-30
+GE Plus, HD look: GoldenEye's caps and hats sit properly on the HD heads, as on Facility's guards (thanks Odeyseis)
+GE Plus Cuba: in the ending Bond is GoldenEye's size, so he and Natalya line up for the kiss; Bond's body is GoldenEye's own 97% size on every mission (thanks savantique)
+GE Plus Statue Park: knocked-out Natalya by the helicopter lies on the ground instead of floating above it (thanks savantique)
+GE Plus, HD look: the watch detonator shows only the sleeve of the outfit you are wearing, not every outfit's at once (thanks Glazier)
+GE Plus Train, HD look: the riveted plates on the walls are no longer hidden by the wall behind them at some distances (thanks dab)
+GE Plus Aztec, HD look: the exhaust tunnel where the armor lies is no longer blocked by a stray piece of wall (thanks savantique)
+Report a Problem (F3): the report now says which gun you held and your aiming and crosshair options, to help track down crosshair problems (thanks pigtrough)
+
+notes 23 2026-09-30
+GE Plus: shooting out a room's lights darkens its barrels, crates, guards and your gun along with the room, in both looks (thanks dab)
+
+notes 22 2026-09-30
+GE Plus: Report a Problem (F3) can be seen and used over GoldenEye's main menu again (thanks Shockwave S08)
+GE Plus main menu: the cursor moves with either stick and with the D-pad, not just the right stick (thanks Shockwave S08)
+GE Plus: the 007 mode sliders can be dragged again (thanks dblaney1)
+GE Plus main menu: Bond and his outfits come first on the Characters page, and the HD level pictures are the right way up (thanks dick)
+GE Plus: finishing a mission no longer plays a Perfect Dark menu sound
+GE Plus watch: guns on the watch face no longer show their muzzle flash, in either look (thanks dab, thanks savantique, thanks Shockwave S08, thanks dick)
+GE Plus: the watch laser can no longer be held akimbo, and the watch shows GoldenEye's own watch for it (thanks dab)
+GE Plus: mines, gadgets and grenades picked on the watch can be thrown straight away, without a two-second wait
+GE Plus: Silo's telemetry item is named on the watch instead of "Gadget", and the weapon wheel uses GoldenEye's font and capitals (thanks Shockwave S08)
+Akimbo: throwing knives no longer count down below zero (thanks dab)
+GE Plus tank: it fires with GoldenEye's tank sound, and its shells drop in an arc instead of flying straight (thanks dblaney1, thanks savantique)
+GE Plus: the ceiling autoguns' bullets ricochet with GoldenEye's sounds (thanks dblaney1)
+GE Plus Surface: the grate clanks again when it lands on the platform (thanks dblaney1)
+GE Plus Frigate: guards no longer walk or shoot through the closed doors on the upper deck (thanks savantique)
+GE Plus: guards throw grenades where GoldenEye's do, such as at the start of Aztec and by Control's remote mines
+GE Plus Control: Natalya climbs the stairs out of the control room instead of running in circles (thanks savantique)
+GE Plus: the health and armor bars change at once when you are hit, as in GoldenEye (thanks Shockwave S08)
+GE Plus Bunker II: the watch magnet pulls the throwing knives up from the bottom of the drain (thanks savantique, thanks Odeyseis)
+GoldenEye guns: the Cougar Magnum fires as fast as GoldenEye's when you tap the trigger (thanks dblaney1)
+COD Style Aiming: the AR33 is lined up over its carry handle, so its front sight and the target are in view (thanks savantique)
+GE Plus, HD look: the rocket launcher no longer has an extra handle hanging under it (thanks dab)
+GE Plus Aztec: the shuttle's launch flames follow it all the way up instead of fizzling out half way (thanks savantique)
+GE Plus Dam, HD look: the far mountains seen through the gates no longer have holes in them (thanks dab)
+GE Plus Dam, HD look: without the Community Edition the sky is the release's own, with no dark ring over it (thanks dick)
+GE Plus Dam, HD look: the guard huts' windows are see-through streaked glass instead of grey and black stripes (thanks dab)
+HD look: a door window shot out goes with its shards, as on Bunker's cell doors (thanks savantique)
+GE Plus, HD look: doors that slide sideways, like Control's lift doors, go into the wall instead of over it (thanks dab)
+GE Plus Depot, HD look: the wall above the warehouse door is solid instead of showing through a stencil pattern (thanks dab)
+GE Plus Bunker II, HD look: the pillar's shadow in the cell corridor is see-through instead of solid black (thanks Odeyseis)
+GE Plus cast reel: Bond's head sits on his body with no gap at the neck (thanks savantique)
+Customize Character, HD look: heads sit down in the collar of the Dinner Jacket and the other bodies that floated them (thanks savantique)
+XBLA look: half-see-through hair no longer shows the background straight through, the fringe stays thin, and glasses no longer show the sky (thanks Parabolee, thanks dab)
+Glass See-Through: Area 51's lasers fade out and back in again, and switched-off lasers disappear instead of staying lit in the wrong place (thanks savantique)
+Randomizer: in Defection you land in the room the run says instead of always the same one (thanks Odeyseis)
+Randomizer: Maian soldiers bleed green like the other Maians (thanks Odeyseis)
+Menus: English (US) spells color, center and gray the American way; English (UK) keeps the British spellings (thanks Shockwave S08)
+F8 (texture packs on/off) and F6 (XBLA assets on/off) now say so on screen (thanks dick)
+Stage Loader and Load Mods: their descriptions use the small font and fit in the box (thanks Shockwave S08)
+GE Plus watch: the Ratio row is gone, since the PC version keeps the picture's shape by itself (thanks dick)
+GE Plus: GoldenEye's sight shows only while you aim, as in GoldenEye; GE Plus: Crosshair When Not Aiming (Mods: Missions) keeps it up with the gun lowered
+
+notes 21 2026-09-30
+Simulants: new "Simulant AI" option on Dab's Mod's Player page. Modern Movement lets simulants find their way with a map of each arena, so they get stuck far less (most on Warehouse, Area 52 and Grid, and with fast simulants), use ladders, lifts and drops, and step aside for each other in doorways. They still choose what to do the way they always have. Stock is the default and plays exactly as before; GE Plus arenas stay on Stock for now
+Simulants, Modern Movement: the first time you play an arena it builds its map, about a second on most arenas; after that it loads at once
+
+notes 20 2026-09-30
+Updates: the game now tells you on the main menu when a newer build of your channel is out, with Update Now, Later, Skip This Version and a way to turn the notices off (also on the Check for Updates page)
+Updates: Check for Updates can now switch between Stable and Dev: it shows both channels' latest build and backs up your settings and saves before switching. Dev gets fixes first; Stable is the safe fallback
+Stage Loader: going from one mod's map to another's no longer crashes when the first map's mod had its own doors, windows or crates (thanks dab, thanks Chloe)
+GE Plus Bunker II: the consoles no longer look see-through from across the room; anything fading with distance is drawn as one solid shape, in both looks (thanks Odeyseis)
+GoldenEye guns: on Perfect Dark's levels they show GoldenEye's own aiming sight, and in the HD look the release's sharp one instead of the blocky one (thanks Odeyseis)
+Inventory: in the HD look GoldenEye's pistols and knives are shown on their own, with no hand and no muzzle flash (thanks Odeyseis)
+GE Plus: taking a photo with the camera closes the shutter, going black and back, as in GoldenEye (thanks Odeyseis)
+GE Plus: the Moonraker laser held akimbo stays in its own hand instead of stacking on the other gun (thanks dab)
+COD Style Aiming: every gun now comes to the centre as quickly as the laser does (thanks dab)
+GE Plus: the gun in your hand is shaded by the floor you stand on again, easing from one floor to the next as in GoldenEye (thanks dab)
+GE Plus Dam: in the opening shot the truck fades out as it drives over the camera instead of being cut open (thanks dab)
+XBLA look: hair and other soft edges are blended again, so Joanna's fringe no longer covers her face like a solid slab (thanks Parabolee)
+XBLA look: male guards are no longer given Penny's head, which the XBLA release made a woman's (thanks Odeyseis)
+HD look: bullet holes show on doors and objects drawn with the release's models, such as Archives' steel doors (thanks dab, thanks Graslu00)
+Clip Decals at Edges: blood and bullet marks on uneven ground, like Skedar Ruins' sand, follow the ground instead of being cut off in straight lines (thanks Parabolee)
+Randomizer: you are no longer dropped into a pitch-dark room in Deep Sea in the XBLA look (thanks Odeyseis)
+Randomizer and Alerted Guards: women guards sent by the alarm shout in a woman's voice (thanks Odeyseis)
+Randomizer: guards sent after you get through doors shut to them, as in Area 51 Escape, and are no longer sent to lifts an arena does not have, as in Fortress (thanks Odeyseis)
+Area 51 and MP Ruins: with the XBLA release installed they use its fixed collision, so you cannot step through the hangar platform's base and simulants can climb MP Ruins' steep passage
+GE Plus, HD look: Train's dark corridors and the other darker levels (Dam, Depot, Caverns, Silo, Library, Complex, Statue Park, Aztec, Frigate, Surface, Streets) are now about as bright as the N64 look; each HD level builds once more the first time you play it
+GE Plus Depot, HD look: a door that slides up goes into the wall above it instead of being drawn over it (thanks Odeyseis)
+
+notes 19 2026-09-29
+Controllers: a settings save no longer cuts your pad's binds down to just A (D-pad, B, Start and the rest stopped working); binds already cut are put back when the game starts (thanks Parabolee)
+GE Plus, HD look: levels build about twice as fast and are then kept on disk, so after the first time a mission loads in about the time a Perfect Dark level does (thanks Shockwave S08)
+GE Plus, HD look: the watch's text is sized to the face again, so every option fits under its slider (thanks Shockwave S08)
+GE Plus watch: the controller's stick leans only as far as a real N64 stick can (thanks Shockwave S08)
+GE Plus: the ammo counter shows while the next gun comes up, as in GoldenEye, not only once it is raised (thanks Graslu00)
+GE Plus: Bond's hands are emptied when he dies (thanks Graslu00)
+GE Plus Silo: Ourumov takes his briefcase and gun with him when he disappears (thanks Graslu00)
+GE Plus: a thrown key falls and lies on the floor instead of sticking to walls (thanks Graslu00)
+GE Plus: a hit on body armour no longer plays Perfect Dark's shield sound (thanks Graslu00)
+GE Plus Frigate: the engine hum is heard only in the engine rooms (thanks Graslu00)
+GE Plus Frigate: the extra doors GoldenEye never shows are gone (thanks Graslu00)
+GE Plus Train: the flat carriage doors are their proper size (thanks Glazier)
+GE Plus Bunker: the double doors close without a gap (thanks Graslu00)
+GE Plus Bunker: ceiling lights and other light fixtures can be shot out (thanks Graslu00)
+GE Plus Surface: the book crate scatters all twelve books when destroyed (thanks Graslu00)
+GE Plus: doors, objects and guards are shaded by the floor under them, as in GoldenEye, so Silo's doors and Control's keyboards match their rooms (thanks Graslu00, thanks Linkmendez)
+GE Plus: helmets and caps sit at the right height on every head (thanks Graslu00)
+GE Plus Cuba: the credits' looping animations ease back to the start instead of snapping (thanks dab)
+GE Plus Bunker, HD look: the hazard stripes show the wall between the yellow bars, and the grey blotches over the helipad are gone (thanks Graslu00, thanks dab)
+GoldenEye guns: pistol slides move back when fired and spent cases leave the ejection port, in both looks (thanks Graslu00)
+GoldenEye guns: the muzzle flash shows once per shot instead of staying lit for the whole burst (thanks Graslu00)
+GE Plus: the mouse wheel moves on from the detonator instead of snapping back to it (thanks Graslu00)
+GE Plus: the covert modem and plastique show their count in the corner, as in GoldenEye (thanks Graslu00)
+GE Plus, HD look: the DD44 sits where GoldenEye holds it, and the throwing knife and a few other guns sit better (thanks Glazier)
+GE Plus, HD look: the Siberian guard's neck no longer shows a jagged pale edge under another head, such as Mark's (thanks Graslu00)
+Report a Problem (F3): you can now send up to 120 reports an hour
+
+notes 18 2026-09-29
+Randomizer: backing out of Random Mission no longer makes the next GE Plus, Co-Operative, Counter-Operative or Ghost Trials mission start randomized with the roll's guns
+GE Plus Runway: in the tank, next and previous weapon come back round to the tank's shells, with All Guns too (thanks dab)
+Third person: the camera eases away from walls instead of jerking around in corridors and doorways (thanks dab)
+GE Plus, HD look: GoldenEye's pistols are held where GoldenEye holds them, not too high (thanks dab)
+COD Style Aiming: the gun's barrel lines up under the crosshair, so pistols no longer turn their side and the whole hand to you (thanks dab)
+GE Plus, HD look: every GoldenEye gun is drawn on GoldenEye's own model, with GoldenEye's placement, animations and shot origin (thanks dab)
+GE Plus, HD look: GoldenEye guns show their muzzle flash again, at the end of the barrel (thanks dab, thanks Graslu00)
+GE Plus: body armour no longer has a shield's idle shimmer (thanks dab)
+GoldenEye levels: muzzle flashes no longer light up the walls (option: Muzzle Flash Lights GoldenEye Rooms); Perfect Dark's levels keep the flash light (thanks dab)
+GE Plus Dam: diving off the dam puts Bond's guns away, in third person too, with Start Armed on (thanks dab)
+GE Plus, HD look, third person: shots and the Moonraker's laser come from the barrel, not Bond's hand (thanks dab)
+GE Plus, HD look, third person: the rocket launcher is held by its grip (thanks dab)
+GE Plus, HD look, third person: the Moonraker sits in Bond's hand (thanks dab)
+GE Plus Aztec, HD look: the black corner at the top of the shaft is lit like the walls beside it (thanks dick)
+GE Plus Dam, HD look: the water flows smoothly instead of shaking (thanks dab)
+GE Plus, HD look: the military truck has dual rear wheels, as in GoldenEye (thanks dab)
+Customize Character, HD look: Baron Samedi keeps his top hat on another body (thanks dab)
+Customize Character, HD look: no light cracks round the neck when a head is put on another body (thanks dab)
+Customize Character, HD look: Bond's parka no longer shows see-through gaps and dark spikes at the collar under another head (thanks dab)
+Customize Character, HD look: the skin of Bond's own neck no longer shows as a patch under another head (thanks dab)
+Choosing an arena past the end of the list no longer crashes; a stage with no level opens the Carrington Institute instead
+Dump All Assets: an empty file no longer makes the dump read past its end
+Textures: the renderer's texture cache grows with a busy scene instead of swapping pictures in and out, and a few ways a surface could show the wrong picture are closed
+Report a Problem (F3): the report now includes your display mode, refresh rate and recent frame times, to help with stutter reports
+
+notes 17 2026-09-29
+Dam, GE Plus and GoldenEye Arenas: walking into a window of the small bunker stops you at the window instead of lifting you up through its roof (thanks Shockwave S08)
+GoldenEye levels: switching from the HD look to the N64 look mid-mission no longer leaves gaps between the N64 cliffs and sky (thanks Shockwave S08)
+GE Plus: the All Guns cheat gives GoldenEye's own guns first, in GoldenEye's order; Perfect Dark's follow only with Include Perfect Dark Guns on (thanks PCGENE789)
+GE Plus watch: Perfect Dark's guns turn in the middle of the watch face and are sized like GoldenEye's (thanks PCGENE789)
+Grid, XBLA look: the pillars are blue marble as in the XBLA release, not the G5 Building's diamond sign
+
+notes 16 2026-09-29
+GE Plus Aztec: the DAT from the desk goes into your inventory as a gadget, so the mainframe can be started and the mission finished (thanks savantique)
+GE Plus Aztec: the autogun in the guidance server room no longer sees or shoots through crates (thanks savantique)
+GE Plus Statue Park: Natalya is at the helicopter again after a long fight
+GE Plus Statue Park: a destroyed helicopter's rotor winds down and stops (thanks dab)
+GoldenEye Arenas: ammo boxes are GoldenEye's own, not Perfect Dark's purple crate (thanks dblaney1)
+GE Plus Dam and Surface: shots through the officer's chest hit him (thanks dblaney1)
+GE Plus Silo: a guard that has lost sight of you stops shooting at the wall you hid behind (thanks Odeyseis)
+GE Plus Control: running up the metal stairs no longer catches on the steps (thanks savantique)
+GE Plus Dam: the opening shot no longer shows strips of sky between the mountains (thanks dab)
+GE Plus Dam, HD look: no line of blue sky along the tunnel ceiling (thanks dab)
+GE Plus Dam, HD look: no darker patches on the far mountainside by the island; outdoor areas are as bright as in the XBLA release
+GE Plus Statue Park, HD look: no thin black line above the tree line (thanks dab)
+GE Plus Archives, HD look: the fan's shadow under Natalya's room is a see-through shadow, not a solid black shape (thanks Odeyseis)
+GE Plus: an opening shot's caption is in GoldenEye's own larger font
+GE Plus: no flash of the Institute when starting a mission from the folder
+GE Plus watch: holding W/S or the arrow keys moves through the list at a pace you can stop on an item
+GE Plus watch, HD look: the view stays still when switching between the watch's pages
+GE Plus Dam, HD look: the modem box's screen sits inside its frame from every angle
+Classic crosshair: the vertical line is as long below as above (thanks dab)
+GE Plus Runway: the tank's shells fly again instead of going off at the barrel
+GoldenEye guns: a pair a guard drops (like Aztec's two Moonraker lasers) can be picked up and held as a pair (thanks savantique)
+GoldenEye guns: shotgun pellets and damage, knife reach, throwing knife damage, grenade launcher rounds and pair accuracy follow GoldenEye's own numbers (thanks dab)
+GE Plus, HD look: GoldenEye guns are dark gunmetal as in the XBLA release, not silver (thanks dab)
+GE Plus, HD look: the KF7's front sight stands straight on the barrel (thanks dab)
+GE Plus, HD look: the bare hand (slappers) is the XBLA release's own hand, and the white sliver in the palm mid-slap is gone (thanks dab)
+The GoldenEye conversion screen now says GE Plus (the mode's name), not GE-X Plus
+GoldenEye maps are converted again from your ROM, once, the first time you start this version
+
+notes 15 2026-09-28
+GE Plus Cuba credits: Natalya now walks into Bond's arms and they embrace closely, as in GoldenEye (thanks dab)
+GoldenEye X maps from the All in One Mod use the mod's own doors, crates, windows and other props at the right size, so doors no longer draw as stretched wedges or lie across corridors (Train) (thanks dab)
+Esc pauses a match again on GoldenEye Arenas maps; simulants there move around instead of standing where they spawn (thanks ElmoBear)
+While sitting in an Institute chair or sofa, the cancel button (B / right mouse) stands you up; turning off Sit In Chairs (or anything else ending sitting) no longer leaves you stuck inside a sofa (thanks ElmoBear)
+GoldenEye Arenas Archives: the stairwell by the upper landing no longer shows a black hole from above or sky from below
+GoldenEye Arenas Runway: the parked tank no longer has a muzzle flash stuck lit on its barrel (thanks Odeyseis)
+Pause-menu inventory: GoldenEye weapons turn about their own middle at a sensible size; knives lie flat like PD's, mines sit like PD's, the N64-look grenade is grenade-sized, and the N64 look no longer shows Bond's hand and a lit muzzle flash there (thanks Odeyseis)
+Randomizer: fixed two crashes moving to a new map (light glares from the previous map, and landing on a multiplayer arena); guards on GoldenEye Arenas maps open secret wall-doors, use stairs, don't walk off ledges; guards get real guns only (no grenades, mines or knives) (thanks Odeyseis)
+GoldenEye Complex HD look: the rusty pit floors no longer creep like water (thanks Odeyseis)
+GoldenEye maps are converted again from your ROM, once, the first time you start this version
+
+notes 14 2026-09-28
+Customize Character: a GoldenEye body worn with a GoldenEye head now stands on GoldenEye's own skeleton and at GoldenEye's own size from your ROM, like the mission guards, so heads sit on a proper neck (thanks dab, thanks dblaney1, thanks Parabolee)
+GE Plus: Surface II's (and Dam's) opening shots use GoldenEye's own opening fog, so the dish is no longer lost in dark red (thanks dab)
+GE Plus Cradle: Bond stays hanging under the helicopter to the end of the ending instead of drifting straight up on his own (thanks dab)
+GoldenEye HD look: Caverns' water ripples and drifts like GoldenEye's, and Dam's HD reservoir drifts GoldenEye's way (thanks dab)
+Mods: Camera no longer turns the screen black in missions, and the pages you turn to afterwards no longer sit on a black background (thanks Parabolee)
+Mods: turning the pages quickly past Mods: Camera no longer unpauses the game or lets the controls move you behind the menu (thanks Parabolee)
+
+notes 13 2026-09-28
+GoldenEye heads on GoldenEye bodies sit on a proper neck instead of sinking into the collar (thanks dab, thanks dblaney1)
+Valentin's head no longer grows a bump on top and sits at the right height on every body (thanks Parabolee)
+The see-through crack at the back of Trevelyan's neck is gone (thanks dab)
+The female scientist's HD neck no longer shows a gap under the chin (thanks dab)
+In the credits after the Cradle, the jungle plants no longer cover Bond and Natalya (thanks dab, thanks Linkmendez)
+Start Armed no longer puts a gun in Bond's hand during the credits (thanks dab)
+The credits roll scrolls smoothly, and rows leaving the top of the screen no longer draw streaks in the N64 look (thanks dab)
+New: EXTRA > Cinema: the Cradle's page has Credits, GoldenEye's end credits and cast (thanks dab)
+GE Plus Cradle: far railings no longer show through the girders in front of them, and the walkway's near railing is back (thanks Linkmendez)
+Thrown knives come to rest on the floor instead of bouncing and rattling forever (thanks dab)
+GoldenEye's grenade launcher turns its drum as it fires and shows its muzzle flash (thanks raffine52)
+GoldenEye's Cougar Magnum cocks its hammer and turns its cylinder when fired (thanks raffine52)
+Randomizer: guards now reach you on GoldenEye Arenas' Complex (thanks Odeyseis)
+Randomizer: walking out of G5 Building's exit no longer freezes you or marks the room's objective (thanks Odeyseis)
+Randomizer: you no longer land in pitch-black rooms (Deep Sea) (thanks Odeyseis)
+New: Randomizer: bigger rooms, the level outside the room tinted like King of the Hill, and guards walk in through the doors (all three switchable on Randomizer Options) (thanks Parabolee)
+Fixed a crash when using spectator mode in third person with a character picked in Customize Character (thanks Parabolee)
+Pressing the Enhancements or Next Texture Pack key several times shows only the latest setting (thanks Parabolee)
+The texture dump key saves textures shown with the XBLA release's art, such as the Carrington Institute terminal screen (thanks dab)
+New: HD Assets checkbox and key (Mods: Display) turns texture packs and XBLA assets off and on together, separately from Enhancements (thanks Parabolee)
+New option (Mods: Missions, off by default): GE Plus: Perfect Dark Death Animations, alongside GoldenEye's own (thanks Odeyseis)
+Vulkan: if it cannot start, the game now falls back to OpenGL instead of crashing
+
+notes 12 2026-09-28
+Randomizer: enemies now spawn and hunt you on GoldenEye Arenas maps (Statue Park, Facility, Bunker, Cradle, Temple and the rest) (thanks Odeyseis)
+Randomizer: you carry only what you pick up - a starting kit at the start of the run, no map adds its own guns after that, and carried guns no longer disappear after many rooms (thanks Odeyseis)
+Randomizer: Maian soldiers spawn with Maian heads (thanks Odeyseis)
+Randomizer: on GoldenEye maps the enemies are GoldenEye's own soldiers with GoldenEye faces (thanks Odeyseis)
+GoldenEye maps: Perfect Dark guns sound like Perfect Dark again - shots, reloads, impacts, ricochets and casings (thanks Odeyseis)
+GE Plus: ladders no longer grab you from the top, and running across a hatch drops you in - as in GoldenEye (thanks Odeyseis)
+Mods: Camera no longer unpauses the game or lets the controls move you while it is open (thanks Parabolee, thanks Odeyseis)
+GE Plus: the multiplayer pause menu stops your movement, aiming and firing while it is open (thanks ElmoBear)
+Mods: Missions: the GE Plus options have their own group (thanks ElmoBear)
+Thin sky-coloured lines no longer show where walls meet floors and ceilings (thanks dab)
+GE Plus HD: no more dark lines along Surface's snow drifts (thanks Odeyseis)
+Third-person camera no longer passes through slanted walls (thanks dab)
+GoldenEye characters: one missing or broken XBLA character now shows its N64 model from your ROM instead of a Perfect Dark stand-in
+
+notes 11 2026-09-28
+Customize Character: filter boxes for GE XBLA, GE N64, PD N64 and PD XBLA characters, so the one you want is easier to find (thanks dab)
+Customize Character: Match Head to Body puts a body's own head back on it
+Customize Character: Trevelyan, Natalya, Xenia, Ourumov, Boris, Valentin, May Day, Jaws, Oddjob and Baron Samedi have their own heads in the head list, and Trevelyan (006) wears his own face in the HD look (thanks dab)
+GE HD characters: no more pale band and spiky seam at the back of the neck (thanks dab)
+GE characters: a GoldenEye head on another body gets a smooth neck in its own skin colour instead of spiky pieces of the body's (thanks dab)
+Heads of one game on bodies of the other sit at the right height instead of floating or sinking into the collar (thanks dab)
+
+notes 10 2026-09-28
+Institute, Sit In Chairs: you sit on the sofa's cushion instead of sinking into it, at its ends with your arm on the armrest (thanks dab)
+
+notes 9 2026-09-28
+New: Dump All Assets also dumps GoldenEye's N64 and XBLA textures and models, each in a folder of its own (thanks dab)
+GE Plus Streets: the jeeps are solid, you no longer walk through them (thanks dab)
+GE Plus Streets: the mission no longer fails for civilian casualties while the opening plays (thanks dab)
+GE Plus: the Carrington Institute's music no longer plays over the folder's theme (thanks dab)
+GE Plus Frigate, HD look: the ship's reflection fades into the sea instead of standing as a second hull under the boat (thanks dab)
+GE Plus Control: the autoguns no longer see and shoot you through walls (thanks savantique)
+GE Plus Jungle: Bond keeps the gun he walked into the lift with in the ending (thanks savantique)
+GE Plus: the gun on the watch no longer shows its muzzle flash (thanks savantique)
+GoldenEye guns, HD look: only the rocket launcher is unmirrored in the left hand; the others look as before (thanks dab)
+GoldenEye guns, HD look: Joanna and other Perfect Dark characters hold GoldenEye's pistols and knives in their own hands, not Bond's glove (thanks dab)
+GoldenEye guns: switching the XBLA look fixes the left hand's gun at once, no weapon swap needed (thanks dab)
+GoldenEye guns: the ZMG's muzzle flash no longer turns the whole screen grey (thanks dab)
+Far guards fading into the fog are no longer see-through, their guns no longer show through their bodies (thanks dab)
+Spectating: no more footsteps from the flying camera (thanks dab)
+XBLA look: redrawn font packs no longer garble every menu (thanks Parabolee)
+XBLA look: the menu font's small letters like s and r sit on the line at the right size (thanks savantique)
+Menus: leaving Mods: Camera no longer leaves a ghost of its page behind the other menus (thanks Parabolee)
+
+notes 8 2026-09-27
+GE Plus: guards wear their hats again, and a shot hat flies off as in GoldenEye (helmets ring and stay on) (thanks dab)
+GE Plus: levels no longer draw other games' pictures on their walls, like faces in Streets' windows or the Institute's floor in Egyptian
+XBLA look: HD textures and texture packs stay loaded all level, even after F9, like on the Defection rooftop (thanks Parabolee)
+Defection, XBLA look: the skyline towers keep their HD art instead of a red poster, with or without a texture pack (thanks Chloe)
+GE Plus: the KF7 is drawn whole in first person, and so are the Cougar's frame and the Moonraker's side holes (thanks dblaney1)
+GE Plus Dam: in the N64 look the sky no longer turns black at some angles (thanks Linkmendez)
+GE Plus Statue Park, HD look: the Community Edition's storm sky instead of the N64 one (thanks dab)
+GE Plus, HD look: desks, glassware, Statue Park's gate, the card boxes, the disc reader and Streets' buildings use the HD models (thanks dab)
+GE Plus Facility: Ourumov counts all the way down before he fires, the subtitles no longer fall behind (thanks dab)
+GE Plus folder, HD look: the lion, crown and unicorn crest shows whole (thanks dab)
+GE Plus Cinema: F3 works during a cinema, and Escape stops typing instead of leaving the cinema (thanks dab)
+Customize Character: GoldenEye heads sit on the body instead of floating above it in the classic look
+Customize Character: Bond's boiler suit and similar bodies have one pair of hands, not two
+Third person: walls no longer cut you to first person; your character fades out as the camera gets close (thanks dab)
+Third person: new Camera Body Fade setting (replaces Camera Minimum Distance) sets how close the camera gets before your character is gone
+Third person: the camera holds still while the game is paused (thanks dab)
+Perfect Menu: after a GE Plus mission the menu's background shows the Institute instead of black
+
+notes 7 2026-09-27
+GE Plus Jungle: with Disable Fog on, Xenia no longer comes for you the moment the mission starts
+GE Plus Statue Park: Mishkin and his squad arrive even with Keep Bodies turned up (thanks Glazier)
+GE Plus Egyptian: Baron Samedi no longer blows himself up; GoldenEye's explosions do no harm for their first moment (thanks Linkmendez)
+GE Plus Egyptian: the temple goes dark after Baron Samedi's second appearance, as in GoldenEye (thanks Linkmendez)
+GE Plus: Trevelyan runs at the end of Caverns, and every "run to" order in GoldenEye's missions is a run again (thanks Linkmendez)
+GE Plus Archives: the magazine beside the PP7 in the interrogation room gives it ammunition (thanks Linkmendez and savantique)
+GE Plus: Natalya no longer bounces while she lies by the helicopter (thanks Linkmendez, savantique and Glazier)
+GE Plus Statue Park: the helicopter stays standing, blackened, after it blows up, instead of a few floating pieces (thanks Linkmendez)
+GE Plus: finishing the Cradle plays GoldenEye's credits in Cuba, then the long cast reel (thanks Linkmendez)
+GE Plus Cradle: the Cinema page plays the real ending with Trevelyan, and in the HD look the platform is drawn from underneath (thanks dab)
+GE Plus Aztec: the shuttle launches on a column of fire and smoke (thanks dab)
+GE Plus Surface 1: Bond keeps his gun in the ending (thanks dab)
+GE Plus Streets: Bond appears in the ending even when you finish in the tank (thanks Linkmendez)
+GE Plus Streets: the jeeps stand on the road instead of sunk into it (thanks Linkmendez)
+GE Plus Depot and Train: the garage walls and the rest of the level are drawn at every angle (thanks Linkmendez and Glazier)
+GE Plus Aztec: stepping sideways off the ladder no longer walks you out of the level (thanks Linkmendez)
+GE Plus Facility: coming down from the vents into the toilets no longer lets you through the stall walls
+GE Plus: the Cougar Magnum fires after GoldenEye's short delay, and no longer flashes a drum (thanks raffine52)
+GE Plus: Bond's gun is black in the gun barrel opening, as in GoldenEye (thanks dab)
+GE Plus, HD look: the throwing knife sits in the hand properly (thanks savantique)
+GE Plus: shooting a guard's gun makes him yelp and flinch, as in GoldenEye (thanks Odeyseis)
+GE Plus: bullet holes are GoldenEye's own, and the release's in the HD look (thanks Odeyseis)
+GE Plus, HD look: the watch's inventory shows the HD guns, bare and centred (thanks Glazier)
+GE Plus: objectives complete as a, b, c, as GoldenEye and the watch have them (thanks dblaney1)
+GE Plus: GoldenEye's synth bass plays again (Runway, Surface, Jungle and more) (thanks dblaney1)
+GE Plus watch: the PC control style names every button (thanks dab)
+GE Plus Frigate, HD look: the sea is the Community Edition's water (thanks dab)
+GE Plus Egyptian, HD look: the pool in the pillared hall has its water (thanks dab)
+GE Plus: no Perfect Dark glare around lights and no sun flares on GoldenEye's levels (thanks Linkmendez)
+GE Plus, HD look: guards stay drawn as far as the level is drawn (thanks savantique)
+Texture packs: textures no longer drop out until a reload, and saving textures (Dump Textures) no longer stutters the game (thanks Parabolee)
+Texture packs: a pack's own copy of the XBLA fonts is used (thanks Parabolee)
+Texture packs: the next-pack key shows the pack's name (thanks Parabolee)
+XBLA look: the dataDyne sniper's visor is tinted glass (thanks Odeyseis)
+XBLA look: Villa's and Crash Site's sun sits on the sun in the sky (thanks Parabolee)
+XBLA look: wounds are smaller, so they sit where you hit (thanks savantique)
+New option: Flash Lighting (Extended Video Options), to turn off the light from muzzle flashes and explosions, everywhere or only on GoldenEye's levels (thanks dblaney1)
+New option: Enhancements On/Off under Settings Preset, and a key for it, to switch to the vanilla game and back (thanks Parabolee)
+Mods: Camera: the level plays live behind the menu while you change the 3rd-person camera, and the menu fades while you move a slider (thanks Odeyseis)
+Spectator mode is the CamSpy (thanks Parabolee)
+A mod whose model has no bounding box no longer crashes the level it is in
+GE Plus converts your GoldenEye ROM once more on the next start, for the credits, bullet holes, Egyptian and the Archives magazine
+
+notes 6 2026-09-27
+GE Plus Facility: Trevelyan no longer shoots at a wall; the alarm squad he is firing at comes down to him instead of crawling along behind it (thanks Parabolee)
+GE Plus: walking up stairs is smooth again, and climbing onto Facility's conveyor belt eases up instead of snapping to the top (thanks dab)
+GE Plus, HD look: monitor programmes fill the HD screens in Facility and Silo instead of spilling over the frame and flickering (thanks Parabolee)
+Investigation: with a texture pack, the terminal screens no longer spill over their frames (thanks Parabolee)
+GE Plus, HD look: the watch is the HD arm and Omega watch, and the remote mine detonator shows GoldenEye's watch instead of a raised arm
+GE Plus watch: the DD44 shows its whole barrel on the inventory page (thanks dab)
+Customize Character lists every body and head again, not only the ones unlocked in the Combat Simulator (thanks Parabolee)
+Customize Character: GoldenEye's heads are framed properly instead of zoomed in too far (thanks Parabolee)
+Natalya's Jungle outfit no longer has a hole by her ear (thanks Parabolee)
+GE Plus: your first-person hands wear the sleeve and skin of the character you are playing (thanks Parabolee)
+N64 look: after changing character, the first-person hands no longer keep the last character's sleeve
+GE Plus, HD look: lettering on crates, walls and signs no longer sits on a black box, and CTON no longer vanishes as you walk up to it (thanks Parabolee)
+GE Plus, HD look: Bunker's logos and plaques and Frigate's floor arrows no longer flicker through their walls (thanks dab and savantique)
+GE Plus, HD look: Statue Park is the release's own HD Statue Park (thanks dab)
+GE Plus Facility: the windowed doors are see-through glass again, in both looks
+GE Plus Silo, HD look: the signs show their whole picture instead of a quarter of it
+GE Plus Frigate, HD look: the bridge windows no longer show a grey wedge (thanks savantique)
+GE Plus, HD look: no more sky showing through Bond's parka hood (thanks dab)
+GE Plus Facility: with Disable Fog on, the gas no longer leaves a green wall in the distance after it clears (thanks Parabolee)
+GE Plus: the D5K's silencer and the rocket launcher are drawn from every side (thanks dab)
+GE Plus Runway: the tank's shell leaves from the end of the barrel (thanks dab)
+GE Plus, HD look: the HUD's ammunition pictures are the sharp HD ones
+GE Plus Facility: in the N64 look the gas tanks no longer vanish just outside the door (thanks dab)
+GE Plus, HD look: the lettering on guns held in the left hand reads the right way round (thanks dab)
+Pause menus: the blurred picture behind the menu no longer stands a little off the view (thanks dab)
+GE Plus: no flash of the Carrington Institute between the end of a mission and its report
+GE Plus folder with a mouse: the HD crosshair is sharp, the system pointer is hidden, and the pointer no longer jumps to a button on every new page
+GE Plus: the difficulty page ticks each difficulty you have completed; GoldenEye's locked mission order is an option (Mods: Missions, GE Plus: Locked Progression), off by default (thanks Parabolee)
+GE Plus: body armour says body armour when picked up, and hits on it flash red as in GoldenEye instead of the Perfect Dark shield shimmer (thanks dab)
+GE Plus: ammunition gives GoldenEye's grenades, mines and knives, not Perfect Dark's
+GE Plus Bunker 2: the watch magnet hums and pulls the key in after a second, as in GoldenEye
+Combat Simulator, Area 52: simulants no longer get stuck at the bridge (thanks Parabolee)
+GE Plus, HD look: the folder menus fit a wide screen without the Community Edition
+Windows: with the Community Edition zip beside the Perfect Dark release in added-content, the Perfect Dark release is used again (Agent 4 is back)
+GE Plus converts your GoldenEye ROM once more on the next start, for the glass doors and the difficulty ticks
+
+notes 5 2026-09-26
+GE Plus Statue Park: Trevelyan comes to meet you at the statue instead of circling out of reach, and the mission can be finished (thanks Glazier)
+GE Plus Facility: Bond no longer clips through the vents; he waits at the mouth until he has crouched, as in GoldenEye
+GE Plus Dam: a ladder that left the screen blue or black could not be made to happen again here; the game now catches it, keeps you on your feet and notes it in the log
+GE Plus Cradle: guards open the doors instead of walking through them
+GE Plus Surface: shot padlocks crumple as they do in GoldenEye (thanks Linkmendez)
+GE Plus Bunker 2: the hanging monitors hang where they should (thanks Glazier)
+GE Plus Dam: no more bright sky showing through the seams of the mountains; on every level the clouds now fade into the horizon as on the N64
+GE Plus Frigate: the ship's bridge no longer shows through its front wall in the opening shot (thanks Linkmendez)
+GE Plus: mines are GoldenEye's own, and in the HD look a mine stuck to something sits on its surface
+GE Plus: the camera, GoldenEye key, covert modem and plastique leave the hand empty, as in GoldenEye (thanks Linkmendez)
+Mods page: after binding a key the row can be selected again, instead of starting the bind prompt over
+GE Plus, HD look: GoldenEye's characters show blood marks where they are shot, and a head shot leaves a smaller wound on any HD head (thanks Glazier)
+GE Plus: the watch looks, scales and works as GoldenEye's, page by page, and on a wide screen the arm and hand stay in view
+GE Plus: a thrown knife flies as GoldenEye's does, and the next one comes up as quickly as in GoldenEye
+GE Plus Statue Park: GoldenEye's scripted shots at Natalya are back, as when the helicopter blows before you reach her, and the same scripted hits return in Facility, Frigate, Depot and Train
+GE Plus converts your GoldenEye ROM once more on the next start, for GoldenEye's own mines and scripted hits
+
+notes 4 2026-09-26
+GE Plus Dam: the tower ladders no longer lift you to the top in one jump (thanks dab)
+GE Plus Dam: the tunnel under the dam no longer turns into sky at one spot (thanks dab)
+GE Plus: shots hit what GoldenEye's surfaces are made of, so Dam's doors take bullet holes and only their windows ring like glass (thanks dab)
+GE Plus Streets: the first guards shot keep their blood pools, and the same goes for every GoldenEye level
+GE Plus: lights can be shot out, which darkens the lamp and its room's other lamps, in both looks (thanks dab)
+GE Plus Caverns, HD look: the eye and iris doors open leaf by leaf instead of swinging out whole (thanks dab)
+GE Plus Dam, HD look: the modem box's screen is no longer half grey (thanks dab)
+GE Plus Archives, HD look: the light shafts are see-through and fade as in the release (thanks dab)
+GE Plus Jungle, HD look: no more dark dashes and rims round the vines and leaves (thanks dab)
+GE Plus, HD look: the release's pink placeholder plants wear the level's own leaves (thanks dab)
+GE Plus, HD look: the Moonraker Laser's flash no longer shows when it is not firing (thanks dab)
+GE Plus, HD look: GoldenEye's guns sit in Bond's hand in third person, like the Moonraker Laser (thanks dab)
+GE Plus, HD look: the Moonraker Laser is held in the right place in first person, one or two at once (thanks dab)
+GE Plus, N64 look: the throwing knife is drawn back and thrown (thanks dab)
+GE Plus: a single gun stays single after the watch instead of coming back as a pair (thanks dab)
+GoldenEye's women, like Natalya and Xenia, yelp and die in a woman's voice (thanks dab)
+XBLA look: Agent 4 no longer shows the inside of his helmet up close (thanks dab)
+Third person: bodies no longer shake at a slow run (thanks dab)
+GE Plus, HD look: the ammo display is the release's own, with its pictures and lettering (thanks dab)
+GE Plus missions: dying plays GoldenEye's death replay (thanks dab)
+GE Plus: unarmed on a GoldenEye level is GoldenEye's own slap, hand and all (thanks dab)
+Third person: a long fall, like Dam's bungee jump, is watched through Bond's eyes until he lands (thanks dab)
+GE Plus converts your GoldenEye ROM once more on the next start, for the slapping hand
+
+notes 3 2026-09-26
+GE Plus Bunker: Bond climbs the stairs in the ending instead of running through them (thanks dab)
+GE Plus Statue Park: the ending in the Cinema has Trevelyan and his two troops (thanks dab)
+GE Plus Depot: the ending plays out, with Bond shooting the guards on the train (thanks dab)
+GE Plus Silo: Bond holds his gun in the ending's lift, then puts it away as in GoldenEye
+GE Plus Aztec: the shuttle is there in the N64 look, and it blasts off in the ending in both looks (thanks dab)
+GE Plus Cinema: the level waits while the intro shots play, so Archives' interrogation no longer starts early (thanks dab)
+GE Plus Jungle: Natalya no longer keeps shooting at Bond (thanks dab)
+GE Plus Dam: the truck stays on its road after a long frame, such as the one Report a Problem takes (thanks Odeyseis)
+GE Plus Dam: the reservoir's water moves as in GoldenEye, in both looks (thanks dab)
+GE Plus Cradle: walking along the walkways no longer bounces you into the air (thanks dab)
+GE Plus Cradle, HD look: the stairwell landings and their shadows no longer flicker when the camera turns (thanks dab)
+GE Plus, HD look: N64 parts no longer show inside HD props, like Dam's truck wheels and Surface's shimmering dish (thanks dab)
+GE Plus, HD look: the rocket launcher keeps its back half after firing (thanks Odeyseis)
+GE Plus, N64 look: the hunting knife swings when it slashes (thanks dab)
+GE Plus: guns on the watch are drawn at GoldenEye's size, so the DD44's barrel shows (thanks Odeyseis and dab)
+GE Plus: the watch's inventory list scrolls as in GoldenEye, and the watch's text no longer covers the gun
+GE Plus: every GoldenEye gun fires at GoldenEye's own rate; the Shotgun no longer pumps and the Cougar Magnum no longer kicks
+GE Plus Train: the watch laser is Bond's watch, is named Watch Laser, and fires from the watch with GoldenEye's own stats and charge
+GE Plus: the Watch Magnet no longer shows a giant floating watch
+GE Plus Runway: the plane can be boarded from its door to end the mission
+GE Plus: the Characters page and themed simulants are GoldenEye's own characters, wearing GoldenEye faces
+Combat Simulator: GoldenEye's characters are in the lists with the GoldenEye ROM alone, no XBLA release needed
+GE Plus no longer takes anything from GoldenEye X, and says so instead of opening while GoldenEye X is the loaded mod
+GE Plus, HD look: the Monitor Programmes TVs play their programmes (thanks dab)
+GE Plus, HD look: the folder's pictures are no longer cut off at the right, like the OHMSS title and the crest (thanks dab)
+Third person: crouching on GE Plus levels lands the body at once instead of floating down slowly (thanks Odeyseis)
+Third person: holding a mission gadget, like Dam's covert modem or Surface II's remote mine, no longer fails the objective (thanks Odeyseis)
+Third person: shots land where the crosshair is, so the firing range scores bull's-eyes and zone 2 again (thanks Odeyseis)
+Third person: grenades, mines and other throws aim at the crosshair
+Defense, XBLA look: the lift's side panels and the lamp housings are no longer see-through (thanks Parabolee)
+Detail Textures: textures no longer draw stretched streaks, like the rock band on Defense (thanks Parabolee)
+Problem reports and crash reports include your video settings
+
+notes 2 2026-09-26
+GE Plus Bunker: the GoldenEye key is named when picked up, the key analyser reads it, and its objective completes (thanks savantique)
+GE Plus: security cameras sweep, face the right way, and one shot in the lens destroys them (thanks savantique and Odeyseis)
+GE Plus: guards on patrol set off on their routes instead of standing frozen at their posts (thanks savantique)
+GE Plus: a headshot does GoldenEye's damage, so Ourumov and Trevelyan run off instead of dying at once (thanks savantique)
+GE Plus Silo: Bond puts his gun away in the ending (thanks savantique)
+GE Plus Cradle: Trevelyan no longer climbs the ladder at the end, and Bond can climb down it
+GE Plus: picking up a gun no longer says you got a double, and the guns GoldenEye gives in pairs come as pairs
+GE Plus Facility: the conveyor belt escape works, and shot gas tanks give off GoldenEye's poison cloud (thanks savantique)
+GE Plus: mines work as in GoldenEye - one in the hand, and remote mines are set off with the watch's detonator (thanks savantique)
+Akimbo: picking up a second of any weapon makes a pair, in GE Plus missions too
+GE Plus Runway, HD look: the tank's barrel turns with its turret (thanks savantique)
+GE Plus Runway: tank shells fire at GoldenEye's rate and no longer blow up in mid-air (thanks savantique)
+GE Plus Runway: the heavy gun emplacements wake up and fire, with their HD models in the HD look (thanks savantique)
+GE Plus Surface, HD look: the toy car has its texture and windows (thanks Odeyseis)
+GE Plus Silo, HD look: the satellite's panels reflect instead of showing black squares (thanks savantique)
+GE Plus, HD look: Facility's computers and other mission props that were still N64 models now use their HD models
+GE Plus Facility, HD look: the gas tanks use their HD model, grey with the release's reflection
+GE Plus, HD look: guards hold the HD sniper rifle, and the player's sniper rifle is the right size (thanks Odeyseis)
+GE Plus, HD look: characters' heads no longer come apart from their bodies at the neck (thanks savantique)
+GE Plus Facility, HD look: the door console's screen no longer flickers with a spiral patch (thanks savantique)
+GE Plus Dam, HD look: the modem monitor shows its screen, and the gate switch lights red and green
+GE Plus Dam, HD look: the white patches on the ground by the truck park and the white pyramid in the server room are gone
+GE Plus Dam, HD look: the gate in the opening cutscene is drawn
+GE Plus Dam: zooming the sniper rifle no longer shows flat blue shapes over the mountains or sees past the fog
+GE Plus Runway, HD look: no more sky showing through gaps round the door to the Facility (thanks savantique)
+GE Plus, HD look: distant windows turn dark grey as in the N64 look instead of solid blue (thanks savantique)
+GE Plus, HD look: aiming shows the GoldenEye XBLA release's own crosshair
+GoldenEye guns on Perfect Dark maps: the rocket launcher fires its own rocket, and the guns use their own sounds and models
+Extraction, XBLA look: characters are always drawn in full detail, with no missing torsos at a distance (thanks savantique)
+Blood splats and bullet holes stop at the edge of the surface they land on (Clip Decals at Edges, on by default) (thanks Parabolee)
+Chicago, Air Base, Crash Site: lights and the sun no longer glare through walls (thanks Parabolee)
+Chicago: the patrol robot's shots no longer freeze in mid-air (thanks Parabolee)
+Chicago: the windows that showed the sky have their glass (thanks Parabolee)
+Villa, XBLA look: the wine bottles' labels show (thanks Parabolee)
+G5 Building, XBLA look: the BAFTA award no longer shows the N64 face through the XBLA one (thanks Parabolee)
+GoldenEye X: tracers and sparks of the KF7, Klobb, Phantom, AR33 and Golden PP7 have GoldenEye X's colours (thanks dblaney1)
+GoldenEye X: the silenced PP7 no longer behaves like a chargeable Mauler
+Multiplayer pause: Combat Simulator matches use Perfect Dark's pause again, and GE Plus matches show GoldenEye's readably
+New: Check for Updates shows what an update fixes, and the main menu shows it once after updating
+
+notes 1 2026-09-26
+GE Plus: guards in converted missions aim at Bond and can hit him (thanks Odeyseis)
+GE Plus Facility: alerted guards no longer get stuck on the stairs (thanks Odeyseis)
+GE Plus Facility, HD look: bullets go through the gaps in the railings (thanks savantique)
+GE Plus Facility, HD look: scientists' coats no longer show grey flaps (thanks Odeyseis)
+GE Plus, HD look: the door consoles' green and red light works again (thanks Odeyseis)
+GE Plus Surface, HD look: the release's own daytime sky is back (thanks Odeyseis)
+GE Plus Surface II: the fog matches the sky, the white patch by the cabins is gone, and the satellite dish no longer pops in (thanks Odeyseis)
+GE Plus: parked helicopters' rotors turn (thanks Odeyseis)
+GE Plus Cradle: Trevelyan runs his route and falls at the end, so the mission can be finished (thanks LINKmendez)
+GE Plus Egyptian: the fountain no longer makes the rest of the level vanish (thanks LINKmendez)
+GE Plus: automatic guns track and fire again (Egyptian and ten other missions), and the Golden Gun sits in its case (thanks LINKmendez)
+GE Plus Bunker, HD look: the plaques and vents no longer flicker into patches of rock and brick (thanks savantique)
+GE Plus Silo, HD look: the consoles show their screens instead of a spiral (thanks savantique)
+GE Plus: a crash while GoldenEye music played on the folder screens is fixed (thanks savantique)
+Investigation, XBLA look: the wall terminals' screens fit their frames and hold up close (thanks Parabolee)
+Investigation, XBLA look: the SECTOR THREE door lettering shows from a distance instead of popping in (thanks Parabolee)
+Extraction: walls and the bar counter no longer turn see-through, with or without night vision (thanks Parabolee)
+Quick Weapon Swap: the left hand holds two-handed guns after a swap, with no ghost gun flickering (thanks Parabolee)
+New: Mods: Display > Glass See-Through keeps distant windows partly clear instead of black (thanks Parabolee)
+Stage Loader: GoldenEye X maps played without the mod have their own objects, sky and GoldenEye weapon sets again (thanks dblaney1)

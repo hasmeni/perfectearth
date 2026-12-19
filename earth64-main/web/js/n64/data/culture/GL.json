@@ -1,0 +1,61 @@
+{
+  "v": 1, "iso2": "GL", "name": "Greenland",
+  "languages": [
+    { "code": "kl", "name": "Greenlandic (Kalaallisut)", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "da", "name": "Danish", "script": "Latn", "dir": "ltr", "role": "secondary" }
+  ],
+  "regions": [
+    { "name": "Nuuk", "bbox": [-51.8, 64.15, -51.65, 64.22], "languages": ["kl", "da"], "bilingual": "stacked", "notes": "only real town centre; concrete blocks plus coloured houses; Greenlandic and Danish street names" }
+  ],
+  "bilingual": "stacked",
+  "numerals": "western",
+  "streetSign": {
+    "pattern": "{name}", "prefixes": [], "suffixes": ["vej", "aqqutaa"],
+    "notes": "Street plate design not found in a source; colours left out. Nuuk names: Aqqusinersuaq (main street), Imaneq, Hans Egedesvej. In small towns houses carry B-numbers painted on the wall (field knowledge)."
+  },
+  "traffic": {
+    "convention": "vienna", "stop": "STOP", "speedUnit": "kmh", "drivingSide": "right",
+    "notes": "Danish-style signs (field knowledge). No roads between towns."
+  },
+  "shops": {
+    "density": 0.1,
+    "styles": ["painted sign", "individual letters"],
+    "blade": 0.05, "neon": 0.0,
+    "colors": ["#ffffff", "#c8102e", "#2d5f9a"],
+    "notes": "One or two general stores per settlement, a kiosk, the hunters' market for fish and meat."
+  },
+  "vocab": {
+    "shop": ["Pisiniarfik", "Butik"], "hospital": ["Napparsimavik", "Sygehus"], "school": ["Atuarfik", "Skole"],
+    "church": ["Oqaluffik", "Kirke"], "police": ["Politiit", "Politi"], "post": ["Allakkerivik", "Post"],
+    "museum": ["Katersugaasivik", "Museum"], "airport": ["Mittarfik", "Lufthavn"], "harbour": ["Umiarsualivik", "Havn"]
+  },
+  "translit": { "Nuuk": "Godthåb", "Sisimiut": "Holsteinsborg", "Ilulissat": "Jakobshavn", "Qaqortoq": "Julianehåb", "Aasiaat": "Egedesminde", "Tasiilaq": "Ammassalik" },
+  "shopNames": ["Pisiniarfik", "Kiosk Nuuk", "Kalaaliaraq", "Café Inuit", "Butik Qaqortoq"],
+  "streetNames": ["Aqqusinersuaq", "Imaneq", "Qullilerfik", "Hans Egedesvej", "Tuapannguit"],
+  "brandsGeneric": ["red Danish-style post box with P", "bright coloured timber houses on rock", "sled dogs", "above-ground pipes"],
+  "props": [
+    { "id": "post_box", "desc": "red post box in Danish style with a large 'P' on top (blue since 2021 claimed but not verified)", "where": "outside the post/store", "per100m": 0.03, "colors": ["#c8102e", "#f8c300"], "size": [0.4, 0.3, 0.6], "priority": 2 },
+    { "id": "boardwalk", "desc": "wooden boardwalks and stairs over bare rock between houses", "where": "everywhere in towns", "per100m": 3, "colors": ["#7a5a3a"], "size": [1.2, 5, 0.3], "priority": 1 },
+    { "id": "utility_pipe", "desc": "insulated water and heating pipes running above ground in boxed wooden or metal casings", "where": "between houses", "per100m": 2, "colors": ["#9a9a9a", "#6b4a2b"], "size": [0.4, 10, 0.4], "priority": 2 },
+    { "id": "fish_drying_rack", "desc": "wooden racks with drying fish", "where": "beside houses, harbour", "per100m": 0.3, "colors": ["#6b4a2b"], "size": [2, 1, 2], "priority": 3 },
+    { "id": "flag_pole", "desc": "Greenlandic flag (white over red, counter-coloured disc)", "where": "houses, public buildings", "per100m": 0.2, "colors": ["#ffffff", "#c8102e"], "size": [0.1, 0.1, 7], "priority": 3 }
+  ],
+  "vehicles": {
+    "twoWheelers": 0.0,
+    "iconic": ["dog sleds", "snowmobiles", "small boats with outboards", "pickups", "red planes and helicopters"],
+    "plate": "'GR 12 345' or 'GL 12 345', black on white and red (Danish style), no EU band"
+  },
+  "lively": [
+    { "id": "street_animals", "desc": "sled dogs chained near the edge of town", "where": "town edges", "per100m": 2 },
+    { "id": "laundry_line", "desc": "washing lines between houses", "where": "settlements", "per100m": 0.5 }
+  ],
+  "groundFloor": { "shutters": 0.0, "awnings": 0.0, "grilles": 0.0, "notes": "Detached timber houses in red, blue, yellow, green, white with white trim, on rock and stilt foundations; concrete blocks in Nuuk (field knowledge)." },
+  "palette": ["#b8302a", "#2d5f9a", "#e8b830", "#3f7a4a", "#f4f4f2", "#6d6e6a", "#dbe9f2", "#c8102e"],
+  "flag": ["#ffffff", "#c8102e"],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Tusass",
+    "https://www.wikiwand.com/da/articles/Tusass_A/S",
+    "https://atlantbib.org/da/nordens-postkasser",
+    "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Denmark"
+  ]
+}

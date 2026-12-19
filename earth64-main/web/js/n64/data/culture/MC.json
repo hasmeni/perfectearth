@@ -1,0 +1,67 @@
+{
+  "v": 1, "iso2": "MC", "name": "Monaco",
+  "languages": [
+    { "code": "fr", "name": "French", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "lij", "name": "Monégasque", "script": "Latn", "dir": "ltr", "role": "secondary" },
+    { "code": "it", "name": "Italian", "script": "Latn", "dir": "ltr", "role": "tourist" },
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "tourist" }
+  ],
+  "regions": [
+    { "name": "Monaco-Ville (the Rock)", "bbox": [7.418, 43.728, 7.428, 43.733], "languages": ["fr", "lij"], "bilingual": "stacked", "notes": "some street signs French and Monégasque; examples not found, do not invent. Palace, narrow ochre lanes" }
+  ],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": {
+    "shape": "rect", "mount": "wall",
+    "pattern": "{name}", "prefixes": ["Boulevard", "Avenue", "Rue", "Place", "Quai", "Escalier", "Allée"],
+    "suffixes": [],
+    "notes": "Colours not found in sources."
+  },
+  "traffic": {
+    "convention": "vienna", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh",
+    "drivingSide": "right", "centreLine": "white", "crosswalk": "zebra",
+    "notes": "French-model signs; destinations in capitals. Tunnels, hairpins, public lifts and escalators between levels."
+  },
+  "shops": {
+    "density": 0.6,
+    "styles": ["individual letters on fascia", "gold lettering", "awning lettering"],
+    "blade": 0.15, "neon": 0.02,
+    "colors": ["#ffffff", "#ce1126", "#1b1b1b", "#c9a227"],
+    "notes": "luxury boutiques, jewellers, banks, yacht brokers, cafés"
+  },
+  "vocab": {
+    "pharmacy": ["Pharmacie"], "bakery": ["Boulangerie"], "restaurant": ["Restaurant"], "cafe": ["Café"], "bar": ["Bar"], "hotel": ["Hôtel"],
+    "bank": ["Banque"], "post": ["La Poste"], "police": ["Sûreté Publique", "Police"], "hospital": ["Hôpital"], "toilet": ["Toilettes"],
+    "exit": ["Sortie"], "entrance": ["Entrée"], "open": ["Ouvert"], "closed": ["Fermé"], "parking": ["Parking"], "taxi": ["Taxi"],
+    "bus_stop": ["Arrêt"], "station": ["Gare"], "market": ["Marché"], "museum": ["Musée"], "church": ["Église"], "town_hall": ["Mairie"],
+    "no_parking": ["Stationnement interdit"], "one_way": ["Sens unique"], "lift": ["Ascenseur public"]
+  },
+  "shopNames": ["Café de Paris", "Boulangerie du Port", "Pharmacie du Rocher", "Joaillerie Riviera", "Brasserie de la Condamine", "Hôtel du Port", "Yachting Monte-Carlo", "Banque du Boulevard", "Glacier du Port", "Restaurant La Costa"],
+  "streetNames": ["Boulevard des Moulins", "Avenue Princesse Grace", "Boulevard Albert Ier", "Rue Grimaldi", "Avenue de la Costa", "Rue Princesse Caroline", "Place du Casino", "Avenue d'Ostende", "Rue Basse", "Place du Palais", "Rue Comte Félix Gastaldi", "Quai Antoine Ier"],
+  "brandsGeneric": ["red post box", "red-white flag", "white plate with blue characters and coat of arms", "green cross pharmacy"],
+  "props": [
+    { "id": "post_box", "desc": "red letter box (colour from Wikipedia list; shape not confirmed)", "where": "streets, post offices", "per100m": 0.15, "colors": ["#ce1126"], "priority": 2 },
+    { "id": "flag_pole", "desc": "red-white Monegasque flags on poles and balconies", "where": "palace, port, public buildings", "per100m": 0.3, "colors": ["#ce1126", "#ffffff"], "size": [0.1, 0.1, 8], "priority": 2 },
+    { "id": "planter", "desc": "palms and flower beds, tidy planters", "where": "boulevards, squares", "per100m": 2, "colors": ["#3d6b4a", "#c8a86b"], "size": [1.2, 1.2, 0.6], "priority": 2 }
+  ],
+  "vehicles": {
+    "taxi": "not confirmed",
+    "bus": "not confirmed",
+    "twoWheelers": 0.2,
+    "iconic": ["supercars", "yachts", "Grand Prix barriers in May"],
+    "plate": "blue characters on white, coat of arms on the left with 'MC' below; rear adds the year and 'Principauté de Monaco' in blue; rear 340x110, front 260x90 mm"
+  },
+  "lively": [
+    { "id": "cafe_tables", "desc": "terraces around the casino and port", "where": "Monte-Carlo, Condamine", "per100m": 2 },
+    { "id": "potted_plants", "desc": "balcony plants and bougainvillea", "where": "residential streets", "per100m": 2 }
+  ],
+  "groundFloor": { "shutters": 0.5, "awnings": 0.3, "grilles": 0.02, "notes": "Belle Époque villas cream and pink with green shutters; towers; ochre old town" },
+  "palette": ["#ce1126", "#ffffff", "#f1e4c8", "#e6b89c", "#3d6b4a", "#1f6fa8", "#d8d2c4"],
+  "flag": ["#ce1126", "#ffffff"],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Mon%C3%A9gasque_language",
+    "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Monaco",
+    "https://en.wikipedia.org/wiki/Comparison_of_European_road_signs",
+    "https://en.wikipedia.org/wiki/Post_box"
+  ]
+}

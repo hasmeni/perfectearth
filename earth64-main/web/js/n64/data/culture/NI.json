@@ -1,0 +1,495 @@
+{
+ "v": 1,
+ "iso2": "NI",
+ "name": "Nicaragua",
+ "languages": [
+  {
+   "code": "es",
+   "name": "Spanish",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "primary"
+  },
+  {
+   "code": "en",
+   "name": "Creole English (Caribbean coast)",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "secondary"
+  }
+ ],
+ "scripts": [
+  "Latn"
+ ],
+ "regions": [
+  {
+   "name": "Caribbean Coast (RACCN/RACCS)",
+   "bbox": [
+    -84.8,
+    11.0,
+    -83.1,
+    15.0
+   ],
+   "languages": [
+    "es",
+    "en",
+    "miq"
+   ],
+   "bilingual": "none",
+   "notes": "Bluefields, Corn Islands: wooden Caribbean houses, Creole English, Miskito."
+  }
+ ],
+ "bilingual": "none",
+ "numerals": "western",
+ "streetSign": {
+  "bg": "#ffffff",
+  "fg": "#1c1c1c",
+  "shape": "rect",
+  "mount": "plates on building corners at 2.5-3 m, often missing",
+  "pattern": "{prefix} {name}",
+  "prefixes": [
+   "Calle",
+   "Avenida",
+   "Av.",
+   "Bulevar",
+   "Pasaje"
+  ],
+  "suffixes": [],
+  "houseNumber": {
+   "bg": "#ffffff",
+   "fg": "#1c1c1c",
+   "shape": "rect",
+   "notes": "hand-painted on walls or small tiles; many houses unnumbered"
+  },
+  "notes": "Almost no street signs; addresses by landmarks: \"de donde fue el cine 2 cuadras al lago, 1/2 abajo\". Few named streets except Granada/León colonial centres."
+ },
+ "traffic": {
+  "convention": "latam",
+  "stop": "ALTO",
+  "warning": "diamond",
+  "speedUnit": "kmh",
+  "drivingSide": "right",
+  "centreLine": "yellow",
+  "crosswalk": "zebra",
+  "notes": ""
+ },
+ "shops": {
+  "density": 0.55,
+  "styles": [
+   "hand-painted lettering on the wall",
+   "soft-drink/beer sponsored painted fascia",
+   "vinyl banner",
+   "lightbox in capitals"
+  ],
+  "blade": 0.1,
+  "neon": 0.03,
+  "colors": [
+   "#e4002b",
+   "#ffd100",
+   "#0055a5",
+   "#00843d",
+   "#ffffff"
+  ]
+ },
+ "vocab": {
+  "pharmacy": [
+   "Farmacia"
+  ],
+  "bakery": [
+   "Panadería"
+  ],
+  "butcher": [
+   "Carnicería"
+  ],
+  "restaurant": [
+   "Comedor",
+   "Fritanga"
+  ],
+  "cafe": [
+   "Café",
+   "Cafetería"
+  ],
+  "bar": [
+   "Bar",
+   "Cantina"
+  ],
+  "supermarket": [
+   "Supermercado"
+  ],
+  "convenience": [
+   "Pulpería"
+  ],
+  "hotel": [
+   "Hotel",
+   "Hospedaje"
+  ],
+  "bank": [
+   "Banco"
+  ],
+  "atm": [
+   "Cajero Automático",
+   "Cajero"
+  ],
+  "post": [
+   "Correos"
+  ],
+  "police": [
+   "Policía"
+  ],
+  "hospital": [
+   "Hospital",
+   "Urgencias"
+  ],
+  "school": [
+   "Escuela"
+  ],
+  "toilet": [
+   "Sanitarios",
+   "Baños"
+  ],
+  "exit": [
+   "Salida"
+  ],
+  "entrance": [
+   "Entrada"
+  ],
+  "open": [
+   "Abierto"
+  ],
+  "closed": [
+   "Cerrado"
+  ],
+  "parking": [
+   "Parqueo"
+  ],
+  "taxi": [
+   "Taxi"
+  ],
+  "bus_stop": [
+   "Parada"
+  ],
+  "station": [
+   "Estación",
+   "Terminal"
+  ],
+  "market": [
+   "Mercado"
+  ],
+  "barber": [
+   "Barbería"
+  ],
+  "hairdresser": [
+   "Salón de Belleza",
+   "Estética"
+  ],
+  "clothes": [
+   "Ropa",
+   "Boutique"
+  ],
+  "shoes": [
+   "Zapatería",
+   "Calzado"
+  ],
+  "kiosk": [
+   "Kiosco"
+  ],
+  "fast_food": [
+   "Fritanga"
+  ],
+  "laundry": [
+   "Lavandería"
+  ],
+  "phone_shop": [
+   "Celulares",
+   "Recargas"
+  ],
+  "car_repair": [
+   "Taller Mecánico",
+   "Llantera"
+  ],
+  "fuel": [
+   "Gasolinera"
+  ],
+  "church": [
+   "Iglesia",
+   "Parroquia"
+  ],
+  "temple": [
+   "Templo"
+  ],
+  "town_hall": [
+   "Alcaldía"
+  ],
+  "museum": [
+   "Museo"
+  ],
+  "no_parking": [
+   "NO ESTACIONARSE",
+   "PROHIBIDO ESTACIONARSE"
+  ],
+  "sale": [
+   "OFERTA",
+   "REBAJAS"
+  ],
+  "for_rent": [
+   "SE ALQUILA"
+  ]
+ },
+ "shopNames": [
+  "Pulpería Mi Esperanza",
+  "Fritanga Doña Chepita",
+  "Comedor La Nica",
+  "Farmacia El Carmen",
+  "Ferretería Lugo",
+  "Barbería El Estilo",
+  "Panadería Norma",
+  "Tienda La Económica",
+  "Llantera El Chino",
+  "Cyber La Esquina"
+ ],
+ "streetNames": [
+  "Calle La Calzada",
+  "Calle Real",
+  "Avenida Bolívar",
+  "Calle Atravesada",
+  "Calle El Caimito",
+  "Calle Central"
+ ],
+ "brandsGeneric": [
+  "pulpería window with snacks hanging",
+  "Managua \"árboles de la vida\": giant yellow/pink/blue steel tree sculptures with lights on avenues",
+  "red-and-black party colours on poles"
+ ],
+ "props": [
+  {
+   "id": "utility_pole",
+   "desc": "concrete utility pole with sagging cables, often painted in political-party colours at the base",
+   "where": "every 30-40 m",
+   "per100m": 3,
+   "colors": [
+    "#a8a59c",
+    "#1c1c1c"
+   ],
+   "size": [
+    0.3,
+    0.3,
+    10
+   ],
+   "priority": 1
+  },
+  {
+   "id": "rooftop_water_tank",
+   "desc": "black or blue polyethylene water tank on the roof",
+   "where": "roofs",
+   "per100m": 6,
+   "colors": [
+    "#1c1c1c",
+    "#1f5aa6"
+   ],
+   "size": [
+    1.1,
+    1.1,
+    1.2
+   ],
+   "priority": 2
+  },
+  {
+   "id": "church",
+   "desc": "whitewashed or pastel colonial church with bell towers on the parque central",
+   "where": "main plaza",
+   "per100m": 0,
+   "colors": [
+    "#f5efe0",
+    "#e8c36a"
+   ],
+   "size": [
+    18,
+    40,
+    22
+   ],
+   "priority": 1
+  },
+  {
+   "id": "bandstand",
+   "desc": "kiosko/glorieta in the parque central",
+   "where": "main plaza",
+   "per100m": 0,
+   "colors": [
+    "#ffffff",
+    "#2e6b3f"
+   ],
+   "size": [
+    7,
+    7,
+    6
+   ],
+   "priority": 2
+  },
+  {
+   "id": "speed_bump",
+   "desc": "concrete speed bump painted yellow-black",
+   "where": "town streets, village entrances",
+   "per100m": 0.8,
+   "colors": [
+    "#ffd100",
+    "#1c1c1c"
+   ],
+   "size": [
+    7,
+    1.2,
+    0.12
+   ],
+   "priority": 1
+  },
+  {
+   "id": "street_vendor_cart",
+   "desc": "fruit/ice-cream push cart with an umbrella; tricycle vendors",
+   "where": "parque central, corners",
+   "per100m": 1,
+   "colors": [
+    "#ffd100",
+    "#e4002b",
+    "#c0c0c0"
+   ],
+   "size": [
+    1.5,
+    0.8,
+    2.2
+   ],
+   "priority": 2
+  },
+  {
+   "id": "gate_grille",
+   "desc": "iron grilles on every window and steel gates on doorways",
+   "where": "house fronts",
+   "per100m": 8,
+   "colors": [
+    "#1c1c1c",
+    "#2e6b3f"
+   ],
+   "size": [
+    1.2,
+    0.05,
+    1.4
+   ],
+   "priority": 1
+  },
+  {
+   "id": "tree_of_life",
+   "desc": "árbol de la vida: 17 m stylised steel tree with curly branches, painted yellow, pink or blue, with lights",
+   "where": "Managua avenues and roundabouts",
+   "per100m": 0.2,
+   "colors": [
+    "#ffd100",
+    "#ff6fb5",
+    "#1f5aa6"
+   ],
+   "size": [
+    6,
+    6,
+    17
+   ],
+   "priority": 2,
+   "region": "Managua"
+  },
+  {
+   "id": "rocking_chair",
+   "desc": "wooden or wicker rocking chairs (mecedoras) on the sidewalk in the evening",
+   "where": "Granada, León, every town",
+   "per100m": 3,
+   "colors": [
+    "#7a4a2a"
+   ],
+   "size": [
+    0.6,
+    1.0,
+    1.0
+   ],
+   "priority": 1
+  },
+  {
+   "id": "horse_cart",
+   "desc": "horse-drawn cart (coche) for taxis and goods",
+   "where": "Granada, provincial towns",
+   "per100m": 0.3,
+   "colors": [
+    "#7a4a2a",
+    "#c8102e"
+   ],
+   "size": [
+    1.5,
+    3.5,
+    2.0
+   ],
+   "priority": 2
+  }
+ ],
+ "vehicles": {
+  "taxi": "various colours; caponeras (three-wheel mototaxis) in Managua outskirts and towns",
+  "bus": "ex-US school buses (yellow or painted)",
+  "twoWheelers": 0.25,
+  "iconic": [
+   "horse carriage",
+   "caponera",
+   "ex-US school bus"
+  ],
+  "plate": "unverified"
+ },
+ "lively": [
+  {
+   "id": "plastic_chairs",
+   "desc": "plastic chairs outside corner shops",
+   "where": "sidewalks",
+   "per100m": 2
+  },
+  {
+   "id": "street_dog",
+   "desc": "street dogs",
+   "where": "everywhere",
+   "per100m": 1
+  },
+  {
+   "id": "laundry_line",
+   "desc": "laundry on lines in yards and on roofs",
+   "where": "residential",
+   "per100m": 3
+  },
+  {
+   "id": "murals",
+   "desc": "political paint on walls and kerbs, religious murals",
+   "where": "walls",
+   "per100m": 0.5
+  },
+  {
+   "id": "evening_chairs",
+   "desc": "families in rocking chairs in front of houses at dusk",
+   "where": "residential",
+   "per100m": 3
+  }
+ ],
+ "groundFloor": {
+  "shutters": 0.4,
+  "awnings": 0.1,
+  "grilles": 0.8,
+  "notes": "Colonial Granada/León: one-storey houses painted bright (yellow, blue, coral) with tall wooden doors, window grilles, tile roofs; elsewhere block houses with zinc."
+ },
+ "palette": [
+  "#f2c14e",
+  "#1f5aa6",
+  "#e57373",
+  "#ffffff",
+  "#b0503a"
+ ],
+ "flag": [
+  "#0067c6",
+  "#ffffff"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Stop_sign",
+  "https://hablarydecir.com/alto-pare-o-stop/",
+  "https://www.sieca.int/",
+  "https://en.wikipedia.org/wiki/Managua",
+  "https://en.wikipedia.org/wiki/Granada,_Nicaragua",
+  "https://en.wikipedia.org/wiki/Managua"
+ ]
+}

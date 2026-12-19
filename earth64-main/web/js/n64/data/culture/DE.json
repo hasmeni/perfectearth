@@ -1,0 +1,99 @@
+{
+  "v": 1, "iso2": "DE", "name": "Germany",
+  "languages": [
+    { "code": "de", "name": "German", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "tourist" },
+    { "code": "tr", "name": "Turkish", "script": "Latn", "dir": "ltr", "role": "secondary" }
+  ],
+  "regions": [
+    { "name": "Sorbian Lusatia (Upper Sorbian, Saxony)", "bbox": [13.9, 51.0, 14.9, 51.45], "languages": ["de", "hsb"], "bilingual": "stacked", "notes": "German on top, Upper Sorbian below in the same colour, e.g. Bautzen / Budyšin" },
+    { "name": "Sorbian Lusatia (Lower Sorbian, Brandenburg)", "bbox": [13.8, 51.45, 14.8, 52.1], "languages": ["de", "dsb"], "bilingual": "stacked", "notes": "Cottbus / Chóśebuz; German on top" },
+    { "name": "North Frisia", "bbox": [8.2, 54.3, 9.2, 55.1], "languages": ["de", "frr"], "bilingual": "stacked", "notes": "place-name signs only, e.g. Husum / Hüsem" },
+    { "name": "Berlin, Kreuzberg / Neukölln shopping streets", "bbox": [13.39, 52.46, 13.46, 52.51], "languages": ["de", "tr", "ar"], "bilingual": "none", "notes": "many Turkish and Arabic shop signs (Kuyumcu, Döner, Arabic bakeries)" },
+    { "name": "Former East (new Länder)", "bbox": [9.9, 50.2, 15.0, 54.7], "languages": ["de"], "bilingual": "none", "notes": "Ampelmännchen pedestrian lights with hat; Plattenbau estates; tram networks in most cities" }
+  ],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": {
+    "bg": "#ffffff", "fg": "#000000", "border": "#000000", "shape": "rect", "mount": "pole",
+    "pattern": "{name}", "prefixes": [],
+    "suffixes": ["straße", "str.", "weg", "platz", "gasse", "allee", "ring", "damm", "ufer", "steig", "markt", "chaussee"],
+    "size": [0.5, 0.11],
+    "font": "DIN 1451 Mittelschrift (condensed grotesque)",
+    "notes": "White plate with a thin black inner border line, black DIN letters. On a grey pole at corners, two plates crossed at 90 degrees on top, 2.5-3 m up; or fixed on the house corner at the first floor. Some cities (e.g. Berlin old West) have white on dark blue; Munich has white with black and a crest. Below the name a small plate can give the namesake.",
+    "houseNumber": { "bg": "#1d3f8a", "fg": "#ffffff", "shape": "rect", "notes": "enamel plate 0.15-0.2 m, often white digits on blue (or black on white), lit in some cities; numbers run up one side and down the other in older towns" }
+  },
+  "traffic": {
+    "convention": "vienna", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh",
+    "drivingSide": "right", "centreLine": "white", "crosswalk": "zebra",
+    "notes": "Zebras are rare; most crossings are signal-controlled with white dashed-line boxes. 30 km/h zones (Tempo 30 sign, round red ring, '30' and 'ZONE'). Yellow priority-road diamond everywhere. Town entry sign yellow with black name. Main-road direction signs yellow with black text, motorway blue. Pedestrian lights in the former East keep the Ampelmännchen (man with hat). Traffic lights are black or dark grey heads, three lamps, often with a yellow 'Grünpfeil' green-arrow plate on the right in the East."
+  },
+  "shops": {
+    "density": 0.55,
+    "styles": ["individual letters on fascia", "lightbox", "painted fascia", "projecting nose sign", "wrought-iron guild sign (old towns)"],
+    "blade": 0.25, "neon": 0.03,
+    "colors": ["#ffffff", "#e2001a", "#1d3f8a", "#00843d", "#ffcc00", "#2b2b2b"],
+    "notes": "Signs are restrained, usually one fascia band above the window with individual letters or a lightbox, plus one small projecting square sign. Pharmacies: red gothic 'A' sign (Apotheke) on a white field, not a green cross. Bakeries have pretzel (Brezel) symbols. Late shops 'Späti' in Berlin, 'Kiosk' in the Ruhr, 'Trinkhalle' in Frankfurt."
+  },
+  "vocab": {
+    "pharmacy": ["Apotheke"], "bakery": ["Bäckerei"], "butcher": ["Metzgerei", "Fleischerei"],
+    "restaurant": ["Restaurant", "Gaststätte", "Gasthaus"], "cafe": ["Café"], "bar": ["Bar", "Kneipe"],
+    "supermarket": ["Supermarkt"], "convenience": ["Späti", "Kiosk"], "hotel": ["Hotel", "Pension"],
+    "bank": ["Bank", "Sparkasse"], "atm": ["Geldautomat"], "post": ["Post"], "police": ["Polizei"],
+    "hospital": ["Krankenhaus", "Klinikum"], "school": ["Schule", "Grundschule"], "toilet": ["WC", "Toiletten"],
+    "exit": ["Ausgang"], "entrance": ["Eingang"], "open": ["Geöffnet"], "closed": ["Geschlossen"],
+    "parking": ["Parkplatz", "Parkhaus"], "taxi": ["Taxi"], "bus_stop": ["Haltestelle"], "metro": ["U-Bahn", "S-Bahn"],
+    "station": ["Hauptbahnhof", "Bahnhof"], "market": ["Markt", "Wochenmarkt"], "barber": ["Herrenfriseur", "Barbershop"],
+    "hairdresser": ["Friseur"], "clothes": ["Mode", "Bekleidung"], "shoes": ["Schuhe"], "kiosk": ["Kiosk", "Trinkhalle"],
+    "pub": ["Kneipe", "Bierstube"], "fast_food": ["Imbiss", "Döner", "Currywurst"], "laundry": ["Waschsalon", "Reinigung"],
+    "phone_shop": ["Handyshop"], "car_repair": ["Kfz-Werkstatt", "Autowerkstatt"], "fuel": ["Tankstelle"],
+    "mosque": ["Moschee"], "church": ["Kirche"], "temple": ["Tempel"], "town_hall": ["Rathaus"], "museum": ["Museum"],
+    "no_parking": ["Parken verboten"], "one_way": ["Einbahnstraße"], "sale": ["Sale", "Ausverkauf", "Angebot"],
+    "for_rent": ["Zu vermieten"]
+  },
+  "shopNames": ["Bäckerei Schmidt", "Metzgerei Wagner", "Löwen-Apotheke", "Stadt-Apotheke", "Café Central", "Gasthaus zur Linde", "Gasthof Krone", "Friseur Haarscharf", "Blumen Müller", "Schuhhaus Becker", "Optik Fischer", "Getränke Weber", "Imbiss am Markt", "Istanbul Döner", "Bistro Eck", "Waschsalon", "Schreibwaren Hoffmann", "Kfz-Werkstatt Schulz", "Eiscafé Venezia", "Pizzeria Roma", "Buchhandlung am Rathaus", "Asia Imbiss", "Fahrräder Koch", "Elektro Richter", "Kiosk am Bahnhof"],
+  "streetNames": ["Hauptstraße", "Bahnhofstraße", "Schulstraße", "Gartenstraße", "Dorfstraße", "Kirchstraße", "Bergstraße", "Lindenstraße", "Goethestraße", "Schillerstraße", "Marktplatz", "Am Markt", "Mühlenweg", "Waldweg", "Ringstraße", "Friedhofstraße", "Birkenweg", "Rosenstraße", "Mozartstraße", "Feldstraße", "Wiesenweg", "Poststraße", "Neue Straße", "Am Rathaus", "Kirchplatz"],
+  "brandsGeneric": ["red gothic A pharmacy sign", "yellow post horn on black (post)", "red savings-bank S sign", "pretzel bakery sign", "white U on blue square (U-Bahn)", "white S on green circle (S-Bahn)", "green H on yellow circle (bus stop)", "yellow letter box"],
+  "props": [
+    { "id": "post_box", "desc": "yellow letter box with a black post horn and a sloped top, on a grey pole or wall, collection times plate", "where": "corners, near post offices, every few blocks", "per100m": 0.3, "colors": ["#ffcc00", "#000000"], "size": [0.45, 0.35, 0.6], "priority": 1 },
+    { "id": "advertising_column", "desc": "Litfaßsäule: cylinder covered in posters with a dark green or grey domed cap", "where": "squares, wide pavements, corners", "per100m": 0.15, "colors": ["#2f4f3a", "#d9d9d9"], "size": [1.3, 1.3, 3.3], "priority": 1 },
+    { "id": "bus_stop_pole", "desc": "grey pole with a round yellow sign, green 'H' in a white-ringed yellow disc, plus timetable box", "where": "every 300-500 m on bus routes", "per100m": 0.2, "colors": ["#ffd400", "#00843d", "#9a9a9a"], "size": [0.45, 0.1, 2.6], "priority": 1 },
+    { "id": "bin", "desc": "orange or grey steel bin on a post (city colour; Berlin orange, many cities grey or green), with an ashtray top", "where": "lamp posts, stops", "per100m": 1.5, "colors": ["#f39200", "#6d6d6d"], "size": [0.4, 0.35, 0.9], "priority": 2 },
+    { "id": "recycling_container", "desc": "row of 3-4 glass igloos or cubes: white glass, brown glass, green glass (Weißglas, Braunglas, Grünglas)", "where": "car park edges, small squares", "per100m": 0.1, "colors": ["#ffffff", "#7b4a2a", "#2f7d32"], "size": [1.5, 1.5, 1.7], "priority": 2 },
+    { "id": "bike_rack", "desc": "galvanised Anlehnbügel hoops, or front-wheel 'Felgenkiller' racks", "where": "shops, stations, schools", "per100m": 1.0, "colors": ["#a0a0a0"], "size": [0.8, 0.05, 0.8], "priority": 2 },
+    { "id": "street_lamp", "desc": "grey pole 6-8 m with a flat head; in old towns black cast-iron lanterns or wall-bracket lanterns; Berlin gas lanterns", "where": "both sides every 25-35 m", "per100m": 3, "colors": ["#5e6266", "#1e1e1e"], "size": [0.3, 0.3, 7], "priority": 1 },
+    { "id": "bollard", "desc": "grey or anthracite steel bollard with a white or red reflective ring", "where": "pavement edges, pedestrian zones", "per100m": 3, "colors": ["#4a4d50", "#ffffff"], "size": [0.12, 0.12, 0.9], "priority": 2 },
+    { "id": "kiosk", "desc": "Späti or Trinkhalle: corner shop with crates of drinks outside, or a small pavilion", "where": "corners in cities", "per100m": 0.2, "colors": ["#ffffff"], "size": [3, 2.5, 2.8], "priority": 2 },
+    { "id": "shrine", "desc": "wayside crucifix (Wegkreuz) with a small roof, or a painted Marterl", "where": "Bavarian and Rhineland villages, field edges", "per100m": 0.05, "colors": ["#6b4a2b", "#d9c9a3"], "size": [0.8, 0.3, 2.5], "priority": 3 },
+    { "id": "bench", "desc": "wooden slat bench on cast-iron or steel legs", "where": "squares, parks, stops", "per100m": 0.5, "colors": ["#6b4a2b", "#333333"], "size": [1.8, 0.6, 0.8], "priority": 3 },
+    { "id": "parking_meter", "desc": "grey ticket machine (Parkscheinautomat) with a blue P sign", "where": "parking streets in centres", "per100m": 0.3, "colors": ["#808080", "#1f4e9c"], "size": [0.4, 0.3, 1.6], "priority": 3 },
+    { "id": "phone_box", "desc": "few left: grey-magenta hood on a post", "where": "stations", "per100m": 0.02, "colors": ["#e20074", "#9a9a9a"], "size": [0.8, 0.6, 2.2], "priority": 3 },
+    { "id": "flag_pole", "desc": "tall white flagpoles in a row (town, state and national flags) at town halls and petrol stations", "where": "public buildings", "per100m": 0.05, "colors": ["#ffffff"], "size": [0.15, 0.15, 8], "priority": 3 }
+  ],
+  "vehicles": {
+    "taxi": "#f2efe6 (light ivory, RAL 1015) with a yellow-black roof sign 'TAXI'",
+    "bus": "city-specific; many cream/yellow (Berlin BVG yellow #f0d722), red or blue articulated low-floor buses",
+    "twoWheelers": 0.15,
+    "iconic": ["Trabant (East)", "VW Golf", "Mercedes E-class taxi", "ivory taxis", "yellow Berlin buses and U-Bahn", "trams in East German cities and Munich/Cologne/Frankfurt", "cargo bikes"],
+    "plate": "white EU plate, blue band with D, black DIN-like letters, round inspection and state seals between the letters (e.g. 'B-AB 1234')"
+  },
+  "lively": [
+    { "id": "cafe_tables", "desc": "café and ice-cream parlour tables with parasols, beer garden benches (Bierzeltgarnitur)", "where": "squares, pedestrian zones, April-October", "per100m": 2 },
+    { "id": "parked_bikes", "desc": "bikes locked to every railing, many city bikes", "where": "everywhere, dense near stations and in Münster/Freiburg", "per100m": 6 },
+    { "id": "flower_boxes", "desc": "geranium window boxes in the south and in villages", "where": "village and small-town houses", "per100m": 3 },
+    { "id": "graffiti", "desc": "tags on shutters and the ground floor in big cities, Berlin very heavy", "where": "city ground floors, rail walls", "per100m": 2 },
+    { "id": "shop_display", "desc": "fruit and veg crates outside Turkish greengrocers, flower buckets outside florists", "where": "shopping streets", "per100m": 1 }
+  ],
+  "groundFloor": { "shutters": 0.3, "awnings": 0.2, "grilles": 0.02, "notes": "Roll shutters (grey plastic or aluminium) on homes; glass shop fronts with a fascia band; few awnings except bakeries and cafés. Plastered facades in pastel or grey, sandstone in old towns, red brick in the north, half-timbering in small towns. The plinth (Sockel) is often darker." },
+  "palette": ["#e9e4da", "#c8bfae", "#8f7f6a", "#b5402a", "#4a4f55", "#2f5d3a", "#f2efe6"],
+  "flag": ["#000000", "#dd0000", "#ffce00"],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Street_name_sign",
+    "https://en.wikipedia.org/wiki/Road_signs_in_Germany",
+    "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Germany",
+    "https://en.wikipedia.org/wiki/Litfa%C3%9F_column",
+    "https://en.wikipedia.org/wiki/Ampelm%C3%A4nnchen",
+    "https://de.wikipedia.org/wiki/Stra%C3%9Fennamensschild",
+    "https://de.wikipedia.org/wiki/Taxi_in_Deutschland"
+  ]
+}

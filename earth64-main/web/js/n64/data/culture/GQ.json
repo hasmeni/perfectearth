@@ -1,0 +1,395 @@
+{
+ "v": 1,
+ "iso2": "GQ",
+ "name": "Equatorial Guinea",
+ "languages": [
+  {
+   "code": "es",
+   "name": "Spanish",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "primary"
+  },
+  {
+   "code": "fr",
+   "name": "French",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "co-official"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Bioko (Malabo)",
+   "bbox": [
+    8.4,
+    3.2,
+    8.98,
+    3.8
+   ],
+   "languages": [
+    "es"
+   ],
+   "bilingual": "none",
+   "notes": "red-white taxis, Spanish colonial old town, new boulevards in Malabo II"
+  },
+  {
+   "name": "Río Muni (mainland, Bata)",
+   "bbox": [
+    9.3,
+    0.9,
+    11.4,
+    2.35
+   ],
+   "languages": [
+    "es"
+   ],
+   "bilingual": "none",
+   "notes": "blue-white taxis; Fang villages; forest"
+  }
+ ],
+ "bilingual": "none",
+ "numerals": "western",
+ "streetSign": {
+  "shape": "rect",
+  "mount": "wall",
+  "pattern": "{prefix} {name}",
+  "prefixes": [
+   "Calle",
+   "Avenida",
+   "Carretera",
+   "Paseo",
+   "Plaza"
+  ],
+  "suffixes": [],
+  "notes": "Spanish wording; no verified sign colour"
+ },
+ "traffic": {
+  "convention": "vienna",
+  "stop": "STOP",
+  "warning": "triangle",
+  "speedUnit": "kmh",
+  "drivingSide": "right",
+  "centreLine": "white",
+  "crosswalk": "zebra",
+  "notes": "Spanish/Vienna-style signs. Wide new boulevards with red-white kerbs, tall double-arm lamps and interlocking concrete-block pavements."
+ },
+ "shops": {
+  "density": 0.4,
+  "styles": [
+   "painted fascia",
+   "lightbox"
+  ],
+  "blade": 0.05,
+  "neon": 0.02,
+  "colors": [
+   "#ffffff",
+   "#d21f26",
+   "#00a651",
+   "#0073ce"
+  ],
+  "notes": "Spanish wording."
+ },
+ "vocab": {
+  "pharmacy": [
+   "Farmacia"
+  ],
+  "bakery": [
+   "Panadería"
+  ],
+  "butcher": [
+   "Carnicería"
+  ],
+  "restaurant": [
+   "Restaurante"
+  ],
+  "cafe": [
+   "Cafetería"
+  ],
+  "bar": [
+   "Bar"
+  ],
+  "supermarket": [
+   "Supermercado"
+  ],
+  "convenience": [
+   "Tienda"
+  ],
+  "hotel": [
+   "Hotel"
+  ],
+  "bank": [
+   "Banco"
+  ],
+  "atm": [
+   "Cajero"
+  ],
+  "post": [
+   "Correos"
+  ],
+  "police": [
+   "Policía"
+  ],
+  "hospital": [
+   "Hospital"
+  ],
+  "school": [
+   "Colegio",
+   "Escuela"
+  ],
+  "toilet": [
+   "Servicios"
+  ],
+  "exit": [
+   "Salida"
+  ],
+  "entrance": [
+   "Entrada"
+  ],
+  "open": [
+   "Abierto"
+  ],
+  "closed": [
+   "Cerrado"
+  ],
+  "parking": [
+   "Aparcamiento"
+  ],
+  "taxi": [
+   "Taxi"
+  ],
+  "bus_stop": [
+   "Parada"
+  ],
+  "metro": [],
+  "station": [
+   "Estación"
+  ],
+  "market": [
+   "Mercado"
+  ],
+  "barber": [
+   "Barbería"
+  ],
+  "hairdresser": [
+   "Peluquería"
+  ],
+  "clothes": [
+   "Boutique",
+   "Ropa"
+  ],
+  "shoes": [
+   "Zapatería"
+  ],
+  "kiosk": [
+   "Kiosco"
+  ],
+  "pub": [
+   "Bar"
+  ],
+  "fast_food": [
+   "Comida rápida"
+  ],
+  "laundry": [
+   "Lavandería"
+  ],
+  "phone_shop": [
+   "Telefonía"
+  ],
+  "car_repair": [
+   "Taller"
+  ],
+  "fuel": [
+   "Gasolinera"
+  ],
+  "mosque": [
+   "Mezquita"
+  ],
+  "church": [
+   "Iglesia",
+   "Catedral"
+  ],
+  "temple": [],
+  "town_hall": [
+   "Ayuntamiento"
+  ],
+  "museum": [
+   "Museo"
+  ],
+  "no_parking": [
+   "Prohibido aparcar"
+  ],
+  "one_way": [
+   "Dirección única"
+  ],
+  "sale": [
+   "Rebajas",
+   "Oferta"
+  ],
+  "for_rent": [
+   "Se alquila"
+  ]
+ },
+ "shopNames": [
+  "Farmacia Central",
+  "Farmacia Santa Isabel",
+  "Supermercado Malabo",
+  "Tienda La Esperanza",
+  "Panadería Bioko",
+  "Restaurante El Paraíso",
+  "Bar La Ceiba",
+  "Peluquería Bella",
+  "Ferretería Moderna",
+  "Hotel Bahía",
+  "Taller Mecánico Bata",
+  "Carnicería Nueva"
+ ],
+ "streetNames": [
+  "Calle de Argelia",
+  "Avenida de la Independencia",
+  "Calle de Kenia",
+  "Calle del Rey Malabo",
+  "Avenida de Hassan II",
+  "Paseo Marítimo",
+  "Carretera del Aeropuerto",
+  "Calle de Nigeria",
+  "Calle de Bata",
+  "Plaza de la Independencia"
+ ],
+ "brandsGeneric": [
+  "green cross farmacia sign",
+  "government slogan billboards"
+ ],
+ "props": [
+  {
+   "id": "kerb_paint",
+   "desc": "red and white painted kerbs at roundabouts and medians",
+   "where": "main roads, roundabouts",
+   "per100m": 1.5,
+   "colors": [
+    "#c8102e",
+    "#ffffff"
+   ],
+   "size": [
+    1.0,
+    0.3,
+    0.25
+   ],
+   "priority": 2
+  },
+  {
+   "id": "street_lamp",
+   "desc": "grey steel pole with one or two curved arms",
+   "where": "main roads",
+   "per100m": 2,
+   "colors": [
+    "#8a8a8a"
+   ],
+   "size": [
+    0.2,
+    0.2,
+    10
+   ],
+   "priority": 2
+  },
+  {
+   "id": "pharmacy_sign",
+   "desc": "green cross lightbox over the pharmacy fascia",
+   "where": "every few blocks",
+   "per100m": 0.3,
+   "colors": [
+    "#00a651",
+    "#ffffff"
+   ],
+   "size": [
+    0.8,
+    0.2,
+    0.8
+   ],
+   "priority": 1
+  },
+  {
+   "id": "billboard",
+   "desc": "roadside billboards (beer, telecom, government)",
+   "where": "main roads",
+   "per100m": 0.3,
+   "colors": [
+    "#ffcc00",
+    "#d52b1e",
+    "#ffffff"
+   ],
+   "size": [
+    6,
+    0.4,
+    5
+   ],
+   "priority": 2
+  },
+  {
+   "id": "umbrella_stall",
+   "desc": "table under a big parasol selling phone credit, snacks or cigarettes",
+   "where": "junctions, markets",
+   "per100m": 2,
+   "colors": [
+    "#ffcc00",
+    "#d21f26"
+   ],
+   "size": [
+    2.0,
+    2.0,
+    2.2
+   ],
+   "priority": 1
+  }
+ ],
+ "vehicles": {
+  "taxi": "Malabo #d21f26 red and white; mainland (Bata) blue and white; shared by default",
+  "twoWheelers": 0.1,
+  "iconic": [
+   "red-white Malabo shared taxis",
+   "blue-white Bata taxis",
+   "4x4 pick-ups"
+  ],
+  "plate": "black on white, AB-123-C (regional letters), CEMAC logo and GE at left"
+ },
+ "lively": [
+  {
+   "id": "market_crowd",
+   "desc": "Mercado Central stalls",
+   "where": "markets",
+   "per100m": 6
+  },
+  {
+   "id": "plastic_chairs",
+   "desc": "bar terraces with plastic chairs",
+   "where": "bars",
+   "per100m": 2
+  }
+ ],
+ "groundFloor": {
+  "shutters": 0.4,
+  "awnings": 0.3,
+  "grilles": 0.3,
+  "notes": "Spanish colonial two-storey houses with wooden balconies and arcades in old Malabo; concrete blocks elsewhere."
+ },
+ "palette": [
+  "#d8a65a",
+  "#9cc8a0",
+  "#f2f0ea",
+  "#d21f26",
+  "#2f5d2f",
+  "#555555"
+ ],
+ "flag": [
+  "#3e9a00",
+  "#ffffff",
+  "#e32118",
+  "#0073ce"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Equatorial_Guinea",
+  "http://www.guineaecuatorial360.com/en/transfers",
+  "https://traveltables.com/country/equatorial-guinea/cost-of-living/",
+  "https://commons.wikimedia.org/wiki/Category:Transport_in_Malabo"
+ ]
+}

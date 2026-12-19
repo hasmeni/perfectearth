@@ -1,0 +1,64 @@
+{
+  "v": 1, "iso2": "PE", "name": "Peru",
+  "languages": [
+    { "code": "es", "name": "Spanish", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "qu", "name": "Quechua", "script": "Latn", "dir": "ltr", "role": "co-official" },
+    { "code": "ay", "name": "Aymara", "script": "Latn", "dir": "ltr", "role": "co-official" }
+  ],
+  "scripts": ["Latn"],
+  "regions": [
+    { "name": "Southern Andes (Quechua)", "admin1": ["Cusco", "Apurímac", "Ayacucho", "Huancavelica"], "languages": ["es", "qu"], "bilingual": "stacked",
+      "notes": "public buildings only; shops Spanish", "vocab": { "entrance": ["Entrada", "Yaykuna"], "exit": ["Salida", "Lluqsina"], "school": ["Escuela", "Yachay Wasi"] } },
+    { "name": "Puno (Aymara and Quechua)", "admin1": ["Puno"], "languages": ["es", "ay", "qu"], "bilingual": "stacked", "vocab": { "entrance": ["Entrada", "Mantaña"], "exit": ["Salida", "Mistuña"] } },
+    { "name": "Amazonia", "admin1": ["Loreto", "Ucayali", "Madre de Dios"], "languages": ["es"], "bilingual": "none", "notes": "wooden stilt houses, mototaxi swarms (Iquitos), river boats" },
+    { "name": "Lima Barrio Chino", "bbox": [-77.032, -12.054, -77.024, -12.048], "languages": ["es", "zh"], "bilingual": "side", "scripts": ["Latn", "Hani"], "notes": "chifas with Chinese characters, Chinese arch on Calle Capón" }
+  ],
+  "bilingual": "none",
+  "numerals": "western",
+  "fontFeel": { "Latn": "chicha posters: fluorescent hand-painted sans on black; official signs plain sans" },
+  "streetSign": { "bg": "#1f4e9c", "fg": "#ffffff", "border": "#ffffff", "shape": "rect", "mount": "wall corner",
+    "pattern": "{type} {name}", "prefixes": ["Jr.", "Av.", "Ca.", "Psje.", "Prol.", "Malecón"], "suffixes": [],
+    "notes": "district designs vary (blue/white commonest, not verified per district); colonial corners keep blue-on-white ceramic tile plaques; informal areas 'Mz. B Lt. 12'" },
+  "traffic": { "convention": "latam", "stop": "PARE", "warning": "diamond", "speedUnit": "kmh", "drivingSide": "right", "centreLine": "yellow", "crosswalk": "continental",
+    "notes": "'ROMPEMUELLES' speed humps; chaotic traffic, combis and mototaxis" },
+  "shops": { "density": 0.75, "styles": ["painted wall", "printed vinyl banner", "lightbox", "chicha poster", "menu chalkboard"], "blade": 0.2, "neon": 0.03,
+    "colors": ["#ff1493", "#39ff14", "#ffea00", "#ff6d00", "#d91023", "#ffffff"] },
+  "vocab": {
+    "pharmacy": ["Botica", "Farmacia"], "bakery": ["Panadería"], "butcher": ["Carnicería"], "restaurant": ["Restaurante", "Pollería", "Chifa", "Cevichería"], "cafe": ["Café", "Cafetería"], "bar": ["Bar"],
+    "supermarket": ["Supermercado"], "convenience": ["Bodega", "Minimarket"], "hotel": ["Hotel", "Hostal", "Hospedaje"], "bank": ["Banco"], "atm": ["Cajero"], "post": ["Correo"],
+    "police": ["Comisaría", "Policía Nacional"], "hospital": ["Hospital", "Posta Médica", "Centro de Salud"], "school": ["Colegio", "I.E."], "toilet": ["SS.HH.", "Servicios Higiénicos", "Baños"],
+    "exit": ["Salida"], "entrance": ["Entrada"], "open": ["Abierto"], "closed": ["Cerrado"], "parking": ["Estacionamiento", "Playa de Estacionamiento"], "taxi": ["Taxi", "Mototaxi"],
+    "bus_stop": ["Paradero"], "metro": ["Metro"], "station": ["Estación"], "market": ["Mercado"], "barber": ["Barbería", "Peluquería"], "hairdresser": ["Peluquería", "Salón de Belleza"],
+    "clothes": ["Ropa", "Confecciones"], "shoes": ["Zapatería", "Calzados"], "kiosk": ["Kiosco"], "fast_food": ["Comida Rápida", "Sanguchería"], "laundry": ["Lavandería"],
+    "phone_shop": ["Celulares"], "car_repair": ["Taller Mecánico", "Vulcanizadora", "Llantería"], "fuel": ["Grifo"], "church": ["Iglesia", "Parroquia"], "town_hall": ["Municipalidad"],
+    "museum": ["Museo"], "no_parking": ["No Estacionar", "Prohibido Estacionar"], "sale": ["Oferta", "Remate"], "for_rent": ["Se Alquila"]
+  },
+  "shopNames": ["Bodega Doña Rosa", "Botica San Martín", "Pollería El Rey del Pollo", "Chifa Dragón Dorado", "Cevichería El Puerto", "Picantería La Nueva Palomino", "Juguería Mi Fruta",
+    "Panadería Santa Elena", "Minimarket El Ahorro", "Hostal Los Andes", "Hospedaje El Viajero", "Ferretería El Constructor", "Cabinas de Internet Rapidito", "Lavandería La Burbuja",
+    "Vulcanizadora Hermanos Quispe", "Grifo San Juan", "Peluquería Estilos", "Librería El Colegial", "Restaurante Menú Criollo", "Óptica Visión Clara", "Confecciones Gamarra Moda"],
+  "streetNames": ["Jr. de la Unión", "Av. Arequipa", "Av. Grau", "Jr. Junín", "Av. Túpac Amaru", "Jr. Ica", "Jr. Huancavelica", "Av. Bolognesi", "Calle Ugarte", "Av. Larco",
+    "Jr. Ayacucho", "Av. Sol", "Calle Mercaderes", "Jr. Lima", "Av. La Cultura", "Psje. Los Pinos", "Malecón Cisneros", "Av. Javier Prado", "Jr. Puno", "Av. Ejército"],
+  "brandsGeneric": ["chicha fluorescent concert poster", "pollería chicken rotisserie window", "chifa red-and-gold front", "mototaxi with canopy"],
+  "props": [
+    { "id": "rebar_roof", "desc": "unfinished top floor: rebar bundles sticking up from concrete columns", "where": "most houses outside centres", "per100m": 8, "colors": ["#7a4b2a", "#8d8d8d"], "size": [0.3, 0.3, 1.0], "priority": 1 },
+    { "id": "rooftop_water_tank", "desc": "black or blue plastic water tank on roof", "where": "roofs", "per100m": 6, "colors": ["#1b1b1b", "#1e5fae"], "size": [1.1, 1.1, 1.3], "priority": 1 },
+    { "id": "poster_wall", "desc": "chicha posters pasted in rows on walls", "where": "walls, fences in Lima", "per100m": 2, "colors": ["#ff1493", "#39ff14", "#ffea00", "#111111"], "size": [0.6, 0.01, 0.9], "priority": 1 },
+    { "id": "balcony_box", "desc": "colonial closed wooden box balcony, dark brown lattice", "where": "colonial centres (Lima, Trujillo)", "per100m": 3, "colors": ["#4e2f1c"], "size": [4, 1, 3], "priority": 1 },
+    { "id": "utility_pole", "desc": "concrete pole with cable tangles", "where": "all streets", "per100m": 3, "colors": ["#9e9e9e"], "size": [0.3, 0.3, 10], "priority": 2 },
+    { "id": "food_stall", "desc": "emoliente / anticucho cart with tin kettles", "where": "corners, evenings", "per100m": 0.6, "colors": ["#f5f5f5", "#d91023"], "size": [1.5, 0.8, 1.8], "priority": 2 },
+    { "id": "shoe_shine_stand", "desc": "lustrabotas box and chair", "where": "Plazas de Armas", "per100m": 0.3, "colors": ["#5d4037"], "size": [0.5, 0.4, 1.0], "priority": 3 },
+    { "id": "hill_party_sign", "desc": "party names and logos painted in giant letters on rocks of hills", "where": "hillsides around Lima", "per100m": 0.1, "colors": ["#ffffff", "#d91023", "#1e5fae"], "size": [20, 0.1, 6], "priority": 3 },
+    { "id": "flag_pole", "desc": "Cusco city flag: horizontal rainbow stripes (not the chequered wiphala)", "where": "Cusco plazas and buildings", "per100m": 0.3, "colors": ["#e40303", "#ff8c00", "#ffed00", "#008026", "#24408e", "#732982"], "size": [1.5, 0.05, 6], "priority": 2 }
+  ],
+  "vehicles": { "taxi": "no livery: white/yellow/any small car with roof TAXI sign; mototaxis with canopy", "bus": "combis and coasters with painted route lists", "twoWheelers": 0.3,
+    "iconic": ["mototaxi", "combi minibus", "Daewoo Tico taxi", "coaster bus", "llama (Cusco)"], "plate": "white, black, blue top band 'PERÚ'" },
+  "lively": [
+    { "id": "market_women", "desc": "women in polleras and hats selling on cloths", "where": "Andean markets", "per100m": 3 },
+    { "id": "street_dog", "desc": "dogs, including hairless Peruvian dogs", "where": "everywhere", "per100m": 1 },
+    { "id": "cobrador", "desc": "combi conductor hanging from door shouting the route", "where": "avenues", "per100m": 1 }
+  ],
+  "groundFloor": { "shutters": 0.8, "awnings": 0.2, "grilles": 0.7, "notes": "roll-down shutters, barred bodega hatches, painted-front only on brick houses" },
+  "palette": ["#9c5b3b", "#8d8d8d", "#e7c27a", "#f2f2f2", "#d91023", "#6d8b74", "#c9c3b5"],
+  "flag": ["#d91023", "#ffffff"],
+  "sources": ["https://centroderecursos.cultura.pe/sites/default/files/rb/pdf/Gu%C3%ADa%20de%20se%C3%B1al%C3%A9tica_F_compressed.pdf", "https://es.wikipedia.org/wiki/Nomenclatura_urbana_del_centro_hist%C3%B3rico_de_Lima", "https://en.wikipedia.org/wiki/Stop_sign", "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Peru", "https://en.wikipedia.org/wiki/Chifa", "https://en.wikipedia.org/wiki/Mototaxi"]
+}

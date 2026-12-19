@@ -1,0 +1,199 @@
+{
+ "v": 1,
+ "iso2": "KI",
+ "name": "Kiribati",
+ "languages": [
+  {
+   "code": "gil",
+   "name": "Gilbertese (Kiribati)",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "primary"
+  },
+  {
+   "code": "en",
+   "name": "English",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "co-official"
+  }
+ ],
+ "scripts": [
+  "Latn"
+ ],
+ "bilingual": "none",
+ "numerals": "western",
+ "streetSign": {
+  "shape": "rect",
+  "mount": "pole",
+  "pattern": "{name}",
+  "prefixes": [],
+  "suffixes": [],
+  "notes": "One causeway road along South Tarawa; virtually no street signs."
+ },
+ "traffic": {
+  "convention": "uk-derived",
+  "stop": "STOP",
+  "warning": "triangle",
+  "speedUnit": "kmh",
+  "drivingSide": "left",
+  "centreLine": "white",
+  "crosswalk": "none",
+  "notes": "One main road; minibuses."
+ },
+ "shops": {
+  "density": 0.2,
+  "styles": [
+   "painted board"
+  ],
+  "blade": 0.0,
+  "neon": 0.0,
+  "colors": [
+   "#ce1126",
+   "#003f87",
+   "#fcd116"
+  ]
+ },
+ "vocab": {
+  "welcome": [
+   "Mauri"
+  ],
+  "meeting_house": [
+   "Maneaba"
+  ],
+  "convenience": [
+   "Store"
+  ]
+ },
+ "shopNames": [
+  "Betio Store",
+  "Bairiki Trading",
+  "Mauri Shop",
+  "Tarawa Fish Market"
+ ],
+ "streetNames": [
+  "Main Road",
+  "Causeway Road"
+ ],
+ "props": [
+  {
+   "id": "maneaba",
+   "desc": "maneaba meeting house: huge pandanus-thatch or iron roof on low posts",
+   "where": "villages",
+   "per100m": 0.3,
+   "colors": [
+    "#b08d57",
+    "#c0c0c0"
+   ],
+   "size": [
+    15,
+    10,
+    7
+   ],
+   "priority": 1
+  },
+  {
+   "id": "kiakia",
+   "desc": "raised open-sided sleeping platform hut (buia/kiakia) with thatch",
+   "where": "house compounds",
+   "per100m": 2,
+   "colors": [
+    "#b08d57"
+   ],
+   "size": [
+    3,
+    3,
+    2.5
+   ],
+   "priority": 1
+  },
+  {
+   "id": "rain_tank",
+   "desc": "poly or concrete water tank beside houses",
+   "where": "houses",
+   "per100m": 2,
+   "colors": [
+    "#2f5e3a",
+    "#1f2a44",
+    "#c0c0c0"
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "priority": 2
+  },
+  {
+   "id": "outrigger_canoe",
+   "desc": "outrigger canoe pulled up on the beach",
+   "where": "beaches",
+   "per100m": 1,
+   "colors": [
+    "#8b5a2b",
+    "#ffffff"
+   ],
+   "size": [
+    6,
+    1.5,
+    0.8
+   ],
+   "priority": 2
+  }
+ ],
+ "vehicles": {
+  "taxi": "none notable",
+  "bus": "Hiace minibuses",
+  "twoWheelers": 0.2,
+  "iconic": [
+   "minibus",
+   "motor scooter"
+  ],
+  "plate": "unverified"
+ },
+ "lively": [
+  {
+   "id": "chicken",
+   "desc": "free-range chickens",
+   "where": "village roads",
+   "per100m": 3
+  },
+  {
+   "id": "street_dog",
+   "desc": "village dogs",
+   "where": "everywhere",
+   "per100m": 1.5
+  },
+  {
+   "id": "palm_tree",
+   "desc": "coconut palms",
+   "where": "everywhere",
+   "per100m": 6
+  }
+ ],
+ "groundFloor": {
+  "shutters": 0.1,
+  "awnings": 0.2,
+  "grilles": 0.1,
+  "notes": "Low concrete and thatch on a narrow atoll."
+ },
+ "palette": [
+  "#ce1126",
+  "#003f87",
+  "#fcd116",
+  "#2ec4d6",
+  "#f4f1e8",
+  "#b08d57"
+ ],
+ "flag": [
+  "#ce1126",
+  "#003f87",
+  "#fcd116",
+  "#ffffff"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Maneaba",
+  "https://en.wikipedia.org/wiki/South_Tarawa",
+  "https://en.wikipedia.org/wiki/Gilbertese_language"
+ ]
+}

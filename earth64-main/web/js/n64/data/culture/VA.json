@@ -1,0 +1,62 @@
+{
+  "v": 1, "iso2": "VA", "name": "Vatican City",
+  "languages": [
+    { "code": "it", "name": "Italian", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "la", "name": "Latin", "script": "Latn", "dir": "ltr", "role": "co-official" },
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "tourist" }
+  ],
+  "regions": [],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": {
+    "shape": "rect", "mount": "wall",
+    "pattern": "{name}", "prefixes": ["Via", "Viale", "Piazza", "Largo", "Stradone"],
+    "suffixes": [],
+    "notes": "Colours not found in sources. Latin on inscriptions and plaques."
+  },
+  "traffic": {
+    "convention": "vienna", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh",
+    "drivingSide": "right", "centreLine": "white", "crosswalk": "zebra",
+    "notes": "Italian-model signs; almost no traffic inside the walls."
+  },
+  "shops": {
+    "density": 0.1,
+    "styles": ["engraved stone lettering", "small painted signs"],
+    "blade": 0.05, "neon": 0.0,
+    "colors": ["#ffe000", "#ffffff", "#e4dcc8"],
+    "notes": "very few shops: pharmacy, Annona supermarket, post office, bookshops, souvenir counters"
+  },
+  "vocab": {
+    "pharmacy": ["Farmacia Vaticana"], "supermarket": ["Annona"], "post": ["Poste Vaticane"], "police": ["Gendarmeria"],
+    "toilet": ["Toilette", "WC"], "exit": ["Uscita"], "entrance": ["Ingresso"], "open": ["Aperto"], "closed": ["Chiuso"],
+    "museum": ["Musei Vaticani"], "church": ["Basilica"], "station": ["Stazione"], "shop": ["Libreria"]
+  },
+  "shopNames": ["Farmacia Vaticana", "Poste Vaticane", "Libreria Editrice", "Ufficio Filatelico", "Annona"],
+  "streetNames": ["Piazza San Pietro", "Via del Governatorato", "Piazza Santa Marta", "Stradone dei Giardini"],
+  "brandsGeneric": ["Swiss Guard striped uniform", "yellow-white flag with keys", "yellow post box", "SCV plates"],
+  "props": [
+    { "id": "post_box", "desc": "Poste Vaticane letter box, yellow (some blue)", "where": "St Peter's Square, post office", "per100m": 0.1, "colors": ["#ffcc00", "#1f3e8c"], "priority": 2 },
+    { "id": "security_booth", "desc": "Swiss Guard post at a gate: guard in blue-red-yellow striped uniform with halberd", "where": "gates (Arco delle Campane, Porta Sant'Anna)", "per100m": 0.2, "colors": ["#1f3e8c", "#c8102e", "#f2b705"], "size": [1, 1, 2.5], "priority": 1 },
+    { "id": "fence_railing", "desc": "grey metal crowd barriers", "where": "St Peter's Square", "per100m": 10, "colors": ["#8a8a8a"], "size": [2, 0.5, 1.1], "priority": 2 },
+    { "id": "fountain", "desc": "monumental fountains and the obelisk in St Peter's Square", "where": "St Peter's Square", "per100m": 0.1, "colors": ["#e4dcc8"], "priority": 2 },
+    { "id": "flag_pole", "desc": "yellow-white flag with crossed keys", "where": "gates, buildings", "per100m": 0.2, "colors": ["#ffe000", "#ffffff"], "size": [0.1, 0.1, 8], "priority": 3 }
+  ],
+  "vehicles": {
+    "taxi": "none inside; Rome taxis outside",
+    "bus": "none inside",
+    "twoWheelers": 0.02,
+    "iconic": ["Popemobile 'SCV 1' (red letters)", "electric service carts"],
+    "plate": "black on white, 520x110 mm; 'SCV' + digits for official, 'CV' + digits for residents; the Popemobile SCV 1 in red"
+  },
+  "lively": [
+    { "id": "market_crowd", "desc": "pilgrim and tourist crowds, queues, guides with flags", "where": "St Peter's Square, Museums entrance", "per100m": 5 }
+  ],
+  "groundFloor": { "shutters": 0.3, "awnings": 0.0, "grilles": 0.1, "notes": "travertine and ochre palazzi, high walls, arched gates" },
+  "palette": ["#ffe000", "#ffffff", "#e4dcc8", "#d9a86c", "#1f3e8c", "#c8102e", "#f2b705"],
+  "flag": ["#ffe000", "#ffffff"],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Vatican_City",
+    "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Europe",
+    "https://en.wikipedia.org/wiki/Post_box"
+  ]
+}

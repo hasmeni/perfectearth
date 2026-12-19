@@ -1,0 +1,197 @@
+{
+ "v": 1,
+ "iso2": "CK",
+ "name": "Cook Islands",
+ "languages": [
+  {
+   "code": "en",
+   "name": "English",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "primary"
+  },
+  {
+   "code": "rar",
+   "name": "Cook Islands Māori",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "co-official"
+  }
+ ],
+ "scripts": [
+  "Latn"
+ ],
+ "bilingual": "none",
+ "numerals": "western",
+ "streetSign": {
+  "shape": "rect",
+  "mount": "pole",
+  "pattern": "{name}",
+  "prefixes": [],
+  "suffixes": [
+   "Road"
+  ],
+  "notes": "Rarotonga's coastal Ara Tapu and inland Ara Metua roads."
+ },
+ "traffic": {
+  "convention": "australia-nz",
+  "stop": "STOP",
+  "warning": "diamond",
+  "speedUnit": "kmh",
+  "drivingSide": "left",
+  "centreLine": "white",
+  "crosswalk": "zebra",
+  "notes": "NZ-style; 50 km/h max, 30 in town."
+ },
+ "shops": {
+  "density": 0.3,
+  "styles": [
+   "painted board"
+  ],
+  "blade": 0.0,
+  "neon": 0.0,
+  "colors": [
+   "#012169",
+   "#ffffff",
+   "#c8102e"
+  ]
+ },
+ "vocab": {
+  "welcome": [
+   "Kia orana"
+  ],
+  "thanks": [
+   "Meitaki"
+  ],
+  "convenience": [
+   "Store"
+  ]
+ },
+ "shopNames": [
+  "Kia Orana Store",
+  "Avarua Bakery",
+  "Punanga Nui Stall",
+  "Muri Beach Shop"
+ ],
+ "streetNames": [
+  "Ara Tapu",
+  "Ara Metua"
+ ],
+ "props": [
+  {
+   "id": "yard_grave",
+   "desc": "tiled or painted family tomb in the front yard with flower wreaths",
+   "where": "front yards",
+   "per100m": 1.5,
+   "colors": [
+    "#ffffff",
+    "#68bfe5"
+   ],
+   "size": [
+    2.2,
+    1.2,
+    1.0
+   ],
+   "priority": 1
+  },
+  {
+   "id": "church",
+   "desc": "large church with a bell tower, white or pastel",
+   "where": "every village",
+   "per100m": 0.2,
+   "colors": [
+    "#ffffff"
+   ],
+   "size": [
+    12,
+    25,
+    15
+   ],
+   "priority": 1
+  },
+  {
+   "id": "food_stall",
+   "desc": "roadside produce stall: timber table under an iron or thatch roof with coconuts, taro, bananas",
+   "where": "roadsides",
+   "per100m": 0.8,
+   "colors": [
+    "#8b5a2b",
+    "#2e7d32",
+    "#f2c14e"
+   ],
+   "size": [
+    2,
+    1.2,
+    2.2
+   ],
+   "priority": 1
+  },
+  {
+   "id": "parked_motorbikes",
+   "desc": "rental scooters",
+   "where": "everywhere",
+   "per100m": 4,
+   "colors": [
+    "#ffffff",
+    "#111111"
+   ],
+   "size": [
+    1.8,
+    0.7,
+    1.1
+   ],
+   "priority": 2
+  }
+ ],
+ "vehicles": {
+  "taxi": "few",
+  "bus": "clockwise and anticlockwise round-island bus",
+  "twoWheelers": 0.5,
+  "iconic": [
+   "scooter",
+   "round-island bus"
+  ],
+  "plate": "unverified"
+ },
+ "lively": [
+  {
+   "id": "chicken",
+   "desc": "free-range chickens",
+   "where": "village roads",
+   "per100m": 3
+  },
+  {
+   "id": "street_dog",
+   "desc": "village dogs",
+   "where": "everywhere",
+   "per100m": 1.5
+  },
+  {
+   "id": "palm_tree",
+   "desc": "coconut palms",
+   "where": "everywhere",
+   "per100m": 6
+  }
+ ],
+ "groundFloor": {
+  "shutters": 0.1,
+  "awnings": 0.4,
+  "grilles": 0.1,
+  "notes": "Low timber and concrete."
+ },
+ "palette": [
+  "#012169",
+  "#ffffff",
+  "#2ec4d6",
+  "#2e7d32"
+ ],
+ "flag": [
+  "#012169",
+  "#ffffff",
+  "#c8102e"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Rarotonga",
+  "https://en.wikipedia.org/wiki/Cook_Islands_M%C4%81ori"
+ ]
+}

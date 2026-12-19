@@ -1,0 +1,581 @@
+{
+ "v": 1,
+ "iso2": "KW",
+ "name": "Kuwait",
+ "languages": [
+  {
+   "code": "ar",
+   "name": "Arabic",
+   "script": "Arab",
+   "dir": "rtl",
+   "role": "primary"
+  },
+  {
+   "code": "en",
+   "name": "English",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "secondary"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Farwaniya / Jleeb Al-Shuyoukh (expat districts)",
+   "bbox": [
+    47.9,
+    29.24,
+    47.98,
+    29.3
+   ],
+   "languages": [
+    "ar",
+    "en",
+    "hi",
+    "ml",
+    "ur"
+   ],
+   "bilingual": "side",
+   "notes": "dense South Asian shops"
+  }
+ ],
+ "bilingual": "stacked",
+ "numerals": "mixed",
+ "streetSign": {
+  "bg": "#1d4f91",
+  "fg": "#ffffff",
+  "shape": "rect",
+  "mount": "pole",
+  "pattern": "{prefix} {name}",
+  "prefixes": [
+   "شارع",
+   "قطعة",
+   "طريق"
+  ],
+  "suffixes": [
+   "Street",
+   "Block"
+  ],
+  "notes": "addresses by block, street and house number: 'قطعة ٣ / Block 3', 'شارع ١٢ / Street 12'; colours not verified"
+ },
+ "traffic": {
+  "convention": "vienna",
+  "warning": "triangle",
+  "speedUnit": "kmh",
+  "drivingSide": "right",
+  "centreLine": "white",
+  "crosswalk": "zebra",
+  "stop": "قف",
+  "stopSecond": "STOP",
+  "notes": "Gulf pattern; ring roads 1-7, flyovers"
+ },
+ "shops": {
+  "density": 0.5,
+  "styles": [
+   "uniform lightbox row",
+   "co-op society market"
+  ],
+  "blade": 0.05,
+  "neon": 0.1,
+  "colors": [
+   "#007a3d",
+   "#ce1126",
+   "#ffffff",
+   "#1d4f91"
+  ]
+ },
+ "vocab": {
+  "pharmacy": [
+   "صيدلية",
+   "Pharmacy"
+  ],
+  "bakery": [
+   "مخبز",
+   "Bakery"
+  ],
+  "butcher": [
+   "ملحمة"
+  ],
+  "restaurant": [
+   "مطعم",
+   "Restaurant"
+  ],
+  "cafe": [
+   "كافيه",
+   "مقهى",
+   "Cafe",
+   "Cafeteria"
+  ],
+  "bar": [],
+  "supermarket": [
+   "جمعية تعاونية",
+   "سوبر ماركت",
+   "Supermarket"
+  ],
+  "convenience": [
+   "بقالة",
+   "Grocery"
+  ],
+  "hotel": [
+   "فندق",
+   "Hotel"
+  ],
+  "bank": [
+   "بنك",
+   "مصرف",
+   "Bank"
+  ],
+  "atm": [
+   "صراف آلي",
+   "ATM"
+  ],
+  "post": [
+   "بريد"
+  ],
+  "police": [
+   "شرطة",
+   "Police"
+  ],
+  "hospital": [
+   "مستشفى",
+   "Hospital"
+  ],
+  "school": [
+   "مدرسة",
+   "School"
+  ],
+  "toilet": [
+   "دورات مياه",
+   "Toilets"
+  ],
+  "exit": [
+   "خروج",
+   "مخرج",
+   "Exit"
+  ],
+  "entrance": [
+   "دخول",
+   "مدخل",
+   "Entrance"
+  ],
+  "open": [
+   "مفتوح",
+   "Open"
+  ],
+  "closed": [
+   "مغلق",
+   "Closed"
+  ],
+  "parking": [
+   "موقف سيارات",
+   "Parking"
+  ],
+  "taxi": [
+   "تاكسي",
+   "أجرة",
+   "Taxi"
+  ],
+  "bus_stop": [
+   "موقف حافلات",
+   "Bus Stop"
+  ],
+  "metro": [
+   "مترو",
+   "Metro"
+  ],
+  "station": [
+   "محطة"
+  ],
+  "market": [
+   "سوق",
+   "Market"
+  ],
+  "barber": [
+   "صالون حلاقة رجالي",
+   "Gents Salon"
+  ],
+  "hairdresser": [
+   "صالون تجميل",
+   "كوافير"
+  ],
+  "clothes": [
+   "خياط",
+   "ملابس",
+   "Tailoring"
+  ],
+  "shoes": [
+   "أحذية"
+  ],
+  "kiosk": [
+   "كشك"
+  ],
+  "pub": [],
+  "fast_food": [
+   "وجبات سريعة",
+   "شاورما",
+   "فلافل"
+  ],
+  "laundry": [
+   "مغسلة ملابس",
+   "Laundry"
+  ],
+  "phone_shop": [
+   "جوالات",
+   "هواتف",
+   "Mobile Phones"
+  ],
+  "car_repair": [
+   "ورشة",
+   "قطع غيار",
+   "Auto Spare Parts",
+   "Garage"
+  ],
+  "fuel": [
+   "محطة وقود",
+   "Petrol Station"
+  ],
+  "mosque": [
+   "مسجد",
+   "جامع"
+  ],
+  "church": [
+   "كنيسة"
+  ],
+  "temple": [
+   "معبد"
+  ],
+  "town_hall": [
+   "البلدية"
+  ],
+  "museum": [
+   "متحف",
+   "Museum"
+  ],
+  "no_parking": [
+   "ممنوع الوقوف"
+  ],
+  "one_way": [
+   "اتجاه واحد"
+  ],
+  "sale": [
+   "تخفيضات",
+   "عروض",
+   "Sale"
+  ],
+  "for_rent": [
+   "للإيجار",
+   "For Rent"
+  ]
+ },
+ "translit": {
+  "pharmacy": [
+   "saydaliyya"
+  ],
+  "bakery": [
+   "makhbaz"
+  ],
+  "butcher": [
+   "malhama"
+  ],
+  "restaurant": [
+   "mat'am"
+  ],
+  "cafe": [
+   "maqha",
+   "kafeh"
+  ],
+  "supermarket": [
+   "jam'iyya ta'awuniyya"
+  ],
+  "convenience": [
+   "baqala"
+  ],
+  "hotel": [
+   "funduq"
+  ],
+  "bank": [
+   "bank",
+   "masraf"
+  ],
+  "atm": [
+   "sarraf ali"
+  ],
+  "post": [
+   "barid"
+  ],
+  "police": [
+   "shurta"
+  ],
+  "hospital": [
+   "mustashfa"
+  ],
+  "school": [
+   "madrasa"
+  ],
+  "toilet": [
+   "dawrat miyah",
+   "hammamat"
+  ],
+  "exit": [
+   "khuruj",
+   "makhraj"
+  ],
+  "entrance": [
+   "dukhul",
+   "madkhal"
+  ],
+  "open": [
+   "maftuh"
+  ],
+  "closed": [
+   "mughlaq"
+  ],
+  "parking": [
+   "mawqif sayyarat"
+  ],
+  "taxi": [
+   "taksi",
+   "ujra"
+  ],
+  "bus_stop": [
+   "mawqif hafilat"
+  ],
+  "market": [
+   "suq"
+  ],
+  "barber": [
+   "hallaq",
+   "salun hilaqa"
+  ],
+  "kiosk": [
+   "kushk"
+  ],
+  "mosque": [
+   "masjid",
+   "jami'"
+  ],
+  "town_hall": [
+   "al-baladiyya"
+  ],
+  "museum": [
+   "mathaf"
+  ],
+  "no_parking": [
+   "mamnu' al-wuquf"
+  ],
+  "one_way": [
+   "ittijah wahid"
+  ],
+  "sale": [
+   "takhfidat",
+   "'urud"
+  ],
+  "for_rent": [
+   "lil-ijar"
+  ]
+ },
+ "shopNames": [
+  "جمعية الروضة التعاونية",
+  "بقالة الفنطاس",
+  "مطعم المباركية",
+  "خياط الكويت",
+  "صالون حلاقة الشامية",
+  "مغسلة السالمية",
+  "Salmiya Laundry",
+  "Fintas Grocery"
+ ],
+ "streetNames": [
+  "شارع الخليج العربي",
+  "شارع فهد السالم",
+  "شارع الشهداء",
+  "شارع عبدالله السالم",
+  "الدائري الرابع",
+  "شارع تونس",
+  "شارع بيروت",
+  "شارع الملك فهد",
+  "شارع ١٢",
+  "شارع ١٠٣"
+ ],
+ "brandsGeneric": [
+  "co-op society market (جمعية)",
+  "diwaniya with chairs outside",
+  "Kuwait Towers"
+ ],
+ "props": [
+  {
+   "id": "shade_sail",
+   "desc": "fabric car-park shade: tensioned HDPE sail in white, beige or green on steel masts over each bay",
+   "where": "shop fronts, mosques, villas, car parks",
+   "per100m": 1.2,
+   "colors": [
+    "#e6dcc6",
+    "#2f7d4a",
+    "#ffffff"
+   ],
+   "size": [
+    5,
+    5,
+    2.6
+   ],
+   "priority": 1
+  },
+  {
+   "id": "drinking_fountain",
+   "desc": "water cooler: stainless or white box with two push taps, often under a small roof, donated as charity (سقيا)",
+   "where": "outside mosques, villas and shops",
+   "per100m": 0.3,
+   "colors": [
+    "#d9d9d6",
+    "#ffffff"
+   ],
+   "size": [
+    0.6,
+    0.5,
+    1.3
+   ],
+   "priority": 1
+  },
+  {
+   "id": "minaret_speaker",
+   "desc": "four-way horn loudspeakers on the minaret balcony or a pole by the mosque",
+   "where": "mosques",
+   "per100m": 0.25,
+   "colors": [
+    "#d8d8d0"
+   ],
+   "size": [
+    0.6,
+    0.6,
+    0.5
+   ],
+   "priority": 3
+  },
+  {
+   "id": "flag_pole",
+   "desc": "green-white-red flags with black trapezoid; National and Liberation Day (25-26 Feb) lights and bunting",
+   "where": "public buildings, roundabouts, lamp posts",
+   "per100m": 0.5,
+   "colors": [
+    "#007a3d",
+    "#ffffff",
+    "#ce1126",
+    "#000000"
+   ],
+   "size": [
+    0.15,
+    0.15,
+    8
+   ],
+   "priority": 2
+  },
+  {
+   "id": "kerb_paint",
+   "desc": "black-yellow and black-white kerbs",
+   "where": "kerbs, medians, junction corners",
+   "per100m": 6,
+   "colors": [
+    "#111111",
+    "#f2c300",
+    "#ffffff"
+   ],
+   "size": [
+    1,
+    0.15,
+    0.2
+   ],
+   "priority": 1
+  },
+  {
+   "id": "bin",
+   "desc": "green or grey 240 l wheelie bins and metal communal skips",
+   "where": "villa lanes, shop backs",
+   "per100m": 1,
+   "colors": [
+    "#2f6b3a",
+    "#808080"
+   ],
+   "size": [
+    0.6,
+    0.7,
+    1.1
+   ],
+   "priority": 2
+  },
+  {
+   "id": "ac_unit",
+   "desc": "split or window AC boxes on facades, rust streaks and drip stains below",
+   "where": "facades, every flat",
+   "per100m": 5,
+   "colors": [
+    "#e6e4de",
+    "#a8a49a"
+   ],
+   "size": [
+    0.8,
+    0.3,
+    0.6
+   ],
+   "priority": 2
+  }
+ ],
+ "vehicles": {
+  "taxi": "no single livery: orange route cabs; company and airport taxis in other colours (sources old); taxi plates yellow",
+  "twoWheelers": 0.02,
+  "iconic": [
+   "Chevrolet",
+   "GMC",
+   "Ford SUVs",
+   "Toyota Land Cruiser"
+  ],
+  "plate": "white with black characters, 'State of Kuwait / دولة الكويت', governorate code; public vehicles yellow"
+ },
+ "lively": [
+  {
+   "id": "cafe_tables",
+   "desc": "evening shisha and coffee café seating, drive-through cafeterias with cars idling",
+   "where": "commercial strips, corniches",
+   "per100m": 1
+  },
+  {
+   "id": "bunting",
+   "desc": "national-day flag bunting and lights on streets and cars",
+   "where": "main roads (national day season)",
+   "per100m": 2
+  },
+  {
+   "id": "street_animals",
+   "desc": "street cats on steps, bins and car bonnets",
+   "where": "everywhere",
+   "per100m": 0.5
+  },
+  {
+   "id": "plastic_chairs",
+   "desc": "chairs outside diwaniya rooms in the evening",
+   "where": "villa streets",
+   "per100m": 0.5
+  }
+ ],
+ "groundFloor": {
+  "shutters": 0.2,
+  "awnings": 0.2,
+  "grilles": 0.2,
+  "notes": "sand and beige villas behind walls; 1970s-80s modernist blocks"
+ },
+ "palette": [
+  "#d6c49e",
+  "#e3d4b6",
+  "#f4f2ec",
+  "#007a3d",
+  "#ce1126"
+ ],
+ "flag": [
+  "#007a3d",
+  "#ffffff",
+  "#ce1126",
+  "#000000"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Kuwait",
+  "https://www.expatwoman.com/kuwait/guide/faqs/using-taxis-in-kuwait",
+  "https://248am.com/mark/kuwait/better-looking-taxis/"
+ ]
+}

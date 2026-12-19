@@ -1,0 +1,541 @@
+{
+ "v": 1,
+ "iso2": "CU",
+ "name": "Cuba",
+ "languages": [
+  {
+   "code": "es",
+   "name": "Spanish",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "primary"
+  }
+ ],
+ "scripts": [
+  "Latn"
+ ],
+ "fontFeel": {
+  "Latn": "hand-painted state lettering (plain sans caps), 1950s neon and Art-Deco shop names on old façades, revolutionary billboards with brush script"
+ },
+ "regions": [
+  {
+   "name": "La Habana",
+   "bbox": [
+    -82.55,
+    22.95,
+    -82.2,
+    23.2
+   ],
+   "languages": [
+    "es"
+   ],
+   "bilingual": "none",
+   "notes": "Habana Vieja: ceramic/stone name plaques on corners, restored pastel plazas; Centro Habana: crumbling 3-4 storey neoclassical blocks with continuous colonnades (portales), balconies, laundry; Vedado: grid with numbered/lettered streets (Calle 23, Calle L), street names on low stone corner posts at the kerb; Malecón seawall with sea spray."
+  }
+ ],
+ "bilingual": "none",
+ "numerals": "western",
+ "streetSign": {
+  "bg": "#ffffff",
+  "fg": "#1c1c1c",
+  "shape": "rect",
+  "mount": "plaques fixed to building corners; Vedado: low concrete corner posts (about 0.8 m) with the names cast or painted",
+  "pattern": "{prefix} {name}",
+  "prefixes": [
+   "Calle",
+   "Ave.",
+   "Calzada",
+   "Paseo"
+  ],
+  "suffixes": [],
+  "houseNumber": {
+   "bg": "#ffffff",
+   "fg": "#1c1c1c",
+   "shape": "rect",
+   "notes": "numbers painted or tiled over doors; addresses \"Calle 23 e/ L y M\" (entre = between)"
+  }
+ },
+ "traffic": {
+  "convention": "mixed",
+  "stop": "PARE",
+  "warning": "diamond",
+  "speedUnit": "kmh",
+  "drivingSide": "right",
+  "centreLine": "white",
+  "crosswalk": "zebra",
+  "notes": "Few signs; Vienna-style red-ring circles mixed with yellow diamond warnings. Older stop signs: circular. Little road paint; potholes; horse carts and bicycles share roads."
+ },
+ "shops": {
+  "density": 0.35,
+  "styles": [
+   "plain hand-painted state shop names on the wall",
+   "old 1950s neon/metal letters, often dead",
+   "small private-business signs (paladar, cafetería) on boards or vinyl",
+   "revolutionary billboards and painted slogans"
+  ],
+  "blade": 0.15,
+  "neon": 0.03,
+  "colors": [
+   "#1f5aa6",
+   "#c8102e",
+   "#ffffff",
+   "#f2c14e",
+   "#5aa9a0"
+  ]
+ },
+ "vocab": {
+  "pharmacy": [
+   "Farmacia"
+  ],
+  "bakery": [
+   "Panadería"
+  ],
+  "butcher": [
+   "Carnicería"
+  ],
+  "restaurant": [
+   "Paladar",
+   "Restaurante"
+  ],
+  "cafe": [
+   "Cafetería"
+  ],
+  "bar": [
+   "Bar",
+   "Cantina"
+  ],
+  "supermarket": [
+   "Supermercado"
+  ],
+  "convenience": [
+   "Bodega",
+   "Tienda",
+   "Mercado"
+  ],
+  "hotel": [
+   "Hotel",
+   "Hostal"
+  ],
+  "bank": [
+   "Banco"
+  ],
+  "atm": [
+   "Cajero Automático"
+  ],
+  "post": [
+   "Correos de Cuba"
+  ],
+  "police": [
+   "Policía",
+   "PNR"
+  ],
+  "hospital": [
+   "Hospital",
+   "Urgencias"
+  ],
+  "school": [
+   "Escuela"
+  ],
+  "toilet": [
+   "Sanitarios",
+   "Baños"
+  ],
+  "exit": [
+   "Salida"
+  ],
+  "entrance": [
+   "Entrada"
+  ],
+  "open": [
+   "Abierto"
+  ],
+  "closed": [
+   "Cerrado"
+  ],
+  "parking": [
+   "Parqueo"
+  ],
+  "taxi": [
+   "Taxi"
+  ],
+  "bus_stop": [
+   "Parada"
+  ],
+  "station": [
+   "Estación",
+   "Terminal"
+  ],
+  "market": [
+   "Mercado",
+   "Agromercado"
+  ],
+  "barber": [
+   "Barbería"
+  ],
+  "hairdresser": [
+   "Salón de Belleza",
+   "Estética"
+  ],
+  "clothes": [
+   "Ropa",
+   "Boutique"
+  ],
+  "shoes": [
+   "Zapatería",
+   "Calzado"
+  ],
+  "kiosk": [
+   "Kiosco"
+  ],
+  "fast_food": [
+   "Pizzas",
+   "Cafetería"
+  ],
+  "laundry": [
+   "Lavandería"
+  ],
+  "car_repair": [
+   "Ponchera",
+   "Taller"
+  ],
+  "fuel": [
+   "Servicentro"
+  ],
+  "church": [
+   "Iglesia",
+   "Parroquia"
+  ],
+  "temple": [
+   "Templo"
+  ],
+  "museum": [
+   "Museo"
+  ],
+  "no_parking": [
+   "NO PARQUEAR"
+  ],
+  "sale": [
+   "SE VENDE"
+  ],
+  "for_rent": [
+   "SE ALQUILA",
+   "Arrendador Divisa"
+  ]
+ },
+ "shopNames": [
+  "Bodega La Esquina",
+  "Cafetería El Rápido",
+  "Paladar La Guarida del Sol",
+  "Agromercado Tulipán",
+  "Peluquería Yamilé",
+  "Ponchera Los Hermanos",
+  "Casa Particular Carmen",
+  "Tienda La Época",
+  "Panadería La Francia",
+  "Barbería El Cubano",
+  "Pizzería La Habanera",
+  "Hostal Colonial",
+  "Cafetería La Ventanita",
+  "Dulcería Doña Ana",
+  "Restaurante El Patio"
+ ],
+ "streetNames": [
+  "Calle Obispo",
+  "Calle Mercaderes",
+  "Calle Obrapía",
+  "Calle Neptuno",
+  "Calle San Lázaro",
+  "Calle Galiano",
+  "Calle Reina",
+  "Calle 23",
+  "Calle L",
+  "Calle 17",
+  "Calzada de Infanta",
+  "Calle Martí",
+  "Calle Maceo",
+  "Calle Independencia",
+  "Calle Céspedes",
+  "Calle Gómez",
+  "Paseo del Prado",
+  "Calle Línea"
+ ],
+ "brandsGeneric": [
+  "casa particular sign: blue double-triangle (roof-like) symbol on white for licensed rentals to foreigners (red/orange for Cuban-peso rentals)",
+  "CDR plaque/shield (Comité de Defensa de la Revolución) on residential buildings",
+  "revolutionary billboard: \"Patria o Muerte, Venceremos\", \"Hasta la victoria siempre\", portraits of Che, Fidel, Martí",
+  "state shops with red-white-blue lettering",
+  "ration bodega with chalkboard of products and prices"
+ ],
+ "props": [
+  {
+   "id": "slogan_billboard",
+   "desc": "big painted roadside billboard with revolutionary slogan and portrait (Che, Martí, Fidel), red/blue/white",
+   "where": "highways, plazas, building gables",
+   "per100m": 0.2,
+   "colors": [
+    "#c8102e",
+    "#1f5aa6",
+    "#ffffff",
+    "#1c1c1c"
+   ],
+   "size": [
+    8,
+    0.3,
+    4
+   ],
+   "priority": 1
+  },
+  {
+   "id": "portales",
+   "desc": "continuous colonnade (portal) along the street front: square or Tuscan columns, peeling pastel paint",
+   "where": "Centro Habana, provincial town centres",
+   "per100m": 0,
+   "colors": [
+    "#e6c79c",
+    "#8ab6c9",
+    "#e8a0a0"
+   ],
+   "size": [
+    4,
+    3,
+    5
+   ],
+   "priority": 1
+  },
+  {
+   "id": "balcony_iron",
+   "desc": "wrought-iron balconies with laundry and rocking chairs, louvred wooden persianas",
+   "where": "every façade in old cities",
+   "per100m": 8,
+   "colors": [
+    "#1c1c1c",
+    "#5aa9a0",
+    "#7a4a2a"
+   ],
+   "size": [
+    2,
+    0.8,
+    1.1
+   ],
+   "priority": 1
+  },
+  {
+   "id": "payphone",
+   "desc": "blue state telecom payphone in a small blue hood",
+   "where": "corners",
+   "per100m": 0.3,
+   "colors": [
+    "#1f5aa6",
+    "#c8c8c8"
+   ],
+   "size": [
+    0.5,
+    0.4,
+    2.0
+   ],
+   "priority": 2
+  },
+  {
+   "id": "street_vendor_cart",
+   "desc": "wooden push cart selling fruit, peanuts in paper cones (maní), or pizzas through a window (ventanita)",
+   "where": "corners and doorways",
+   "per100m": 1,
+   "colors": [
+    "#7a4a2a",
+    "#ffd100"
+   ],
+   "size": [
+    1.5,
+    0.8,
+    1.5
+   ],
+   "priority": 2
+  },
+  {
+   "id": "corner_post",
+   "desc": "low stone/concrete street-name post at the kerb corner",
+   "where": "Vedado corners",
+   "per100m": 1,
+   "colors": [
+    "#e0dcd0",
+    "#1c1c1c"
+   ],
+   "size": [
+    0.25,
+    0.25,
+    0.8
+   ],
+   "priority": 2,
+   "region": "La Habana"
+  },
+  {
+   "id": "utility_pole",
+   "desc": "concrete or wooden pole with sagging wires and patched lines",
+   "where": "streets",
+   "per100m": 2.5,
+   "colors": [
+    "#a8a59c"
+   ],
+   "size": [
+    0.3,
+    0.3,
+    9
+   ],
+   "priority": 2
+  },
+  {
+   "id": "bench",
+   "desc": "marble or iron benches on the Prado promenade; concrete benches in parks",
+   "where": "paseos, plazas",
+   "per100m": 2,
+   "colors": [
+    "#e8e4dc",
+    "#1c1c1c"
+   ],
+   "size": [
+    2,
+    0.6,
+    0.8
+   ],
+   "priority": 2
+  },
+  {
+   "id": "royal_palm",
+   "desc": "royal palm (palma real), the national tree, smooth grey trunk with green crownshaft",
+   "where": "countryside, parks",
+   "per100m": 0.5,
+   "colors": [
+    "#a8a59c",
+    "#3d6b2f"
+   ],
+   "size": [
+    3,
+    3,
+    18
+   ],
+   "priority": 1
+  },
+  {
+   "id": "cdr_plaque",
+   "desc": "small CDR shield sign by a residential door (\"CDR No. 5\")",
+   "where": "residential blocks",
+   "per100m": 0.5,
+   "colors": [
+    "#c8102e",
+    "#1f5aa6",
+    "#ffffff"
+   ],
+   "size": [
+    0.4,
+    0.05,
+    0.4
+   ],
+   "priority": 2
+  },
+  {
+   "id": "water_tank_roof",
+   "desc": "concrete or fibre-cement water tanks on roofs",
+   "where": "roofs",
+   "per100m": 4,
+   "colors": [
+    "#a8a59c"
+   ],
+   "size": [
+    1.2,
+    1.2,
+    1.0
+   ],
+   "priority": 3
+  }
+ ],
+ "vehicles": {
+  "taxi": "state taxis yellow-and-black or white; 1950s American cars (almendrones) as shared collective taxis in bright colours; yellow egg-shaped coco-taxis; bicitaxis (pedal rickshaws)",
+  "bus": "Chinese-built blue/white city buses; old \"camello\" trailer buses historically; trucks with benches (camiones) in provinces",
+  "twoWheelers": 0.2,
+  "iconic": [
+   "1950s American car in candy colours",
+   "coco-taxi",
+   "bicitaxi",
+   "Soviet Lada",
+   "horse cart (coche)",
+   "Chinese-made scooter",
+   "motorcycle with sidecar"
+  ],
+  "plate": "since 2013 white with black characters (letter + 6 digits), small Cuba outline; blue left band for legal entities; old system colours: yellow private, blue state, white officials"
+ },
+ "lively": [
+  {
+   "id": "rocking_chair",
+   "desc": "rocking chairs (sillones) on balconies, porches and doorways with people sitting",
+   "where": "residential streets",
+   "per100m": 3
+  },
+  {
+   "id": "dominoes",
+   "desc": "men playing dominoes on a folding table on the sidewalk",
+   "where": "corners",
+   "per100m": 0.5
+  },
+  {
+   "id": "laundry_line",
+   "desc": "laundry hanging from balconies",
+   "where": "old cities",
+   "per100m": 6
+  },
+  {
+   "id": "street_baseball",
+   "desc": "kids playing baseball or football in the street",
+   "where": "residential",
+   "per100m": 0.5
+  },
+  {
+   "id": "people_doorway",
+   "desc": "people chatting in doorways, queues outside bodegas and bakeries",
+   "where": "everywhere",
+   "per100m": 4
+  },
+  {
+   "id": "street_dog",
+   "desc": "street dogs and cats",
+   "where": "everywhere",
+   "per100m": 1
+  },
+  {
+   "id": "flags",
+   "desc": "Cuban flags and 26 July (red-black) flags hung from balconies",
+   "where": "facades",
+   "per100m": 0.5
+  }
+ ],
+ "groundFloor": {
+  "shutters": 0.2,
+  "awnings": 0.05,
+  "grilles": 0.6,
+  "notes": "Tall double wooden doors, louvred shutters, iron window grilles (rejas) with fanlights (mediopuntos with coloured glass), colonnades; peeling paint in pastel blue, pink, ochre, turquoise; many façades propped with timber."
+ },
+ "palette": [
+  "#8ab6c9",
+  "#e8a0a0",
+  "#e6c79c",
+  "#5aa9a0",
+  "#f2c14e",
+  "#e0dcd0",
+  "#7a4a2a"
+ ],
+ "flag": [
+  "#002a8f",
+  "#ffffff",
+  "#cf142b"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Stop_sign",
+  "https://hablarydecir.com/alto-pare-o-stop/",
+  "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Cuba",
+  "https://en.wikipedia.org/wiki/Casa_particular",
+  "https://en.wikipedia.org/wiki/Committees_for_the_Defense_of_the_Revolution",
+  "https://en.wikipedia.org/wiki/Coco_taxi",
+  "https://en.wikipedia.org/wiki/Malec%C3%B3n,_Havana",
+  "https://en.wikipedia.org/wiki/Vedado",
+  "https://en.wikipedia.org/wiki/Roystonea_regia"
+ ]
+}

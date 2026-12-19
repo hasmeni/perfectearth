@@ -1,0 +1,33 @@
+{
+  "v": 1, "iso2": "GF", "name": "French Guiana",
+  "languages": [
+    { "code": "fr", "name": "French", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "zh", "name": "Chinese", "script": "Hani", "dir": "ltr", "role": "secondary" }
+  ],
+  "scripts": ["Latn", "Hani"],
+  "regions": [],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": { "bg": "#1f3f8a", "fg": "#ffffff", "border": "#ffffff", "shape": "rect", "mount": "wall", "pattern": "{type} {name}", "prefixes": ["Rue", "Avenue", "Boulevard", "Place", "Route"], "suffixes": [], "notes": "commune designs vary; colours a placeholder" },
+  "traffic": { "convention": "vienna", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh", "drivingSide": "right", "centreLine": "white", "crosswalk": "zebra", "notes": "French road signs" },
+  "shops": { "density": 0.4, "styles": ["painted fascia", "lightbox"], "blade": 0.15, "neon": 0.03, "colors": ["#0055a4", "#ef4135", "#ffffff", "#2e7d32"] },
+  "vocab": {
+    "pharmacy": ["Pharmacie"], "bakery": ["Boulangerie"], "butcher": ["Boucherie"], "restaurant": ["Restaurant", "Snack"], "cafe": ["Café"], "bar": ["Bar"], "supermarket": ["Supermarché"],
+    "convenience": ["Libre-Service", "Alimentation"], "hotel": ["Hôtel"], "bank": ["Banque"], "post": ["La Poste"], "police": ["Gendarmerie", "Police"], "hospital": ["Hôpital"], "school": ["École", "Collège"],
+    "toilet": ["Toilettes"], "exit": ["Sortie"], "entrance": ["Entrée"], "open": ["Ouvert"], "closed": ["Fermé"], "parking": ["Parking"], "market": ["Marché"], "fuel": ["Station-Service"],
+    "church": ["Église"], "town_hall": ["Mairie"], "museum": ["Musée"], "for_rent": ["À Louer"]
+  },
+  "shopNames": ["Libre-Service Chez Wong", "Boulangerie Créole", "Snack Le Palmiste", "Quincaillerie de Cayenne", "Pharmacie du Centre", "Restaurant Le Kourou"],
+  "streetNames": ["Place des Palmistes", "Rue Lallouette", "Avenue du Général de Gaulle", "Rue François Arago", "Boulevard Jubelin", "Rue Schoelcher"],
+  "brandsGeneric": ["Chinese-run libre-service grocery", "green cross pharmacy"],
+  "props": [
+    { "id": "creole_house", "desc": "Creole wooden house with balcony and shutters in pastel colours", "where": "Cayenne, Saint-Laurent", "per100m": 5, "colors": ["#f4d03f", "#85c1e9", "#f5b7b1", "#ffffff"], "size": [8, 10, 8], "priority": 1 },
+    { "id": "palm_tree", "desc": "royal palms (palmistes) on the main square", "where": "squares", "per100m": 2, "colors": ["#2e7d32", "#9e9e9e"], "size": [3, 3, 18], "priority": 2 }
+  ],
+  "vehicles": { "taxi": "not verified", "bus": "", "twoWheelers": 0.1, "iconic": ["French cars"], "plate": "EU white plate, blue 'F' band, regional logo" },
+  "lively": [ { "id": "market_stalls", "desc": "Cayenne market with soup stalls", "where": "market", "per100m": 0 } ],
+  "groundFloor": { "shutters": 0.5, "awnings": 0.2, "grilles": 0.3, "notes": "timber verandas, shutters" },
+  "palette": ["#f4d03f", "#85c1e9", "#ffffff", "#2e7d32", "#b5522b"],
+  "flag": ["#0055a4", "#ffffff", "#ef4135"],
+  "sources": ["https://en.wikipedia.org/wiki/French_Guiana", "https://en.wikipedia.org/wiki/Cayenne", "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_France"]
+}

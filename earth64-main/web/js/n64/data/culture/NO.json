@@ -1,0 +1,96 @@
+{
+  "v": 1, "iso2": "NO", "name": "Norway",
+  "languages": [
+    { "code": "nb", "name": "Norwegian Bokmål", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "nn", "name": "Norwegian Nynorsk", "script": "Latn", "dir": "ltr", "role": "co-official" },
+    { "code": "se", "name": "North Sámi", "script": "Latn", "dir": "ltr", "role": "co-official" },
+    { "code": "fkv", "name": "Kven", "script": "Latn", "dir": "ltr", "role": "secondary" },
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "tourist" }
+  ],
+  "regions": [
+    { "name": "Sámi core (Guovdageaidnu / Kautokeino, Kárášjohka / Karasjok)", "bbox": [21.5, 68.6, 26.2, 70.0], "languages": ["se", "nb"], "bilingual": "stacked", "notes": "Sámi majority; Sámi names on all signs, often first (Guovdageaidnu / Kautokeino)" },
+    { "name": "Finnmark and northern Troms", "bbox": [18.5, 68.5, 31.2, 71.2], "languages": ["nb", "se", "fkv"], "bilingual": "stacked", "notes": "place and municipal signs with North Sámi and in places Kven (Porsanger / Porsáŋgu / Porsanki); Tromsø also Romsa" },
+    { "name": "Sør-Varanger (Kirkenes)", "bbox": [28.5, 69.0, 31.2, 70.2], "languages": ["nb", "se", "ru"], "bilingual": "stacked", "notes": "some street and direction signs add Russian in Cyrillic (Киркенес)" },
+    { "name": "Western Norway (Nynorsk)", "bbox": [4.5, 59.3, 8.5, 63.0], "languages": ["nn"], "bilingual": "none", "notes": "Nynorsk forms on signs: veg, kyrkje, ikkje" },
+    { "name": "Central Oslo", "bbox": [10.70, 59.90, 10.78, 59.94], "languages": ["nb"], "bilingual": "none", "notes": "street name signs cobalt blue with white text (Oslofonten); red buses, trams, T-bane" },
+    { "name": "Svalbard (Longyearbyen)", "bbox": [10.0, 76.4, 34.0, 80.9], "languages": ["nb", "en"], "bilingual": "none", "notes": "polar bear warning sign (white symbol on black), snowmobiles everywhere" }
+  ],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": {
+    "bg": "#ffffff", "fg": "#000000", "border": "#000000", "shape": "rect", "mount": "pole",
+    "pattern": "{name}", "prefixes": [],
+    "suffixes": ["gata", "gate", "veien", "vegen", "vei", "veg", "plass", "allé", "bakken", "stien", "torget", "kaia", "brygga", "svingen"],
+    "font": "Trafikkalfabetet",
+    "notes": "N300 sign 729: white with black Trafikkalfabetet text. Central Oslo: cobalt blue enamel with white text (Oslofonten). Person names written separately: 'Karl Johans gate'.",
+    "variants": [ { "name": "Oslo centre", "bg": "#1f3f8f", "fg": "#ffffff" } ],
+    "houseNumber": { "notes": "plain plates near the door, black on white or white on blue; letters for subdivided lots (12 B)" }
+  },
+  "traffic": {
+    "convention": "vienna", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh",
+    "drivingSide": "right", "centreLine": "yellow", "crosswalk": "zebra",
+    "notes": "Yellow centre line with white edge lines. White-field warning triangles (yellow only at road works). Direction signs black on yellow (main), white (local), blue (motorway), brown (tourist), orange (detour). Font Trafikkalfabetet. Single-track roads with 'M' passing-place signs (Møteplass). Elk and reindeer warnings; polar bear on Svalbard. Place-name sign 727 blue with white text."
+  },
+  "shops": {
+    "density": 0.4,
+    "styles": ["individual letters on fascia", "lightbox", "painted wooden sign in old wooden towns"],
+    "blade": 0.15, "neon": 0.02,
+    "colors": ["#ffffff", "#ba0c2f", "#00205b", "#2b2b2b", "#007a3d"],
+    "notes": "Restrained; grocery chains with lightbox fascias, kiosks with hot dogs, 'Gatekjøkken' fast food, 'Apotek' pharmacies."
+  },
+  "vocab": {
+    "pharmacy": ["Apotek"], "bakery": ["Bakeri"], "butcher": ["Slakter"],
+    "restaurant": ["Restaurant", "Spiseri"], "cafe": ["Kafé"], "bar": ["Bar", "Pub"],
+    "supermarket": ["Dagligvare", "Matbutikk"], "convenience": ["Kiosk"], "hotel": ["Hotell", "Pensjonat"],
+    "bank": ["Bank"], "atm": ["Minibank"], "post": ["Post i butikk", "Posten"], "police": ["Politi"],
+    "hospital": ["Sykehus", "Legevakt"], "school": ["Skole", "Skule"], "toilet": ["Toalett", "WC"],
+    "exit": ["Utgang"], "entrance": ["Inngang"], "open": ["Åpent"], "closed": ["Stengt"],
+    "parking": ["Parkering"], "taxi": ["Taxi"], "bus_stop": ["Holdeplass", "Bussholdeplass"], "metro": ["T-bane"],
+    "station": ["Stasjon", "Jernbanestasjon"], "market": ["Torg", "Marked"], "barber": ["Herrefrisør", "Barber"],
+    "hairdresser": ["Frisør"], "clothes": ["Klær"], "shoes": ["Sko"], "kiosk": ["Kiosk"],
+    "pub": ["Pub", "Bar"], "fast_food": ["Gatekjøkken", "Grill", "Pølser"], "laundry": ["Vaskeri", "Renseri"],
+    "phone_shop": ["Mobilbutikk"], "car_repair": ["Bilverksted"], "fuel": ["Bensinstasjon"],
+    "mosque": ["Moské"], "church": ["Kirke", "Kyrkje"], "temple": ["Tempel"], "town_hall": ["Rådhus"], "museum": ["Museum"],
+    "no_parking": ["Parkering forbudt"], "one_way": ["Envegskjøring"], "sale": ["Salg", "Tilbud"],
+    "for_rent": ["Til leie"],
+    "pedestrian_street": ["Gågate"], "passing_place": ["Møteplass"], "ferry": ["Ferje"]
+  },
+  "shopNames": ["Bakeriet", "Byens Bakeri", "Kafé Bryggen", "Fjordkafeen", "Torget Apotek", "Nordlys Frisør", "Sentrum Kiosk", "Gatekjøkkenet", "Hansen Sko", "Olsen Klær", "Fiskebutikken", "Blomsterbutikken", "Jernvarehandel", "Bilverksted Berg", "Hotell Fjordgløtt", "Pub Ankeret", "Sushi & Wok", "Pizzeria Napoli", "Brødrene Johansen", "Byens Frisør", "Galleri Havet", "Sportsbutikken"],
+  "streetNames": ["Storgata", "Kirkegata", "Strandgata", "Kongens gate", "Dronningens gate", "Parkveien", "Skolegata", "Torggata", "Jernbanegata", "Sjøgata", "Fjordveien", "Bakkegata", "Industriveien", "Skogveien", "Bjørkeveien", "Granveien", "Kirkeveien", "Havnegata", "Nedre gate", "Øvre gate", "Bryggen", "Rådhusplassen", "Storvegen", "Kyrkjevegen"],
+  "brandsGeneric": ["red post box with white post horn", "yellow-on-black and black-on-yellow direction signs", "red-white-blue vimpel pennant", "M passing-place sign", "EV charging rows", "red city buses (Oslo)"],
+  "props": [
+    { "id": "post_box", "desc": "red box with white post-horn emblem on a grey post; rare now, many removed", "where": "outside shops with post counters", "per100m": 0.05, "colors": ["#d01e2b", "#ffffff"], "size": [0.4, 0.3, 0.5], "priority": 2 },
+    { "id": "flag_pole", "desc": "white flag pole in front gardens with the flag or a long red-white-blue pennant (vimpel)", "where": "detached houses, cabins", "per100m": 1, "colors": ["#ffffff", "#ba0c2f", "#00205b"], "size": [0.1, 0.1, 8], "priority": 1 },
+    { "id": "snow_pole", "desc": "thin orange or yellow-black marker poles every 25-50 m along rural roads", "where": "rural road edges", "per100m": 4, "colors": ["#f26a1b", "#1a1a1a"], "size": [0.04, 0.04, 2], "priority": 2 },
+    { "id": "bus_shelter", "desc": "glass and steel shelter with a bus sign and timetable", "where": "bus routes", "per100m": 0.2, "colors": ["#6d6d6d", "#ffffff"], "size": [3, 1.5, 2.5], "priority": 2 },
+    { "id": "ev_charger", "desc": "rows of grey or white EV charging posts with cables in car parks", "where": "car parks, petrol stations, residential parking", "per100m": 0.5, "colors": ["#e0e0e0", "#2b2b2b", "#00a651"], "size": [0.4, 0.3, 1.5], "priority": 2 },
+    { "id": "street_lamp", "desc": "grey steel poles, often with lamps hung on wires across streets in town centres", "where": "every 30 m", "per100m": 3, "colors": ["#6d6d6d"], "size": [0.2, 0.2, 7], "priority": 1 },
+    { "id": "bike_rack", "desc": "galvanised racks; city-bike docks in Oslo, Bergen, Trondheim", "where": "centres, stations", "per100m": 0.5, "colors": ["#a0a0a0"], "size": [2, 0.5, 0.8], "priority": 3 },
+    { "id": "bench", "desc": "wooden slat bench", "where": "squares, quays", "per100m": 0.4, "colors": ["#7a5a3a"], "size": [1.8, 0.6, 0.8], "priority": 3 }
+  ],
+  "vehicles": {
+    "taxi": "no fixed colour (mostly black, white, silver; many electric) with a 'TAXI' roof sign",
+    "bus": "Oslo red (Ruter) buses; regional buses in county colours; trams in Oslo, Bergen, Trondheim",
+    "twoWheelers": 0.03,
+    "iconic": ["electric cars everywhere", "car ferries on fjords", "fast passenger boats", "snowmobiles in the north", "kick-sledges (spark) in winter"],
+    "plate": "white, black letters 'AB 12345', blue band with Norwegian flag and 'N'; EVs start with EL/EK/EV/EB; commercial vans green plates"
+  },
+  "lively": [
+    { "id": "bunting", "desc": "Norwegian flags and small-flag bunting (17 May)", "where": "town centres, gardens", "per100m": 1 },
+    { "id": "cafe_tables", "desc": "café tables with blankets and patio heaters", "where": "town centres, quays", "per100m": 1 },
+    { "id": "parked_bikes", "desc": "bikes at racks; kick-sledges in winter in the north", "where": "centres", "per100m": 2 },
+    { "id": "potted_plants", "desc": "flower pots and boxes on wooden houses in summer", "where": "residential", "per100m": 2 }
+  ],
+  "groundFloor": { "shutters": 0.0, "awnings": 0.1, "grilles": 0.0, "notes": "Painted timber houses (white, red, ochre, grey-blue) with white trim; turf roofs on rural cabins; brick and stone blocks in Oslo; large shop windows, no shutters." },
+  "palette": ["#8b2a1f", "#f4f2ec", "#d9a441", "#6f8796", "#29404d", "#5d7a3a", "#f2c300", "#ba0c2f"],
+  "flag": ["#ba0c2f", "#ffffff", "#00205b"],
+  "sources": [
+    "https://www.saferoad.no/uploads/hb-n300-del4a.pdf",
+    "https://snl.no/gatenavn",
+    "https://www.grafill.no/magasin/turistskilt-for-oslo-sentrum",
+    "https://typografi.org/oslo/oslofonten.html",
+    "https://en.wikipedia.org/wiki/Road_signs_in_Norway",
+    "https://snl.no/postkasse",
+    "https://geometas.com/metas/regions/nordics/"
+  ]
+}

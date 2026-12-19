@@ -1,0 +1,102 @@
+{
+  "v": 1, "iso2": "IT", "name": "Italy",
+  "languages": [
+    { "code": "it", "name": "Italian", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "tourist" }
+  ],
+  "regions": [
+    { "name": "South Tyrol (Alto Adige / Südtirol)", "bbox": [10.38, 46.22, 12.48, 47.09], "languages": ["it", "de"], "bilingual": "stacked", "notes": "every public sign in Italian and German, same size: 'Bolzano / Bozen', 'Via Museo / Museumstraße'. In German-majority towns German dominates shops; Alpine look (see regions/alpine.md)" },
+    { "name": "Ladin valleys (Val Gardena, Val Badia)", "bbox": [11.6, 46.5, 12.0, 46.7], "languages": ["lld", "de", "it"], "bilingual": "stacked", "notes": "trilingual place signs, e.g. 'Urtijëi / St. Ulrich / Ortisei'" },
+    { "name": "Aosta Valley", "bbox": [6.8, 45.47, 7.95, 45.99], "languages": ["it", "fr"], "bilingual": "stacked", "notes": "Italian and French on public signs; French place names ('Rue', 'Place' in Aosta old town)" },
+    { "name": "Trieste and Gorizia (Slovene)", "bbox": [13.45, 45.58, 13.92, 46.1], "languages": ["it", "sl"], "bilingual": "stacked", "notes": "Italian over Slovene place signs in the bilingual municipalities" },
+    { "name": "Friuli (Friulian)", "bbox": [12.3, 45.7, 13.6, 46.65], "languages": ["it", "fur"], "bilingual": "stacked", "notes": "Friulian place names under Italian on entry signs, e.g. 'Udine / Udin'" },
+    { "name": "Sardinia", "bbox": [8.1, 38.85, 9.85, 41.3], "languages": ["it", "sc"], "bilingual": "stacked", "notes": "Sardinian names under Italian on many place-name signs" },
+    { "name": "Venice", "bbox": [12.29, 45.42, 12.37, 45.45], "languages": ["it", "vec"], "bilingual": "none", "notes": "nizioleti: street names painted directly on the wall in black on a white rectangle with a black frame, Venetian words 'Calle', 'Campo', 'Fondamenta', 'Rio Terà', 'Ramo', 'Sotoportego', 'Salizada'; no cars, canals" },
+    { "name": "Naples and the south", "bbox": [13.7, 37.5, 18.6, 41.5], "languages": ["it"], "bilingual": "none", "notes": "denser laundry, votive shrines, Ape three-wheelers, scooters, balconies; basalt paving" }
+  ],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": {
+    "bg": "#ffffff", "fg": "#111111", "border": "#111111", "shape": "rect", "mount": "wall",
+    "pattern": "{type} {name}",
+    "prefixes": ["Via", "Viale", "Piazza", "Piazzale", "Largo", "Corso", "Vicolo", "Strada", "Lungomare", "Lungotevere", "Salita", "Borgo", "Contrada", "Calle", "Campo"],
+    "suffixes": [],
+    "size": [0.6, 0.3],
+    "font": "Roman capitals (Rome marble), elsewhere a plain sans or serif capital",
+    "notes": " Rome: white marble plaque with incised capitals filled dark red-brown or black, the rione name and number on top ('R. IX PIGNA'), fixed on the corner wall at about 3 m. Most towns: a white plate with black letters and a thin black frame, on the wall; Milan and Turin also white enamel; Venice painted on the wall (nizioleti). Suburbs: brown or blue plates on posts. Below the name often a small line with the namesake's dates ('Giuseppe Garibaldi (1807-1882)').",
+    "houseNumber": { "bg": "#ffffff", "fg": "#111111", "shape": "rect", "notes": " Rome: small marble or ceramic plate; Florence uses red numbers for businesses and black/blue numbers for homes on the same street (a real Florentine rule); Venice numbers run per sestiere into the thousands, painted in a black frame" }
+  },
+  "traffic": {
+    "convention": "vienna", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh",
+    "drivingSide": "right", "centreLine": "white", "crosswalk": "zebra",
+    "notes": "Alfabeto Normale/Stretto typeface. Motorway direction signs green, other roads blue, local white; brown for sights. ZTL (limited traffic zone) signs with cameras at old-town gates: white panel with the round no-entry ring and 'ZONA TRAFFICO LIMITATO' text. Parking bays: blue lines = paid, white = free, yellow = reserved. Road works signs yellow. Town entry sign white with black text and a black border."
+  },
+  "shops": {
+    "density": 0.7,
+    "styles": ["lightbox fascia", "individual letters", "painted shopfront", "projecting neon or LED blade", "canvas awning with the name on the valance"],
+    "blade": 0.3, "neon": 0.08,
+    "colors": ["#00a651", "#0d2f6e", "#ffffff", "#7a1f2b", "#e0a400", "#1f4d3a"],
+    "notes": "Ground floors are almost all shops in towns. Iconic: the green pharmacy cross (Farmacia), the white 'T' on a blue or black square for Tabacchi (lit, projecting), bars with 'BAR' in big letters, edicola newsstands, Alimentari, Macelleria, Panificio, Pasticceria, Gelateria, Ferramenta, Tabacchi. Old towns keep wooden shopfronts and arches; the shop entrance is often an arched opening with a roll shutter."
+  },
+  "vocab": {
+    "pharmacy": ["Farmacia"], "bakery": ["Panificio", "Forno", "Panetteria"], "butcher": ["Macelleria"],
+    "restaurant": ["Ristorante", "Trattoria", "Osteria", "Pizzeria"], "cafe": ["Bar", "Caffè"], "bar": ["Bar", "Enoteca"],
+    "supermarket": ["Supermercato"], "convenience": ["Alimentari", "Minimarket"], "hotel": ["Hotel", "Albergo", "Pensione"],
+    "bank": ["Banca"], "atm": ["Bancomat"], "post": ["Poste Italiane", "Ufficio Postale"], "police": ["Polizia", "Carabinieri", "Polizia Municipale"],
+    "hospital": ["Ospedale", "Pronto Soccorso"], "school": ["Scuola", "Scuola Primaria", "Liceo"], "toilet": ["Bagni", "Servizi", "WC"],
+    "exit": ["Uscita"], "entrance": ["Ingresso", "Entrata"], "open": ["Aperto"], "closed": ["Chiuso"], "parking": ["Parcheggio"],
+    "taxi": ["Taxi"], "bus_stop": ["Fermata", "Fermata Bus"], "metro": ["Metropolitana"], "station": ["Stazione", "Stazione Centrale"],
+    "market": ["Mercato"], "barber": ["Barbiere"], "hairdresser": ["Parrucchiere", "Acconciature"], "clothes": ["Abbigliamento"],
+    "shoes": ["Calzature", "Scarpe"], "kiosk": ["Edicola"], "pub": ["Pub", "Birreria"], "fast_food": ["Pizza al taglio", "Rosticceria", "Kebab"],
+    "laundry": ["Lavanderia"], "phone_shop": ["Telefonia"], "car_repair": ["Officina", "Autofficina", "Gommista"], "fuel": ["Distributore"],
+    "mosque": ["Moschea"], "church": ["Chiesa", "Basilica", "Duomo"], "temple": ["Tempio"], "town_hall": ["Municipio", "Comune"], "museum": ["Museo"],
+    "no_parking": ["Divieto di sosta"], "one_way": ["Senso unico"], "sale": ["Saldi"], "for_rent": ["Affittasi"],
+    "tobacco": ["Tabacchi"], "ice_cream": ["Gelateria"], "pastry": ["Pasticceria"], "hardware": ["Ferramenta"], "for_sale": ["Vendesi"], "wine": ["Vini", "Enoteca"]
+  },
+  "shopNames": ["Bar Centrale", "Bar Roma", "Bar Sport", "Caffè del Corso", "Farmacia Comunale", "Farmacia San Marco", "Panificio Rossi", "Forno Antico", "Macelleria Bianchi", "Alimentari Da Mario", "Pizzeria Da Gino", "Trattoria Da Nonna", "Osteria del Ponte", "Gelateria La Dolce Vita", "Pasticceria Esposito", "Ferramenta Colombo", "Tabacchi n. 12", "Edicola della Piazza", "Parrucchiere Stefania", "Abbigliamento Ricci", "Calzature Moretti", "Enoteca Il Grappolo", "Hotel Belvedere", "Albergo Italia", "Lavanderia Self Service"],
+  "streetNames": ["Via Roma", "Via Garibaldi", "Corso Italia", "Via Mazzini", "Via Cavour", "Piazza del Duomo", "Piazza Garibaldi", "Via Dante Alighieri", "Corso Vittorio Emanuele II", "Via Giuseppe Verdi", "Via XX Settembre", "Via IV Novembre", "Via Marconi", "Via della Repubblica", "Piazza del Popolo", "Via San Francesco", "Vicolo del Forno", "Via dei Mille", "Viale della Stazione", "Largo Gramsci", "Via Matteotti", "Via Nazionale", "Via della Chiesa", "Piazza del Mercato", "Via Umberto I"],
+  "brandsGeneric": ["green neon pharmacy cross", "white T on blue square (Tabacchi)", "yellow PT post sign", "red letter box with two slots", "white M on red square (Metro, Rome/Milan)", "blue P parking sign"],
+  "props": [
+    { "id": "pharmacy_sign", "desc": "green neon or LED cross on a bracket, often double, with 'FARMACIA' fascia", "where": "one per pharmacy", "per100m": 0.35, "colors": ["#00a651"], "size": [0.7, 0.12, 0.7], "priority": 1 },
+    { "id": "tabac_sign", "desc": "lit square with a white serif 'T' on blue (or black), 'Tabacchi' below, projecting", "where": "tobacconists, often at corners", "per100m": 0.3, "colors": ["#0d2f6e", "#ffffff"], "size": [0.5, 0.12, 0.6], "priority": 1 },
+    { "id": "post_box", "desc": "red Poste Italiane box on a post or wall, two slots ('Per la città' / 'Per tutte le altre destinazioni')", "where": "corners, post offices", "per100m": 0.15, "colors": ["#d2232a", "#ffffff"], "size": [0.45, 0.3, 0.6], "priority": 1 },
+    { "id": "kiosk", "desc": "edicola: green or grey metal newsstand with magazines and posters on all sides, awning", "where": "squares, corners, near stations", "per100m": 0.1, "colors": ["#2f4f3a", "#bdbdbd"], "size": [3, 2, 2.8], "priority": 2 },
+    { "id": "drinking_fountain", "desc": "Rome nasone: cast-iron cylinder with a curved spout, running water, drain grate", "where": "Rome corners and piazzas", "per100m": 0.1, "colors": ["#2b2b2b"], "size": [0.4, 0.4, 1.2], "priority": 2 },
+    { "id": "fountain", "desc": "stone fountain with a basin and sculpture on the piazza", "where": "every piazza in old towns", "per100m": 0.05, "colors": ["#d8cdb4"], "size": [4, 4, 3], "priority": 2 },
+    { "id": "shrine", "desc": "edicola votiva: a framed Madonna image in a niche on the corner wall, with a lamp, flowers and candles", "where": "corners in Rome, Naples, villages", "per100m": 0.2, "colors": ["#d8c08a", "#7a1f2b"], "size": [0.8, 0.3, 1.2], "priority": 2 },
+    { "id": "bin", "desc": "big wheeled street bins in rows of 3-5 by colour (grey indifferenziato, blue/yellow plastica, green vetro, white carta, brown organico) at the kerb", "where": "every 50-100 m in residential streets", "per100m": 2, "colors": ["#6d6d6d", "#1f4e9c", "#2f7d32", "#ffffff", "#7b4a2a"], "size": [1.4, 1.0, 1.3], "priority": 1 },
+    { "id": "bollard", "desc": "grey stone or iron bollards, or short concrete posts at old-town gates", "where": "pedestrian zones, kerbs", "per100m": 4, "colors": ["#8a8a8a"], "size": [0.25, 0.25, 0.7], "priority": 2 },
+    { "id": "street_lamp", "desc": "wall-bracket lantern on old facades; cast-iron candelabra lamps on piazzas", "where": "every 20-30 m on walls in old towns", "per100m": 4, "colors": ["#1e1e1e"], "size": [0.4, 0.6, 0.8], "priority": 1 },
+    { "id": "flag_pole", "desc": "tricolour and EU flag on brackets over the Municipio door", "where": "town halls, schools, carabinieri", "per100m": 0.02, "colors": ["#009246", "#ffffff", "#ce2b37"], "size": [0.05, 1.5, 1.2], "priority": 3 },
+    { "id": "memorial", "desc": "war memorial (monumento ai caduti): bronze soldier or angel on a stone base", "where": "every town's main piazza", "per100m": 0.02, "colors": ["#5a4a3a", "#d8cdb4"], "size": [2, 2, 5], "priority": 3 }
+  ],
+  "vehicles": {
+    "taxi": "#ffffff (white, with a lit TAXI roof sign and the city crest and number on the doors; historically yellow)",
+    "bus": "orange (#e85d1a) city buses in many cities (Rome ATAC is grey-red now); Milan trams orange 'Ventotto' and yellow",
+    "twoWheelers": 0.35,
+    "iconic": ["Fiat Panda", "Fiat 500", "Vespa scooters", "Piaggio Ape three-wheelers (south, countryside)", "Smart cars", "Milan orange Ventotto trams", "Carabinieri blue Alfa Romeo with red stripe"],
+    "plate": "white EU plate with an I band, blue right band with year and province code (optional), format AB 123 CD"
+  },
+  "lively": [
+    { "id": "cafe_tables", "desc": "bar tables under parasols on the piazza, chairs out on the pavement", "where": "every piazza and bar", "per100m": 3 },
+    { "id": "parked_scooters", "desc": "rows of scooters at the kerb and on the pavement", "where": "cities, very dense in Rome and Naples", "per100m": 8 },
+    { "id": "laundry_line", "desc": "washing on lines from balconies and across lanes", "where": "south, old towns, Naples very dense", "per100m": 4 },
+    { "id": "potted_plants", "desc": "pots on balconies and steps, lemon trees, geraniums", "where": "everywhere", "per100m": 4 },
+    { "id": "shop_display", "desc": "fruit and veg crates, hardware out on the pavement", "where": "shopping streets", "per100m": 1 },
+    { "id": "street_animals", "desc": "cats in the south and on islands", "where": "lanes, harbours", "per100m": 0.5 },
+    { "id": "graffiti", "desc": "tags on shutters, big murals in suburbs", "where": "cities", "per100m": 2 }
+  ],
+  "groundFloor": { "shutters": 0.7, "awnings": 0.35, "grilles": 0.2, "notes": "Green or brown louvred persiane on every window; shops behind metal roll shutters; arched ground-floor openings in old towns; window grilles on ground floors in the south; render in ochre, terracotta, salmon and cream; stone plinth." },
+  "palette": ["#e0b77a", "#c97b4a", "#e8d8b8", "#b5523b", "#3f5e3a", "#8a8a8a", "#f2e6cc"],
+  "flag": ["#009246", "#ffffff", "#ce2b37"],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Road_signs_in_Italy",
+    "https://en.wikipedia.org/wiki/Comparison_of_European_road_signs",
+    "https://en.wikipedia.org/wiki/Street_name_sign",
+    "https://en.wikipedia.org/wiki/Taxicabs_by_country",
+    "https://en.wikipedia.org/wiki/Post_box",
+    "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Italy",
+    "https://en.wikipedia.org/wiki/Nasone",
+    "https://en.wikipedia.org/wiki/South_Tyrol"
+  ]
+}

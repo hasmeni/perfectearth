@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Perfect Earth map maker</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="style.css">
+<script>window.PDE_TOKEN = '__TOKEN__';</script>
+</head>
+<body>
+<div id="map"></div>
+<aside id="panel">
+  <h1>Perfect Earth map maker</h1>
+  <p class="sub">Draw an area, build it, save the zip, then add it in Perfect Earth.</p>
+
+  <form id="search"><input id="q" placeholder="Search a place..." autocomplete="off"><button>Go</button></form>
+
+  <section>
+    <button id="draw" class="primary">Draw area</button>
+    <div id="size" class="muted">No area yet. 150-600 m works best.</div>
+  </section>
+
+  <section>
+    <label>Name <input id="name" maxlength="30" placeholder="e.g. Stephansplatz"></label>
+    <label>Time and weather <select id="time"><option value="">Day, or the place's own</option></select></label>
+    <label>Music <select id="music"><option value="">The place's own</option></select></label>
+    <button id="build" class="primary" disabled>Build level</button>
+    <pre id="log"></pre>
+  </section>
+
+  <section>
+    <h2>Your maps</h2>
+    <ul id="levels"></ul>
+    <div id="game" class="muted"></div>
+  </section>
+
+  <p class="fine">Imagery © Esri, Maxar, Earthstar Geographics (map) and Google (level photo). Map data © OpenStreetMap contributors.
+    Terrain: AWS Terrain Tiles. Search: Nominatim. Perfect Dark is © Rare / Microsoft; this is an unofficial fan tool and
+    ships no game content. No ROM is needed to make maps.</p>
+</aside>
+<script src="vendor/leaflet/leaflet.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>

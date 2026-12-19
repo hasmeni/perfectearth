@@ -1,0 +1,119 @@
+{
+  "v": 1,
+  "iso2": "LV",
+  "name": "Latvia",
+  "languages": [
+    {"code": "lv", "name": "Latvian", "script": "Latn", "dir": "ltr", "role": "primary"},
+    {"code": "ru", "name": "Russian", "script": "Cyrl", "dir": "ltr", "role": "secondary"},
+    {"code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "tourist"},
+    {"code": "ltg", "name": "Latgalian", "script": "Latn", "dir": "ltr", "role": "secondary"}
+  ],
+  "regions": [
+    {"name": "Latgale and Daugavpils", "bbox": [26.0, 55.65, 28.3, 56.6], "languages": ["lv", "ru", "ltg"], "bilingual": "none", "notes": "Russian dominant in speech and private signs (Daugavpils); some Latgalian place names; Orthodox and Catholic churches"},
+    {"name": "Riga", "bbox": [23.9, 56.85, 24.35, 57.08], "languages": ["lv", "ru", "en"], "bilingual": "none", "notes": "Art Nouveau quarter, wooden suburbs, Russian-speaking microdistricts"}
+  ],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": {
+    "shape": "rect",
+    "mount": "wall",
+    "pattern": "{name} {type}",
+    "prefixes": [],
+    "suffixes": ["iela", "bulvāris", "prospekts", "laukums", "gatve", "šoseja", "dambis"],
+    "notes": "'Brīvības iela', 'Elizabetes iela', 'Doma laukums'; official signs Latvian only. Colours not verified."
+  },
+  "traffic": {
+    "convention": "vienna",
+    "stop": "STOP",
+    "warning": "triangle",
+    "speedUnit": "kmh",
+    "drivingSide": "right",
+    "centreLine": "white",
+    "crosswalk": "zebra",
+    "notes": "DIN 1451 font."
+  },
+  "shops": {
+    "density": 0.45,
+    "styles": ["individual letters", "lightbox", "painted fascia"],
+    "blade": 0.1,
+    "neon": 0.02,
+    "colors": ["#9e3039", "#ffffff", "#2e8b57"]
+  },
+  "vocab": {
+    "pharmacy": ["Aptieka"],
+    "bakery": ["Maiznīca", "Konditoreja"],
+    "butcher": ["Gaļa"],
+    "restaurant": ["Restorāns", "Ēdnīca"],
+    "cafe": ["Kafejnīca"],
+    "bar": ["Bārs"],
+    "supermarket": ["Lielveikals"],
+    "convenience": ["Veikals", "Pārtikas preces"],
+    "hotel": ["Viesnīca"],
+    "bank": ["Banka"],
+    "atm": ["Bankomāts"],
+    "post": ["Pasts"],
+    "police": ["Policija"],
+    "hospital": ["Slimnīca", "Poliklīnika"],
+    "school": ["Skola", "Vidusskola"],
+    "toilet": ["WC", "Tualete"],
+    "exit": ["Izeja"],
+    "entrance": ["Ieeja"],
+    "open": ["Atvērts"],
+    "closed": ["Slēgts"],
+    "parking": ["Stāvvieta"],
+    "taxi": ["Taksometrs", "Taxi"],
+    "bus_stop": ["Pietura"],
+    "station": ["Stacija", "Autoosta"],
+    "market": ["Tirgus"],
+    "barber": ["Bārddzinis", "Frizētava"],
+    "hairdresser": ["Frizētava", "Skaistumkopšanas salons"],
+    "clothes": ["Apģērbi", "Lietoti apģērbi"],
+    "shoes": ["Apavi"],
+    "kiosk": ["Prese", "Kiosks"],
+    "pub": ["Krogs", "Alus bārs"],
+    "fast_food": ["Kebabs", "Pīrādziņi"],
+    "laundry": ["Veļas mazgātava", "Ķīmiskā tīrītava"],
+    "car_repair": ["Autoserviss", "Riepu serviss"],
+    "fuel": ["Degvielas uzpildes stacija", "DUS"],
+    "church": ["Baznīca", "Katedrāle"],
+    "town_hall": ["Dome", "Pašvaldība", "Rātsnams"],
+    "museum": ["Muzejs"],
+    "sale": ["Izpārdošana", "Atlaides"],
+    "for_rent": ["Izīrē"]
+  },
+  "shopNames": ["Pārtikas preces", "Aptieka", "Maiznīca", "Kafejnīca", "Krogs", "Ēdnīca", "Pīrādziņi", "Frizētava", "Lietoti apģērbi", "Autoserviss", "Ziedi", "Продукты"],
+  "streetNames": ["Brīvības iela", "Elizabetes iela", "Krišjāņa Barona iela", "Ģertrūdes iela", "Skolas iela", "Dārza iela", "Rīgas iela", "Pils iela", "Raiņa bulvāris", "Daugavas iela", "Lāčplēša iela", "Doma laukums"],
+  "brandsGeneric": ["green cross 'Aptieka'", "carmine-white-carmine flags"],
+  "props": [
+    {"id": "post_box", "desc": "letter box (colour not verified)", "where": "post offices", "per100m": 0.05, "colors": ["#ffd200"], "size": [0.4, 0.3, 0.55], "priority": 3},
+    {"id": "recycling_container", "desc": "row of coloured recycling containers: glass green, paper blue, plastic yellow", "where": "estate roads, car-park edges, small squares", "per100m": 0.15, "colors": ["#2f7d32", "#1f4e9c", "#f2c200"], "size": [1.5, 1.5, 1.7], "priority": 2},
+    {"id": "street_lamp", "desc": "grey steel lamp posts 8-10 m; ornate cast-iron lanterns in old towns", "where": "streets every 30 m", "per100m": 3, "colors": ["#6d6d6d", "#1e1e1e"], "size": [0.3, 0.3, 8], "priority": 1},
+    {"id": "bench", "desc": "wooden slat bench on steel or concrete legs", "where": "estates, parks, squares", "per100m": 0.6, "colors": ["#7a5230", "#3c3c3c"], "size": [1.8, 0.6, 0.8], "priority": 3},
+    {"id": "kiosk", "desc": "small kiosks and pavilions near stops", "where": "stops, markets", "per100m": 0.1, "colors": ["#d9d9d9"], "size": [2, 1.5, 2.5], "priority": 3},
+    {"id": "playground", "desc": "playground in Soviet microdistrict courtyards", "where": "housing estates", "per100m": 0.1, "colors": ["#d62828", "#f2c200", "#1f6fb2"], "size": [10, 10, 2.5], "priority": 3},
+    {"id": "tram_pole", "desc": "tram/trolleybus catenary poles", "where": "capitals", "per100m": 2, "colors": ["#8a8a8a"], "size": [0.3, 0.3, 9], "priority": 2}
+  ],
+  "vehicles": {
+    "taxi": "mixed; taxis have yellow plates",
+    "bus": "Riga buses, trams and trolleybuses",
+    "twoWheelers": 0.05,
+    "iconic": ["Riga tram", "RAF minibus (old)", "used German cars"],
+    "plate": "EU 'LV' plate, 'AB-1234'; taxis yellow"
+  },
+  "lively": [
+    {"id": "parked_bikes", "desc": "bikes on railings and racks", "where": "city centres, estates", "per100m": 2},
+    {"id": "glazed_balconies", "desc": "balconies of panel blocks, some glazed, with satellite dishes and plants", "where": "housing estates", "per100m": 3},
+    {"id": "garages_row", "desc": "rows of lock-up garages behind the blocks", "where": "housing estates", "per100m": 0.3},
+    {"id": "graffiti", "desc": "tags on ground floors and garages", "where": "cities", "per100m": 2},
+    {"id": "benches_babushka", "desc": "benches by block entrances", "where": "microdistricts", "per100m": 1}
+  ],
+  "groundFloor": {
+    "shutters": 0.1,
+    "awnings": 0.1,
+    "grilles": 0.05,
+    "notes": "Riga Art Nouveau facades, wooden houses (Āgenskalns), Soviet microdistricts."
+  },
+  "palette": ["#efe6cf", "#c9c3b5", "#a39886", "#9e3039", "#6b8f71", "#ffffff"],
+  "flag": ["#9e3039", "#ffffff"],
+  "sources": ["https://en.wikipedia.org/wiki/Road_signs_in_Latvia", "https://en.wikipedia.org/wiki/Daugavpils", "https://en.wikipedia.org/wiki/Latgalian_language", "https://en.wikipedia.org/wiki/Post_box", "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Europe", "https://en.wikipedia.org/wiki/Comparison_of_European_road_signs"]
+}

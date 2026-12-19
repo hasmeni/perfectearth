@@ -1,0 +1,63 @@
+{
+  "v": 1, "iso2": "AR", "name": "Argentina",
+  "languages": [ { "code": "es", "name": "Spanish", "script": "Latn", "dir": "ltr", "role": "primary" } ],
+  "scripts": ["Latn"],
+  "regions": [
+    { "name": "Noroeste (Jujuy, Salta)", "admin1": ["Jujuy", "Salta"], "languages": ["es"], "bilingual": "none", "notes": "adobe villages, Andean markets, Quechua place names, cardón cacti, wiphala flags" },
+    { "name": "Chubut Welsh valley", "bbox": [-65.8, -43.5, -65.0, -43.1], "languages": ["es", "cy"], "bilingual": "side", "notes": "Gaiman/Trelew tea houses, chapels, some Welsh signs" },
+    { "name": "Patagonian Andes (Bariloche)", "bbox": [-71.6, -41.3, -71.1, -40.9], "languages": ["es"], "bilingual": "none", "notes": "alpine timber-and-stone architecture, chocolate shops" }
+  ],
+  "bilingual": "none",
+  "numerals": "western",
+  "fontFeel": { "Latn": "street plates: clean grotesque white on black; shop signs: fileteado porteño ornamental hand lettering in BA" },
+  "streetSign": { "bg": "#111111", "fg": "#ffffff", "border": "#111111", "shape": "rect", "mount": "black steel post at corners, ~2.7 m",
+    "pattern": "{name}", "prefixes": ["Av.", "Pje.", "Diag.", "Bv.", "Ruta", "Camino"], "suffixes": [],
+    "notes": "plate shows street name (often surname only), direction arrow and house-number range of the block (altura, e.g. 1500-1600)",
+    "houseNumber": { "bg": "#ffffff", "fg": "#111111", "shape": "rect" } },
+  "traffic": { "convention": "latam", "stop": "PARE", "warning": "diamond", "speedUnit": "kmh", "drivingSide": "right", "centreLine": "white", "crosswalk": "continental",
+    "notes": "speed bumps 'LOMO DE BURRO'; yellow kerbs = no parking; red-ring discs on white plates; double yellow for no overtaking on routes (varies)" },
+  "shops": { "density": 0.7, "styles": ["painted fascia", "acrylic lightbox", "printed vinyl", "fileteado hand-painted sign", "roller shutter"], "blade": 0.25, "neon": 0.05,
+    "colors": ["#111111", "#ffd400", "#d32f2f", "#1b5e20", "#ffffff", "#75aadb"] },
+  "vocab": {
+    "pharmacy": ["Farmacia"], "bakery": ["Panadería", "Confitería"], "butcher": ["Carnicería"], "restaurant": ["Restaurante", "Parrilla", "Bodegón"], "cafe": ["Café", "Confitería"], "bar": ["Bar"],
+    "supermarket": ["Supermercado", "Autoservicio"], "convenience": ["Kiosco", "Maxikiosco", "Almacén", "Despensa"], "hotel": ["Hotel", "Hostería", "Hostel"], "bank": ["Banco"], "atm": ["Cajero Automático"],
+    "post": ["Correo"], "police": ["Policía", "Comisaría"], "hospital": ["Hospital"], "school": ["Escuela N°", "Colegio"], "toilet": ["Baños"], "exit": ["Salida"], "entrance": ["Entrada"],
+    "open": ["Abierto"], "closed": ["Cerrado"], "parking": ["Estacionamiento", "Garage", "Cochera"], "taxi": ["Taxi", "Remis"], "bus_stop": ["Parada"], "metro": ["Subte"], "station": ["Estación"],
+    "market": ["Mercado", "Feria"], "barber": ["Barbería", "Peluquería"], "hairdresser": ["Peluquería"], "clothes": ["Indumentaria", "Ropa"], "shoes": ["Calzados", "Zapatería"], "kiosk": ["Kiosco"],
+    "pub": ["Bar", "Cervecería"], "fast_food": ["Rotisería", "Comidas para llevar", "Pizzería"], "laundry": ["Lavadero"], "phone_shop": ["Celulares", "Telefonía"], "car_repair": ["Taller Mecánico", "Gomería"],
+    "fuel": ["Estación de Servicio"], "mosque": ["Mezquita"], "church": ["Iglesia", "Parroquia"], "temple": ["Templo"], "town_hall": ["Municipalidad"], "museum": ["Museo"],
+    "no_parking": ["Prohibido Estacionar", "No Estacionar"], "one_way": ["Mano Única"], "sale": ["Oferta", "Liquidación"], "for_rent": ["Se Alquila", "Alquilo"]
+  },
+  "shopNames": ["Kiosco El Turco", "Maxikiosco 24 hs", "Almacén Don José", "Panadería La Espiga", "Confitería La Ideal", "Parrilla El Gaucho", "Pizzería Los Amigos", "Carnicería El Novillo",
+    "Verdulería La Huerta", "Heladería Las Delicias", "Ferretería El Tornillo", "Farmacia Del Pueblo", "Rotisería La Esquina", "Gomería El Rápido", "Lavadero Burbujas", "Librería San Martín",
+    "Autoservicio El Sol", "Bar Los Galgos", "Cerrajería 24 hs", "Remisería Centro", "Peluquería Estilo", "Bodegón Don Carlos", "Indumentaria Mía", "Quiniela La Suerte"],
+  "streetNames": ["Av. San Martín", "Belgrano", "Sarmiento", "Rivadavia", "Av. 9 de Julio", "25 de Mayo", "Mitre", "Moreno", "Av. Perón", "Hipólito Yrigoyen", "Alem", "Las Heras", "Lavalle",
+    "Corrientes", "Tucumán", "Mendoza", "Italia", "España", "Güemes", "Pellegrini", "Urquiza", "Av. Libertador", "Dorrego", "Pasaje Los Aromos"],
+  "brandsGeneric": ["green-cross pharmacy", "black-and-yellow taxi", "fileteado hand-painted shop sign", "colectivo bus with ornate line number", "Mercosur blue-band plate"],
+  "props": [
+    { "id": "street_name_post", "desc": "black plate, white letters, house-number range and arrow, on black steel post", "where": "every corner", "per100m": 1, "colors": ["#111111", "#ffffff"], "size": [0.7, 0.03, 0.35], "priority": 1 },
+    { "id": "bin", "desc": "canasto: steel/wire rubbish basket on a 1.2 m post in front of houses", "where": "kerb in residential streets, one per house", "per100m": 8, "colors": ["#2b2b2b", "#6b6b6b"], "size": [0.5, 0.4, 1.4], "priority": 1 },
+    { "id": "kiosk", "desc": "kiosco: tiny shop with window hatch crammed with sweets, cigarette ads, phone-credit stickers", "where": "every block", "per100m": 1, "colors": ["#ffffff", "#d32f2f", "#ffd400"], "size": [2.5, 2.0, 2.6], "priority": 1 },
+    { "id": "newspaper_box", "desc": "green steel newsstand (kiosco de diarios) on BA corners", "where": "avenue corners", "per100m": 0.2, "colors": ["#2e5e3a"], "size": [2.5, 1.5, 2.4], "priority": 2 },
+    { "id": "street_lamp", "desc": "tall curved-arm cobra-head lamps; old BA has iron 'farolas'", "where": "pavement", "per100m": 3, "colors": ["#5a5a5a"], "size": [0.4, 2, 8], "priority": 2 },
+    { "id": "bus_stop_pole", "desc": "pole with small plate listing colectivo line numbers", "where": "every 2 blocks on bus streets", "per100m": 0.5, "colors": ["#ffffff", "#1565c0"], "size": [0.4, 0.05, 2.6], "priority": 2 },
+    { "id": "mural", "desc": "painted political slogans and football murals (big letters, party names)", "where": "walls, overpasses", "per100m": 1.5, "colors": ["#75aadb", "#ffffff", "#1a237e", "#ffd400", "#d32f2f"], "size": [8, 0.01, 2.5], "priority": 1 },
+    { "id": "post_box", "desc": "old red cast-iron cylindrical buzón (heritage, not in use)", "where": "old BA corners", "per100m": 0.05, "colors": ["#c62828"], "size": [0.5, 0.5, 1.5], "priority": 3 },
+    { "id": "pavement_tiles", "desc": "baldosas: ochre/grey 9-square tile pavement, broken in places; tree pits with plane trees or tipas", "where": "all sidewalks", "per100m": 0, "colors": ["#c9b79c", "#9e9e9e"], "size": [0.2, 0.2, 0.02], "priority": 2 },
+    { "id": "shrine", "desc": "roadside red-flag shrine to Gauchito Gil / Difunta Correa water bottles", "where": "rural roadsides", "per100m": 0.05, "colors": ["#d32f2f"], "size": [1, 1, 1.2], "priority": 2 },
+    { "id": "fountain", "desc": "plaza with San Martín bust or equestrian statue, iron benches, palms and jacarandas", "where": "town centre", "per100m": 0, "colors": ["#7a7a7a", "#2e7d32"], "size": [4, 4, 5], "priority": 2 }
+  ],
+  "vehicles": { "taxi": "#111111 body with #ffd400 roof (Buenos Aires)", "bus": "colectivos: line-specific bright liveries, big painted line numbers", "twoWheelers": 0.1,
+    "iconic": ["Ford Falcon", "Renault 12", "Fiat 600", "Peugeot 504", "colectivo", "cartonero horse cart", "pickup truck"],
+    "plate": "Mercosur white with blue band 'REPUBLICA ARGENTINA' (AB 123 CD); older black plates with white letters still common" },
+  "lively": [
+    { "id": "cafe_tables", "desc": "café tables on wide pavements", "where": "avenues, plazas", "per100m": 3 },
+    { "id": "mate_people", "desc": "people sitting with thermos and mate gourd", "where": "plazas, doorsteps", "per100m": 1 },
+    { "id": "street_dog", "desc": "dog walkers with many dogs; strays", "where": "BA parks, towns", "per100m": 0.5 },
+    { "id": "parrilla_smoke", "desc": "grill smoke from parrillas, choripán carts", "where": "parks, roadsides", "per100m": 0.3 }
+  ],
+  "groundFloor": { "shutters": 0.8, "awnings": 0.3, "grilles": 0.6, "notes": "roll-down steel shutters on shops, iron rejas on windows, Italianate facades with balconies in BA" },
+  "palette": ["#d8cdb8", "#9e9e9e", "#b5523b", "#75aadb", "#ffffff", "#ffd400", "#111111", "#4f7942"],
+  "flag": ["#75aadb", "#ffffff", "#f6b40e"],
+  "sources": ["https://dgcv.com.ar/plan-visual-de-buenos-aires-una-senal-urbana-que-hizo-ruido-por-lucas-lopez-en-dni-17/", "https://parlamentaria.legislatura.gob.ar/pages/download.aspx?IdDoc=211016", "https://www.unosantafe.com.ar/renovaran-y-colocaran-unos-3-mil-carteles-nombres-calles-n2015323.html", "https://en.wikipedia.org/wiki/Fileteado", "https://en.wikipedia.org/wiki/Stop_sign", "https://en.wikipedia.org/wiki/Mercosur_vehicle_registration_plate"]
+}

@@ -1,0 +1,764 @@
+{
+ "v": 1,
+ "iso2": "MX",
+ "name": "Mexico",
+ "languages": [
+  {
+   "code": "es",
+   "name": "Spanish",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "primary"
+  },
+  {
+   "code": "en",
+   "name": "English",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "tourist"
+  }
+ ],
+ "scripts": [
+  "Latn"
+ ],
+ "textFeatures": [],
+ "fontFeel": {
+  "Latn": "road signs: \"México\" typeface (2023 manual, derived from the CDMX \"Calles\" face) and older Highway-Gothic-like letters; shops: hand-painted rótulos with brush script, drop shadows and outlined capitals"
+ },
+ "regions": [
+  {
+   "name": "Yucatán Peninsula (Maya)",
+   "admin1": [
+    "Yucatán",
+    "Quintana Roo",
+    "Campeche"
+   ],
+   "bbox": [
+    -92.5,
+    17.8,
+    -86.7,
+    21.7
+   ],
+   "languages": [
+    "es",
+    "yua"
+   ],
+   "bilingual": "stacked",
+   "notes": "Yucatec Maya appears on some official signs and town welcome signs; Mérida numbered grid (Calle 60 x 55 y 57) with corner plaques and old painted figure plaques; whitewashed and pastel low houses, palapas."
+  },
+  {
+   "name": "Chiapas and Oaxaca indigenous towns",
+   "admin1": [
+    "Chiapas",
+    "Oaxaca"
+   ],
+   "bbox": [
+    -98.6,
+    14.5,
+    -90.4,
+    18.7
+   ],
+   "languages": [
+    "es"
+   ],
+   "bilingual": "none",
+   "notes": "Tzotzil, Tzeltal, Zapotec, Mixtec spoken; signs mostly Spanish, some bilingual municipal signs. Colourful painted façades, adobe, tile roofs, Zapatista murals in rural Chiapas."
+  },
+  {
+   "name": "Northern border cities",
+   "bbox": [
+    -117.2,
+    28.5,
+    -97.1,
+    32.8
+   ],
+   "languages": [
+    "es",
+    "en"
+   ],
+   "bilingual": "side",
+   "notes": "Tijuana, Ciudad Juárez, Nuevo Laredo: English on pharmacies and dentists for US visitors (\"Pharmacy\", \"Dentist\", \"Se aceptan dólares\"), currency exchange \"Casa de Cambio\"."
+  },
+  {
+   "name": "Ciudad de México",
+   "bbox": [
+    -99.37,
+    19.05,
+    -98.94,
+    19.59
+   ],
+   "languages": [
+    "es"
+   ],
+   "bilingual": "none",
+   "notes": "Pink-and-white taxis, green-and-grey microbuses, red Metrobús, Metro pictogram station signs, street name plates with \"Col.\" and \"C.P.\" lines, jacarandas (purple in March), tianguis with pink tarps."
+  }
+ ],
+ "bilingual": "none",
+ "numerals": "western",
+ "streetSign": {
+  "bg": "#ffffff",
+  "fg": "#1c1c1c",
+  "border": "#1c1c1c",
+  "shape": "rect",
+  "mount": "screwed to building corners at 2.5-3 m, or on short posts at corners",
+  "pattern": "{prefix} {name}",
+  "prefixes": [
+   "Calle",
+   "Av.",
+   "Calz.",
+   "Blvd.",
+   "Priv.",
+   "Cda.",
+   "Callejón",
+   "Andador",
+   "Prol.",
+   "Eje"
+  ],
+  "suffixes": [],
+  "houseNumber": {
+   "bg": "#ffffff",
+   "fg": "#1c1c1c",
+   "shape": "rect",
+   "notes": "painted on the wall or ceramic tiles; often \"S/N\" (sin número); interior numbers \"Int. 3\""
+  },
+  "notes": "Design varies by city and alcaldía (white, blue or green backgrounds); CDMX plates usually add the colonia (\"Col. Roma Norte\") and the postal code (\"C.P. 06700\") under the street name, plus the alcaldía name."
+ },
+ "traffic": {
+  "convention": "latam",
+  "stop": "ALTO",
+  "warning": "diamond",
+  "speedUnit": "kmh",
+  "drivingSide": "right",
+  "centreLine": "yellow",
+  "crosswalk": "zebra",
+  "notes": "2023 Manual de Señalización y Dispositivos (SICT, NOM family): heavy use of symbols. Speed bumps (topes) everywhere, signed \"TOPE\" yellow diamond, painted yellow/black; \"VIBRADORES\" rumble strips. \"ALTO\" octagons often also painted on the road. Distinctive: \"RETORNO\" U-turn slots, \"CONSERVE SU DERECHA\", \"DISMINUYA SU VELOCIDAD\", \"NO TIRE BASURA\", one-way signs are black rectangles with a white arrow. Km posts on highways."
+ },
+ "shops": {
+  "density": 0.75,
+  "styles": [
+   "hand-painted lettering directly on the wall (rótulos)",
+   "soft-drink and beer brand-sponsored painted fascias",
+   "vinyl banners (lonas)",
+   "lightbox",
+   "steel roll-up shutters painted with shop name"
+  ],
+  "blade": 0.1,
+  "neon": 0.05,
+  "colors": [
+   "#e4002b",
+   "#ffd100",
+   "#0055a5",
+   "#00843d",
+   "#ffffff",
+   "#ff6fb5"
+  ]
+ },
+ "vocab": {
+  "pharmacy": [
+   "Farmacia"
+  ],
+  "bakery": [
+   "Panadería"
+  ],
+  "butcher": [
+   "Carnicería"
+  ],
+  "restaurant": [
+   "Restaurante",
+   "Cocina Económica",
+   "Fonda"
+  ],
+  "cafe": [
+   "Café",
+   "Cafetería"
+  ],
+  "bar": [
+   "Cantina",
+   "Bar"
+  ],
+  "supermarket": [
+   "Supermercado"
+  ],
+  "convenience": [
+   "Abarrotes",
+   "Miscelánea",
+   "Tienda"
+  ],
+  "hotel": [
+   "Hotel",
+   "Posada"
+  ],
+  "bank": [
+   "Banco"
+  ],
+  "atm": [
+   "Cajero Automático",
+   "Cajero"
+  ],
+  "post": [
+   "Correos de México"
+  ],
+  "police": [
+   "Policía",
+   "Seguridad Pública"
+  ],
+  "hospital": [
+   "Hospital",
+   "Urgencias"
+  ],
+  "school": [
+   "Escuela"
+  ],
+  "toilet": [
+   "Sanitarios",
+   "Baños"
+  ],
+  "exit": [
+   "Salida"
+  ],
+  "entrance": [
+   "Entrada"
+  ],
+  "open": [
+   "Abierto"
+  ],
+  "closed": [
+   "Cerrado"
+  ],
+  "parking": [
+   "Estacionamiento"
+  ],
+  "taxi": [
+   "Taxi"
+  ],
+  "bus_stop": [
+   "Parada",
+   "Ascenso y Descenso"
+  ],
+  "station": [
+   "Terminal de Autobuses",
+   "Central de Autobuses"
+  ],
+  "market": [
+   "Mercado",
+   "Tianguis"
+  ],
+  "barber": [
+   "Barbería"
+  ],
+  "hairdresser": [
+   "Estética",
+   "Salón de Belleza"
+  ],
+  "clothes": [
+   "Ropa",
+   "Boutique"
+  ],
+  "shoes": [
+   "Zapatería",
+   "Calzado"
+  ],
+  "kiosk": [
+   "Puesto de Periódicos"
+  ],
+  "fast_food": [
+   "Tacos",
+   "Taquería",
+   "Tortas"
+  ],
+  "laundry": [
+   "Lavandería"
+  ],
+  "phone_shop": [
+   "Celulares",
+   "Recargas Electrónicas"
+  ],
+  "car_repair": [
+   "Taller Mecánico",
+   "Vulcanizadora",
+   "Refaccionaria"
+  ],
+  "fuel": [
+   "Gasolinera"
+  ],
+  "church": [
+   "Iglesia",
+   "Parroquia"
+  ],
+  "temple": [
+   "Templo"
+  ],
+  "town_hall": [
+   "Palacio Municipal",
+   "Presidencia Municipal"
+  ],
+  "museum": [
+   "Museo"
+  ],
+  "no_parking": [
+   "NO ESTACIONARSE"
+  ],
+  "sale": [
+   "OFERTA",
+   "REMATE"
+  ],
+  "for_rent": [
+   "SE RENTA"
+  ],
+  "pub": [
+   "Pulquería",
+   "Cantina"
+  ],
+  "metro": [
+   "Metro"
+  ]
+ },
+ "shopNames": [
+  "Abarrotes Lupita",
+  "Tortillería La Guadalupana",
+  "Farmacia del Ahorro Popular",
+  "Papelería El Estudiante",
+  "Ferretería La Esperanza",
+  "Taquería El Güero",
+  "Carnicería San Juan",
+  "Panadería La Espiga",
+  "Estética Brenda",
+  "Lavandería Express",
+  "Miscelánea Don Pepe",
+  "Vulcanizadora Los Primos",
+  "Refaccionaria El Toro",
+  "Cocina Económica Doña Mary",
+  "Pollería El Gallo de Oro",
+  "Fonda La Abuelita",
+  "Recaudería Hermanos García",
+  "Cremería La Vaquita",
+  "Paletería La Michoacana",
+  "Cantina El Rincón",
+  "Zapatería Paola",
+  "Purificadora de Agua Cristal",
+  "Mueblería Hernández",
+  "Ciber Café",
+  "Taller Mecánico Ramírez"
+ ],
+ "streetNames": [
+  "Av. Insurgentes",
+  "Calle Hidalgo",
+  "Calle Morelos",
+  "Av. Juárez",
+  "Calle Allende",
+  "Calle 5 de Mayo",
+  "Calle 16 de Septiembre",
+  "Av. Revolución",
+  "Calle Guerrero",
+  "Calle Zaragoza",
+  "Av. Reforma",
+  "Calle Madero",
+  "Calle Aldama",
+  "Calle Independencia",
+  "Calle Benito Juárez",
+  "Calle Emiliano Zapata",
+  "Calle Niños Héroes",
+  "Calle Matamoros",
+  "Privada de las Flores",
+  "Cerrada del Olivo",
+  "Calle Lázaro Cárdenas",
+  "Calzada de Guadalupe"
+ ],
+ "brandsGeneric": [
+  "red-and-yellow chain convenience store fascia on every corner",
+  "pharmacy chain with a smiling doctor mascot",
+  "soft-drink red-painted tienda façades",
+  "pink-and-white CDMX taxi",
+  "paleta/ice-cream shop with a girl logo and pink-white fascia",
+  "purified-water garrafón (20 L) delivery trucks",
+  "green \"Farmacia\" cross"
+ ],
+ "props": [
+  {
+   "id": "rooftop_water_tank",
+   "desc": "tinaco: black (or beige) polyethylene ribbed cylindrical water tank on every flat roof",
+   "where": "roofs, 1 per house",
+   "per100m": 15,
+   "colors": [
+    "#1c1c1c",
+    "#d8cfb8"
+   ],
+   "size": [
+    1.1,
+    1.1,
+    1.3
+   ],
+   "priority": 1
+  },
+  {
+   "id": "gas_cylinder_stack",
+   "desc": "LP gas cylinders (grey/white steel, 30 kg) beside doors or on roofs; gas trucks calling out",
+   "where": "house roofs and back yards",
+   "per100m": 3,
+   "colors": [
+    "#c8c8c8",
+    "#1f5aa6"
+   ],
+   "size": [
+    0.36,
+    0.36,
+    1.2
+   ],
+   "priority": 2
+  },
+  {
+   "id": "utility_pole",
+   "desc": "grey square/tapered concrete pole with sagging cable bundles, often hand-painted with ads or political colours",
+   "where": "every 30-40 m",
+   "per100m": 3,
+   "colors": [
+    "#a8a59c"
+   ],
+   "size": [
+    0.3,
+    0.3,
+    10
+   ],
+   "priority": 1
+  },
+  {
+   "id": "cable_bundle",
+   "desc": "thick black tangles of telecom cables between poles and façades",
+   "where": "every street",
+   "per100m": 3,
+   "colors": [
+    "#1c1c1c"
+   ],
+   "size": [
+    30,
+    0.2,
+    0.5
+   ],
+   "priority": 2
+  },
+  {
+   "id": "street_vendor_cart",
+   "desc": "elote/esquites cart with a tin pot and umbrella; taco stand with a red/blue/striped tarp and plastic stools; tamales tricycle",
+   "where": "corners, outside metro and markets",
+   "per100m": 2,
+   "colors": [
+    "#ff6fb5",
+    "#00a3e0",
+    "#ffd100",
+    "#c0c0c0"
+   ],
+   "size": [
+    1.6,
+    1.0,
+    2.3
+   ],
+   "priority": 1
+  },
+  {
+   "id": "market_tarp",
+   "desc": "tianguis street market: rows of stalls under pink, blue or orange tarps on steel frames",
+   "where": "one street per neighbourhood one day a week",
+   "per100m": 0,
+   "colors": [
+    "#e6007e",
+    "#0055a5",
+    "#ff8c00"
+   ],
+   "size": [
+    3,
+    3,
+    2.5
+   ],
+   "priority": 1
+  },
+  {
+   "id": "bandstand",
+   "desc": "kiosko: octagonal wrought-iron or concrete bandstand in the plaza, raised on a plinth, painted green or white",
+   "where": "main plaza (zócalo) of every town",
+   "per100m": 0,
+   "colors": [
+    "#2e6b3f",
+    "#ffffff"
+   ],
+   "size": [
+    8,
+    8,
+    7
+   ],
+   "priority": 1
+  },
+  {
+   "id": "church",
+   "desc": "colonial parish church with ochre/pink stone façade and one or two bell towers, atrium wall, big cross in the atrium",
+   "where": "plaza side",
+   "per100m": 0,
+   "colors": [
+    "#d9a066",
+    "#b0503a",
+    "#f2e3c6"
+   ],
+   "size": [
+    20,
+    45,
+    30
+   ],
+   "priority": 1
+  },
+  {
+   "id": "shrine",
+   "desc": "small wall niche or chapel to the Virgin of Guadalupe with flowers, candles and tiles",
+   "where": "street corners, markets",
+   "per100m": 0.3,
+   "colors": [
+    "#1f5aa6",
+    "#00843d",
+    "#ffd100"
+   ],
+   "size": [
+    0.8,
+    0.4,
+    1.4
+   ],
+   "priority": 1
+  },
+  {
+   "id": "speed_bump",
+   "desc": "tope: concrete or asphalt hump painted yellow-and-black stripes, also metal studs (vibradores)",
+   "where": "every block in towns, entrances to towns",
+   "per100m": 1,
+   "colors": [
+    "#ffd100",
+    "#1c1c1c"
+   ],
+   "size": [
+    7,
+    1.2,
+    0.12
+   ],
+   "priority": 1
+  },
+  {
+   "id": "bench",
+   "desc": "concrete or wrought-iron plaza bench painted green or white, sometimes with a sponsor name",
+   "where": "plazas, alamedas",
+   "per100m": 4,
+   "colors": [
+    "#2e6b3f",
+    "#ffffff"
+   ],
+   "size": [
+    1.8,
+    0.6,
+    0.85
+   ],
+   "priority": 2
+  },
+  {
+   "id": "planter",
+   "desc": "laurel de la India trees clipped into cubes, trunks whitewashed 1 m",
+   "where": "plazas and avenues",
+   "per100m": 2,
+   "colors": [
+    "#2f5d2a",
+    "#ffffff"
+   ],
+   "size": [
+    3,
+    3,
+    5
+   ],
+   "priority": 2
+  },
+  {
+   "id": "town_letters",
+   "desc": "giant coloured 3D letters spelling the town name (Pueblo Mágico style)",
+   "where": "plaza or entrance",
+   "per100m": 0,
+   "colors": [
+    "#e6007e",
+    "#00a3e0",
+    "#ffd100",
+    "#00843d"
+   ],
+   "size": [
+    8,
+    0.6,
+    1.8
+   ],
+   "priority": 2
+  },
+  {
+   "id": "shoe_shine_stand",
+   "desc": "bolero chair: raised metal throne with a small canopy and wooden footrests",
+   "where": "plazas, corners in downtowns",
+   "per100m": 0.2,
+   "colors": [
+    "#7a4a2a",
+    "#c0c0c0"
+   ],
+   "size": [
+    0.9,
+    1.2,
+    1.9
+   ],
+   "priority": 3
+  },
+  {
+   "id": "payphone",
+   "desc": "payphone on a pole with a small hood (blue/white or grey)",
+   "where": "main streets, now rare",
+   "per100m": 0.1,
+   "colors": [
+    "#1f5aa6",
+    "#c8c8c8"
+   ],
+   "size": [
+    0.5,
+    0.4,
+    2.2
+   ],
+   "priority": 3
+  },
+  {
+   "id": "gate_garage",
+   "desc": "steel roller shutter or garage gate (zaguán) painted a strong colour",
+   "where": "every house front",
+   "per100m": 8,
+   "colors": [
+    "#7a7a7a",
+    "#2e6b3f",
+    "#8b1e1e"
+   ],
+   "size": [
+    3,
+    0.1,
+    2.5
+   ],
+   "priority": 1
+  },
+  {
+   "id": "rebar_roof",
+   "desc": "rebar rods sticking out of flat roofs and column tops, waiting for the next storey",
+   "where": "self-built neighbourhoods",
+   "per100m": 6,
+   "colors": [
+    "#5a3a2a"
+   ],
+   "size": [
+    0.1,
+    0.1,
+    1.0
+   ],
+   "priority": 2
+  },
+  {
+   "id": "water_jug_stack",
+   "desc": "stacks of blue 20 L garrafones outside tiendas and purificadoras",
+   "where": "outside shops",
+   "per100m": 2,
+   "colors": [
+    "#1f5aa6"
+   ],
+   "size": [
+    0.3,
+    0.3,
+    0.5
+   ],
+   "priority": 3
+  }
+ ],
+ "vehicles": {
+  "taxi": "CDMX: pink (#e6007e) and white; other cities each a colour (green-white, yellow, red-white); older green VW Beetle taxis now gone",
+  "bus": "microbuses (peseros) green-grey/white; red Metrobús articulated buses (CDMX); colourful intercity coaches",
+  "twoWheelers": 0.15,
+  "iconic": [
+   "VW Beetle (vocho)",
+   "Nissan Tsuru-type small sedan",
+   "pickup with load",
+   "pesero microbus",
+   "gas delivery truck with cylinders",
+   "tricycle vendor",
+   "police pickup with light bar"
+  ],
+  "plate": "front and rear, state designs on white (each state its own artwork), black or coloured characters"
+ },
+ "lively": [
+  {
+   "id": "plastic_chairs",
+   "desc": "red/white/yellow plastic chairs and tables with soft-drink logos at taco stands",
+   "where": "sidewalks",
+   "per100m": 3
+  },
+  {
+   "id": "papel_picado",
+   "desc": "strings of perforated tissue-paper flags (papel picado) in pink, green, orange, yellow across streets",
+   "where": "fiestas, markets, colonial centres",
+   "per100m": 2
+  },
+  {
+   "id": "laundry_line",
+   "desc": "washing on rooftop lines beside the tinaco",
+   "where": "roofs",
+   "per100m": 4
+  },
+  {
+   "id": "street_dog",
+   "desc": "street dogs lying in doorways",
+   "where": "everywhere",
+   "per100m": 1
+  },
+  {
+   "id": "murals",
+   "desc": "painted murals and political party slogans on walls",
+   "where": "walls",
+   "per100m": 1
+  },
+  {
+   "id": "loudspeaker_vendors",
+   "desc": "tamales/scrap-metal vendors with loudspeakers on tricycles, camote steam whistle carts",
+   "where": "residential streets",
+   "per100m": 0.3
+  },
+  {
+   "id": "potted_plants",
+   "desc": "bougainvillea over walls, potted plants on roofs and stairs",
+   "where": "residential",
+   "per100m": 3
+  }
+ ],
+ "groundFloor": {
+  "shutters": 0.7,
+  "awnings": 0.2,
+  "grilles": 0.6,
+  "notes": "Steel roll-up cortinas on every shop, painted or with the shop name; iron window grilles (herrería) on houses; garage gates; colonial centres: tall wooden doors and wrought-iron balconies, portales (arcades) around the plaza; painted plinth band 0.8-1 m in a contrast colour."
+ },
+ "palette": [
+  "#e6007e",
+  "#ffd100",
+  "#00a3e0",
+  "#d9a066",
+  "#b0503a",
+  "#f2e3c6",
+  "#2e6b3f",
+  "#7a7a7a"
+ ],
+ "flag": [
+  "#006847",
+  "#ffffff",
+  "#ce1126"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Stop_sign",
+  "https://hablarydecir.com/alto-pare-o-stop/",
+  "https://en.wikipedia.org/wiki/Road_signs_in_Mexico",
+  "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Mexico",
+  "https://en.wikipedia.org/wiki/Tinaco",
+  "https://en.wikipedia.org/wiki/Papel_picado",
+  "https://en.wikipedia.org/wiki/Pueblos_M%C3%A1gicos",
+  "https://en.wikipedia.org/wiki/Tianguis",
+  "https://en.wikipedia.org/wiki/Pesero",
+  "https://en.wikipedia.org/wiki/Z%C3%B3calo",
+  "https://en.wikipedia.org/wiki/Yucatec_Maya_language"
+ ]
+}

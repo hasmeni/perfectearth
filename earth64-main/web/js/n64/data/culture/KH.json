@@ -1,0 +1,45 @@
+{
+  "v": 1, "iso2": "KH", "name": "Cambodia",
+  "languages": [
+    { "code": "km", "name": "Khmer", "script": "Khmr", "dir": "ltr", "role": "primary" },
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "secondary" },
+    { "code": "zh-Hans", "name": "Chinese", "script": "Hans", "dir": "ltr", "role": "secondary" }
+  ],
+  "scripts": ["Khmr", "Latn", "Hans"],
+  "textFeatures": ["brahmic-shaping", "stacked-bilingual"],
+  "fontFeel": { "Khmr": "Khmer Moul (ornate, headline) or Battambang/Khmer OS bold on shop boards; Khmer larger and on top", "Latn": "plain sans" },
+  "bilingual": "stacked",
+  "numerals": "khmer",
+  "streetSign": { "bg": "#1f4fa0", "fg": "#ffffff", "border": "#ffffff", "shape": "rect", "mount": "post at corners", "pattern": "ផ្លូវលេខ {n} / St. {n}", "prefixes": ["ផ្លូវ", "មហាវិថី", "St.", "Street"], "suffixes": ["Blvd"],
+    "notes": "Phnom Penh streets mostly numbered; Khmer above English. Colour as commonly seen, not verified by a standard." },
+  "traffic": { "convention": "mixed", "stop": "ឈប់", "warning": "triangle", "speedUnit": "kmh", "drivingSide": "right", "centreLine": "white", "crosswalk": "zebra",
+    "notes": "STOP octagon often adds 'STOP'. Warning signs are yellow; exact shape/border not verified." },
+  "shops": { "density": 0.8, "styles": ["shophouse vinyl fascia (Khmer large, English below)", "sponsored brand sign", "lightbox"], "blade": 0.05, "neon": 0.03,
+    "colors": ["#e00025", "#032ea1", "#d4a017", "#ffd200", "#ffffff"] },
+  "vocab": {
+    "pharmacy": ["ឱសថស្ថាន", "Pharmacy"], "bakery": ["ហាងនំប៉័ង"], "restaurant": ["ភោជនីយដ្ឋាន", "Restaurant"], "cafe": ["កាហ្វេ", "Coffee"],
+    "supermarket": ["ផ្សារទំនើប", "Supermarket"], "hotel": ["សណ្ឋាគារ", "Hotel"], "guesthouse": ["ផ្ទះសំណាក់", "Guesthouse"], "bank": ["ធនាគារ", "Bank"],
+    "post": ["ប្រៃសណីយ៍"], "police": ["ប៉ុស្តិ៍នគរបាល", "Police"], "hospital": ["មន្ទីរពេទ្យ", "Hospital"], "school": ["សាលារៀន"], "toilet": ["បង្គន់", "Toilet"],
+    "exit": ["ច្រកចេញ", "Exit"], "entrance": ["ច្រកចូល", "Entrance"], "market": ["ផ្សារ", "Market"], "temple": ["វត្ត"], "barber": ["ហាងកាត់សក់"],
+    "fuel": ["ស្ថានីយប្រេង"], "station": ["ស្ថានីយ"]
+  },
+  "translit": { "pharmacy": "osot stan", "restaurant": "phochaniyathan", "market": "phsar", "temple": "voat", "stop": "chhob" },
+  "shopNames": ["ហាងកាហ្វេ សុខា", "ភោជនីយដ្ឋាន ស្រីពេជ្រ", "ឱសថស្ថាន សុវណ្ណ", "ផ្ទះសំណាក់ អង្គរ", "ហាងមាស ច័ន្ទ", "ហាងកាត់សក់ វិចិត្រ", "ហាងទូរស័ព្ទ ឧត្តម", "ហាងលក់ទំនិញ ម៉ៅ"],
+  "streetNames": ["ផ្លូវលេខ ២៤០ / Street 240", "ផ្លូវលេខ ១៧៨ / Street 178", "មហាវិថីព្រះនរោត្តម / Preah Norodom Blvd", "មហាវិថីព្រះស៊ីសុវត្ថិ / Preah Sisowath Quay", "ផ្លូវលេខ ៥១ / Street 51", "មហាវិថីម៉ៅសេទុង / Mao Tse Toung Blvd"],
+  "brandsGeneric": ["beer-brand sponsored shop sign", "mobile network top-up booth", "gold shop in red and gold"],
+  "props": [
+    { "id": "spirit_house", "desc": "Khmer spirit house on a pillar with gold paint, incense and offerings", "where": "in front of homes and shops", "per100m": 2, "colors": ["#d4a017", "#c0502a", "#ffffff"], "size": [0.8, 0.8, 2.0], "priority": 1 },
+    { "id": "fuel_rack", "desc": "roadside petrol in glass bottles on a wooden rack", "where": "roadsides outside cities", "per100m": 0.8, "colors": ["#8a6a4a", "#e0b450"], "size": [1.0, 0.4, 1.2], "priority": 1 },
+    { "id": "flag_pole", "desc": "national flag and five-colour Buddhist flag on house fronts", "where": "houses, pagodas", "per100m": 2, "colors": ["#032ea1", "#e00025", "#ffffff", "#ffd200"], "size": [1.0, 0.05, 3.0], "priority": 2 },
+    { "id": "temple_gate", "desc": "pagoda gate with naga balustrades and tiered roof", "where": "wat entrances", "per100m": 0.05, "colors": ["#d4a017", "#c0502a", "#ffffff"], "size": [6.0, 2.0, 8.0], "priority": 2 },
+    { "id": "utility_pole", "desc": "concrete pole with tangled cables", "where": "towns", "per100m": 3, "colors": ["#a8a69f", "#111111"], "size": [0.3, 0.3, 10.0], "priority": 2 },
+    { "id": "plastic_chairs", "desc": "plastic stools and tables, hammocks in shops", "where": "eateries, shop fronts", "per100m": 5, "colors": ["#e00025", "#032ea1"], "size": [0.4, 0.4, 0.45], "priority": 2 },
+    { "id": "royal_billboard", "desc": "large royal portrait billboard", "where": "junctions, government buildings", "per100m": 0.05, "colors": ["#d4a017", "#032ea1"], "size": [6.0, 0.5, 5.0], "priority": 3 }
+  ],
+  "vehicles": { "taxi": "few taxis; remork and motodop dominate", "bus": "few city buses", "twoWheelers": 0.7, "iconic": ["remork motorbike carriage", "motodop", "overloaded pickup", "SUV"], "plate": "province in Khmer and Latin (not verified)" },
+  "lively": [ { "id": "cow", "desc": "white cows grazing at roadsides", "where": "villages, town edges", "per100m": 0.5 }, { "id": "chicken", "desc": "chickens", "where": "villages", "per100m": 1 }, { "id": "monks", "desc": "monks in saffron", "where": "near pagodas", "per100m": 0.3 } ],
+  "groundFloor": { "shutters": 0.6, "awnings": 0.5, "grilles": 0.6, "notes": "Shophouses with roll-up shutters and accordion grilles; villages of wooden stilt houses." },
+  "palette": ["#d4a017", "#c0502a", "#2f7a4f", "#e0b450", "#a0522d", "#a8a69f", "#1f4fa0", "#032ea1"],
+  "flag": ["#032ea1", "#e00025", "#ffffff"],
+  "sources": ["https://en.wikipedia.org/wiki/Stop_sign", "https://en.wikipedia.org/wiki/Khmer_script", "https://en.wikipedia.org/wiki/Khmer_numerals", "https://en.wikipedia.org/wiki/Spirit_house", "https://geometas.com/metas/categories/street_sign/"]
+}

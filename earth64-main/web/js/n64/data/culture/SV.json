@@ -1,0 +1,429 @@
+{
+ "v": 1,
+ "iso2": "SV",
+ "name": "El Salvador",
+ "languages": [
+  {
+   "code": "es",
+   "name": "Spanish",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "primary"
+  }
+ ],
+ "scripts": [
+  "Latn"
+ ],
+ "bilingual": "none",
+ "numerals": "western",
+ "streetSign": {
+  "bg": "#ffffff",
+  "fg": "#1c1c1c",
+  "shape": "rect",
+  "mount": "plates on building corners at 2.5-3 m, often missing",
+  "pattern": "{prefix} {name}",
+  "prefixes": [
+   "Calle",
+   "Avenida",
+   "Pasaje",
+   "Bulevar",
+   "Colonia",
+   "Pje."
+  ],
+  "suffixes": [],
+  "houseNumber": {
+   "bg": "#ffffff",
+   "fg": "#1c1c1c",
+   "shape": "rect",
+   "notes": "hand-painted on walls or small tiles; many houses unnumbered"
+  },
+  "notes": "San Salvador: numbered calles and avenidas (e.g. \"1a Calle Poniente\", \"Avenida España\"), with Norte/Sur/Oriente/Poniente."
+ },
+ "traffic": {
+  "convention": "latam",
+  "stop": "ALTO",
+  "warning": "diamond",
+  "speedUnit": "kmh",
+  "drivingSide": "right",
+  "centreLine": "yellow",
+  "crosswalk": "zebra",
+  "notes": "SIECA style. Dollarised economy: prices in $."
+ },
+ "shops": {
+  "density": 0.65,
+  "styles": [
+   "hand-painted lettering on the wall",
+   "soft-drink/beer sponsored painted fascia",
+   "vinyl banner",
+   "lightbox in capitals"
+  ],
+  "blade": 0.1,
+  "neon": 0.03,
+  "colors": [
+   "#e4002b",
+   "#ffd100",
+   "#0055a5",
+   "#00843d",
+   "#ffffff"
+  ]
+ },
+ "vocab": {
+  "pharmacy": [
+   "Farmacia"
+  ],
+  "bakery": [
+   "Panadería"
+  ],
+  "butcher": [
+   "Carnicería"
+  ],
+  "restaurant": [
+   "Comedor",
+   "Pupusería"
+  ],
+  "cafe": [
+   "Café",
+   "Cafetería"
+  ],
+  "bar": [
+   "Bar",
+   "Cantina"
+  ],
+  "supermarket": [
+   "Supermercado"
+  ],
+  "convenience": [
+   "Tienda"
+  ],
+  "hotel": [
+   "Hotel",
+   "Hospedaje"
+  ],
+  "bank": [
+   "Banco"
+  ],
+  "atm": [
+   "Cajero Automático",
+   "Cajero"
+  ],
+  "post": [
+   "Correos"
+  ],
+  "police": [
+   "Policía"
+  ],
+  "hospital": [
+   "Hospital",
+   "Urgencias"
+  ],
+  "school": [
+   "Escuela"
+  ],
+  "toilet": [
+   "Sanitarios",
+   "Baños"
+  ],
+  "exit": [
+   "Salida"
+  ],
+  "entrance": [
+   "Entrada"
+  ],
+  "open": [
+   "Abierto"
+  ],
+  "closed": [
+   "Cerrado"
+  ],
+  "parking": [
+   "Parqueo"
+  ],
+  "taxi": [
+   "Taxi"
+  ],
+  "bus_stop": [
+   "Parada"
+  ],
+  "station": [
+   "Estación",
+   "Terminal"
+  ],
+  "market": [
+   "Mercado"
+  ],
+  "barber": [
+   "Barbería"
+  ],
+  "hairdresser": [
+   "Salón de Belleza",
+   "Estética"
+  ],
+  "clothes": [
+   "Ropa",
+   "Boutique"
+  ],
+  "shoes": [
+   "Zapatería",
+   "Calzado"
+  ],
+  "fast_food": [
+   "Pupusería",
+   "Pollo"
+  ],
+  "laundry": [
+   "Lavandería"
+  ],
+  "phone_shop": [
+   "Celulares",
+   "Recargas"
+  ],
+  "car_repair": [
+   "Taller Mecánico",
+   "Llantera"
+  ],
+  "fuel": [
+   "Gasolinera"
+  ],
+  "church": [
+   "Iglesia",
+   "Parroquia"
+  ],
+  "temple": [
+   "Templo"
+  ],
+  "town_hall": [
+   "Alcaldía Municipal"
+  ],
+  "museum": [
+   "Museo"
+  ],
+  "no_parking": [
+   "NO ESTACIONARSE",
+   "PROHIBIDO ESTACIONARSE"
+  ],
+  "sale": [
+   "OFERTA",
+   "REBAJAS"
+  ],
+  "for_rent": [
+   "SE ALQUILA"
+  ]
+ },
+ "shopNames": [
+  "Pupusería La Bendición",
+  "Tienda Doña Tere",
+  "Comedor El Buen Gusto",
+  "Farmacia San Rafael",
+  "Panadería La Espiga de Oro",
+  "Ferretería El Martillo",
+  "Barbería Los Cipotes",
+  "Taller El Chele",
+  "Ciber y Papelería",
+  "Variedades Jenny"
+ ],
+ "streetNames": [
+  "1a Calle Poniente",
+  "Avenida España",
+  "Calle Arce",
+  "Calle Delgado",
+  "Bulevar de los Héroes",
+  "25 Avenida Norte",
+  "Calle El Calvario",
+  "Pasaje Los Pinos"
+ ],
+ "brandsGeneric": [
+  "pupusería with a comal grill visible at the front",
+  "party-colour painted poles and kerbs"
+ ],
+ "props": [
+  {
+   "id": "utility_pole",
+   "desc": "concrete utility pole with sagging cables, often painted in political-party colours at the base",
+   "where": "every 30-40 m",
+   "per100m": 3,
+   "colors": [
+    "#a8a59c",
+    "#1c1c1c"
+   ],
+   "size": [
+    0.3,
+    0.3,
+    10
+   ],
+   "priority": 1
+  },
+  {
+   "id": "rooftop_water_tank",
+   "desc": "black or blue polyethylene water tank on the roof",
+   "where": "roofs",
+   "per100m": 6,
+   "colors": [
+    "#1c1c1c",
+    "#1f5aa6"
+   ],
+   "size": [
+    1.1,
+    1.1,
+    1.2
+   ],
+   "priority": 2
+  },
+  {
+   "id": "church",
+   "desc": "whitewashed or pastel colonial church with bell towers on the parque central",
+   "where": "main plaza",
+   "per100m": 0,
+   "colors": [
+    "#f5efe0",
+    "#e8c36a"
+   ],
+   "size": [
+    18,
+    40,
+    22
+   ],
+   "priority": 1
+  },
+  {
+   "id": "bandstand",
+   "desc": "kiosko/glorieta in the parque central",
+   "where": "main plaza",
+   "per100m": 0,
+   "colors": [
+    "#ffffff",
+    "#2e6b3f"
+   ],
+   "size": [
+    7,
+    7,
+    6
+   ],
+   "priority": 2
+  },
+  {
+   "id": "speed_bump",
+   "desc": "concrete speed bump painted yellow-black",
+   "where": "town streets, village entrances",
+   "per100m": 0.8,
+   "colors": [
+    "#ffd100",
+    "#1c1c1c"
+   ],
+   "size": [
+    7,
+    1.2,
+    0.12
+   ],
+   "priority": 1
+  },
+  {
+   "id": "street_vendor_cart",
+   "desc": "fruit/ice-cream push cart with an umbrella; tricycle vendors",
+   "where": "parque central, corners",
+   "per100m": 1,
+   "colors": [
+    "#ffd100",
+    "#e4002b",
+    "#c0c0c0"
+   ],
+   "size": [
+    1.5,
+    0.8,
+    2.2
+   ],
+   "priority": 2
+  },
+  {
+   "id": "gate_grille",
+   "desc": "iron grilles on every window and steel gates on doorways",
+   "where": "house fronts",
+   "per100m": 8,
+   "colors": [
+    "#1c1c1c",
+    "#2e6b3f"
+   ],
+   "size": [
+    1.2,
+    0.05,
+    1.4
+   ],
+   "priority": 1
+  },
+  {
+   "id": "comal_grill",
+   "desc": "pupusa griddle (comal) on a brick or steel stove at the shop front with a woman patting pupusas",
+   "where": "pupuserías on every street",
+   "per100m": 1,
+   "colors": [
+    "#1c1c1c",
+    "#c0c0c0"
+   ],
+   "size": [
+    1.2,
+    0.7,
+    1.0
+   ],
+   "priority": 1
+  }
+ ],
+ "vehicles": {
+  "taxi": "yellow taxis (many) and others",
+  "bus": "painted ex-US school buses with names, decals and chrome; microbuses",
+  "twoWheelers": 0.15,
+  "iconic": [
+   "painted bus",
+   "pickup with people"
+  ],
+  "plate": "white with blue/black text (detail unverified)"
+ },
+ "lively": [
+  {
+   "id": "plastic_chairs",
+   "desc": "plastic chairs outside corner shops",
+   "where": "sidewalks",
+   "per100m": 2
+  },
+  {
+   "id": "street_dog",
+   "desc": "street dogs",
+   "where": "everywhere",
+   "per100m": 1
+  },
+  {
+   "id": "laundry_line",
+   "desc": "laundry on lines in yards and on roofs",
+   "where": "residential",
+   "per100m": 3
+  },
+  {
+   "id": "murals",
+   "desc": "political paint on walls and kerbs, religious murals",
+   "where": "walls",
+   "per100m": 0.5
+  }
+ ],
+ "groundFloor": {
+  "shutters": 0.6,
+  "awnings": 0.2,
+  "grilles": 0.8,
+  "notes": "Low concrete-block houses with grilled porches and gates, painted walls, razor wire common in cities."
+ },
+ "palette": [
+  "#0f47af",
+  "#ffffff",
+  "#e8c36a",
+  "#7a7a7a",
+  "#00843d"
+ ],
+ "flag": [
+  "#0f47af",
+  "#ffffff"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Stop_sign",
+  "https://hablarydecir.com/alto-pare-o-stop/",
+  "https://www.sieca.int/",
+  "https://en.wikipedia.org/wiki/Pupusa",
+  "https://en.wikipedia.org/wiki/Transport_in_El_Salvador"
+ ]
+}

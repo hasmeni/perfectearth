@@ -1,0 +1,136 @@
+{
+ "v": 1,
+ "iso2": "NF",
+ "name": "Norfolk Island",
+ "languages": [
+  {
+   "code": "en",
+   "name": "English",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "primary"
+  },
+  {
+   "code": "pih",
+   "name": "Norf'k",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "co-official"
+  }
+ ],
+ "scripts": [
+  "Latn"
+ ],
+ "bilingual": "stacked",
+ "numerals": "western",
+ "streetSign": {
+  "shape": "rect",
+  "mount": "pole",
+  "pattern": "{name}",
+  "prefixes": [],
+  "suffixes": [
+   "Road"
+  ],
+  "notes": "Some place-name signs also in Norf'k."
+ },
+ "traffic": {
+  "convention": "australia-nz",
+  "stop": "STOP",
+  "warning": "diamond",
+  "speedUnit": "kmh",
+  "drivingSide": "left",
+  "centreLine": "white",
+  "crosswalk": "none",
+  "notes": "Australian signs; cows have right of way on roads; the 'Norfolk wave' between drivers."
+ },
+ "shops": {
+  "density": 0.2,
+  "styles": [
+   "painted board"
+  ],
+  "blade": 0.0,
+  "neon": 0.0,
+  "colors": [
+   "#007934",
+   "#ffffff"
+  ]
+ },
+ "vocab": {
+  "welcome": [
+   "Whataway",
+   "Welcome"
+  ]
+ },
+ "shopNames": [
+  "Burnt Pine Store",
+  "Kingston Café",
+  "Norfolk Island Co-op"
+ ],
+ "streetNames": [
+  "Taylors Road",
+  "Queen Elizabeth Avenue",
+  "Headstone Road",
+  "Cascade Road"
+ ],
+ "props": [
+  {
+   "id": "norfolk_pine",
+   "desc": "tall symmetrical Norfolk Island pine",
+   "where": "everywhere",
+   "per100m": 3,
+   "colors": [
+    "#2e5e3a",
+    "#6b4f2a"
+   ],
+   "size": [
+    6,
+    6,
+    30
+   ],
+   "priority": 1
+  }
+ ],
+ "vehicles": {
+  "taxi": "none",
+  "bus": "none",
+  "twoWheelers": 0.02,
+  "iconic": [
+   "hire car"
+  ],
+  "plate": "unverified"
+ },
+ "lively": [
+  {
+   "id": "cow",
+   "desc": "cattle grazing on road verges",
+   "where": "roadsides",
+   "per100m": 2
+  },
+  {
+   "id": "chicken",
+   "desc": "feral chickens",
+   "where": "everywhere",
+   "per100m": 2
+  }
+ ],
+ "groundFloor": {
+  "shutters": 0.0,
+  "awnings": 0.3,
+  "grilles": 0.0,
+  "notes": "Georgian stone buildings at Kingston; timber homes."
+ },
+ "palette": [
+  "#007934",
+  "#ffffff",
+  "#2e5e3a",
+  "#bdb6a8"
+ ],
+ "flag": [
+  "#007934",
+  "#ffffff"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Norfolk_Island",
+  "https://en.wikipedia.org/wiki/Norfuk_language"
+ ]
+}

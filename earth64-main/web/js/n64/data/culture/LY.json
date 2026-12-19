@@ -1,0 +1,505 @@
+{
+ "v": 1,
+ "iso2": "LY",
+ "name": "Libya",
+ "languages": [
+  {
+   "code": "ar",
+   "name": "Arabic",
+   "script": "Arab",
+   "dir": "rtl",
+   "role": "primary"
+  },
+  {
+   "code": "en",
+   "name": "English",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "tourist"
+  },
+  {
+   "code": "ber",
+   "name": "Tamazight",
+   "script": "Tfng",
+   "dir": "ltr",
+   "role": "secondary"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Nafusa mountains and Zuwara (Amazigh)",
+   "bbox": [
+    10.8,
+    31.6,
+    12.5,
+    32.95
+   ],
+   "languages": [
+    "ar",
+    "ber"
+   ],
+   "bilingual": "stacked",
+   "notes": "Tifinagh on some town signs and Amazigh flags since 2011"
+  }
+ ],
+ "bilingual": "none",
+ "numerals": "western",
+ "streetSign": {
+  "bg": "#1f4e9c",
+  "fg": "#ffffff",
+  "shape": "rect",
+  "mount": "wall",
+  "pattern": "شارع {name}",
+  "prefixes": [
+   "شارع",
+   "ميدان",
+   "طريق"
+  ],
+  "suffixes": [],
+  "notes": "few and inconsistent; Arabic only, some new bilingual signs; colours not verified"
+ },
+ "traffic": {
+  "convention": "vienna",
+  "warning": "triangle",
+  "speedUnit": "kmh",
+  "drivingSide": "right",
+  "centreLine": "white",
+  "crosswalk": "zebra",
+  "stop": "قف",
+  "notes": "checkpoints with oil drums and sandbags in some areas"
+ },
+ "shops": {
+  "density": 0.55,
+  "styles": [
+   "lightbox",
+   "painted shutter"
+  ],
+  "blade": 0.1,
+  "neon": 0.1,
+  "colors": [
+   "#e70013",
+   "#239e46",
+   "#111111",
+   "#ffffff"
+  ]
+ },
+ "vocab": {
+  "pharmacy": [
+   "صيدلية"
+  ],
+  "bakery": [
+   "مخبز"
+  ],
+  "butcher": [
+   "قصاب"
+  ],
+  "restaurant": [
+   "مطعم"
+  ],
+  "cafe": [
+   "مقهى",
+   "كافيه",
+   "Cafe"
+  ],
+  "bar": [],
+  "supermarket": [
+   "سوبر ماركت"
+  ],
+  "convenience": [
+   "بقالة"
+  ],
+  "hotel": [
+   "فندق",
+   "Hotel"
+  ],
+  "bank": [
+   "بنك",
+   "مصرف",
+   "Bank"
+  ],
+  "atm": [
+   "صراف آلي"
+  ],
+  "post": [
+   "بريد"
+  ],
+  "police": [
+   "شرطة"
+  ],
+  "hospital": [
+   "مستشفى"
+  ],
+  "school": [
+   "مدرسة"
+  ],
+  "toilet": [
+   "دورة مياه",
+   "حمامات"
+  ],
+  "exit": [
+   "خروج",
+   "مخرج"
+  ],
+  "entrance": [
+   "دخول",
+   "مدخل"
+  ],
+  "open": [
+   "مفتوح"
+  ],
+  "closed": [
+   "مغلق"
+  ],
+  "parking": [
+   "موقف سيارات"
+  ],
+  "taxi": [
+   "تاكسي",
+   "أجرة"
+  ],
+  "bus_stop": [
+   "موقف حافلات"
+  ],
+  "metro": [
+   "مترو"
+  ],
+  "station": [
+   "محطة"
+  ],
+  "market": [
+   "سوق"
+  ],
+  "barber": [
+   "حلاق",
+   "صالون حلاقة"
+  ],
+  "hairdresser": [
+   "صالون تجميل",
+   "كوافير"
+  ],
+  "clothes": [
+   "ملابس",
+   "ألبسة"
+  ],
+  "shoes": [
+   "أحذية"
+  ],
+  "kiosk": [
+   "كشك"
+  ],
+  "pub": [],
+  "fast_food": [
+   "شاورما",
+   "مكرونة"
+  ],
+  "laundry": [
+   "مغسلة",
+   "دراي كلين"
+  ],
+  "phone_shop": [
+   "موبايلات",
+   "هواتف"
+  ],
+  "car_repair": [
+   "ورشة"
+  ],
+  "fuel": [
+   "محطة وقود"
+  ],
+  "mosque": [
+   "مسجد",
+   "جامع"
+  ],
+  "church": [
+   "كنيسة"
+  ],
+  "temple": [
+   "معبد"
+  ],
+  "town_hall": [
+   "البلدية"
+  ],
+  "museum": [
+   "متحف"
+  ],
+  "no_parking": [
+   "ممنوع الوقوف"
+  ],
+  "one_way": [
+   "اتجاه واحد"
+  ],
+  "sale": [
+   "تخفيضات",
+   "عروض"
+  ],
+  "for_rent": [
+   "للإيجار"
+  ]
+ },
+ "translit": {
+  "pharmacy": [
+   "saydaliyya"
+  ],
+  "bakery": [
+   "makhbaz"
+  ],
+  "butcher": [
+   "qassab"
+  ],
+  "restaurant": [
+   "mat'am"
+  ],
+  "cafe": [
+   "maqha",
+   "kafeh"
+  ],
+  "supermarket": [
+   "super market"
+  ],
+  "convenience": [
+   "baqala"
+  ],
+  "hotel": [
+   "funduq"
+  ],
+  "bank": [
+   "bank",
+   "masraf"
+  ],
+  "atm": [
+   "sarraf ali"
+  ],
+  "post": [
+   "barid"
+  ],
+  "police": [
+   "shurta"
+  ],
+  "hospital": [
+   "mustashfa"
+  ],
+  "school": [
+   "madrasa"
+  ],
+  "toilet": [
+   "dawrat miyah",
+   "hammamat"
+  ],
+  "exit": [
+   "khuruj",
+   "makhraj"
+  ],
+  "entrance": [
+   "dukhul",
+   "madkhal"
+  ],
+  "open": [
+   "maftuh"
+  ],
+  "closed": [
+   "mughlaq"
+  ],
+  "parking": [
+   "mawqif sayyarat"
+  ],
+  "taxi": [
+   "taksi",
+   "ujra"
+  ],
+  "bus_stop": [
+   "mawqif hafilat"
+  ],
+  "market": [
+   "suq"
+  ],
+  "barber": [
+   "hallaq",
+   "salun hilaqa"
+  ],
+  "kiosk": [
+   "kushk"
+  ],
+  "mosque": [
+   "masjid",
+   "jami'"
+  ],
+  "town_hall": [
+   "al-baladiyya"
+  ],
+  "museum": [
+   "mathaf"
+  ],
+  "no_parking": [
+   "mamnu' al-wuquf"
+  ],
+  "one_way": [
+   "ittijah wahid"
+  ],
+  "sale": [
+   "takhfidat",
+   "'urud"
+  ],
+  "for_rent": [
+   "lil-ijar"
+  ]
+ },
+ "shopNames": [
+  "مقهى الشط",
+  "مخبز الوحدة",
+  "صيدلية الشفاء",
+  "قصاب الأمانة",
+  "مطعم طرابلس",
+  "سوبر ماركت النصر",
+  "حلويات بنغازي",
+  "مقهى الماكياتو"
+ ],
+ "streetNames": [
+  "شارع عمر المختار",
+  "شارع الجمهورية",
+  "ميدان الشهداء",
+  "شارع الاستقلال",
+  "شارع النصر",
+  "شارع جمال عبد الناصر",
+  "شارع الجرابة",
+  "طريق المطار",
+  "شارع بن عاشور",
+  "شارع ميزران"
+ ],
+ "brandsGeneric": [
+  "black-and-white private taxi",
+  "yellow-and-white shared taxi",
+  "revolution flag bunting"
+ ],
+ "props": [
+  {
+   "id": "generator",
+   "desc": "small petrol or diesel generators outside shops (power cuts)",
+   "where": "fenced corners, shop doors",
+   "per100m": 0.6,
+   "colors": [
+    "#2f5d3a",
+    "#c8c2b4",
+    "#222222"
+   ],
+   "size": [
+    3,
+    1.5,
+    2
+   ],
+   "priority": 1
+  },
+  {
+   "id": "water_tank",
+   "desc": "plastic and steel water tanks on flat roofs",
+   "where": "flat roofs",
+   "per100m": 2,
+   "colors": [
+    "#222222",
+    "#e8e4da"
+   ],
+   "size": [
+    1.1,
+    1.1,
+    1.4
+   ],
+   "priority": 1
+  },
+  {
+   "id": "satellite_dish",
+   "desc": "white or grey dishes 0.6-1.2 m on roofs, balconies and facades, many per building",
+   "where": "roofs, balconies",
+   "per100m": 4,
+   "colors": [
+    "#e8e8e4",
+    "#9a9a96"
+   ],
+   "size": [
+    0.9,
+    0.4,
+    0.9
+   ],
+   "priority": 1
+  },
+  {
+   "id": "wire_tangle",
+   "desc": "sagging bundles of black cables slung between buildings and poles at 4-6 m",
+   "where": "across streets and alleys",
+   "per100m": 2,
+   "colors": [
+    "#1b1b1b"
+   ],
+   "size": [
+    0.1,
+    12,
+    0.6
+   ],
+   "priority": 1
+  },
+  {
+   "id": "flag_pole",
+   "desc": "red-black-green flag with crescent and star; bunting",
+   "where": "public buildings, roundabouts, lamp posts",
+   "per100m": 0.4,
+   "colors": [
+    "#e70013",
+    "#000000",
+    "#239e46"
+   ],
+   "size": [
+    0.15,
+    0.15,
+    8
+   ],
+   "priority": 2
+  }
+ ],
+ "vehicles": {
+  "taxi": "Tripoli private taxis black and white; shared taxis yellow and white (7-seat); taxi plates black on yellow with 'ر'",
+  "twoWheelers": 0.03,
+  "iconic": [
+   "Toyota Land Cruiser",
+   "Toyota Hilux",
+   "Hyundai and Kia saloons",
+   "Peugeot 406"
+  ],
+  "plate": "black on white, municipality code - number, 'ليبيا' at the right"
+ },
+ "lively": [
+  {
+   "id": "cafe_tables",
+   "desc": "espresso cafés with plastic chairs",
+   "where": "centres",
+   "per100m": 2
+  },
+  {
+   "id": "street_animals",
+   "desc": "street cats on steps, bins and car bonnets",
+   "where": "everywhere",
+   "per100m": 1
+  }
+ ],
+ "groundFloor": {
+  "shutters": 0.8,
+  "awnings": 0.2,
+  "grilles": 0.5,
+  "notes": "Tripoli Italian colonial arcades and white facades; elsewhere 2-4 storey concrete in cream and white, walled villas, war damage in some cities"
+ },
+ "palette": [
+  "#f2efe8",
+  "#d8c39a",
+  "#b3ab9c",
+  "#e70013",
+  "#239e46"
+ ],
+ "flag": [
+  "#e70013",
+  "#000000",
+  "#239e46",
+  "#ffffff"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Libya",
+  "https://www.worldtravelguide.net/guides/africa/libya/tripoli/gettingaround/",
+  "https://en.wikipedia.org/wiki/Flag_of_Libya"
+ ]
+}

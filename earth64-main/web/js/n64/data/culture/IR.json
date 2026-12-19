@@ -1,0 +1,706 @@
+{
+ "v": 1,
+ "iso2": "IR",
+ "name": "Iran",
+ "languages": [
+  {
+   "code": "fa",
+   "name": "Persian",
+   "script": "Arab",
+   "dir": "rtl",
+   "role": "primary"
+  },
+  {
+   "code": "en",
+   "name": "English",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "secondary"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Iranian Azerbaijan (Tabriz, Ardabil, Urmia, Zanjan)",
+   "bbox": [
+    44,
+    36.6,
+    48.9,
+    39.8
+   ],
+   "languages": [
+    "fa",
+    "azb",
+    "en"
+   ],
+   "bilingual": "stacked",
+   "notes": "Azerbaijani Turkish spoken and on some shop names in Persian-style script; official signs Persian"
+  },
+  {
+   "name": "Kurdistan and Kermanshah provinces",
+   "bbox": [
+    45,
+    33.6,
+    48,
+    36.6
+   ],
+   "languages": [
+    "fa",
+    "ckb",
+    "en"
+   ],
+   "bilingual": "stacked",
+   "notes": "Kurdish (Sorani) on shop names and posters in Arabic-based script; official signs Persian"
+  },
+  {
+   "name": "Khuzestan (Ahvaz, Abadan)",
+   "bbox": [
+    47.6,
+    29.9,
+    50.5,
+    33
+   ],
+   "languages": [
+    "fa",
+    "ar"
+   ],
+   "bilingual": "none",
+   "notes": "Arabic spoken; some Arabic shop names"
+  },
+  {
+   "name": "Armenian quarters (New Julfa, Isfahan)",
+   "bbox": [
+    51.64,
+    32.62,
+    51.67,
+    32.645
+   ],
+   "languages": [
+    "fa",
+    "hy"
+   ],
+   "bilingual": "stacked",
+   "notes": "Armenian script on churches and shops"
+  },
+  {
+   "name": "Yazd / Kashan old towns",
+   "bbox": [
+    54.34,
+    31.88,
+    54.4,
+    31.92
+   ],
+   "languages": [
+    "fa",
+    "en"
+   ],
+   "bilingual": "stacked",
+   "notes": "mud-brick lanes, windcatchers (badgir), domes"
+  }
+ ],
+ "bilingual": "stacked",
+ "numerals": "persian",
+ "numeralsNotes": "Persian digits ۰۱۲۳۴۵۶۷۸۹ (U+06F0-06F9) on plates, prices, house numbers; western only on English lines",
+ "streetSign": {
+  "bg": "#1b3f7a",
+  "fg": "#ffffff",
+  "border": "#ffffff",
+  "shape": "rect",
+  "mount": "pole",
+  "pattern": "{prefix} {name}",
+  "prefixes": [
+   "خیابان",
+   "بلوار",
+   "بزرگراه",
+   "کوچه",
+   "میدان",
+   "بن‌بست",
+   "چهارراه",
+   "گذر"
+  ],
+  "suffixes": [],
+  "font": "bold Persian Naskh-style sans over a small Latin sans",
+  "notes": "Tehran newer signs white on dark blue, Persian large on top, English small below ('... St.', '... Alley', '... Sq.', 'Dead End'). Older wall signs blue text on white, Persian only. Only the key word of the name is large ('خیابان شهید ... صادقی' with 'صادقی' big). Many 'شهید' (martyr) names; small number for numbered streets.",
+  "houseNumber": {
+   "bg": "#1b3f7a",
+   "fg": "#ffffff",
+   "shape": "rect",
+   "notes": "small blue plate 'پلاک ۱۲' in Persian digits"
+  }
+ },
+ "traffic": {
+  "convention": "vienna",
+  "warning": "triangle",
+  "speedUnit": "kmh",
+  "drivingSide": "right",
+  "centreLine": "white",
+  "crosswalk": "zebra",
+  "stop": "ایست",
+  "stopSecond": "STOP",
+  "notes": "Vienna (INSO 14815), British/German influence. STOP 'ایست'. Persian over English on direction signs. Kerbs often black-yellow or black-white (photo-based). Steel footbridges over big roads."
+ },
+ "shops": {
+  "density": 0.75,
+  "styles": [
+   "lightbox fascia",
+   "vertical lightbox",
+   "Nasta'liq display sign",
+   "painted shutter",
+   "bazaar arch sign"
+  ],
+  "blade": 0.3,
+  "neon": 0.15,
+  "colors": [
+   "#239f40",
+   "#da0000",
+   "#1d3f8f",
+   "#f4c430",
+   "#ffffff",
+   "#111111"
+  ]
+ },
+ "vocab": {
+  "pharmacy": [
+   "داروخانه"
+  ],
+  "bakery": [
+   "نانوایی",
+   "قنادی"
+  ],
+  "butcher": [
+   "قصابی"
+  ],
+  "restaurant": [
+   "رستوران",
+   "چلوکبابی"
+  ],
+  "cafe": [
+   "کافه",
+   "کافی‌شاپ"
+  ],
+  "bar": [],
+  "supermarket": [
+   "سوپرمارکت",
+   "فروشگاه"
+  ],
+  "convenience": [
+   "سوپرمارکت",
+   "بقالی"
+  ],
+  "hotel": [
+   "هتل",
+   "مسافرخانه"
+  ],
+  "bank": [
+   "بانک"
+  ],
+  "atm": [
+   "خودپرداز"
+  ],
+  "post": [
+   "پست",
+   "اداره پست"
+  ],
+  "police": [
+   "پلیس",
+   "کلانتری"
+  ],
+  "hospital": [
+   "بیمارستان"
+  ],
+  "school": [
+   "مدرسه",
+   "دبستان"
+  ],
+  "toilet": [
+   "سرویس بهداشتی"
+  ],
+  "exit": [
+   "خروج"
+  ],
+  "entrance": [
+   "ورود"
+  ],
+  "open": [
+   "باز است"
+  ],
+  "closed": [
+   "تعطیل",
+   "بسته است"
+  ],
+  "parking": [
+   "پارکینگ"
+  ],
+  "taxi": [
+   "تاکسی"
+  ],
+  "bus_stop": [
+   "ایستگاه اتوبوس"
+  ],
+  "metro": [
+   "مترو"
+  ],
+  "station": [
+   "ایستگاه",
+   "راه‌آهن"
+  ],
+  "market": [
+   "بازار"
+  ],
+  "barber": [
+   "آرایشگاه مردانه"
+  ],
+  "hairdresser": [
+   "آرایشگاه زنانه"
+  ],
+  "clothes": [
+   "پوشاک",
+   "لباس"
+  ],
+  "shoes": [
+   "کفش"
+  ],
+  "kiosk": [
+   "دکه"
+  ],
+  "pub": [],
+  "fast_food": [
+   "فست فود",
+   "ساندویچی",
+   "کبابی"
+  ],
+  "laundry": [
+   "خشکشویی"
+  ],
+  "phone_shop": [
+   "موبایل"
+  ],
+  "car_repair": [
+   "تعمیرگاه",
+   "مکانیکی"
+  ],
+  "fuel": [
+   "پمپ بنزین",
+   "جایگاه سوخت"
+  ],
+  "mosque": [
+   "مسجد"
+  ],
+  "church": [
+   "کلیسا"
+  ],
+  "temple": [
+   "آتشکده"
+  ],
+  "town_hall": [
+   "شهرداری"
+  ],
+  "museum": [
+   "موزه"
+  ],
+  "no_parking": [
+   "توقف ممنوع",
+   "پارک ممنوع"
+  ],
+  "one_way": [
+   "یک طرفه"
+  ],
+  "sale": [
+   "حراج",
+   "تخفیف"
+  ],
+  "for_rent": [
+   "اجاره داده می‌شود"
+  ]
+ },
+ "translit": {
+  "pharmacy": [
+   "darukhaneh"
+  ],
+  "bakery": [
+   "nanvayi",
+   "ghannadi"
+  ],
+  "butcher": [
+   "ghassabi"
+  ],
+  "restaurant": [
+   "restoran",
+   "chelow-kababi"
+  ],
+  "supermarket": [
+   "supermarket",
+   "forushgah"
+  ],
+  "atm": [
+   "khodpardaz"
+  ],
+  "police": [
+   "polis",
+   "kalantari"
+  ],
+  "hospital": [
+   "bimarestan"
+  ],
+  "toilet": [
+   "servis-e behdashti"
+  ],
+  "exit": [
+   "khoruj"
+  ],
+  "entrance": [
+   "vorud"
+  ],
+  "closed": [
+   "ta'til"
+  ],
+  "bus_stop": [
+   "istgah-e otobus"
+  ],
+  "market": [
+   "bazar"
+  ],
+  "barber": [
+   "arayeshgah-e mardaneh"
+  ],
+  "kiosk": [
+   "dakkeh"
+  ],
+  "laundry": [
+   "khoshkshuyi"
+  ],
+  "car_repair": [
+   "ta'mirgah"
+  ],
+  "fuel": [
+   "pomp-e benzin"
+  ],
+  "town_hall": [
+   "shahrdari"
+  ],
+  "no_parking": [
+   "tavaqqof mamnu'"
+  ],
+  "one_way": [
+   "yek tarafeh"
+  ],
+  "sale": [
+   "harraj",
+   "takhfif"
+  ],
+  "for_rent": [
+   "ejareh dadeh mishavad"
+  ]
+ },
+ "shopNames": [
+  "داروخانه شبانه‌روزی دکتر رضایی",
+  "نانوایی سنگک",
+  "نانوایی بربری گلستان",
+  "قنادی گل‌ها",
+  "آجیل و خشکبار پسته",
+  "سوپرمارکت پارس",
+  "میوه فروشی سیب",
+  "قصابی امین",
+  "چلوکبابی شمشیری",
+  "ساندویچی ژیلا",
+  "آرایشگاه مردانه پژمان",
+  "خشکشویی برف",
+  "موبایل آریا",
+  "لوازم یدکی پیکان",
+  "طلا فروشی گوهر",
+  "فرش کاشان",
+  "کافه گلستان",
+  "تعمیرگاه چراغی",
+  "لاستیک فروشی گیتی"
+ ],
+ "shopNamesTranslit": [
+  "Darukhaneh-ye Shabaneruzi-ye Doktor Rezayi",
+  "Nanvayi-ye Sangak",
+  "Nanvayi-ye Barbari-ye Golestan",
+  "Ghannadi-ye Golha",
+  "Ajil va Khoshkbar-e Pesteh",
+  "Supermarket-e Pars",
+  "Miveh Forushi-ye Sib",
+  "Ghassabi-ye Amin",
+  "Chelow-kababi-ye Shamshiri",
+  "Sandevichi-ye Zhila",
+  "Arayeshgah-e Mardaneh-ye Pezhman",
+  "Khoshkshuyi-ye Barf",
+  "Mobile Arya",
+  "Lavazem Yadaki-ye Peykan",
+  "Tala Forushi-ye Gowhar",
+  "Farsh-e Kashan",
+  "Kafe Golestan",
+  "Ta'mirgah-e Cheraghi",
+  "Lastik Forushi-ye Giti"
+ ],
+ "streetNames": [
+  "خیابان انقلاب",
+  "خیابان آزادی",
+  "خیابان ولیعصر",
+  "خیابان شهید بهشتی",
+  "خیابان شریعتی",
+  "خیابان فردوسی",
+  "خیابان حافظ",
+  "خیابان امام خمینی",
+  "بلوار کشاورز",
+  "میدان آزادی",
+  "میدان انقلاب",
+  "خیابان شهید مطهری",
+  "کوچه گلستان",
+  "کوچه ۵",
+  "بن‌بست یاس",
+  "خیابان چمران",
+  "خیابان پاسداران",
+  "خیابان ۲۵",
+  "چهارراه ولیعصر",
+  "خیابان شهید صادقی"
+ ],
+ "brandsGeneric": [
+  "yellow or green Peugeot 405 / Samand taxi",
+  "blue-yellow charity box on a post",
+  "martyr mural on a building end",
+  "green-white pharmacy lightbox",
+  "white-on-blue Tehran street sign"
+ ],
+ "props": [
+  {
+   "id": "charity_box",
+   "desc": "صندوق صدقات: small blue (or blue-and-yellow) metal charity box on a short post",
+   "where": "every street corner, bus stops",
+   "per100m": 1.5,
+   "colors": [
+    "#1d5fa8",
+    "#f4c430",
+    "#ffffff"
+   ],
+   "size": [
+    0.3,
+    0.25,
+    1.2
+   ],
+   "priority": 1
+  },
+  {
+   "id": "portrait_billboard",
+   "desc": "murals of Iran-Iraq war martyrs on building ends; portraits of Khomeini and Khamenei; religious banners",
+   "where": "building gables, highways, squares",
+   "per100m": 0.2,
+   "colors": [
+    "#239f40",
+    "#da0000",
+    "#ffffff",
+    "#1d3f8f"
+   ],
+   "size": [
+    10,
+    0.2,
+    20
+   ],
+   "priority": 1
+  },
+  {
+   "id": "drinking_fountain",
+   "desc": "saqqakhaneh votive water fountain (tiled niche with candles) or steel water cooler with chained cups",
+   "where": "corners, mosques, bazaars",
+   "per100m": 0.3,
+   "colors": [
+    "#1aa3a8",
+    "#c0c0c0"
+   ],
+   "size": [
+    0.6,
+    0.4,
+    1.3
+   ],
+   "priority": 2
+  },
+  {
+   "id": "open_gutter",
+   "desc": "jub: open stone gutter 0.3-0.6 m wide along the kerb, with plane trees and little bridges to doors",
+   "where": "tree-lined streets (Tehran, Isfahan, Shiraz)",
+   "per100m": 10,
+   "colors": [
+    "#9a9288",
+    "#5a7a3a"
+   ],
+   "size": [
+    0.5,
+    10,
+    0.5
+   ],
+   "priority": 1
+  },
+  {
+   "id": "whitewashed_trunk",
+   "desc": "street tree or palm trunks painted white up to 1-1.5 m",
+   "where": "avenues, medians",
+   "per100m": 4,
+   "colors": [
+    "#f4f4f0"
+   ],
+   "size": [
+    0.4,
+    0.4,
+    1.3
+   ],
+   "priority": 3
+  },
+  {
+   "id": "footbridge",
+   "desc": "steel pedestrian footbridge with advertising over main roads",
+   "where": "big Tehran roads",
+   "per100m": 0.1,
+   "colors": [
+    "#7a7a7a"
+   ],
+   "size": [
+    3,
+    30,
+    6
+   ],
+   "priority": 2
+  },
+  {
+   "id": "water_tank",
+   "desc": "rooftop white or blue tanks and grey box evaporative coolers (کولر آبی) with ducts",
+   "where": "flat roofs",
+   "per100m": 3,
+   "colors": [
+    "#e8e4da",
+    "#8a8f94"
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "priority": 1
+  },
+  {
+   "id": "flag_pole",
+   "desc": "green-white-red flags with the emblem; black flags and banners in Muharram",
+   "where": "public buildings, roundabouts, lamp posts",
+   "per100m": 0.5,
+   "colors": [
+    "#239f40",
+    "#ffffff",
+    "#da0000",
+    "#000000"
+   ],
+   "size": [
+    0.15,
+    0.15,
+    8
+   ],
+   "priority": 2
+  },
+  {
+   "id": "bin",
+   "desc": "green or orange municipal bins and recycling stations",
+   "where": "corners",
+   "per100m": 0.8,
+   "colors": [
+    "#2f7d4a",
+    "#f08a24"
+   ],
+   "size": [
+    0.8,
+    0.8,
+    1.2
+   ],
+   "priority": 3
+  },
+  {
+   "id": "minaret_speaker",
+   "desc": "four-way horn loudspeakers on the minaret balcony or a pole by the mosque",
+   "where": "mosques",
+   "per100m": 0.15,
+   "colors": [
+    "#d8d8d0"
+   ],
+   "size": [
+    0.6,
+    0.6,
+    0.5
+   ],
+   "priority": 3
+  }
+ ],
+ "vehicles": {
+  "taxi": "#f4c430 sun yellow (orange roof sign) and #3a9a5b green; shared route taxis yellow with a black line or green; mostly Peugeot 405 and IKCO Samand, also Saipa Pride and Peugeot Pars",
+  "bus": "Tehran BRT red articulated buses; green or white city buses; women's section at the back",
+  "twoWheelers": 0.3,
+  "iconic": [
+   "Saipa Pride",
+   "Peugeot 405 / Pars",
+   "IKCO Samand",
+   "Paykan",
+   "blue Zamyad pickup",
+   "Honda 125-type motorbikes carrying families"
+  ],
+  "plate": "520 x 110 mm white, black Persian characters '۱۲ ب ۳۴۵ ۶۷' with a province box under 'ایران' at the right and a blue strip at the left; taxi yellow with 'ت' and 'TAXI'; public yellow 'ع'; police dark green 'پ'; government red 'الف'"
+ },
+ "lively": [
+  {
+   "id": "hanging_carpets",
+   "desc": "carpets on display and hung over railings in bazaars",
+   "where": "bazaars",
+   "per100m": 3
+  },
+  {
+   "id": "shop_display",
+   "desc": "fruit pyramids, pomegranates, nuts and saffron",
+   "where": "shopping streets, markets",
+   "per100m": 3
+  },
+  {
+   "id": "bunting",
+   "desc": "Muharram black banners and flags with 'یا حسین' lettering, votive stalls",
+   "where": "streets in Muharram",
+   "per100m": 3
+  },
+  {
+   "id": "parked_scooters",
+   "desc": "motorbikes parked in rows on pavements",
+   "where": "shopping streets",
+   "per100m": 4
+  },
+  {
+   "id": "street_animals",
+   "desc": "street cats on steps, bins and car bonnets",
+   "where": "everywhere",
+   "per100m": 1
+  }
+ ],
+ "groundFloor": {
+  "shutters": 0.85,
+  "awnings": 0.2,
+  "grilles": 0.4,
+  "notes": "Tehran 4-6 storey blocks with stone-clad facades (cream travertine, grey granite, faux-Roman columns), older brick; roll-down shutters; old cities mud brick with domes and windcatchers, turquoise and cobalt tiled mosques."
+ },
+ "palette": [
+  "#e5dcc7",
+  "#b47a52",
+  "#b6b0a5",
+  "#1aa3a8",
+  "#1d3f8f",
+  "#f4c430",
+  "#3a9a5b",
+  "#239f40",
+  "#da0000"
+ ],
+ "flag": [
+  "#239f40",
+  "#ffffff",
+  "#da0000"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Road_signs_in_Iran",
+  "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Iran",
+  "https://en.wikipedia.org/wiki/Stop_sign",
+  "https://wiki.openstreetmap.org/wiki/Iran/Tagging_rules",
+  "https://www.hipersia.com/en/post/461",
+  "https://www.hipersia.com/en/post/465",
+  "https://bestsellingcarsblog.com/2019/06/exploring-iran-in-a-peugeot-pars-part-1-5-tehran/"
+ ]
+}

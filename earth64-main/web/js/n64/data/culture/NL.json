@@ -1,0 +1,102 @@
+{
+  "v": 1, "iso2": "NL", "name": "Netherlands",
+  "languages": [
+    { "code": "nl", "name": "Dutch", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "tourist" },
+    { "code": "fy", "name": "West Frisian", "script": "Latn", "dir": "ltr", "role": "co-official" },
+    { "code": "tr", "name": "Turkish", "script": "Latn", "dir": "ltr", "role": "secondary" }
+  ],
+  "regions": [
+    { "name": "Fryslân (Friesland)", "bbox": [4.85, 52.8, 6.42, 53.5], "admin1": ["Friesland"], "languages": ["fy", "nl"], "bilingual": "stacked",
+      "notes": "place-name signs chosen per municipality: Frisian only (Dantumadiel), Frisian above Dutch same size (De Fryske Marren), Dutch above Frisian (Súdwest-Fryslân). Pairs: Leeuwarden / Ljouwert, Sneek / Snits, Harlingen / Harns, Joure / De Jouwer, Bolsward / Boalsert, Franeker / Frjentsjer. Frisian street words -strjitte, -wei, -paad, Buorren. Glyphs â ê ô û ú" },
+    { "name": "Stellingwerven (Dutch only in Friesland)", "bbox": [5.9, 52.85, 6.42, 53.05], "languages": ["nl"], "bilingual": "none", "notes": "Ooststellingwerf and Weststellingwerf sign Dutch only" },
+    { "name": "Amsterdam", "bbox": [4.73, 52.28, 5.07, 52.43], "languages": ["nl", "en"], "bilingual": "none",
+      "notes": "canals, Amsterdammertje bollards (red-brown, 1.35 m, three St Andrew's crosses), own street-sign design with the three crosses, floor numbers I/II/III, very many bikes, trams, lots of English on shops" }
+  ],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": {
+    "bg": "#1e4d9b", "fg": "#ffffff", "border": "#ffffff", "shape": "rect", "mount": "pole",
+    "pattern": "{name}", "prefixes": [],
+    "suffixes": ["straat", "weg", "laan", "plein", "gracht", "kade", "singel", "dijk", "steeg", "hof", "pad", "dreef", "markt", "park"],
+    "size": [0.7, 0.15],
+    "font": "RWS Dd (ANWB/RWS road alphabet)",
+    "notes": "NEN 1772: blue with white letters and white border, retroreflective aluminium, rounded corners, grey back. 150 mm high (500-1180 mm long, 8-22 characters) on roads up to 50 km/h, 200 mm high on faster roads; capitals 60 mm (30 km/h) or 80 mm. Optional second line with district or house-number range. On short grey posts at corners or on walls. Amsterdam has its own design.",
+    "houseNumber": { "bg": "#ffffff", "fg": "#000000", "shape": "rect", "notes": "house-number signs white with black RWS Ddx digits 70 mm; on homes digits on the door or fanlight; flats -1, -2, huis, I/II/III, A/B" }
+  },
+  "traffic": {
+    "convention": "vienna", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh",
+    "drivingSide": "right", "centreLine": "white", "crosswalk": "zebra",
+    "font": "ANWB/RWS Cc, Dd, Ee",
+    "notes": "Place-name sign blue with white letters, municipality below if different; exit sign with red diagonal. All direction signs blue; cycle direction signs white with red letters. Shark teeth (white triangles) for give way at most junctions. Traffic-light poles black-white bands, separate small bike signals; red-white poles at level crossings. Blue lines = disc parking, white = paid, yellow dashed or black-white kerb = no parking, yellow solid = no stopping. Red cycle paths, red-brick plateaus in 30 zones. 'OMLEIDING' detour."
+  },
+  "shops": {
+    "density": 0.55,
+    "styles": ["individual letters on fascia", "lightbox", "projecting sign", "painted gable lettering (old towns)", "big plate-glass window"],
+    "blade": 0.3, "neon": 0.05,
+    "colors": ["#ffffff", "#ff6600", "#1e4d9b", "#e30613", "#00843d", "#2b2b2b"],
+    "notes": "Green cross pharmacy plus separate drogisterij. Snackbar/cafetaria with a wall of coin-op hatches; coffeeshops in green-yellow-red; bruin café; kaaswinkel; fietsenwinkel. No grilles; shop windows open to the street."
+  },
+  "vocab": {
+    "pharmacy": ["Apotheek"], "bakery": ["Bakkerij", "Bakker"], "butcher": ["Slagerij", "Slager"],
+    "restaurant": ["Restaurant", "Eetcafé"], "cafe": ["Café", "Koffiebar"], "bar": ["Bar", "Café"],
+    "supermarket": ["Supermarkt"], "convenience": ["Avondwinkel", "Toko"], "hotel": ["Hotel"],
+    "bank": ["Bank"], "atm": ["Geldautomaat", "Pinautomaat"], "post": ["PostNL", "Postpunt"], "police": ["Politie"],
+    "hospital": ["Ziekenhuis"], "school": ["Basisschool", "School"], "toilet": ["Toiletten", "WC"],
+    "exit": ["Uitgang"], "entrance": ["Ingang"], "open": ["Open", "Geopend"], "closed": ["Gesloten"],
+    "parking": ["Parkeren", "Parkeergarage", "P+R"], "taxi": ["Taxi"], "bus_stop": ["Bushalte", "Halte"], "metro": ["Metro"],
+    "station": ["Station", "Centraal Station"], "market": ["Markt"], "barber": ["Herenkapper", "Barbershop"],
+    "hairdresser": ["Kapper", "Kapsalon"], "clothes": ["Kleding", "Mode"], "shoes": ["Schoenen"], "kiosk": ["Kiosk", "Tabak"],
+    "pub": ["Bruin café", "Kroeg"], "fast_food": ["Snackbar", "Cafetaria", "Friettent"], "laundry": ["Wasserette", "Stomerij"],
+    "phone_shop": ["Telefoonwinkel", "GSM"], "car_repair": ["Autobedrijf", "Garage"], "fuel": ["Tankstation"],
+    "mosque": ["Moskee"], "church": ["Kerk"], "temple": ["Tempel"], "town_hall": ["Gemeentehuis", "Stadhuis"], "museum": ["Museum"],
+    "no_parking": ["Parkeerverbod", "Verboden te parkeren"], "one_way": ["Eenrichtingsverkeer"], "sale": ["Uitverkoop", "Opruiming", "Sale"],
+    "for_rent": ["Te huur"],
+    "drugstore": ["Drogisterij"], "cheese": ["Kaas", "Kaaswinkel"], "bike_shop": ["Fietsenwinkel", "Rijwielhandel"], "flowers": ["Bloemen"]
+  },
+  "shopNames": ["Bakkerij de Vries", "Slagerij van Dijk", "Apotheek Centrum", "Drogisterij de Jong", "Kaashandel Bakker", "Fietsenwinkel Visser", "Snackbar 't Hoekje", "Cafetaria De Smulpaap", "Café De Zwaan", "Eetcafé De Kroon", "Bruin café 't Paardje", "Bloemen Smit", "Kapsalon Mulder", "Schoenen Meijer", "Tabak & Lectuur", "Viswinkel De Haan", "Groente en Fruit Bos", "Hotel De Gouden Leeuw", "Pizzeria Napoli", "Toko Indah", "Bakkerij Ljouwert", "Rijwielhandel Hoekstra", "Boekhandel Dekker", "Brillen Jansen", "Wasserette Schoon"],
+  "streetNames": ["Kerkstraat", "Dorpsstraat", "Stationsweg", "Molenweg", "Schoolstraat", "Julianastraat", "Beatrixlaan", "Wilhelminastraat", "Marktplein", "Herengracht", "Prinsengracht", "Havenkade", "Dijkweg", "Kanaalweg", "Lindelaan", "Eikenlaan", "Nieuwstraat", "Hoofdstraat", "Molenstraat", "Brink", "Voorstraat", "Achterom", "Tsjerkestrjitte", "Buorren", "Haadwei"],
+  "brandsGeneric": ["green cross pharmacy", "orange post box", "yellow licence plate", "light-blue taxi plate", "white triangles of shark teeth", "black-white banded traffic-light pole", "red cycle path", "snack wall with coin hatches", "blue street sign with white letters"],
+  "props": [
+    { "id": "post_box", "desc": "orange PostNL letter box on a grey post or wall; occasional red heritage PTT box", "where": "corners, near supermarkets and shopping streets", "per100m": 0.2, "colors": ["#ff6600", "#ffffff"], "size": [0.4, 0.35, 1.1], "priority": 1 },
+    { "id": "bike_rack", "desc": "galvanised front-wheel racks in rows, two-tier racks at stations", "where": "everywhere, dense at stations and shops", "per100m": 3, "colors": ["#a0a0a0"], "size": [3, 0.6, 0.6], "priority": 1 },
+    { "id": "traffic_light", "desc": "black heads on poles painted in black and white bands; small extra bike heads at junctions", "where": "town junctions", "per100m": 0.5, "colors": ["#1a1a1a", "#ffffff"], "size": [0.3, 0.3, 3.5], "priority": 1 },
+    { "id": "bollard", "desc": "Amsterdammertje: red-brown steel bollard with three white St Andrew's crosses (Amsterdam); elsewhere grey or black bollards", "where": "kerbs in Amsterdam, every 1.5-2 m", "per100m": 20, "colors": ["#5a2318", "#ffffff"], "size": [0.16, 0.16, 1.35], "priority": 1 },
+    { "id": "bin", "desc": "grey or green steel column over an underground waste container, in rows of 2-4; hanging bins on posts", "where": "residential streets, every block", "per100m": 1, "colors": ["#6d6d6d", "#2e5f3a"], "size": [0.6, 0.6, 1.2], "priority": 2 },
+    { "id": "street_lamp", "desc": "low grey poles; heritage lanterns along canals", "where": "both sides every 25-30 m", "per100m": 4, "colors": ["#5e6266", "#1e1e1e"], "size": [0.2, 0.2, 6], "priority": 2 },
+    { "id": "pharmacy_sign", "desc": "green cross projecting sign", "where": "pharmacies", "per100m": 0.08, "colors": ["#00a651"], "size": [0.6, 0.1, 0.6], "priority": 2 },
+    { "id": "bench", "desc": "residents' benches and plant pots on the pavement against house fronts", "where": "residential streets", "per100m": 1, "colors": ["#6b4a2b"], "size": [1.5, 0.5, 0.8], "priority": 3 },
+    { "id": "tram_pole", "desc": "tram masts in Amsterdam, Rotterdam, The Hague, Utrecht", "where": "tram streets", "per100m": 3, "colors": ["#5e6266"], "size": [0.3, 0.3, 8], "priority": 2 },
+    { "id": "flag_pole", "desc": "sleeve on house fronts for the red-white-blue tricolour, orange pennant on King's Day", "where": "house fronts", "per100m": 0.5, "colors": ["#ae1c28", "#ffffff", "#21468b", "#ff6600"], "size": [0.05, 1.5, 0.05], "priority": 3 }
+  ],
+  "vehicles": {
+    "taxi": "any colour (many black or Tesla) with roof sign; light-blue licence plate with black characters",
+    "bus": "regional operator colours; NS yellow-blue trains; trams in the four big cities",
+    "twoWheelers": 0.6,
+    "iconic": ["black upright bikes", "cargo bikes (bakfiets)", "mopeds on cycle paths", "NS yellow double-deck train", "Amsterdam trams", "barges and houseboats"],
+    "plate": "yellow front and rear, black characters, EU band 'NL', e.g. 'AB-123-C'; taxis light blue; pre-1978 dark blue with white"
+  },
+  "lively": [
+    { "id": "parked_bikes", "desc": "bikes against every house front, railing and bridge; dense racks at stations", "where": "everywhere", "per100m": 15 },
+    { "id": "potted_plants", "desc": "geveltuin: narrow plant strip along the facade, pots and hollyhocks", "where": "residential streets, old towns", "per100m": 4 },
+    { "id": "cafe_tables", "desc": "café terraces on squares and canal quays", "where": "squares, canals", "per100m": 2 },
+    { "id": "bunting", "desc": "orange bunting on King's Day; flag with a school bag for passed exams", "where": "houses", "per100m": 0.5 },
+    { "id": "shop_display", "desc": "flower buckets, cheese wheels, crates of fruit outside shops", "where": "shopping streets, markets", "per100m": 1 }
+  ],
+  "groundFloor": { "shutters": 0.05, "awnings": 0.2, "grilles": 0.0, "notes": "Brick, big ground-floor windows without curtains, white frames, steep stoop steps in old cities, gables with hoisting beams. Almost no shutters or grilles." },
+  "palette": ["#8a3b2a", "#5a2a22", "#f4f4f0", "#ff6600", "#1e4d9b", "#3d4a45", "#a63a2e", "#f7d117"],
+  "flag": ["#ae1c28", "#ffffff", "#21468b"],
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Plaatsnaambord",
+    "https://weg-wijzer.nl/kennisbank-artikel/straatnaamborden/",
+    "https://www.informatiebord.nl/p/16/straatnaamborden/straatnaambord/straatnaambord-08-karakters-500x150-mm-nen-1772/",
+    "https://www.deventer.nl/fileadmin/deventer_website/Losse_paginas/PVE/B6.3_borden_en_wegwijzers-beheerkaders-uitvoering-1.0.pdf",
+    "https://lokaleregelgeving.overheid.nl/CVDR442305",
+    "https://www.fryske-akademy.nl/fileadmin/inhoud/beelden/homepage/Kennis/It_Beaken/80_2018/It_Beaken_80_2018_1-2_59-79.pdf",
+    "https://en.wikipedia.org/wiki/Amsterdammertje",
+    "https://nl.wikipedia.org/wiki/Verkeerslicht",
+    "https://en.wikipedia.org/wiki/Comparison_of_European_road_signs",
+    "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_Netherlands",
+    "https://en.wikipedia.org/wiki/Post_box"
+  ]
+}

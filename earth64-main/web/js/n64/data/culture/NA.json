@@ -1,0 +1,36 @@
+{
+  "v": 1, "iso2": "NA", "name": "Namibia",
+  "languages": [
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "af", "name": "Afrikaans", "script": "Latn", "dir": "ltr", "role": "secondary" },
+    { "code": "de", "name": "German", "script": "Latn", "dir": "ltr", "role": "secondary" }
+  ],
+  "scripts": ["Latn"],
+  "regions": [
+    { "name": "Swakopmund / Lüderitz (German)", "bbox": [14.45, -22.75, 14.6, -22.6], "languages": ["en", "de", "af"], "bilingual": "side", "notes": "German colonial architecture, German shop names", "vocab": { "pharmacy": ["Apotheke", "Pharmacy"], "bakery": ["Bäckerei", "Konditorei"] } },
+    { "name": "Owambo north", "admin1": ["Oshana", "Ohangwena", "Omusati", "Oshikoto"], "languages": ["en"], "bilingual": "none", "notes": "cuca shops, makalani palms, homesteads of poles" }
+  ],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": { "bg": "#ffffff", "fg": "#111111", "border": "#111111", "shape": "rect", "mount": "post", "pattern": "{name} {suffix}", "prefixes": [], "suffixes": ["Street", "Avenue", "Drive", "Road", "Straße"] },
+  "traffic": { "convention": "sadc", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh", "drivingSide": "left", "centreLine": "white", "crosswalk": "zebra", "notes": "gravel C/D roads, warthog/kudu warnings" },
+  "shops": { "density": 0.4, "styles": ["painted signboard", "German painted lettering"], "blade": 0.1, "neon": 0.01, "colors": ["#003580", "#d21034", "#009543", "#ffce00"] },
+  "vocab": {
+    "pharmacy": ["Pharmacy", "Apteek"], "bakery": ["Bakery"], "butcher": ["Butchery", "Slaghuis"], "bar": ["Bar", "Shebeen", "Cuca Shop"], "supermarket": ["Supermarket"], "convenience": ["Superette", "Tuck Shop"],
+    "hotel": ["Hotel", "Guesthouse", "Lodge"], "bank": ["Bank"], "police": ["Police Station"], "hospital": ["Hospital", "Clinic"], "school": ["Primary School"], "market": ["Open Market"], "church": ["Church", "Kirche"], "liquor": ["Bottle Store"]
+  },
+  "shopNames": ["Ndapandula Cuca Shop", "Hambeleni Bottle Store", "Konditorei Am Strand", "Katutura Shebeen", "Desert Superette", "Swakop Bäckerei"],
+  "streetNames": ["Independence Avenue", "Sam Nujoma Drive", "Fidel Castro Street", "Robert Mugabe Avenue", "Hosea Kutako Drive", "Nelson Mandela Avenue", "Tobias Hainyeko Street"],
+  "brandsGeneric": ["shared sedan taxi with roof number sign"],
+  "props": [
+    { "id": "colonial_building", "desc": "German colonial building with turret, half-timbering, pastel paint", "where": "Swakopmund, Lüderitz, Windhoek centre", "per100m": 2, "colors": ["#f5deb3", "#ffffff", "#c62828"], "size": [12, 10, 10], "priority": 1 },
+    { "id": "windpump", "desc": "farm windpump with corrugated reservoir", "where": "farms", "per100m": 0.05, "colors": ["#9e9e9e"], "size": [2.5, 2.5, 9], "priority": 2 },
+    { "id": "tin_house", "desc": "corrugated tin houses painted bright colours", "where": "Katutura", "per100m": 6, "colors": ["#29b6f6", "#ec407a", "#ffee58", "#66bb6a"], "size": [4, 5, 2.5], "priority": 2 }
+  ],
+  "vehicles": { "taxi": "shared sedans with roof sign number", "bus": "minibuses", "twoWheelers": 0.02, "iconic": ["4x4 with rooftop tent", "bakkie", "donkey cart"], "plate": "white, black, format N 1234 W" },
+  "lively": [ { "id": "herero_women", "desc": "Herero women in Victorian dresses with horn-shaped hats", "where": "north-west towns", "per100m": 0.3 } ],
+  "groundFloor": { "shutters": 0.3, "awnings": 0.3, "grilles": 0.5, "notes": "" },
+  "palette": ["#e07b39", "#e0c999", "#f5deb3", "#9e9e9e", "#4fc3f7"],
+  "flag": ["#003580", "#d21034", "#009543", "#ffce00", "#ffffff"],
+  "sources": ["https://en.wikipedia.org/wiki/Road_signs_in_South_Africa", "https://en.wikipedia.org/wiki/Swakopmund", "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Namibia", "https://en.wikipedia.org/wiki/Katutura"]
+}

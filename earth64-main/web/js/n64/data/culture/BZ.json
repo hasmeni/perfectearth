@@ -1,0 +1,424 @@
+{
+ "v": 1,
+ "iso2": "BZ",
+ "name": "Belize",
+ "languages": [
+  {
+   "code": "en",
+   "name": "English",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "primary"
+  },
+  {
+   "code": "es",
+   "name": "Spanish",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "secondary"
+  },
+  {
+   "code": "bzj",
+   "name": "Belizean Kriol",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "secondary"
+  }
+ ],
+ "scripts": [
+  "Latn",
+  "Hans"
+ ],
+ "regions": [
+  {
+   "name": "Spanish Lookout / Shipyard Mennonite settlements",
+   "bbox": [
+    -89.0,
+    17.15,
+    -88.7,
+    17.35
+   ],
+   "languages": [
+    "en",
+    "pdt"
+   ],
+   "bilingual": "none",
+   "notes": "Mennonite farm settlements: horse buggies, white wooden farmhouses, fenced fields, very orderly."
+  }
+ ],
+ "bilingual": "none",
+ "numerals": "western",
+ "streetSign": {
+  "bg": "#ffffff",
+  "fg": "#1c1c1c",
+  "shape": "rect",
+  "mount": "plates on building corners at 2.5-3 m, often missing",
+  "pattern": "{prefix} {name}",
+  "prefixes": [],
+  "suffixes": [],
+  "houseNumber": {
+   "bg": "#ffffff",
+   "fg": "#1c1c1c",
+   "shape": "rect",
+   "notes": "rarely shown"
+  },
+  "notes": "Small painted metal plates in Belize City, many streets unsigned."
+ },
+ "traffic": {
+  "convention": "latam",
+  "stop": "STOP",
+  "warning": "diamond",
+  "speedUnit": "mph",
+  "drivingSide": "right",
+  "centreLine": "yellow",
+  "crosswalk": "zebra",
+  "notes": "US-style signs (yellow diamonds, STOP), speed bumps called \"sleeping policemen\" / \"speed bumps\", mph."
+ },
+ "shops": {
+  "density": 0.5,
+  "styles": [
+   "hand-painted lettering on the wall",
+   "soft-drink/beer sponsored painted fascia",
+   "vinyl banner",
+   "lightbox in capitals",
+   "Chinese-owned grocery stores with Chinese characters on the fascia"
+  ],
+  "blade": 0.1,
+  "neon": 0.03,
+  "colors": [
+   "#e4002b",
+   "#ffd100",
+   "#0055a5",
+   "#00843d",
+   "#ffffff"
+  ]
+ },
+ "vocab": {
+  "pharmacy": [
+   "Pharmacy",
+   "Chemist",
+   "Drug Store"
+  ],
+  "bakery": [
+   "Bakery"
+  ],
+  "butcher": [
+   "Meat Market",
+   "Butcher"
+  ],
+  "restaurant": [
+   "Restaurant",
+   "Cool Spot"
+  ],
+  "cafe": [
+   "Cafe",
+   "Coffee"
+  ],
+  "bar": [
+   "Bar",
+   "Tavern",
+   "Lounge"
+  ],
+  "supermarket": [
+   "Supermarket",
+   "Shopping Center"
+  ],
+  "convenience": [
+   "Grocery",
+   "Store"
+  ],
+  "hotel": [
+   "Hotel",
+   "Motel",
+   "Inn"
+  ],
+  "bank": [
+   "Bank"
+  ],
+  "atm": [
+   "ATM"
+  ],
+  "post": [
+   "Post Office",
+   "G.P.O."
+  ],
+  "police": [
+   "Police Station"
+  ],
+  "hospital": [
+   "Hospital",
+   "Emergency"
+  ],
+  "school": [
+   "School",
+   "Elementary School"
+  ],
+  "toilet": [
+   "Toilets",
+   "Restrooms"
+  ],
+  "exit": [
+   "Exit"
+  ],
+  "entrance": [
+   "Entrance"
+  ],
+  "open": [
+   "Open"
+  ],
+  "closed": [
+   "Closed"
+  ],
+  "parking": [
+   "Parking"
+  ],
+  "taxi": [
+   "Taxi"
+  ],
+  "bus_stop": [
+   "Bus Stop"
+  ],
+  "station": [
+   "Station"
+  ],
+  "market": [
+   "Market"
+  ],
+  "barber": [
+   "Barber Shop"
+  ],
+  "hairdresser": [
+   "Hair Salon",
+   "Beauty Salon"
+  ],
+  "clothes": [
+   "Clothing",
+   "Boutique"
+  ],
+  "shoes": [
+   "Shoes"
+  ],
+  "kiosk": [
+   "Kiosk"
+  ],
+  "pub": [
+   "Bar",
+   "Club"
+  ],
+  "fast_food": [
+   "Fried Chicken",
+   "Take Out"
+  ],
+  "laundry": [
+   "Laundry",
+   "Laundromat"
+  ],
+  "phone_shop": [
+   "Wireless",
+   "Cell Phones"
+  ],
+  "car_repair": [
+   "Auto Repairs",
+   "Garage",
+   "Tyre Shop"
+  ],
+  "fuel": [
+   "Gas Station"
+  ],
+  "mosque": [
+   "Masjid",
+   "Islamic Center"
+  ],
+  "church": [
+   "Church",
+   "Anglican Church",
+   "Methodist Church"
+  ],
+  "temple": [
+   "Temple"
+  ],
+  "town_hall": [
+   "Town Hall"
+  ],
+  "museum": [
+   "Museum"
+  ],
+  "no_parking": [
+   "NO PARKING"
+  ],
+  "one_way": [
+   "ONE WAY"
+  ],
+  "sale": [
+   "SALE"
+  ],
+  "for_rent": [
+   "FOR RENT",
+   "TO LET"
+  ]
+ },
+ "shopNames": [
+  "Wong's Supermarket",
+  "Kriol Kitchen",
+  "Mom's Grocery",
+  "Cool Spot Bar & Grill",
+  "Belize Bakery",
+  "Lucky Store",
+  "Family Pharmacy",
+  "Fast Food & Cold Drinks",
+  "Caribbean Hardware",
+  "Fishermen's Bar"
+ ],
+ "streetNames": [
+  "Albert Street",
+  "Regent Street",
+  "Queen Street",
+  "Front Street",
+  "Barrack Road",
+  "Freetown Road",
+  "Hutson Street",
+  "Cemetery Road"
+ ],
+ "brandsGeneric": [
+  "Chinese grocery with red fascia and Chinese characters",
+  "wooden house on stilts painted pastel with a zinc roof"
+ ],
+ "props": [
+  {
+   "id": "stilt_house",
+   "desc": "wooden house on 2-3 m concrete or timber stilts, verandah, zinc roof, painted pastel",
+   "where": "Belize City, coast, villages",
+   "per100m": 4,
+   "colors": [
+    "#8ac5c9",
+    "#f2c14e",
+    "#c0c0c0"
+   ],
+   "size": [
+    8,
+    7,
+    6
+   ],
+   "priority": 1
+  },
+  {
+   "id": "water_vat",
+   "desc": "black polyethylene water vat beside houses",
+   "where": "yards",
+   "per100m": 3,
+   "colors": [
+    "#1c1c1c"
+   ],
+   "size": [
+    1.2,
+    1.2,
+    1.5
+   ],
+   "priority": 2
+  },
+  {
+   "id": "utility_pole",
+   "desc": "wooden or concrete pole with sagging wires",
+   "where": "streets",
+   "per100m": 2.5,
+   "colors": [
+    "#5a4632"
+   ],
+   "size": [
+    0.3,
+    0.3,
+    9
+   ],
+   "priority": 2
+  },
+  {
+   "id": "swing_bridge",
+   "desc": "Belize City manually operated swing bridge over Haulover Creek",
+   "where": "Belize City centre",
+   "per100m": 0,
+   "colors": [
+    "#9a9a9a"
+   ],
+   "size": [
+    10,
+    60,
+    4
+   ],
+   "priority": 3
+  },
+  {
+   "id": "speed_bump",
+   "desc": "speed bump with yellow paint",
+   "where": "village roads",
+   "per100m": 0.8,
+   "colors": [
+    "#ffd100",
+    "#1c1c1c"
+   ],
+   "size": [
+    7,
+    1.2,
+    0.12
+   ],
+   "priority": 2
+  }
+ ],
+ "vehicles": {
+  "taxi": "any car with green licence plates",
+  "bus": "repainted ex-US school buses in bright colours between towns",
+  "twoWheelers": 0.15,
+  "iconic": [
+   "ex-US school bus",
+   "Mennonite horse buggy",
+   "golf carts (Caye Caulker, San Pedro)"
+  ],
+  "plate": "taxis use green plates"
+ },
+ "lively": [
+  {
+   "id": "golf_cart",
+   "desc": "golf carts and bicycles on sand streets",
+   "where": "Caye Caulker, San Pedro",
+   "per100m": 3
+  },
+  {
+   "id": "sound_system",
+   "desc": "reggae/punta music from shops",
+   "where": "everywhere",
+   "per100m": 1
+  },
+  {
+   "id": "street_dog",
+   "desc": "dogs",
+   "where": "everywhere",
+   "per100m": 1
+  }
+ ],
+ "groundFloor": {
+  "shutters": 0.3,
+  "awnings": 0.2,
+  "grilles": 0.4,
+  "notes": "Wooden or block shops with verandah overhangs, painted signs, grilled windows."
+ },
+ "palette": [
+  "#8ac5c9",
+  "#f2c14e",
+  "#ffffff",
+  "#c0c0c0",
+  "#2e6b3f"
+ ],
+ "flag": [
+  "#003f87",
+  "#ce1126",
+  "#ffffff"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Stop_sign",
+  "https://hablarydecir.com/alto-pare-o-stop/",
+  "https://www.sieca.int/",
+  "https://en.wikipedia.org/wiki/Languages_of_Belize",
+  "https://en.wikipedia.org/wiki/Mennonites_in_Belize",
+  "https://en.wikipedia.org/wiki/Swing_Bridge_(Belize)",
+  "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Belize"
+ ]
+}

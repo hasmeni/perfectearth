@@ -1,0 +1,757 @@
+{
+ "v": 1,
+ "iso2": "GE",
+ "name": "Georgia",
+ "languages": [
+  {
+   "code": "ka",
+   "name": "Georgian",
+   "script": "Geor",
+   "dir": "ltr",
+   "role": "primary"
+  },
+  {
+   "code": "en",
+   "name": "English",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "secondary"
+  },
+  {
+   "code": "ru",
+   "name": "Russian",
+   "script": "Cyrl",
+   "dir": "ltr",
+   "role": "secondary"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Abkhazia (Russian-controlled)",
+   "bbox": [
+    40,
+    42.4,
+    42.2,
+    43.6
+   ],
+   "languages": [
+    "ru",
+    "ab"
+   ],
+   "bilingual": "stacked",
+   "notes": "Russian Cyrillic and Abkhaz on signs; Russian-style plates; roubles; no Georgian"
+  },
+  {
+   "name": "South Ossetia / Tskhinvali (Russian-controlled)",
+   "bbox": [
+    43.4,
+    42,
+    44.6,
+    42.7
+   ],
+   "languages": [
+    "ru",
+    "os"
+   ],
+   "bilingual": "stacked",
+   "notes": "Russian and Ossetian Cyrillic; Soviet-style plates"
+  },
+  {
+   "name": "Kvemo Kartli (Marneuli)",
+   "bbox": [
+    44.3,
+    41.2,
+    45.3,
+    41.6
+   ],
+   "languages": [
+    "ka",
+    "az"
+   ],
+   "bilingual": "stacked",
+   "notes": "Azerbaijani shop signs"
+  },
+  {
+   "name": "Javakheti (Akhalkalaki, Ninotsminda)",
+   "bbox": [
+    43.2,
+    41.1,
+    44,
+    41.6
+   ],
+   "languages": [
+    "ka",
+    "hy",
+    "ru"
+   ],
+   "bilingual": "stacked",
+   "notes": "Armenian shop signs"
+  },
+  {
+   "name": "Tbilisi old town",
+   "bbox": [
+    44.79,
+    41.685,
+    44.815,
+    41.7
+   ],
+   "languages": [
+    "ka",
+    "en",
+    "ru"
+   ],
+   "bilingual": "stacked",
+   "notes": "brick houses with carved wooden balconies, sulphur bath domes, tourist English"
+  }
+ ],
+ "bilingual": "stacked",
+ "numerals": "western",
+ "streetSign": {
+  "bg": "#1d3f8a",
+  "fg": "#ffffff",
+  "border": "#ffffff",
+  "shape": "rect",
+  "mount": "wall",
+  "pattern": "{name} {suffix}",
+  "prefixes": [],
+  "suffixes": [
+   "ქუჩა",
+   "ქ.",
+   "გამზირი",
+   "მოედანი",
+   "შესახვევი",
+   "ჩიხი",
+   "ხეივანი",
+   "აღმართი",
+   "სანაპირო"
+  ],
+  "size": [
+   0.6,
+   0.25
+  ],
+  "font": "bold Mkhedruli sans over a Latin sans",
+  "notes": "Several generations in Tbilisi: blue plates with white Georgian text; newer Georgian + English; Soviet-era Russian. Colour of the current standard not verified (dark blue default). Names in the genitive: 'რუსთაველის გამზირი' = Rustaveli Ave.",
+  "houseNumber": {
+   "bg": "#1d3f8a",
+   "fg": "#ffffff",
+   "shape": "rect"
+  }
+ },
+ "traffic": {
+  "convention": "vienna",
+  "warning": "triangle",
+  "speedUnit": "kmh",
+  "drivingSide": "right",
+  "centreLine": "white",
+  "crosswalk": "zebra",
+  "stop": "STOP",
+  "notes": "Vienna; post-Soviet with European touches; Georgian and English on direction signs, Russian on old ones. White bollards with red reflectors; black-white roadside blocks; Soviet bus shelters with mosaics on rural roads."
+ },
+ "shops": {
+  "density": 0.6,
+  "styles": [
+   "lightbox",
+   "big individual letters",
+   "painted Soviet-style sign"
+  ],
+  "blade": 0.15,
+  "neon": 0.08,
+  "colors": [
+   "#e8112d",
+   "#ffffff",
+   "#1d3f8a",
+   "#2f7d4a",
+   "#f2c300"
+  ]
+ },
+ "vocab": {
+  "pharmacy": [
+   "აფთიაქი"
+  ],
+  "bakery": [
+   "საცხობი",
+   "თონე",
+   "ფურნე"
+  ],
+  "butcher": [
+   "ხორცი"
+  ],
+  "restaurant": [
+   "რესტორანი"
+  ],
+  "cafe": [
+   "კაფე"
+  ],
+  "bar": [
+   "ბარი"
+  ],
+  "supermarket": [
+   "სუპერმარკეტი"
+  ],
+  "convenience": [
+   "მარკეტი",
+   "სურსათი"
+  ],
+  "hotel": [
+   "სასტუმრო"
+  ],
+  "bank": [
+   "ბანკი"
+  ],
+  "atm": [
+   "ბანკომატი"
+  ],
+  "post": [
+   "ფოსტა"
+  ],
+  "police": [
+   "პოლიცია"
+  ],
+  "hospital": [
+   "საავადმყოფო",
+   "კლინიკა"
+  ],
+  "school": [
+   "სკოლა"
+  ],
+  "toilet": [
+   "ტუალეტი",
+   "WC"
+  ],
+  "exit": [
+   "გასასვლელი"
+  ],
+  "entrance": [
+   "შესასვლელი"
+  ],
+  "open": [
+   "ღიაა"
+  ],
+  "closed": [
+   "დაკეტილია"
+  ],
+  "parking": [
+   "ავტოსადგომი",
+   "პარკინგი"
+  ],
+  "taxi": [
+   "ტაქსი"
+  ],
+  "bus_stop": [
+   "გაჩერება"
+  ],
+  "metro": [
+   "მეტრო"
+  ],
+  "station": [
+   "სადგური"
+  ],
+  "market": [
+   "ბაზარი"
+  ],
+  "barber": [
+   "ბარბერშოპი",
+   "საპარიკმახერო"
+  ],
+  "hairdresser": [
+   "სილამაზის სალონი"
+  ],
+  "clothes": [
+   "ტანსაცმელი"
+  ],
+  "shoes": [
+   "ფეხსაცმელი"
+  ],
+  "kiosk": [
+   "ჯიხური"
+  ],
+  "pub": [
+   "ლუდის ბარი"
+  ],
+  "fast_food": [
+   "შაურმა",
+   "ხაჭაპური"
+  ],
+  "laundry": [
+   "სამრეცხაო",
+   "ქიმწმენდა"
+  ],
+  "phone_shop": [
+   "მობილური"
+  ],
+  "car_repair": [
+   "ავტოსერვისი",
+   "ვულკანიზაცია"
+  ],
+  "fuel": [
+   "ბენზინგასამართი სადგური"
+  ],
+  "mosque": [
+   "მეჩეთი"
+  ],
+  "church": [
+   "ეკლესია",
+   "ტაძარი"
+  ],
+  "temple": [
+   "ტაძარი"
+  ],
+  "town_hall": [
+   "მერია",
+   "საკრებულო"
+  ],
+  "museum": [
+   "მუზეუმი"
+  ],
+  "no_parking": [
+   "დგომა აკრძალულია"
+  ],
+  "one_way": [
+   "ცალმხრივი მოძრაობა"
+  ],
+  "sale": [
+   "ფასდაკლება"
+  ],
+  "for_rent": [
+   "ქირავდება"
+  ],
+  "for_sale": [
+   "იყიდება"
+  ],
+  "wine": [
+   "ღვინო"
+  ],
+  "pawnshop": [
+   "ლომბარდი"
+  ]
+ },
+ "translit": {
+  "pharmacy": [
+   "aptiaki"
+  ],
+  "bakery": [
+   "satskhobi",
+   "tone",
+   "purne"
+  ],
+  "butcher": [
+   "khortsi"
+  ],
+  "restaurant": [
+   "restorani"
+  ],
+  "cafe": [
+   "kafe"
+  ],
+  "supermarket": [
+   "supermarketi"
+  ],
+  "convenience": [
+   "marketi",
+   "sursati"
+  ],
+  "hotel": [
+   "sastumro"
+  ],
+  "bank": [
+   "banki"
+  ],
+  "atm": [
+   "bankomati"
+  ],
+  "post": [
+   "posta"
+  ],
+  "police": [
+   "politsia"
+  ],
+  "hospital": [
+   "saavadmqopo",
+   "klinika"
+  ],
+  "school": [
+   "skola"
+  ],
+  "exit": [
+   "gasasvleli"
+  ],
+  "entrance": [
+   "shesasvleli"
+  ],
+  "open": [
+   "ghiaa"
+  ],
+  "closed": [
+   "daketilia"
+  ],
+  "parking": [
+   "avtosadgomi",
+   "parkingi"
+  ],
+  "taxi": [
+   "taksi"
+  ],
+  "bus_stop": [
+   "gachereba"
+  ],
+  "station": [
+   "sadguri"
+  ],
+  "market": [
+   "bazari"
+  ],
+  "barber": [
+   "barbershopi",
+   "saparikmakhero"
+  ],
+  "kiosk": [
+   "jikhuri"
+  ],
+  "fast_food": [
+   "shaurma",
+   "khachapuri"
+  ],
+  "laundry": [
+   "samretskhao",
+   "kimts'menda"
+  ],
+  "car_repair": [
+   "avtoservisi",
+   "vulkanizatsia"
+  ],
+  "church": [
+   "eklesia",
+   "tadzari"
+  ],
+  "town_hall": [
+   "meria",
+   "sakrebulo"
+  ],
+  "sale": [
+   "pasdakleba"
+  ],
+  "for_rent": [
+   "kiravdeba"
+  ],
+  "for_sale": [
+   "iqideba"
+  ],
+  "wine": [
+   "ghvino"
+  ],
+  "pawnshop": [
+   "lombardi"
+  ]
+ },
+ "shopNames": [
+  "თონე",
+  "ხაჭაპურის სახლი",
+  "ხინკლის სახლი",
+  "ღვინის მარანი",
+  "აფთიაქი ავერსი",
+  "მარკეტი ნიკო",
+  "ლუდის ბარი",
+  "სასტუმრო ძველი თბილისი",
+  "კაფე რუსთაველი",
+  "ბარბერშოპი გიო",
+  "ვულკანიზაცია",
+  "ავტოსერვისი თამაზი",
+  "ლომბარდი",
+  "ხორცი და ძეხვი",
+  "ბოსტნეული",
+  "ჩურჩხელა"
+ ],
+ "shopNamesTranslit": [
+  "Tone",
+  "Khachapuris Sakhli",
+  "Khinklis Sakhli",
+  "Ghvinis Marani",
+  "Aptiaki Aversi",
+  "Marketi Niko",
+  "Ludis Bari",
+  "Sastumro Dzveli Tbilisi",
+  "Kafe Rustaveli",
+  "Barbershopi Gio",
+  "Vulkanizatsia",
+  "Avtoservisi Tamazi",
+  "Lombardi",
+  "Khortsi da Dzekhvi",
+  "Bostneuli",
+  "Churchkhela"
+ ],
+ "streetNames": [
+  "რუსთაველის გამზირი",
+  "აღმაშენებლის გამზირი",
+  "ჭავჭავაძის გამზირი",
+  "წერეთლის გამზირი",
+  "ლესელიძის ქუჩა",
+  "აბაშიძის ქუჩა",
+  "პეკინის ქუჩა",
+  "ვაჟა-ფშაველას გამზირი",
+  "გორგასლის ქუჩა",
+  "თავისუფლების მოედანი",
+  "ბარათაშვილის ქუჩა",
+  "ერეკლე II-ის ქუჩა",
+  "მარჯანიშვილის ქუჩა",
+  "ილია ჭავჭავაძის ქუჩა",
+  "ნინოშვილის ქუჩა",
+  "გალაკტიონის ქუჩა",
+  "ჯავახიშვილის ქუჩა",
+  "კოსტავას ქუჩა"
+ ],
+ "brandsGeneric": [
+  "tone bread bakery with a round clay oven",
+  "yellow gas pipe",
+  "five-cross flag",
+  "white Tbilisi taxi",
+  "yellow Ford Transit marshrutka",
+  "carved wooden balcony"
+ ],
+ "props": [
+  {
+   "id": "gas_pipe",
+   "desc": "yellow-painted steel gas pipe (50-100 mm) on wall brackets at 2-3 m, arching over gateways and crossing streets on posts",
+   "where": "facades, courtyard gates, over lanes",
+   "per100m": 6,
+   "colors": [
+    "#e8b400"
+   ],
+   "size": [
+    0.08,
+    10,
+    2.5
+   ],
+   "priority": 1
+  },
+  {
+   "id": "shrine",
+   "desc": "small roadside chapel box or iron cross; churches with conical domes on hills",
+   "where": "roadsides, village entries",
+   "per100m": 0.1,
+   "colors": [
+    "#e8e2d0",
+    "#7a6a55"
+   ],
+   "size": [
+    1,
+    1,
+    2.5
+   ],
+   "priority": 2
+  },
+  {
+   "id": "kiosk",
+   "desc": "small metal kiosks and pavilions near stops (cigarettes, lottery, shawarma)",
+   "where": "stops, corners",
+   "per100m": 0.4,
+   "colors": [
+    "#d9d9d6",
+    "#e8112d"
+   ],
+   "size": [
+    2,
+    2,
+    2.5
+   ],
+   "priority": 2
+  },
+  {
+   "id": "bus_shelter",
+   "desc": "Tbilisi glass shelters with yellow city design; Soviet concrete shelters with mosaics on rural roads",
+   "where": "bus routes",
+   "per100m": 0.2,
+   "colors": [
+    "#f2c300",
+    "#b2ada4"
+   ],
+   "size": [
+    3,
+    1.5,
+    2.5
+   ],
+   "priority": 2
+  },
+  {
+   "id": "flag_pole",
+   "desc": "white five-cross flags (red St George cross with four small crosses) everywhere, plus EU flags",
+   "where": "public buildings, roundabouts, lamp posts",
+   "per100m": 0.6,
+   "colors": [
+    "#ffffff",
+    "#e8112d"
+   ],
+   "size": [
+    0.15,
+    0.15,
+    8
+   ],
+   "priority": 2
+  },
+  {
+   "id": "bollard",
+   "desc": "white roadside posts with a red reflector; black-white striped kerb blocks",
+   "where": "rural roads",
+   "per100m": 4,
+   "colors": [
+    "#ffffff",
+    "#d62828",
+    "#111111"
+   ],
+   "size": [
+    0.12,
+    0.12,
+    1
+   ],
+   "priority": 2
+  },
+  {
+   "id": "utility_pole",
+   "desc": "concrete poles with sagging wires and pole transformers",
+   "where": "roadsides",
+   "per100m": 2,
+   "colors": [
+    "#a8a49c"
+   ],
+   "size": [
+    0.3,
+    0.3,
+    9
+   ],
+   "priority": 2
+  },
+  {
+   "id": "whitewashed_trunk",
+   "desc": "street tree or palm trunks painted white up to 1-1.5 m",
+   "where": "avenues, medians",
+   "per100m": 2,
+   "colors": [
+    "#f4f4f0"
+   ],
+   "size": [
+    0.4,
+    0.4,
+    1.3
+   ],
+   "priority": 3
+  },
+  {
+   "id": "dumpster",
+   "desc": "grey or green metal skips in yards",
+   "where": "street corners, residential lanes",
+   "per100m": 0.3,
+   "colors": [
+    "#2f6b3a",
+    "#808080"
+   ],
+   "size": [
+    1.4,
+    1,
+    1.3
+   ],
+   "priority": 2
+  },
+  {
+   "id": "satellite_dish",
+   "desc": "white or grey dishes 0.6-1.2 m on roofs, balconies and facades, many per building",
+   "where": "roofs, balconies",
+   "per100m": 1,
+   "colors": [
+    "#e8e8e4",
+    "#9a9a96"
+   ],
+   "size": [
+    0.9,
+    0.4,
+    0.9
+   ],
+   "priority": 1
+  }
+ ],
+ "vehicles": {
+  "taxi": "#f5f5f5 white with a 'TAXI Tbilisi' roof sign (category A since 2019); app taxis any colour; many Toyota Prius",
+  "bus": "Tbilisi blue buses; yellow Ford Transit municipal marshrutkas; metro and Rike-Narikala cable car",
+  "twoWheelers": 0.05,
+  "iconic": [
+   "Toyota Prius",
+   "Opel Astra/Vectra",
+   "Mercedes W210",
+   "Lada Niva and 2107",
+   "UAZ in villages",
+   "yellow marshrutka"
+  ],
+  "plate": "520 x 110 mm white, black 'AA-123-AA', blue left band with the Georgian flag and 'GE'"
+ },
+ "lively": [
+  {
+   "id": "benches_babushka",
+   "desc": "benches by block entrances with older residents",
+   "where": "Soviet blocks",
+   "per100m": 1
+  },
+  {
+   "id": "garages_row",
+   "desc": "rows of metal lock-up garages",
+   "where": "courtyards of microdistricts",
+   "per100m": 0.5
+  },
+  {
+   "id": "glazed_balconies",
+   "desc": "balconies closed in with mismatched glazing and extensions",
+   "where": "Soviet blocks",
+   "per100m": 4
+  },
+  {
+   "id": "laundry_line",
+   "desc": "washing on balcony railings, roof terraces and lines across alleys",
+   "where": "balconies, roofs",
+   "per100m": 3
+  },
+  {
+   "id": "vine_pergola",
+   "desc": "grape vines on metal frames over courtyards and lanes",
+   "where": "old towns, villages",
+   "per100m": 1
+  },
+  {
+   "id": "street_animals",
+   "desc": "ear-tagged stray dogs on pavements; cows on village roads",
+   "where": "everywhere",
+   "per100m": 1
+  },
+  {
+   "id": "shop_display",
+   "desc": "churchkhela, fruit, herbs and wine sold from tables and car boots",
+   "where": "roadsides, markets",
+   "per100m": 0.5
+  }
+ ],
+ "groundFloor": {
+  "shutters": 0.2,
+  "awnings": 0.2,
+  "grilles": 0.3,
+  "notes": "Tbilisi old town red brick and plaster with carved wooden balconies (blue, green, white), iron railings, inner courtyards; Soviet panel blocks with 'kamikaze loggia' extensions; villages of stone with wooden balconies and pergolas."
+ },
+ "palette": [
+  "#a65a3d",
+  "#d8b27a",
+  "#4a7aa8",
+  "#5e8a55",
+  "#b2ada4",
+  "#8a8f94",
+  "#e8b400",
+  "#e8112d"
+ ],
+ "flag": [
+  "#ffffff",
+  "#e8112d"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Road_signs_in_Georgia_(country)",
+  "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Georgia_(country)",
+  "https://jam-news.net/white-taxis-against-the-rest-tbilisi-starts-second-round-of-taxi-reforms/",
+  "https://agenda.ge/en/news/2019/2630",
+  "https://en.apa.az/social/xeber_tbilisi_streets_named_after_prominent_az_-269377",
+  "https://geopinning.space/en/rule/asia/georgia/",
+  "https://en.wikipedia.org/wiki/Georgian_scripts"
+ ]
+}

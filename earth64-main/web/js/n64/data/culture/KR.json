@@ -1,0 +1,97 @@
+{
+  "v": 1, "iso2": "KR", "name": "South Korea",
+  "languages": [
+    { "code": "ko", "name": "Korean", "script": "Kore", "dir": "ltr", "role": "primary" },
+    { "code": "en", "name": "English (Revised Romanization)", "script": "Latn", "dir": "ltr", "role": "secondary" },
+    { "code": "zh-Hans", "name": "Chinese", "script": "Hans", "dir": "ltr", "role": "tourist" },
+    { "code": "ja", "name": "Japanese", "script": "Jpan", "dir": "ltr", "role": "tourist" }
+  ],
+  "scripts": ["Kore", "Latn"],
+  "textFeatures": ["hangul", "stacked-bilingual", "vertical-cjk"],
+  "fontFeel": { "Kore": "Hangil-che on road-name signs; bold gothic (dotum-like) on shop boards", "Latn": "plain sans romanisation" },
+  "regions": [
+    { "name": "Jeju", "bbox": [126.1, 33.1, 127.0, 33.6], "languages": ["ko", "en", "zh-Hans"], "bilingual": "stacked",
+      "notes": "Dol hareubang basalt statues, black basalt drystone walls, tangerine orchards, low houses with coloured roofs, Chinese on tourist signs." }
+  ],
+  "bilingual": "stacked",
+  "numerals": "western",
+  "streetSign": {
+    "bg": "#1f5fbf", "fg": "#ffffff", "border": "#ffffff", "shape": "rect", "mount": "own post at corners or signal pole, 2.5-3 m",
+    "pattern": "{name}{suffix} / {roman}-{suffix_roman} + arrow + number range", "prefixes": [], "suffixes": ["대로", "로", "길", "번길"],
+    "notes": "Road-name sign: blue (older navy #1d2f6f) with white Hangul and romanisation, arrow and building-number range. Font Hangil-che.",
+    "houseNumber": { "bg": "#1f5fbf", "fg": "#ffffff", "shape": "rect" }
+  },
+  "traffic": {
+    "convention": "korea", "stop": "정지 STOP", "warning": "triangle", "speedUnit": "kmh", "drivingSide": "right",
+    "centreLine": "double-yellow", "crosswalk": "continental",
+    "notes": "Warning: yellow triangle, red border. Blue bus-only lanes. Child protection zones: red asphalt, yellow fences, yellow footprints, 30 km/h. Road text 천천히, 정지, 서행. Shade canopies at crosswalks."
+  },
+  "shops": {
+    "density": 0.9, "styles": ["horizontal floor-by-floor sign bands", "window vinyl lettering", "blade box", "pillar tenant sign", "LED lightbox", "red neon church cross"],
+    "blade": 0.35, "neon": 0.1,
+    "colors": ["#e2231a", "#ffffff", "#1f5fbf", "#ffd400", "#00a05a", "#111111", "#ff6b1a"]
+  },
+  "vocab": {
+    "pharmacy": ["약국"], "bakery": ["베이커리", "빵집"], "butcher": ["정육점"], "restaurant": ["식당", "고기", "분식"], "cafe": ["카페", "커피"],
+    "bar": ["호프", "포차", "BAR"], "supermarket": ["마트", "슈퍼"], "convenience": ["편의점"], "hotel": ["호텔", "모텔"], "bank": ["은행"],
+    "atm": ["ATM", "현금인출기"], "post": ["우체국"], "police": ["파출소", "지구대", "경찰서"], "hospital": ["병원", "의원"], "school": ["초등학교", "중학교", "학교"],
+    "toilet": ["화장실"], "exit": ["출구", "Exit"], "entrance": ["입구", "Entrance"], "open": ["영업중", "OPEN"], "closed": ["휴무", "CLOSED"],
+    "parking": ["주차장", "P"], "taxi": ["택시"], "bus_stop": ["버스정류장"], "metro": ["지하철"], "station": ["역", "Station"], "market": ["시장"],
+    "barber": ["이발소"], "hairdresser": ["미용실", "헤어"], "clothes": ["옷", "의류"], "shoes": ["신발"], "kiosk": ["가판대"], "pub": ["호프", "포차"],
+    "fast_food": ["치킨", "분식", "김밥"], "laundry": ["세탁소", "코인빨래방"], "phone_shop": ["휴대폰"], "car_repair": ["카센터", "정비"], "fuel": ["주유소"],
+    "mosque": ["모스크"], "church": ["교회", "성당"], "temple": ["절", "사"], "town_hall": ["구청", "시청", "주민센터"], "museum": ["박물관"],
+    "no_parking": ["주차금지"], "one_way": ["일방통행"], "sale": ["세일", "할인"], "for_rent": ["임대"],
+    "karaoke": ["노래방"], "pc_room": ["PC방"], "academy": ["학원"], "estate_agent": ["부동산"], "dentist": ["치과"]
+  },
+  "translit": { "pharmacy": "yakguk", "convenience": "pyeonuijeom", "restaurant": "sikdang", "stop": "jeongji", "station": "yeok" },
+  "shopNames": [
+    "행복약국", "서울식당", "엄마손분식", "황금치킨", "왕십리곱창", "한우마을", "별빛노래방", "스마일PC방", "미래수학학원",
+    "우리부동산", "새한세탁소", "대성철물점", "예쁜미용실", "바른치과", "동의한의원", "엄마김밥", "할머니국밥", "명동칼국수",
+    "꽃집 봄날", "만나교회", "참숯갈비", "청춘포차", "하나마트", "제일정육점"
+  ],
+  "streetNames": [
+    "세종대로", "중앙로", "시청로", "역전로", "학교길", "중앙시장길", "문화로", "평화로", "동문로", "서문로", "공원로",
+    "번영로", "희망로", "새마을로", "강변로", "충장로", "중앙로 12번길", "시장길", "은행나무길", "벚꽃로"
+  ],
+  "brandsGeneric": ["convenience store with green plastic tables and parasols outside", "fried-chicken shop with mascot and yellow/red sign", "PC room sign with neon", "karaoke 노래방 with musical-note sign", "red neon church cross"],
+  "props": [
+    { "id": "post_box", "desc": "Korea Post red box with swallow emblem", "where": "post offices, main streets", "per100m": 0.15, "colors": ["#e2231a", "#ffffff"], "size": [0.5, 0.5, 1.2], "priority": 2 },
+    { "id": "utility_pole", "desc": "concrete pole with heavy tangled telecom cables", "where": "older districts and towns", "per100m": 3, "colors": ["#a7a8a6", "#1a1a1a"], "size": [0.35, 0.35, 12.0], "priority": 1 },
+    { "id": "sign_band", "desc": "horizontal shop sign boards on every floor of a commercial building, plus window vinyl lettering", "where": "commercial streets, every floor", "per100m": 20, "colors": ["#e2231a", "#ffffff", "#1f5fbf", "#ffd400"], "size": [6.0, 0.2, 0.9], "priority": 1 },
+    { "id": "church_cross", "desc": "red neon cross on a rooftop frame", "where": "rooftops, roughly 1 per few blocks", "per100m": 0.2, "colors": ["#ff2a2a"], "size": [1.5, 0.2, 3.0], "priority": 1 },
+    { "id": "plastic_chairs", "desc": "green plastic tables and chairs with parasols outside convenience stores", "where": "convenience store fronts", "per100m": 1.5, "colors": ["#2e8b57", "#ffffff"], "size": [0.8, 0.8, 0.75], "priority": 1 },
+    { "id": "food_stall", "desc": "pojangmacha: orange tarp tent with plastic stools and a cart", "where": "busy streets at night", "per100m": 0.5, "colors": ["#ff7a1a", "#e2231a"], "size": [3.0, 2.5, 2.3], "priority": 2 },
+    { "id": "shade_canopy", "desc": "big folding shade umbrella at crosswalk kerbs", "where": "crosswalks in summer", "per100m": 0.5, "colors": ["#2e8b57", "#8f9293", "#1f5fbf"], "size": [4.0, 4.0, 3.2], "priority": 2 },
+    { "id": "clothing_bin", "desc": "green or yellow steel clothing-collection box", "where": "residential kerbs", "per100m": 0.5, "colors": ["#2e8b57", "#ffd400"], "size": [1.0, 1.0, 1.5], "priority": 2 },
+    { "id": "bus_shelter", "desc": "glass shelter with LED arrival display, coloured route boards", "where": "main roads", "per100m": 0.3, "colors": ["#8f9293", "#1f5fbf"], "size": [6.0, 1.8, 2.8], "priority": 2 },
+    { "id": "kimchi_jars", "desc": "brown onggi earthenware jars on rooftops and yards", "where": "older houses, villages", "per100m": 1, "colors": ["#5a3a26"], "size": [0.6, 0.6, 0.8], "priority": 2 },
+    { "id": "child_zone_fence", "desc": "yellow fence and red-painted asphalt with 어린이보호구역 text", "where": "streets near schools", "per100m": 2, "colors": ["#ffd400", "#c83a2e"], "size": [2.0, 0.1, 1.0], "priority": 2 },
+    { "id": "parked_motorbikes", "desc": "delivery motorbikes with boxes outside eateries", "where": "chicken and food shops", "per100m": 2, "colors": ["#ffffff", "#1a1a1a"], "size": [0.7, 1.8, 1.1], "priority": 2 },
+    { "id": "pavilion", "desc": "wooden jeongja pavilion with tiled roof", "where": "village squares, parks", "per100m": 0.05, "colors": ["#8b4a3a", "#2e8b57", "#4a4d55"], "size": [4.0, 4.0, 4.0], "priority": 3 },
+    { "id": "dol_hareubang", "desc": "basalt stone grandfather statue (Jeju only)", "where": "Jeju gates and public places", "per100m": 0.2, "colors": ["#3a3a3a"], "size": [0.6, 0.6, 1.6], "priority": 3 }
+  ],
+  "vehicles": {
+    "taxi": "#ff6b1a orange (Seoul standard), white/silver sedans; deluxe black with yellow roof sign",
+    "bus": "Seoul: blue trunk, green branch, yellow circular, red express",
+    "twoWheelers": 0.1, "iconic": ["delivery motorbike", "blue 1-ton truck", "orange Seoul taxi", "green branch bus"],
+    "plate": "white with black characters, 12가 3456; light blue for electric"
+  },
+  "lively": [
+    { "id": "chili_drying", "desc": "red chili peppers drying on mats and tarps", "where": "village yards and pavements in autumn", "per100m": 1 },
+    { "id": "garbage_bags", "desc": "piles of designated garbage bags at the kerb at night", "where": "residential streets", "per100m": 2 },
+    { "id": "no_parking_cones", "desc": "cones and hand-made 주차금지 boards placed by residents", "where": "residential lanes", "per100m": 2 },
+    { "id": "laundry_line", "desc": "laundry on balcony racks", "where": "villas and apartments", "per100m": 3 }
+  ],
+  "groundFloor": { "shutters": 0.4, "awnings": 0.15, "grilles": 0.1, "notes": "Glass fronts, granite cladding; brick villas with parking pilotis on the ground floor; roller shutters on small shops." },
+  "palette": ["#a7a8a6", "#8b4a3a", "#d8cbb5", "#8f9293", "#ecebe6", "#1f5fbf", "#1d2f6f", "#e2231a", "#ff6b1a", "#00a05a"],
+  "flag": ["#ffffff", "#cd2e3a", "#0047a0", "#000000"],
+  "sources": [
+    "https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=56932",
+    "http://www.yeslaw.com/lims/front/page/fulltext.html?pAct=view&pLawId=4901",
+    "https://en.wikipedia.org/wiki/Road_signs_in_South_Korea",
+    "https://en.wikipedia.org/wiki/Addresses_in_South_Korea",
+    "https://en.wikipedia.org/wiki/Stop_sign",
+    "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_South_Korea",
+    "https://en.wikipedia.org/wiki/Pojangmacha"
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "v": 1, "iso2": "ML", "name": "Mali",
+  "languages": [
+    { "code": "fr", "name": "French", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "bm", "name": "Bambara", "script": "Latn", "dir": "ltr", "role": "secondary", "notes": "slogans and names on hand-painted signs and sotramas; needs ɛ ɔ ɲ ŋ" },
+    { "code": "bm", "name": "Bambara (N'Ko)", "script": "Nkoo", "dir": "rtl", "role": "secondary", "notes": "rare: N'Ko schools and bookshops only" },
+    { "code": "ar", "name": "Arabic", "script": "Arab", "dir": "rtl", "role": "secondary", "notes": "mosques, médersas" }
+  ],
+  "regions": [
+    { "name": "Inner Niger Delta (Djenné, Mopti)", "bbox": [-5.5, 13.5, -3.0, 15.5], "languages": ["fr"], "bilingual": "none", "notes": "banco mud-brick houses and mosques with toron beams, pirogues on the river" },
+    { "name": "North (Timbuktu, Gao, Kidal)", "bbox": [-6.0, 15.5, 4.3, 25.0], "languages": ["fr", "ar"], "bilingual": "side", "notes": "sand streets, more Arabic on mosques and schools, Tamasheq and Songhay spoken, flat-roofed banco houses" }
+  ],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": {
+    "shape": "rect", "mount": "wall",
+    "pattern": "{prefix} {name}", "prefixes": ["Rue", "Avenue", "Boulevard", "Route de", "Place"], "suffixes": [],
+    "notes": "Bamako streets are mostly numbered ('Rue 406'), with door numbers ('Porte 39') painted on gates; named main roads (Avenue de la Nation, Boulevard du Peuple). Plate colours not documented.",
+    "houseNumber": { "shape": "painted", "notes": "'P 250' or 'Porte 250' painted on compound gate or wall" }
+  },
+  "traffic": {
+    "convention": "vienna", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh", "drivingSide": "right",
+    "notes": "French-family signs; police at junctions; laterite side streets; open concrete drains along paved roads."
+  },
+  "shops": {
+    "density": 0.6,
+    "styles": ["painted metal board", "painted wall lettering", "operator-coloured shop", "vinyl banner"],
+    "blade": 0.05, "neon": 0.01,
+    "colors": ["#ffffff", "#f2c200", "#2f8a3a", "#c8102e", "#1f4e9c", "#ff7900"],
+    "notes": "Name plus list of goods painted in big letters; whole shops painted in mobile-operator colours."
+  },
+  "vocab": {
+    "pharmacy": ["Pharmacie"], "bakery": ["Boulangerie"], "butcher": ["Boucherie"], "restaurant": ["Restaurant", "Maquis"],
+    "cafe": ["Café"], "bar": ["Bar"], "supermarket": ["Supermarché"], "convenience": ["Alimentation", "Alimentation Générale"],
+    "hotel": ["Hôtel"], "bank": ["Banque"], "post": ["Poste"], "police": ["Police", "Commissariat"], "hospital": ["Hôpital", "Centre de Santé"],
+    "school": ["École", "Médersa"], "market": ["Marché"], "barber": ["Coiffeur"], "hairdresser": ["Salon de Coiffure"],
+    "clothes": ["Couture", "Prêt-à-porter"], "phone_shop": ["Cabine", "Télécentre"], "car_repair": ["Garage"],
+    "fuel": ["Station"], "mosque": ["Mosquée"], "church": ["Église"], "town_hall": ["Mairie"], "taxi": ["Taxi"],
+    "fast_food": ["Dibiterie"], "for_rent": ["À louer"], "sale": ["Vente"]
+  },
+  "shopNames": ["Alimentation Générale Baraka", "Pharmacie du Fleuve", "Quincaillerie Baraka", "Dibiterie Chez Moussa", "Salon de Coiffure Le Bon Coin", "Couture Sira", "Boulangerie Niger", "Garage Bakary", "Cabine Téléphonique", "Vente de pièces détachées", "Restaurant Le Djoliba", "Bar Le Sahel"],
+  "streetNames": ["Avenue de la Nation", "Avenue de l'OUA", "Boulevard du Peuple", "Route de Koulouba", "Rue Dakar", "Rue 406", "Rue 393", "Rue 311", "Rue 944", "Avenue Modibo Keïta"],
+  "brandsGeneric": ["green cross pharmacy", "operator-coloured shop wall", "painted goods list on shop wall"],
+  "props": [
+    { "id": "umbrella_stall", "desc": "table under a big umbrella selling phone credit or snacks", "where": "corners, roadside", "per100m": 2, "colors": ["#f2c200", "#c8102e", "#ffffff"], "size": [1.2, 0.8, 2.2], "priority": 1 },
+    { "id": "fuel_bottle_stand", "desc": "wooden rack of litre bottles of petrol", "where": "roadside", "per100m": 0.8, "colors": ["#7a5a3a", "#d89c2a"], "size": [1.0, 0.4, 1.0], "priority": 2 },
+    { "id": "tea_stall", "desc": "grin tea circle: brazier, teapot, plastic chairs", "where": "in front of compounds", "per100m": 1.5, "colors": ["#2a6db0", "#c0c0c0"], "size": [1.5, 1.5, 0.9], "priority": 2 },
+    { "id": "utility_pole", "desc": "concrete pole with sagging wire bundles", "where": "paved streets", "per100m": 4, "colors": ["#a9a39a", "#222222"], "size": [0.25, 0.25, 9], "priority": 1 },
+    { "id": "well", "desc": "village well with concrete rim and pulley frame", "where": "villages", "per100m": 0.1, "colors": ["#9c8b74"], "size": [1.5, 1.5, 2.2], "priority": 3 },
+    { "id": "speed_bump", "desc": "concrete hump on main roads", "where": "near schools and markets", "per100m": 0.3, "colors": ["#8a8a8a"], "size": [6, 1.5, 0.15], "priority": 3 }
+  ],
+  "vehicles": {
+    "taxi": "yellow (Bamako, old Mercedes/Toyota), no meters",
+    "bus": "sotrama: green-painted minibuses, 12-25 seats",
+    "twoWheelers": 0.6,
+    "iconic": ["green sotrama minibus", "yellow taxi", "Jakarta motorbikes", "donkey carts", "pirogues on the Niger"],
+    "plate": "520 x 110 mm, black on white, 'AB 1234 CD' style"
+  },
+  "lively": [
+    { "id": "parked_scooters", "desc": "rows of motorbikes in front of shops and offices", "where": "everywhere", "per100m": 10 },
+    { "id": "plastic_chairs", "desc": "grin groups on plastic chairs and benches", "where": "compound fronts", "per100m": 3 },
+    { "id": "street_animals", "desc": "goats, sheep (many before Tabaski), donkeys", "where": "residential and village", "per100m": 2 },
+    { "id": "hand_painted_signs", "desc": "barber boards with painted haircuts, painted shop walls", "where": "shop fronts", "per100m": 2 },
+    { "id": "head_porters", "desc": "women carrying goods in enamel basins on their heads", "where": "markets", "per100m": 2 }
+  ],
+  "groundFloor": { "shutters": 0.6, "awnings": 0.2, "grilles": 0.3, "notes": "Cement compounds with steel gates (blue, green, red); steel shop doors; banco in old towns; laterite dust." },
+  "palette": ["#b5552f", "#a8744a", "#c99a5b", "#2f8a3a", "#f2c200", "#2a5aa0", "#e8e1d1"],
+  "flag": ["#14b53a", "#fcd116", "#ce1126"],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Mali",
+    "https://www.ibamako.com/en/articles/sotrama-guide-public-transport-bamako/",
+    "https://www.fasologistics.com/post/transportation-in-bamako-mali",
+    "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/mliEn.pdf",
+    "https://scholarsbank.uoregon.edu/server/api/core/bitstreams/2e68bef2-b0b1-4b94-b67f-8e978a42c0e9/content"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "v": 1, "iso2": "UG", "name": "Uganda",
+  "languages": [
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "lg", "name": "Luganda", "script": "Latn", "dir": "ltr", "role": "secondary" }
+  ],
+  "scripts": ["Latn"],
+  "regions": [],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": { "bg": "#ffffff", "fg": "#111111", "border": "#111111", "shape": "rect", "mount": "posts at corners", "pattern": "{name} {suffix}", "prefixes": [], "suffixes": ["Road", "Street", "Avenue", "Lane", "Close"] },
+  "traffic": { "convention": "uk-derived", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh", "drivingSide": "left", "centreLine": "white", "crosswalk": "zebra", "notes": "speed humps" },
+  "shops": { "density": 0.75, "styles": ["brand-colour painted wall", "painted signboard"], "blade": 0.1, "neon": 0.01, "colors": ["#fcdc04", "#d90000", "#0072bc", "#000000", "#ffffff"] },
+  "vocab": {
+    "pharmacy": ["Pharmacy", "Drug Shop"], "butcher": ["Butchery"], "restaurant": ["Restaurant", "Pork Joint"], "bar": ["Bar"], "supermarket": ["Supermarket"], "convenience": ["Shop"], "hotel": ["Hotel", "Lodge"],
+    "bank": ["Bank"], "police": ["Police Station"], "hospital": ["Hospital", "Clinic", "Health Centre"], "school": ["Primary School", "Secondary School"], "toilet": ["Toilets"], "market": ["Market", "Akatale"],
+    "barber": ["Barber"], "hairdresser": ["Salon"], "clothes": ["Boutique"], "car_repair": ["Garage"], "fuel": ["Fuel Station"], "mosque": ["Mosque"], "church": ["Church"], "welcome": ["Tukusanyukidde", "Welcome"], "mobile_money": ["Mobile Money"]
+  },
+  "shopNames": ["Nakato Drug Shop", "Kato Pork Joint", "Mukwano Salon", "Nsubuga Hardware", "Faith Boutique", "Blessed Rolex Stand", "Kampala Mobile Money", "Kisakye Lodge", "Ssebo Video Hall"],
+  "streetNames": ["Kampala Road", "Jinja Road", "Entebbe Road", "Bombo Road", "Nkrumah Road", "Luwum Street", "Ben Kiwanuka Street", "Kyaggwe Road", "Acacia Avenue", "Parliament Avenue"],
+  "brandsGeneric": ["white minibus taxi with blue chequered band", "telecom yellow painted wall"],
+  "props": [
+    { "id": "food_stall", "desc": "rolex stand: hot plate on a table under an umbrella", "where": "roadsides", "per100m": 1, "colors": ["#ff7043", "#ffffff"], "size": [1.5, 1, 2.2], "priority": 1 },
+    { "id": "painted_wall", "desc": "shop walls painted in telecom/paint brand colours", "where": "shop rows", "per100m": 3, "colors": ["#fcdc04", "#d90000", "#0072bc"], "size": [6, 0.05, 3.5], "priority": 1 },
+    { "id": "mobile_money_kiosk", "desc": "mobile money booth in network colours", "where": "everywhere", "per100m": 1.5, "colors": ["#fcdc04", "#d90000"], "size": [1.5, 1.2, 2.2], "priority": 1 },
+    { "id": "boda_stage", "desc": "boda-boda riders waiting", "where": "junctions", "per100m": 1, "colors": ["#d90000", "#111111"], "size": [3, 2, 1.2], "priority": 1 },
+    { "id": "matooke_bike", "desc": "bicycle loaded with green banana bunches", "where": "roads", "per100m": 0.3, "colors": ["#558b2f"], "size": [0.6, 1.8, 1.4], "priority": 2 }
+  ],
+  "vehicles": { "taxi": "white Toyota HiAce minibus with blue chequered band", "bus": "minibus taxis, coaches", "twoWheelers": 0.45, "iconic": ["boda-boda", "taxi minibus", "bicycle with matooke"], "plate": "white front, yellow rear (UAX 123A); new digital plates from 2024" },
+  "lively": [ { "id": "marabou", "desc": "marabou storks on lamp posts and trees", "where": "Kampala", "per100m": 0.5 }, { "id": "goats", "desc": "goats", "where": "verges", "per100m": 1 } ],
+  "groundFloor": { "shutters": 0.6, "awnings": 0.5, "grilles": 0.6, "notes": "verandah shop rows" },
+  "palette": ["#a0522d", "#558b2f", "#ffffff", "#fcdc04", "#d90000"],
+  "flag": ["#000000", "#fcdc04", "#d90000", "#ffffff"],
+  "sources": ["https://en.wikipedia.org/wiki/Boda_boda", "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Uganda", "https://en.wikipedia.org/wiki/Rolex_(food)", "https://en.wikipedia.org/wiki/Kampala"]
+}

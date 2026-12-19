@@ -1,0 +1,114 @@
+{
+  "v": 1,
+  "iso2": "ME",
+  "name": "Montenegro",
+  "languages": [
+    {"code": "cnr", "name": "Montenegrin", "script": "Latn", "dir": "ltr", "role": "primary"},
+    {"code": "cnr-Cyrl", "name": "Montenegrin (Cyrillic)", "script": "Cyrl", "dir": "ltr", "role": "co-official"},
+    {"code": "sq", "name": "Albanian", "script": "Latn", "dir": "ltr", "role": "secondary"},
+    {"code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "tourist"},
+    {"code": "ru", "name": "Russian", "script": "Cyrl", "dir": "ltr", "role": "tourist"}
+  ],
+  "regions": [
+    {"name": "Ulcinj and Tuzi (Albanian)", "bbox": [19.1, 41.85, 19.45, 42.5], "languages": ["cnr", "sq"], "bilingual": "stacked", "notes": "Albanian / Montenegrin signs: Ulcinj / Ulqin"},
+    {"name": "Coast (Budva, Kotor, Herceg Novi)", "bbox": [18.4, 41.9, 19.1, 42.5], "languages": ["cnr", "en", "ru"], "bilingual": "none", "notes": "'Sobe / Rooms / Комнаты' signs, Russian on rental and estate agents' signs; Venetian stone towns"}
+  ],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": {
+    "shape": "rect",
+    "mount": "wall",
+    "pattern": "{name}",
+    "prefixes": ["Ulica", "Bulevar", "Trg"],
+    "suffixes": ["ulica"],
+    "notes": "Latin mostly, Cyrillic as second line on some official signs. Colours not verified."
+  },
+  "traffic": {
+    "convention": "vienna",
+    "stop": "STOP",
+    "warning": "triangle",
+    "speedUnit": "kmh",
+    "drivingSide": "right",
+    "centreLine": "white",
+    "crosswalk": "zebra",
+    "notes": "Steep serpentine mountain roads with stone walls."
+  },
+  "shops": {
+    "density": 0.45,
+    "styles": ["painted fascia", "lightbox", "A-frame boards"],
+    "blade": 0.1,
+    "neon": 0.02,
+    "colors": ["#c40308", "#d4af3a", "#ffffff"]
+  },
+  "vocab": {
+    "pharmacy": ["Apoteka"],
+    "bakery": ["Pekara"],
+    "butcher": ["Mesara"],
+    "restaurant": ["Restoran", "Konoba"],
+    "cafe": ["Kafić", "Caffe bar"],
+    "supermarket": ["Supermarket", "Market"],
+    "convenience": ["Market", "Prodavnica"],
+    "hotel": ["Hotel", "Apartmani", "Sobe"],
+    "bank": ["Banka"],
+    "atm": ["Bankomat"],
+    "post": ["Pošta"],
+    "police": ["Policija"],
+    "hospital": ["Bolnica", "Dom zdravlja"],
+    "school": ["Škola"],
+    "exit": ["Izlaz"],
+    "entrance": ["Ulaz"],
+    "open": ["Otvoreno"],
+    "closed": ["Zatvoreno"],
+    "parking": ["Parking"],
+    "taxi": ["Taxi"],
+    "station": ["Autobuska stanica"],
+    "market": ["Pijaca"],
+    "barber": ["Berber"],
+    "hairdresser": ["Frizer"],
+    "kiosk": ["Kiosk"],
+    "fast_food": ["Burek", "Brza hrana"],
+    "mosque": ["Džamija"],
+    "church": ["Crkva"],
+    "town_hall": ["Opština", "Glavni grad"],
+    "museum": ["Muzej"],
+    "sale": ["Popust", "Akcija"],
+    "for_rent": ["Izdaje se", "Sobe", "Комнаты"],
+    "rooms": ["Sobe", "Rooms", "Zimmer", "Комнаты"]
+  },
+  "shopNames": ["Konoba Stari Grad", "Restoran Ribar", "Pekara", "Apoteka", "Market", "Apartmani Vuković", "Sobe / Rooms / Комнаты", "Kafić Riva", "Mesara Njeguški pršut", "Berber"],
+  "streetNames": ["Slobode", "Njegoševa", "Bulevar Svetog Petra Cetinjskog", "Hercegovačka", "Ulica 13. jula", "Bokeška", "Jadranski put", "Trg nezavisnosti"],
+  "brandsGeneric": ["red flag with gold double eagle", "green cross 'Apoteka'", "yellow post sign"],
+  "props": [
+    {"id": "post_box", "desc": "yellow letter box", "where": "post offices, main streets", "per100m": 0.1, "colors": ["#ffd200", "#1f4e9c"], "size": [0.4, 0.3, 0.55], "priority": 2},
+    {"id": "kiosk", "desc": "small steel-and-glass kiosk wrapped in magazine covers, cigarettes and lottery posters", "where": "corners, stops, squares", "per100m": 0.15, "colors": ["#d9d9d9", "#1f4e9c", "#c8102e"], "size": [2.0, 1.5, 2.5], "priority": 2},
+    {"id": "ac_unit", "desc": "split AC boxes on every flat, dripping onto the pavement", "where": "apartment facades", "per100m": 3, "colors": ["#f0f0f0"], "size": [0.8, 0.3, 0.55], "priority": 2},
+    {"id": "satellite_dish", "desc": "dishes on balconies and roofs", "where": "apartment blocks, houses", "per100m": 1, "colors": ["#e6e6e6"], "size": [0.7, 0.3, 0.7], "priority": 3},
+    {"id": "utility_pole", "desc": "concrete pole with wires and a street lamp arm", "where": "residential streets", "per100m": 1.5, "colors": ["#b8b4aa"], "size": [0.3, 0.3, 9], "priority": 2},
+    {"id": "dumpster", "desc": "large wheeled steel or plastic communal bins (1.1 m3) at the kerb", "where": "residential streets", "per100m": 0.2, "colors": ["#5a6b5a", "#8a8a8a"], "size": [1.4, 1.0, 1.3], "priority": 2},
+    {"id": "shrine", "desc": "small Orthodox chapels and roadside crosses on mountain roads", "where": "roads, villages", "per100m": 0.03, "colors": ["#cfc7b5"], "size": [2, 2, 3], "priority": 3}
+  ],
+  "vehicles": {
+    "taxi": "mixed, roof TAXI",
+    "bus": "minibuses and coaches",
+    "twoWheelers": 0.05,
+    "iconic": ["Mercedes and VW Golf", "Zastava"],
+    "plate": "white, blue band 'MNE', 'PG AB 123' with the coat of arms between town code and letters"
+  },
+  "lively": [
+    {"id": "cafe_tables", "desc": "café-bar terraces with plastic or rattan chairs and parasols, full all day", "where": "main streets, squares", "per100m": 3},
+    {"id": "posters", "desc": "black-bordered obituary notices with photo and cross or crescent on trees, poles, gates and church doors; election and concert posters", "where": "poles, trees, gates", "per100m": 2},
+    {"id": "street_animals", "desc": "stray dogs and cats", "where": "everywhere", "per100m": 1},
+    {"id": "glazed_balconies", "desc": "closed-in balconies and patchy insulated facade squares on socialist blocks", "where": "apartment blocks", "per100m": 3},
+    {"id": "laundry_line", "desc": "laundry on balcony racks and lines", "where": "apartment blocks, old quarters", "per100m": 2},
+    {"id": "potted_plants", "desc": "oleander, palms and bougainvillea", "where": "coast", "per100m": 3}
+  ],
+  "groundFloor": {
+    "shutters": 0.5,
+    "awnings": 0.3,
+    "grilles": 0.05,
+    "notes": "Coast: stone houses with wooden shutters; Podgorica: socialist blocks and new towers; mountains: stone houses."
+  },
+  "palette": ["#efe9dc", "#cfc7b5", "#b5402a", "#3c6e47", "#c40308", "#d4af3a"],
+  "flag": ["#c40308", "#d4af3a"],
+  "sources": ["https://en.wikipedia.org/wiki/Ulcinj", "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Montenegro", "https://en.wikipedia.org/wiki/Post_box", "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Europe", "https://en.wikipedia.org/wiki/Comparison_of_European_road_signs"]
+}

@@ -1,0 +1,116 @@
+{
+  "v": 1, "iso2": "GB", "name": "United Kingdom",
+  "languages": [
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "cy", "name": "Welsh", "script": "Latn", "dir": "ltr", "role": "co-official" },
+    { "code": "gd", "name": "Scottish Gaelic", "script": "Latn", "dir": "ltr", "role": "secondary" },
+    { "code": "ga", "name": "Irish", "script": "Latn", "dir": "ltr", "role": "secondary" }
+  ],
+  "regions": [
+    { "name": "Wales", "bbox": [-5.35, 51.35, -2.65, 53.45], "languages": ["cy", "en"], "bilingual": "stacked", "notes": "All public signs bilingual. Since 31 March 2016 every new or renewed sign puts Welsh first (above or left), same size, font and colour. Older English-first signs remain in the south-east (Cardiff, Newport, Monmouthshire, Swansea, Valleys) until replaced." },
+    { "name": "Welsh-first heartland (Gwynedd, Ynys Môn)", "bbox": [-4.8, 52.55, -3.45, 53.45], "languages": ["cy", "en"], "bilingual": "stacked", "notes": "Welsh-first long before 2016; Welsh dominant on shop signs too (Siop, Caffi, Fferyllfa)." },
+    { "name": "Welsh-first west (Ceredigion, Carmarthenshire)", "bbox": [-4.75, 51.65, -3.65, 52.6], "languages": ["cy", "en"], "bilingual": "stacked", "notes": "historically Welsh-first councils" },
+    { "name": "Cardiff and south-east Wales", "bbox": [-3.9, 51.35, -2.65, 51.85], "languages": ["cy", "en"], "bilingual": "stacked", "notes": "historically English-first; new signs since 2016 Welsh-first, so both orders coexist" },
+    { "name": "Western Isles (Na h-Eileanan Siar)", "bbox": [-7.7, 56.75, -6.1, 58.55], "languages": ["gd", "en"], "bilingual": "stacked", "notes": "bilingual signs the norm, Gaelic first; Gaelic text green on white signs, yellow on green primary signs; e.g. Steòrnabhagh / Stornoway" },
+    { "name": "Scottish Highlands and Skye", "bbox": [-6.8, 56.4, -3.0, 58.7], "languages": ["en", "gd"], "bilingual": "stacked", "notes": "bilingual Gaelic/English on many council and trunk roads (A82 yes, A9 and A96 excluded); Gaelic above English, in green (white signs) or yellow (green signs); e.g. Inbhir Nis / Inverness, Port Rìgh / Portree" },
+    { "name": "Northern Ireland", "bbox": [-8.2, 54.0, -5.4, 55.35], "languages": ["en", "ga"], "bilingual": "stacked", "notes": "road signs English only; some council street signs English above Irish (Belfast dual-language policy) or Ulster Scots; painted kerbs red-white-blue or green-white-orange and flags on lamp posts mark community areas; plates ABZ 1234" },
+    { "name": "London", "bbox": [-0.51, 51.28, 0.33, 51.69], "languages": ["en"], "bilingual": "none", "notes": "street signs carry borough name and postcode district; red double-decker buses, black cabs, red routes (red lines), Tube roundel" },
+    { "name": "City of Westminster", "bbox": [-0.22, 51.48, -0.11, 51.54], "languages": ["en"], "bilingual": "none", "notes": "Misha Black 1967 sign: white enamel, black Univers-like capitals, postal district in red (W1, SW1, WC2), rule, 'CITY OF WESTMINSTER' in red at the bottom" }
+  ],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": {
+    "bg": "#ffffff", "fg": "#000000", "border": "#000000", "shape": "rect", "mount": "posts-low",
+    "pattern": "{name} {suffix}", "prefixes": [],
+    "suffixes": ["Street", "Road", "Lane", "Avenue", "Close", "Crescent", "Drive", "Gardens", "Grove", "Place", "Terrace", "Way", "Walk", "Mews", "Row", "Hill", "Square", "Parade", "Rise", "Court"],
+    "size": [1.0, 0.25],
+    "font": "Transport-like or Kindersley-like capitals; Westminster Univers-like capitals",
+    "notes": "White plate, black capitals, thin black border; mounted on two short black posts at the corner (lower edge 0.3-0.9 m) or fixed to a garden wall or house corner. London adds borough name and red postcode district (e.g. 'OXFORD STREET W1'). Wales: Welsh above English ('STRYD FAWR / HIGH STREET'). Scotland: Wynd, Close, Vennel, Brae; Edinburgh names carved into corner stones; Gaelic areas 'SRÀID A' CHAISTEIL / CASTLE STREET'.",
+    "houseNumber": { "notes": "no standard plate: brass or painted numerals on the door or fanlight; house names on slate plaques in villages; odd numbers one side, even the other" }
+  },
+  "traffic": {
+    "convention": "uk", "stop": "STOP", "warning": "triangle", "speedUnit": "mph",
+    "drivingSide": "left", "centreLine": "white", "crosswalk": "zebra-belisha",
+    "notes": "Kinneir/Calvert system: Transport font, primary direction signs white on dark green with yellow route numbers, local white with black, motorway blue. Rounded-corner warning triangles. Give-way sign reads 'GIVE WAY'. Double yellow kerb lines (no waiting), single yellow (timed), red routes in London. Zebras with Belisha beacons and white zig-zags. 'SLOW' painted on roads (Wales 'ARAF'), 'LOOK RIGHT' at London crossings. Wales default 20 mph in built-up areas; Welsh text first on bilingual signs."
+  },
+  "shops": {
+    "density": 0.65,
+    "styles": ["full-width painted fascia board", "applied letters on fascia", "lightbox takeaway fascia", "pub hanging pictorial sign on bracket", "chalk A-board", "projecting box sign"],
+    "blade": 0.3, "neon": 0.05,
+    "colors": ["#1a1a1a", "#1e4d2b", "#1f2a44", "#7a1f2b", "#ece4d2", "#d0021b", "#f2c500"],
+    "notes": "High streets: chains, charity shops, bookmakers, takeaways, phone shops, newsagents. Pubs with dark painted fronts, gold letters, hanging flower baskets, pictorial swinging sign. Pharmacies a green LED cross. Estate agent boards on posts in front gardens."
+  },
+  "vocab": {
+    "pharmacy": ["Pharmacy", "Chemist"], "bakery": ["Bakery", "Bakers"], "butcher": ["Butchers", "Family Butcher"],
+    "restaurant": ["Restaurant"], "cafe": ["Café", "Tea Room"], "bar": ["Bar", "Wine Bar"],
+    "supermarket": ["Supermarket"], "convenience": ["Newsagent", "Off Licence", "Convenience Store", "Mini Market"], "hotel": ["Hotel", "Guest House", "B&B"],
+    "bank": ["Bank", "Building Society"], "atm": ["Cash Machine", "Free Cash Withdrawals"], "post": ["Post Office"], "police": ["Police"],
+    "hospital": ["Hospital", "A&E"], "school": ["School", "Primary School"], "toilet": ["Toilets", "Public Conveniences"],
+    "exit": ["Exit", "Way Out"], "entrance": ["Entrance", "Way In"], "open": ["Open"], "closed": ["Closed", "Sorry We're Closed"],
+    "parking": ["Car Park", "Pay & Display"], "taxi": ["Taxi", "Taxi Rank"], "bus_stop": ["Bus Stop"], "metro": ["Underground"],
+    "station": ["Station"], "market": ["Market"], "barber": ["Barbers", "Gents Hairdresser"],
+    "hairdresser": ["Hair Salon", "Hairdressers"], "clothes": ["Fashion", "Clothing"], "shoes": ["Shoes"], "kiosk": ["Newsagent"],
+    "pub": ["Pub", "Inn", "Tavern", "Arms"], "fast_food": ["Fish & Chips", "Kebab House", "Chinese Takeaway", "Tandoori", "Pizza"], "laundry": ["Launderette", "Dry Cleaners"],
+    "phone_shop": ["Phone Repairs", "Mobile Shop"], "car_repair": ["Garage", "MOT Centre", "Tyres"], "fuel": ["Petrol"],
+    "mosque": ["Masjid", "Mosque"], "church": ["Church", "Chapel", "Parish Church"], "temple": ["Gurdwara", "Mandir", "Temple"], "town_hall": ["Town Hall", "Civic Centre"], "museum": ["Museum"],
+    "no_parking": ["No Parking", "No Waiting"], "one_way": ["One Way"], "sale": ["Sale", "Clearance"],
+    "for_rent": ["To Let"],
+    "for_sale": ["For Sale"], "charity_shop": ["Charity Shop"], "bookmaker": ["Bookmakers"], "estate_agent": ["Estate Agents"]
+  },
+  "vocab_cy": {
+    "pharmacy": ["Fferyllfa"], "post": ["Swyddfa'r Post"], "police": ["Heddlu"], "hospital": ["Ysbyty"], "school": ["Ysgol"],
+    "toilet": ["Toiledau"], "exit": ["Allanfa"], "entrance": ["Mynedfa"], "open": ["Ar agor"], "closed": ["Ar gau"],
+    "parking": ["Maes parcio"], "station": ["Gorsaf"], "bus_stop": ["Safle bws"], "town_centre": ["Canol y dref"],
+    "slow": ["ARAF"], "give_way": ["ILDIWCH"], "no_entry": ["DIM MYNEDIAD"], "welcome": ["Croeso"], "shop": ["Siop"], "cafe": ["Caffi"],
+    "church": ["Eglwys"], "chapel": ["Capel"], "town_hall": ["Neuadd y Dref"], "library": ["Llyfrgell"]
+  },
+  "vocab_gd": {
+    "welcome": ["Fàilte"], "police": ["Poileas"], "station": ["Stèisean"], "school": ["Sgoil"], "hospital": ["Ospadal"],
+    "street": ["Sràid"], "road": ["Rathad"], "square": ["Ceàrnag"], "church": ["Eaglais"], "harbour": ["Cala"]
+  },
+  "shopNames": ["The Red Lion", "The Crown", "The King's Arms", "The Royal Oak", "The White Hart", "High Street Pharmacy", "Village Stores", "Corner Shop", "Golden Fry", "The Codfather", "Taj Mahal Tandoori", "Jade Garden", "Best Kebab", "Dave's Barbers", "Hair by Sarah", "Bridge Street Bakery", "Smith & Sons Family Butchers", "Coffee House", "The Tea Rooms", "Station Garage", "Express Launderette", "Hospice Charity Shop", "Bargain Store", "Green's Newsagent", "Bay Tree Florist", "Siop y Pentref", "Caffi'r Castell"],
+  "streetNames": ["High Street", "Station Road", "Church Street", "Church Lane", "Main Street", "Park Road", "Victoria Road", "Mill Lane", "The Crescent", "Queen Street", "King Street", "New Road", "Green Lane", "School Lane", "Manor Road", "Albert Road", "London Road", "Chapel Street", "The Green", "Orchard Close", "Market Place", "North Street", "West Street", "Stryd Fawr", "Heol yr Orsaf", "Ffordd y Capel"],
+  "brandsGeneric": ["red pillar box with royal cypher", "red K6 phone box", "red roundel with blue bar (Underground)", "red double-decker bus", "black cab with yellow TAXI light", "green LED pharmacy cross", "pub pictorial hanging sign", "Belisha beacon", "double yellow lines"],
+  "props": [
+    { "id": "post_box", "desc": "red cast-iron pillar box, domed cap, slot under the cap, royal cypher (EIIR, CIIIR, GR) and a white collection plate; also small lamp boxes on posts and wall boxes in walls", "where": "street corners, outside post offices, village greens", "per100m": 0.3, "colors": ["#d0021b", "#1a1a1a", "#d9b45a"], "size": [0.55, 0.55, 1.6], "priority": 1 },
+    { "id": "phone_box", "desc": "red K6 kiosk: cast iron, domed roof with crowns, small-pane glass on three sides, 'TELEPHONE' white on black under the roof; often disused, a book swap or a defibrillator", "where": "village greens, high streets, central London", "per100m": 0.1, "colors": ["#d0021b", "#1a1a1a", "#ffffff"], "size": [0.9, 0.9, 2.5], "priority": 1 },
+    { "id": "belisha_beacon", "desc": "flashing amber globe on a black-and-white banded pole, one each side of a zebra crossing, with white zig-zag road lines", "where": "zebra crossings on high streets", "per100m": 0.3, "colors": ["#ffb000", "#1a1a1a", "#ffffff"], "size": [0.3, 0.3, 2.5], "priority": 1 },
+    { "id": "bus_shelter", "desc": "glass shelter with advertising panel and a bus stop flag pole; London: red roundel flag with 'BUS STOP'", "where": "every 300-400 m on bus roads", "per100m": 0.25, "colors": ["#d0021b", "#ffffff", "#6d6d6d"], "size": [3.5, 1.5, 2.5], "priority": 1 },
+    { "id": "bin", "desc": "wheelie bins (black, green, blue, brown lids) in front gardens of terraces; black council litter bins with crest on high streets", "where": "residential fronts; high streets", "per100m": 4, "colors": ["#1a1a1a", "#2f6b2f", "#1f4e9c", "#6b4a2b"], "size": [0.6, 0.7, 1.05], "priority": 1 },
+    { "id": "bollard", "desc": "black cast-iron cannon bollard, often a gold band, in old centres; white-and-black plastic bollards on traffic islands", "where": "pavement edges in centres, islands", "per100m": 2, "colors": ["#1a1a1a", "#d9b45a"], "size": [0.25, 0.25, 0.9], "priority": 2 },
+    { "id": "street_lamp", "desc": "grey steel lamp columns 6-8 m on roads; black heritage cast-iron columns in conservation areas", "where": "every 30 m", "per100m": 3, "colors": ["#6d6d6d", "#1a1a1a"], "size": [0.25, 0.25, 7], "priority": 1 },
+    { "id": "bike_rack", "desc": "Sheffield stands: galvanised or black inverted-U hoops", "where": "high streets, stations", "per100m": 0.6, "colors": ["#a0a0a0", "#1a1a1a"], "size": [0.75, 0.05, 0.8], "priority": 3 },
+    { "id": "memorial", "desc": "stone war-memorial cross or obelisk with names and poppy wreaths", "where": "village greens, town squares", "per100m": 0.03, "colors": ["#b8b0a0", "#c8102e"], "size": [1.5, 1.5, 5], "priority": 2 },
+    { "id": "fence_railing", "desc": "black iron railings with spear tops in front of Georgian and Victorian terraces", "where": "terrace fronts, basements", "per100m": 10, "colors": ["#1a1a1a"], "size": [10, 0.05, 1.1], "priority": 2 },
+    { "id": "pharmacy_sign", "desc": "green projecting cross, often LED", "where": "pharmacies", "per100m": 0.1, "colors": ["#00a651"], "size": [0.6, 0.1, 0.6], "priority": 2 },
+    { "id": "barber_pole", "desc": "red-white(-blue) spiral barber pole", "where": "barbers", "per100m": 0.1, "colors": ["#d0021b", "#ffffff", "#1f4e9c"], "size": [0.15, 0.15, 0.7], "priority": 3 },
+    { "id": "kerb_paint", "desc": "Northern Ireland only: kerbstones painted red-white-blue (loyalist) or green-white-orange (nationalist)", "where": "NI community estates", "per100m": 0, "colors": ["#c8102e", "#ffffff", "#012169", "#169b62", "#ff883e"], "size": [1, 0.15, 0.12], "priority": 2 }
+  ],
+  "vehicles": {
+    "taxi": "London: black purpose-built cab with yellow 'TAXI' roof light; elsewhere any saloon with a roof sign and council licence plate",
+    "bus": "London red (#e1251b) double-deckers; elsewhere double-deckers in operator colours",
+    "twoWheelers": 0.03,
+    "iconic": ["red double-decker bus", "black cab", "Royal Mail red van", "police cars with blue-yellow Battenburg checks", "Land Rover in the countryside", "narrowboats on canals"],
+    "plate": "front white, rear yellow #f7d117, black Charles Wright letters 'AB12 CDE'; optional UK band; Northern Ireland 'ABZ 1234'"
+  },
+  "lively": [
+    { "id": "potted_plants", "desc": "hanging baskets of flowers on pubs and lamp posts", "where": "pubs, high streets in summer", "per100m": 2 },
+    { "id": "bunting", "desc": "Union flag or multicoloured bunting across streets for events", "where": "village streets, high streets", "per100m": 1 },
+    { "id": "shop_display", "desc": "chalk A-boards, greengrocer crates, newsagent headline boards", "where": "high streets", "per100m": 3 },
+    { "id": "parked_bikes", "desc": "bikes at Sheffield stands", "where": "cities, stations", "per100m": 1 },
+    { "id": "graffiti", "desc": "tags in cities; political murals on gable ends in Northern Ireland", "where": "cities, NI estates", "per100m": 1 },
+    { "id": "cafe_tables", "desc": "a few metal café tables outside cafés and pubs, with smokers", "where": "high streets", "per100m": 1 }
+  ],
+  "groundFloor": { "shutters": 0.15, "awnings": 0.15, "grilles": 0.05, "notes": "Victorian shop fronts with pilasters and fascia; red-brick terraces with bay windows, coloured front doors and fanlights; black railings; roller shutters on takeaways and corner shops at night. Stone in Scotland, slate and stone in Wales, stucco in London." },
+  "palette": ["#8e3b2e", "#c8a86a", "#ece4d2", "#4e555b", "#d0021b", "#1e4d2b", "#1f2a44", "#f2c500"],
+  "flag": ["#012169", "#ffffff", "#c8102e"],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Road_signs_in_the_United_Kingdom",
+    "https://en.wikipedia.org/wiki/Road_signs_in_Wales",
+    "https://roadsafetygb.org.uk/news/n-a-4985/",
+    "https://en.wikipedia.org/wiki/Road_signs_in_Scotland",
+    "https://apollo-magazine.com/westminster-street-signs-misha-black/",
+    "https://en.wikipedia.org/wiki/Pillar_box",
+    "https://en.wikipedia.org/wiki/Belisha_beacon"
+  ]
+}

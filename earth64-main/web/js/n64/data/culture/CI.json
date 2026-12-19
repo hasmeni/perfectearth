@@ -1,0 +1,94 @@
+{
+  "v": 1, "iso2": "CI", "name": "Côte d'Ivoire",
+  "languages": [
+    { "code": "fr", "name": "French", "script": "Latn", "dir": "ltr", "role": "primary", "notes": "with Nouchi slang on maquis names and minibus slogans" },
+    { "code": "dyu", "name": "Dioula", "script": "Latn", "dir": "ltr", "role": "secondary", "notes": "names and some slogans, north and traders" },
+    { "code": "ar", "name": "Arabic", "script": "Arab", "dir": "rtl", "role": "secondary", "notes": "mosques and Quranic schools" }
+  ],
+  "regions": [
+    { "name": "Abidjan", "bbox": [-4.2, 5.2, -3.8, 5.5], "languages": ["fr"], "bilingual": "none", "notes": "colour-coded addressing plates (rues blue, boulevards orange, avenues green or red), blue-white house-number stickers; orange-red taxi compteur; wôrô-wôrô colour by commune; gbaka minibuses; lagoon, Plateau towers", "subregions": [
+      { "name": "Cocody", "bbox": [-4.02, 5.33, -3.9, 5.42], "notes": "wôrô-wôrô yellow; villas with bougainvillea, Allocodrome" },
+      { "name": "Yopougon", "bbox": [-4.15, 5.30, -4.03, 5.40], "notes": "wôrô-wôrô blue; maquis nightlife strips" },
+      { "name": "Plateau", "bbox": [-4.03, 5.31, -4.01, 5.335], "notes": "no wôrô-wôrô, only taxi compteur; office towers, wide boulevards" },
+      { "name": "Abobo", "bbox": [-4.05, 5.40, -3.98, 5.48], "notes": "wôrô-wôrô beige with brown stripes (or orange-yellow); dense, Muslim, markets" }
+    ] },
+    { "name": "Grand-Bassam", "bbox": [-3.8, 5.18, -3.7, 5.23], "languages": ["fr"], "bilingual": "none", "notes": "UNESCO colonial quarter with verandas, beach" },
+    { "name": "Muslim north (Korhogo, Odienné, Ferké, Kong)", "bbox": [-8.0, 8.5, -2.5, 10.7], "languages": ["fr", "dyu", "ar"], "bilingual": "none", "notes": "Sahel fabric (sahel_markets.md), Sudanese-style mud mosques, moto-taxis, cotton" }
+  ],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": {
+    "bg": "#1f6fb5", "shape": "rect", "mount": "pole",
+    "pattern": "{prefix} {name}", "prefixes": ["Rue", "Avenue", "Boulevard", "Place", "Carrefour", "Rond-point"], "suffixes": [],
+    "byType": { "Rue": "#1f6fb5", "Boulevard": "#f08a24" },
+    "notes": "Abidjan: colour by type: rues blue, boulevards orange; avenues green (Lebanco) or red (Nasopresse 2025), uncertain so left out of byType. Small plate with a person's name and a QR code, on a metal post or a wall. Lettering colour not documented.",
+    "houseNumber": { "shape": "sticker", "notes": "blue-and-white stickers on walls; number = distance along the street ('3098, avenue Martin Luther King')" }
+  },
+  "traffic": {
+    "convention": "vienna", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh",
+    "drivingSide": "right", "centreLine": "white", "crosswalk": "zebra",
+    "notes": "French-style signs; Abidjan urban motorways and big interchanges with pedestrian footbridges; police at roundabouts."
+  },
+  "shops": {
+    "density": 0.75,
+    "styles": ["painted board", "painted wall", "vinyl banner", "operator-painted shopfront", "lightbox (pharmacy, bank)"],
+    "blade": 0.05, "neon": 0.02,
+    "colors": ["#ff7900", "#ffcc00", "#009e60", "#ffffff", "#e8551c", "#1f6fb5"],
+    "notes": "Maquis (grill bars) with beer posters and fairy lights; garba and alloco stalls; cabines (phone-credit umbrellas)."
+  },
+  "vocab": {
+    "pharmacy": ["Pharmacie"], "bakery": ["Boulangerie", "Pâtisserie"], "butcher": ["Boucherie"],
+    "restaurant": ["Maquis", "Restaurant", "Garbadrome"], "cafe": ["Kiosque à café", "Café"], "bar": ["Maquis", "Bar", "Cave"],
+    "supermarket": ["Supermarché"], "convenience": ["Boutique", "Alimentation"], "hotel": ["Hôtel", "Résidence", "Auberge"],
+    "bank": ["Banque"], "atm": ["GAB", "Distributeur"], "post": ["La Poste"], "police": ["Commissariat", "Police", "Gendarmerie"],
+    "hospital": ["CHU", "Hôpital", "Clinique", "Centre de santé"], "school": ["École primaire", "Groupe scolaire", "Lycée", "Collège"],
+    "toilet": ["Toilettes", "WC"], "exit": ["Sortie"], "entrance": ["Entrée"], "open": ["Ouvert"], "closed": ["Fermé"],
+    "parking": ["Parking"], "taxi": ["Taxi"], "bus_stop": ["Arrêt"], "metro": [], "station": ["Gare", "Gare routière", "Gare lagunaire"],
+    "market": ["Marché"], "barber": ["Salon de coiffure", "Coiffure Hommes"], "hairdresser": ["Coiffure Dames", "Salon de beauté"],
+    "clothes": ["Couture", "Prêt-à-porter", "Boutique"], "shoes": ["Chaussures"], "kiosk": ["Kiosque", "Cabine"], "pub": ["Maquis"],
+    "fast_food": ["Garbadrome", "Allocodrome", "Fast-Food"], "laundry": ["Pressing"], "phone_shop": ["Cabine", "Transfert", "Cyber"],
+    "car_repair": ["Garage", "Mécanique", "Vulcanisateur"], "fuel": ["Station"], "mosque": ["Mosquée"], "church": ["Église", "Paroisse"],
+    "temple": ["Temple"], "town_hall": ["Mairie"], "museum": ["Musée"], "no_parking": ["Stationnement interdit"],
+    "one_way": ["Sens unique"], "sale": ["Soldes", "Promo"], "for_rent": ["À louer"]
+  },
+  "shopNames": ["Maquis Le Bon Coin", "Maquis Ça va aller", "Garbadrome Chez Ali", "Allocodrome de Cocody", "Pharmacie de la Riviera", "Boutique Dioula", "Ets Koné et Frères", "Cabine Grâce de Dieu", "Kiosque à café Chez Moussa", "Salon de coiffure Belle Dame", "Pressing La Lagune", "Quincaillerie Ouattara", "Couture Akissi", "Maquis Chez Tantie", "Boulangerie du Plateau", "Garage Bamba et Fils", "Cave Le Baobab", "Cyber Espoir", "Alimentation Bénédiction", "Restaurant Akwaba"],
+  "streetNames": ["Boulevard Valéry Giscard d'Estaing", "Boulevard Latrille", "Boulevard de la République", "Boulevard François Mitterrand", "Boulevard Lagunaire", "Boulevard de Marseille", "Avenue Chardy", "Avenue Marie-Thérèse Houphouët-Boigny", "Avenue Martin Luther King", "Rue du Commerce", "Rue des Jardins", "Rue Princesse", "Rue Daniel Loukou", "Rue Adrienne Koutouan", "Rue Pierre et Marie Curie", "Avenue Noguès", "Carrefour la Vie", "Rue Lepic", "Boulevard de l'Université", "Rue Paris Village"],
+  "brandsGeneric": ["orange-red taxi compteur", "wôrô-wôrô in commune colour", "gbaka minibus with street-art paint", "maquis with fairy lights and plastic chairs", "cabine umbrella (orange or yellow)", "blue / orange addressing plate with QR code", "green cross pharmacy"],
+  "props": [
+    { "id": "umbrella_stall", "desc": "'cabine': credit and mobile-money table with a plastic chair under an orange or yellow operator umbrella", "where": "every corner, bus stops, markets", "per100m": 3, "colors": ["#ff7900", "#ffcc00"], "size": [2.0, 2.0, 2.2], "priority": 1 },
+    { "id": "kiosk", "desc": "'kiosque à café': small metal or wooden kiosk with counter and bench, coffee and bread", "where": "corners, near offices and stations", "per100m": 1, "colors": ["#c8102e", "#ffffff"], "size": [2.5, 1.5, 2.3], "priority": 2 },
+    { "id": "market_stall", "desc": "garba / alloco stall: table with basins of attiéké and fried fish or plantain under a tarp, a frying pot on a tripod", "where": "residential streets, markets", "per100m": 2, "colors": ["#6b4a2b", "#1f6fb5"], "size": [2.0, 1.0, 2.0], "priority": 1 },
+    { "id": "phone_credit_kiosk", "desc": "shop painted entirely in an operator's orange or yellow", "where": "main streets", "per100m": 0.8, "colors": ["#ff7900", "#ffcc00"], "size": [3, 3, 3], "priority": 2 },
+    { "id": "utility_pole", "desc": "concrete poles with cable tangles and transformers", "where": "all streets", "per100m": 2.5, "colors": ["#8f8f8a"], "size": [0.3, 0.3, 9], "priority": 2 },
+    { "id": "street_lamp", "desc": "tall grey steel lamp poles with double arms on the boulevards", "where": "boulevards", "per100m": 2, "colors": ["#8f8f8a"], "size": [0.3, 0.3, 10], "priority": 2 },
+    { "id": "water_sachet_seller", "desc": "seller with a cool box of water sachets and bissap / gnamankoudji (ginger) bottles", "where": "traffic, stations", "per100m": 1, "colors": ["#1f5aa6", "#e8d14a"], "size": [0.6, 0.4, 0.4], "priority": 3 }
+  ],
+  "vehicles": {
+    "taxi": "taxi compteur red-orange #e8551c (crosses communes); wôrô-wôrô by commune: Cocody yellow #f2c200, Yopougon blue #1f6fb5, Port-Bouët yellow with blue lower body, Marcory/Koumassi/Adjamé green #2f8a3a (sources conflict in parts)",
+    "bus": "gbaka 18-seat minibuses, white with coloured stripes or street-art; 'L'Abidjanais' minibuses orange, white and green; SOTRA city buses; lagoon water-buses",
+    "twoWheelers": 0.1,
+    "iconic": ["orange taxi compteur", "gbaka with apprentice", "wôrô-wôrô Toyota Corolla", "lagoon bateau-bus", "moto-taxis in the north"],
+    "plate": "since 2023 black on white 'AB-123-CD' 520 x 110 mm; old plates white on blue with orange 'CI' band and country outline, '1234 AB 01'"
+  },
+  "lively": [
+    { "id": "plastic_chairs", "desc": "maquis tables, plastic chairs and beer crates under fairy lights, loud coupé-décalé", "where": "every neighbourhood, evenings", "per100m": 3 },
+    { "id": "hand_painted_signs", "desc": "painted maquis and salon boards, gbaka street-art", "where": "every street", "per100m": 3 },
+    { "id": "head_porters", "desc": "women with basins of fruit, bread or water sachets", "where": "markets, stations", "per100m": 3 },
+    { "id": "market_crowd", "desc": "Adjamé and Treichville markets, gbaka stations", "where": "markets", "per100m": 10 },
+    { "id": "posters", "desc": "concert, church and election posters", "where": "walls, poles", "per100m": 2 },
+    { "id": "potted_plants", "desc": "bougainvillea over villa walls, potted palms", "where": "Cocody, Riviera", "per100m": 2 }
+  ],
+  "groundFloor": { "shutters": 0.5, "awnings": 0.3, "grilles": 0.5, "notes": "Concrete blocks with painted walls and roll shutters; villas behind walls in Cocody; courtyard houses (cours communes) in popular districts; colonial verandas in Grand-Bassam." },
+  "palette": ["#b5562b", "#e8551c", "#f2c200", "#1f6fb5", "#2f8a3a", "#9a9a92", "#5f7f72", "#f77f00"],
+  "flag": ["#f77f00", "#ffffff", "#009e60"],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Ivory_Coast",
+    "https://fr.wikipedia.org/wiki/Taxi_en_C%C3%B4te_d'Ivoire",
+    "https://iciela.mondoblog.org/2017/07/18/abidjan-langle-de-couleur-de-taxis-communaux/",
+    "https://fr.wikivoyage.org/wiki/Abidjan",
+    "https://www.7info.ci/mini-bus-labidjanais-des-conducteurs-et-apprentis-differents-de-leurs-collegues-des-gbaka-ordinaires/",
+    "https://lebanco.net/news/50746-cote-divoire-17-000-voies-portent-de-nouveaux-noms-a-abidjan.html",
+    "https://nasopresse.com/2025/09/30/cote-divoire-abidjan-se-reinvente-revolution-de-ladressage-et-vision-urbaine-du-futur/",
+    "https://news.abidjan.net/articles/714643/adressage-du-district-dabidjan-le-projet-contribuera-a-moderniser-la-gestion-et-le-fonctionnement-des-services-urbains"
+  ]
+}

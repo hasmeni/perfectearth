@@ -1,0 +1,65 @@
+{
+  "v": 1, "iso2": "ET", "name": "Ethiopia",
+  "languages": [
+    { "code": "am", "name": "Amharic", "script": "Ethi", "dir": "ltr", "role": "primary" },
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "secondary" }
+  ],
+  "scripts": ["Ethi", "Latn"],
+  "textFeatures": ["ethiopic", "stacked-bilingual"],
+  "fontFeel": { "Ethi": "bold sans Ethiopic (Nyala/Abyssinica-like); hand-painted on small shops", "Latn": "plain sans below the Amharic" },
+  "regions": [
+    { "name": "Oromia", "admin1": ["Oromia"], "languages": ["om", "am", "en"], "bilingual": "stacked", "scripts": ["Latn", "Ethi"],
+      "vocab": { "school": ["Mana Barumsaa"], "market": ["Gabaa"], "hospital": ["Hospitaala"], "welcome": ["Baga nagaan dhuftan"] } },
+    { "name": "Tigray", "admin1": ["Tigray"], "languages": ["ti", "en"], "bilingual": "stacked", "scripts": ["Ethi", "Latn"], "vocab": { "school": ["ቤት ትምህርቲ"] } },
+    { "name": "Somali Region", "admin1": ["Somali"], "languages": ["so", "am", "en"], "bilingual": "stacked", "scripts": ["Latn", "Ethi"], "notes": "see SO page for Somali sign words" },
+    { "name": "Harar old town", "bbox": [42.12, 9.30, 42.15, 9.32], "languages": ["am", "en"], "bilingual": "stacked", "notes": "walled city, coloured houses, mosques, hyena feeding" }
+  ],
+  "bilingual": "stacked",
+  "numerals": "western",
+  "streetSign": { "bg": "#1f5fae", "fg": "#ffffff", "border": "#ffffff", "shape": "rect", "mount": "pole at corners, small number-range plate on top",
+    "pattern": "{name_am} / {name_en}", "prefixes": [], "suffixes": ["መንገድ", "ጎዳና", "Road", "Avenue", "Av.", "Street"],
+    "notes": "Addis 2012+ system: sub-city code (BL, GL, LD, NL...), woreda number, street name in Amharic and English",
+    "houseNumber": { "bg": "#1f5fae", "fg": "#ffffff", "shape": "rect" } },
+  "traffic": { "convention": "vienna", "stop": "ቁም STOP", "warning": "triangle", "speedUnit": "kmh", "drivingSide": "right", "centreLine": "white", "crosswalk": "zebra",
+    "notes": "STOP octagon shows 'ቁም' above 'STOP'; Amharic above English on guide signs; livestock on roads" },
+  "shops": { "density": 0.7, "styles": ["painted signboard", "hand-painted Ge'ez lettering", "lightbox", "aluminium composite fascia", "corrugated steel doors"], "blade": 0.1, "neon": 0.02,
+    "colors": ["#078930", "#fcdd09", "#da121a", "#1f5fae", "#ffffff"] },
+  "vocab": {
+    "pharmacy": ["ፋርማሲ", "Pharmacy"], "bakery": ["ዳቦ ቤት", "Bakery"], "butcher": ["ሉካንዳ", "ሥጋ ቤት", "Butchery"], "restaurant": ["ምግብ ቤት", "ሬስቶራንት", "Restaurant"], "cafe": ["ካፌ", "Cafe"],
+    "bar": ["ቡና ቤት", "ግሮሰሪ", "Bar"], "supermarket": ["ሱፐርማርኬት", "Supermarket"], "convenience": ["ሱቅ"], "hotel": ["ሆቴል", "ፔንሲዮን", "Hotel"], "bank": ["ባንክ", "Bank"], "atm": ["ATM"],
+    "post": ["ፖስታ ቤት", "Post Office"], "police": ["ፖሊስ ጣቢያ", "Police Station"], "hospital": ["ሆስፒታል", "ጤና ጣቢያ", "Hospital"], "school": ["ትምህርት ቤት", "School"], "toilet": ["መጸዳጃ ቤት", "Toilet"],
+    "exit": ["መውጫ", "Exit"], "entrance": ["መግቢያ", "Entrance"], "open": ["ክፍት ነው"], "closed": ["ዝግ ነው"], "parking": ["መኪና ማቆሚያ", "Parking"], "taxi": ["ታክሲ", "Taxi"],
+    "bus_stop": ["አውቶቡስ ማቆሚያ"], "station": ["ጣቢያ"], "market": ["ገበያ"], "barber": ["ፀጉር ቤት"], "hairdresser": ["ፀጉር ቤት", "Beauty Salon"], "clothes": ["ልብስ"], "shoes": ["ጫማ"],
+    "kiosk": ["ሱቅ", "ኪዮስክ"], "phone_shop": ["ሞባይል"], "car_repair": ["ጋራዥ", "Garage"], "fuel": ["ነዳጅ ማደያ"], "mosque": ["መስጊድ"], "church": ["ቤተ ክርስቲያን"], "town_hall": ["ማዘጋጃ ቤት"],
+    "museum": ["ሙዚየም", "Museum"], "no_parking": ["መኪና ማቆም ክልክል ነው", "No Parking"], "for_rent": ["ለኪራይ"], "juice": ["ጁስ ቤት"], "welcome": ["እንኳን ደህና መጡ", "Welcome"]
+  },
+  "translit": { "pharmacy": "farmasi", "bakery": "dabo bet", "butcher": "lukanda / siga bet", "restaurant": "migib bet", "bar": "buna bet / grosari", "convenience": "suk", "hotel": "hotel / pensiyon",
+    "school": "timhirt bet", "market": "gebeya", "barber": "tsegur bet", "church": "bete kristiyan", "juice": "jus bet", "welcome": "inkwan dehna metu" },
+  "shopNames": ["አበበ ሉካንዳ Abebe Butchery", "ሰላም ዳቦ ቤት Selam Bakery", "ሸገር ካፌ Sheger Cafe", "ፍቅር ጁስ ቤት Fikir Juice", "ጣና ፔንሲዮን Tana Pension", "አዲስ ምግብ ቤት", "ሐበሻ ሞባይል", "ብርሃን ፋርማሲ Birhan Pharmacy",
+    "ዮሐንስ ፀጉር ቤት", "ሰላም ግሮሰሪ", "አባይ ጋራዥ", "ገነት ሆቴል Genet Hotel", "እናት ሱቅ"],
+  "streetNames": ["Bole Road", "Churchill Road", "Africa Avenue", "Cameroon Av.", "Ras Mekonnen Avenue", "Menelik II Avenue", "Haile Gebreselassie Road", "Ras Desta Damtew Street", "Adwa Street", "Gambia Street", "Jomo Kenyatta Street"],
+  "brandsGeneric": ["blue-and-white minibus taxi", "green-cross pharmacy", "macchiato café"],
+  "props": [
+    { "id": "eucalyptus_scaffold", "desc": "construction scaffolding of lashed grey eucalyptus poles on half-built concrete frames", "where": "every block with construction", "per100m": 1, "colors": ["#9e9a8c", "#bdbdbd"], "size": [10, 1.5, 15], "priority": 1 },
+    { "id": "coffee_ceremony", "desc": "woman with clay jebena on a charcoal brazier, tray of small cups, cut grass on the ground, low stools", "where": "pavements, café fronts", "per100m": 0.5, "colors": ["#3e2723", "#2e7d32", "#ffffff"], "size": [1.2, 1.0, 0.6], "priority": 1 },
+    { "id": "kiosk", "desc": "suk: tiny steel/timber shop box with a hatch, painted blue", "where": "street sides, compounds", "per100m": 1.5, "colors": ["#1f5fae", "#ffffff"], "size": [2, 1.5, 2.3], "priority": 1 },
+    { "id": "corrugated_fence", "desc": "corrugated iron fence around compounds, painted or rusty, with steel gate", "where": "residential streets", "per100m": 6, "colors": ["#8a8a8a", "#1f5fae", "#7b3f00"], "size": [10, 0.05, 2.5], "priority": 1 },
+    { "id": "church", "desc": "round Orthodox church painted green/blue/yellow with cross, priest umbrellas", "where": "neighbourhood centres", "per100m": 0.05, "colors": ["#078930", "#fcdd09", "#da121a"], "size": [15, 15, 12], "priority": 2 },
+    { "id": "street_name_post", "desc": "blue sign with Amharic and English street name, number range plate on top", "where": "Addis corners", "per100m": 0.6, "colors": ["#1f5fae", "#ffffff"], "size": [0.8, 0.05, 3.0], "priority": 2 },
+    { "id": "shoe_shine_stand", "desc": "shoe-shine boy with wooden box and stool", "where": "pavements", "per100m": 0.4, "colors": ["#5d4037"], "size": [0.5, 0.4, 0.5], "priority": 2 },
+    { "id": "billboard", "desc": "large roadside billboards on steel frames", "where": "main roads", "per100m": 0.5, "colors": ["#ffffff", "#078930"], "size": [8, 0.3, 6], "priority": 3 }
+  ],
+  "vehicles": { "taxi": "#1f5fae/#ffffff blue-and-white minibuses (Toyota HiAce) and old blue-and-white Lada sedans (Addis)", "bus": "city buses; Addis light rail", "twoWheelers": 0.05,
+    "iconic": ["blue-white minibus", "blue-white Lada taxi", "bajaj three-wheeler (regional towns)", "horse cart (gari)", "donkey with sacks"],
+    "plate": "Ge'ez text on current plates; private format 1 AB 123456 (2026); colours not verified" },
+  "lively": [
+    { "id": "donkey", "desc": "donkeys carrying sacks, goats and cattle on the road", "where": "everywhere outside the core", "per100m": 1 },
+    { "id": "white_shawls", "desc": "people in white netela/gabi cotton shawls", "where": "streets, churches", "per100m": 3 },
+    { "id": "street_dog", "desc": "dogs", "where": "everywhere", "per100m": 0.5 },
+    { "id": "conductor", "desc": "minibus weyala shouting destinations", "where": "main roads", "per100m": 0.5 }
+  ],
+  "groundFloor": { "shutters": 0.8, "awnings": 0.2, "grilles": 0.4, "notes": "corrugated steel doors on shop rows, painted boards above; chika mud houses with tin roofs" },
+  "palette": ["#9c5b3b", "#bfae94", "#8a8a8a", "#7c8b6a", "#1f5fae", "#ffffff", "#078930", "#fcdd09"],
+  "flag": ["#078930", "#fcdd09", "#da121a", "#0f47af"],
+  "sources": ["https://en.wikipedia.org/wiki/Stop_sign", "https://medium.com/@Teddyumd/whats-up-with-the-blue-signs-in-addis-ababa-76cd1b8012f6", "https://addisfortune.net/articles/addis-abeba-budgets-400m-br-for-new-street-addresses-house-numbers/", "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Ethiopia", "https://en.wikipedia.org/wiki/Ge%CA%BDez_script", "https://en.wikipedia.org/wiki/Oromo_language"]
+}

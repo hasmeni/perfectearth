@@ -1,0 +1,456 @@
+{
+ "v": 1,
+ "iso2": "PR",
+ "name": "Puerto Rico",
+ "languages": [
+  {
+   "code": "es",
+   "name": "Spanish",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "primary"
+  },
+  {
+   "code": "en",
+   "name": "English",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "co-official"
+  }
+ ],
+ "scripts": [
+  "Latn"
+ ],
+ "regions": [
+  {
+   "name": "Viejo San Juan",
+   "bbox": [
+    -66.125,
+    18.462,
+    -66.105,
+    18.472
+   ],
+   "languages": [
+    "es"
+   ],
+   "bilingual": "none",
+   "notes": "Blue-grey adoquín (slag-brick) cobbles, two-three storey pastel stucco houses with wooden balconies, ceramic street plaques, El Morro."
+  }
+ ],
+ "bilingual": "none",
+ "numerals": "western",
+ "streetSign": {
+  "bg": "#00704a",
+  "fg": "#ffffff",
+  "shape": "rect",
+  "mount": "MUTCD blades on poles",
+  "pattern": "{prefix} {name}",
+  "prefixes": [
+   "Calle",
+   "Ave.",
+   "Avenida",
+   "Carr.",
+   "Paseo"
+  ],
+  "suffixes": [],
+  "houseNumber": {
+   "bg": "#ffffff",
+   "fg": "#1c1c1c",
+   "shape": "rect",
+   "notes": "urbanizaciones: block-letter + number addresses (\"Calle 5 B-12\")"
+  },
+  "notes": "MUTCD green blades in Spanish; Old San Juan ceramic tile plaques."
+ },
+ "traffic": {
+  "convention": "mutcd",
+  "stop": "PARE",
+  "warning": "diamond",
+  "speedUnit": "mph",
+  "drivingSide": "right",
+  "centreLine": "double-yellow",
+  "crosswalk": "continental",
+  "notes": "MUTCD signs in Spanish: \"PARE\", \"CEDA\", \"VELOCIDAD MÁXIMA\" in mph while distances are in km; \"DESVÍO\", \"LENTO\"."
+ },
+ "shops": {
+  "density": 0.5,
+  "styles": [
+   "US-style plastic box signs on strip malls",
+   "hand-painted colmado and chinchorro signs",
+   "vinyl banners"
+  ],
+  "blade": 0.05,
+  "neon": 0.1,
+  "colors": [
+   "#c8102e",
+   "#ffffff",
+   "#0050f0",
+   "#ffd100"
+  ]
+ },
+ "vocab": {
+  "pharmacy": [
+   "Farmacia"
+  ],
+  "bakery": [
+   "Panadería y Repostería"
+  ],
+  "butcher": [
+   "Carnicería"
+  ],
+  "restaurant": [
+   "Restaurante",
+   "Lechonera"
+  ],
+  "cafe": [
+   "Café",
+   "Cafetería"
+  ],
+  "bar": [
+   "Chinchorro",
+   "Bar"
+  ],
+  "supermarket": [
+   "Supermercado"
+  ],
+  "convenience": [
+   "Colmado"
+  ],
+  "hotel": [
+   "Hotel",
+   "Hospedaje"
+  ],
+  "bank": [
+   "Banco"
+  ],
+  "atm": [
+   "Cajero Automático",
+   "Cajero"
+  ],
+  "post": [
+   "Correo",
+   "Post Office"
+  ],
+  "police": [
+   "Policía"
+  ],
+  "hospital": [
+   "Hospital",
+   "Urgencias"
+  ],
+  "school": [
+   "Escuela"
+  ],
+  "toilet": [
+   "Sanitarios",
+   "Baños"
+  ],
+  "exit": [
+   "Salida"
+  ],
+  "entrance": [
+   "Entrada"
+  ],
+  "open": [
+   "Abierto"
+  ],
+  "closed": [
+   "Cerrado"
+  ],
+  "parking": [
+   "Estacionamiento"
+  ],
+  "taxi": [
+   "Taxi"
+  ],
+  "bus_stop": [
+   "Parada"
+  ],
+  "station": [
+   "Estación",
+   "Terminal"
+  ],
+  "market": [
+   "Mercado"
+  ],
+  "barber": [
+   "Barbería"
+  ],
+  "hairdresser": [
+   "Salón de Belleza",
+   "Estética"
+  ],
+  "clothes": [
+   "Ropa",
+   "Boutique"
+  ],
+  "shoes": [
+   "Zapatería",
+   "Calzado"
+  ],
+  "kiosk": [
+   "Kiosco"
+  ],
+  "fast_food": [
+   "Comida Rápida",
+   "Pollo Frito"
+  ],
+  "laundry": [
+   "Lavandería"
+  ],
+  "phone_shop": [
+   "Celulares",
+   "Recargas"
+  ],
+  "car_repair": [
+   "Gomera",
+   "Taller"
+  ],
+  "fuel": [
+   "Gasolinera"
+  ],
+  "church": [
+   "Iglesia",
+   "Parroquia"
+  ],
+  "temple": [
+   "Templo"
+  ],
+  "town_hall": [
+   "Alcaldía",
+   "Casa Alcaldía"
+  ],
+  "museum": [
+   "Museo"
+  ],
+  "no_parking": [
+   "NO ESTACIONE"
+  ],
+  "one_way": [
+   "UNA VÍA"
+  ],
+  "sale": [
+   "SE VENDE"
+  ],
+  "for_rent": [
+   "SE ALQUILA"
+  ],
+  "metro": [
+   "Tren Urbano"
+  ]
+ },
+ "shopNames": [
+  "Colmado El Coquí",
+  "Panadería y Repostería La Borinqueña",
+  "Lechonera El Gallo",
+  "Chinchorro Los Amigos",
+  "Farmacia del Pueblo",
+  "Gomera Rivera",
+  "Ferretería La Isla",
+  "Barbería El Boricua",
+  "Cafetería La Plaza",
+  "Repuestos Ortiz"
+ ],
+ "streetNames": [
+  "Calle Fortaleza",
+  "Calle San Sebastián",
+  "Calle del Cristo",
+  "Ave. Ponce de León",
+  "Calle Loíza",
+  "Calle Comercio",
+  "Calle Luna",
+  "Ave. Ashford",
+  "Calle 1",
+  "Carr. 2"
+ ],
+ "brandsGeneric": [
+  "US chains in strip malls with Spanish signs",
+  "roadside lechonera with pig roasting on a spit (Guavate)",
+  "chinchorro: open-air roadside bar-kiosk"
+ ],
+ "props": [
+  {
+   "id": "post_box",
+   "desc": "USPS blue collection box",
+   "where": "town centres",
+   "per100m": 0.1,
+   "colors": [
+    "#1f3a6e",
+    "#ffffff"
+   ],
+   "size": [
+    0.53,
+    0.51,
+    1.25
+   ],
+   "priority": 2
+  },
+  {
+   "id": "concrete_house",
+   "desc": "flat-roofed concrete house in pastel with iron grilles enclosing the porch (marquesina carport), solar water heater on the roof",
+   "where": "urbanizaciones",
+   "per100m": 6,
+   "colors": [
+    "#8ac5c9",
+    "#f2d16b",
+    "#ffffff",
+    "#1c1c1c"
+   ],
+   "size": [
+    10,
+    12,
+    4
+   ],
+   "priority": 1
+  },
+  {
+   "id": "fire_hydrant",
+   "desc": "US-style hydrant",
+   "where": "kerbs",
+   "per100m": 0.5,
+   "colors": [
+    "#ffd100",
+    "#c8102e"
+   ],
+   "size": [
+    0.35,
+    0.35,
+    0.75
+   ],
+   "priority": 2
+  },
+  {
+   "id": "utility_pole",
+   "desc": "wooden or concrete utility pole with sagging lines, street light arm",
+   "where": "roadside every 40 m",
+   "per100m": 2.5,
+   "colors": [
+    "#5a4632",
+    "#a8a59c"
+   ],
+   "size": [
+    0.3,
+    0.3,
+    9
+   ],
+   "priority": 2
+  },
+  {
+   "id": "food_stall",
+   "desc": "roadside fruit/coconut stand: wooden table or truck bed with green coconuts, machete, umbrella",
+   "where": "roadsides, beaches",
+   "per100m": 0.5,
+   "colors": [
+    "#5a8f2a",
+    "#7a4a2a",
+    "#ffd100"
+   ],
+   "size": [
+    2,
+    1,
+    2.2
+   ],
+   "priority": 2
+  },
+  {
+   "id": "palm_tree",
+   "desc": "coconut palms, leaning",
+   "where": "beaches, yards",
+   "per100m": 2,
+   "colors": [
+    "#6b5a45",
+    "#3d6b2f"
+   ],
+   "size": [
+    4,
+    4,
+    12
+   ],
+   "priority": 2
+  },
+  {
+   "id": "flag_pole",
+   "desc": "Puerto Rican flag (and US flag) on houses and buildings, also painted on doors and walls",
+   "where": "everywhere",
+   "per100m": 0.5,
+   "colors": [
+    "#ed0000",
+    "#ffffff",
+    "#0050f0"
+   ],
+   "size": [
+    0.15,
+    0.15,
+    6
+   ],
+   "priority": 1
+  }
+ ],
+ "vehicles": {
+  "taxi": "white \"Taxi Turístico\" cars with a sentry-box logo in San Juan",
+  "bus": "AMA white buses",
+  "twoWheelers": 0.03,
+  "iconic": [
+   "US cars and pickups",
+   "públicos (shared vans)"
+  ],
+  "plate": "white with \"Puerto Rico\" and \"Isla del Encanto\", US size"
+ },
+ "lively": [
+  {
+   "id": "dominoes",
+   "desc": "men slamming dominoes on a table outside a shop",
+   "where": "rum shops, corners",
+   "per100m": 0.5
+  },
+  {
+   "id": "street_dog",
+   "desc": "street dogs",
+   "where": "everywhere",
+   "per100m": 1
+  },
+  {
+   "id": "chicken",
+   "desc": "free-range chickens and goats on verges",
+   "where": "villages",
+   "per100m": 2
+  },
+  {
+   "id": "music",
+   "desc": "speaker stacks and music from shops and minibuses",
+   "where": "everywhere",
+   "per100m": 0.5
+  },
+  {
+   "id": "coqui",
+   "desc": "coquí frogs (heard at night), iguanas on verges",
+   "where": "everywhere",
+   "per100m": 0
+  }
+ ],
+ "groundFloor": {
+  "shutters": 0.4,
+  "awnings": 0.3,
+  "grilles": 0.8,
+  "notes": "Iron grilles over porches and windows on nearly every house; Old San Juan doors with transoms and balconies."
+ },
+ "palette": [
+  "#8ac5c9",
+  "#f2d16b",
+  "#f2a6a0",
+  "#5a7a9a",
+  "#ffffff"
+ ],
+ "flag": [
+  "#ed0000",
+  "#ffffff",
+  "#0050f0"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic",
+  "https://en.wikipedia.org/wiki/Stop_sign",
+  "https://hablarydecir.com/alto-pare-o-stop/",
+  "https://en.wikipedia.org/wiki/Old_San_Juan",
+  "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Puerto_Rico",
+  "https://en.wikipedia.org/wiki/Lech%C3%B3n"
+ ]
+}

@@ -1,0 +1,39 @@
+{
+  "v": 1, "iso2": "BN", "name": "Brunei",
+  "languages": [
+    { "code": "ms-Arab", "name": "Malay (Jawi)", "script": "Arab", "dir": "rtl", "role": "primary" },
+    { "code": "ms", "name": "Malay (Rumi)", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "secondary" },
+    { "code": "zh-Hans", "name": "Chinese", "script": "Hans", "dir": "ltr", "role": "secondary" }
+  ],
+  "scripts": ["Arab", "Latn", "Hans"],
+  "textFeatures": ["rtl", "arabic-joining", "stacked-bilingual", "stacked-trilingual", "bidi-mixed"],
+  "fontFeel": { "Arab": "naskh Jawi on top, at least as large as Rumi", "Latn": "bold sans capitals" },
+  "bilingual": "stacked",
+  "numerals": "western",
+  "streetSign": { "bg": "#1f4fa0", "fg": "#ffffff", "shape": "rect", "mount": "post", "pattern": "{jawi} / {generic} {name}", "prefixes": ["Jalan", "Simpang", "Kampong", "Kg.", "Lorong"], "suffixes": [],
+    "notes": "Jawi line above Rumi; sign colour not verified." },
+  "traffic": { "convention": "mixed", "stop": "BERHENTI", "warning": "diamond", "speedUnit": "kmh", "drivingSide": "left", "centreLine": "white", "crosswalk": "zebra",
+    "notes": "Malaysian-style signs (warning shape assumed from Malaysia, verify)." },
+  "shops": { "density": 0.4, "styles": ["stacked Jawi/Rumi fascia", "lightbox"], "blade": 0.05, "neon": 0.01, "colors": ["#f7e017", "#2e7d4f", "#1f4fa0", "#ffffff", "#cf1126"] },
+  "vocab": {
+    "pharmacy": ["فرماسي", "FARMASI"], "restaurant": ["رستوران", "RESTORAN"], "mosque": ["مسجد", "MASJID"], "school": ["سکوله", "SEKOLAH"],
+    "market": ["تامو", "TAMU"], "hospital": ["هوسڤيتل", "HOSPITAL"], "exit": ["KELUAR"], "entrance": ["MASUK"], "open": ["BUKA"], "closed": ["TUTUP"],
+    "toilet": ["TANDAS"], "police": ["POLIS"], "bank": ["BANK"], "post": ["PEJABAT POS"]
+  },
+  "shopNames": ["RESTORAN NASI KATOK HJ AHMAD", "KEDAI RUNCIT SRI KIULAP", "FARMASI SEJAHTERA", "KEDAI MAKAN AMBUYAT MAMA", "KEDAI GUNTING RAMBUT HAZIM", "BENGKEL KERETA BERAKAS"],
+  "streetNames": ["Jalan Sultan", "Jalan Pemancha", "Jalan Tutong", "Jalan Gadong", "Simpang 123", "Kampong Kiulap", "Jalan Kianggeh", "Jalan Muara"],
+  "brandsGeneric": ["nasi katok stall", "tamu market stalls"],
+  "props": [
+    { "id": "mosque", "desc": "gold-domed mosque with minarets", "where": "town centres, kampongs", "per100m": 0.05, "colors": ["#d4a017", "#f2f0ea"], "size": [40.0, 40.0, 40.0], "priority": 1 },
+    { "id": "stilt_walkway", "desc": "plank walkways and stilt houses of Kampong Ayer", "where": "Brunei River water village", "per100m": 30, "colors": ["#6b4a2e", "#2f5f8a", "#2e7d4f"], "size": [2.0, 1.5, 2.0], "priority": 1 },
+    { "id": "royal_banner", "desc": "yellow royal banners and portraits", "where": "main roads, public buildings", "per100m": 0.5, "colors": ["#f7e017", "#d4a017"], "size": [1.0, 0.05, 4.0], "priority": 2 },
+    { "id": "flag_pole", "desc": "national flags", "where": "roads, buildings", "per100m": 1, "colors": ["#f7e017", "#ffffff", "#000000", "#cf1126"], "size": [1.0, 0.05, 5.0], "priority": 2 }
+  ],
+  "vehicles": { "taxi": "few taxis", "bus": "small purple/other minibuses (not verified)", "twoWheelers": 0.02, "iconic": ["water taxi (speedboat)", "large private cars"], "plate": "black with white characters, e.g. BA 1234" },
+  "lively": [ { "id": "water_taxi", "desc": "small speedboats crossing the river", "where": "Brunei River", "per100m": 1 } ],
+  "groundFloor": { "shutters": 0.4, "awnings": 0.3, "grilles": 0.2, "notes": "Shophouse rows with roller shutters in towns; kampung houses with gardens." },
+  "palette": ["#d4a017", "#f2f0ea", "#f7e017", "#2f5f8a", "#2e7d4f", "#6b4a2e", "#7a6a4a", "#cf1126"],
+  "flag": ["#f7e017", "#ffffff", "#000000", "#cf1126"],
+  "sources": ["https://en.wikipedia.org/wiki/Stop_sign", "https://en.wikipedia.org/wiki/Jawi_script", "https://en.wikipedia.org/wiki/Kampong_Ayer", "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Brunei"]
+}

@@ -1,0 +1,130 @@
+# Perfect Earth
+
+Perfect Earth turns real places into Combat Simulator arenas for Perfect Dark, on Android handhelds and phones. You draw a box around a street, a square or a park anywhere in the world, and the map maker builds it as an arena with buildings, cover, trees, rooftops you can climb, and day, dusk, night or fog. Then you play it against bots, or with friends over your local network (LAN), including against Windows PCs.
+
+It's an unofficial fan project, built on the Perfect Dark PC port ([Dab's Mod](https://github.com/DabDavis/perfect-dark-dabs-mod) v3.15.1) and the Earth 64 map tools. It's free and not for sale.
+
+## Bring your own ROM
+
+**No game data is included here, and none will be sent to you.** You need your own copy of the Perfect Dark ROM:
+
+| | |
+|---|---|
+| **Game** | Perfect Dark (USA) (Rev 1), the NTSC final release |
+| **MD5** | `e03b088b6ac9e0080440efed07c1e40f` |
+| **Size** | 32 MB |
+
+- **Android:** any file name works, in `.z64`, `.n64` or `.v64` byte order. The app checks it and converts it.
+- **Windows (Dab's Mod):** it must be named `pd.ntsc-final.z64`, in `.z64` byte order, inside the game's `data` folder.
+
+Other versions (PAL, Japanese, Rev 0) won't work.
+
+## No maps included
+
+The app comes with **no Perfect Earth maps**. Each map contains satellite photos from Google and data from mapping projects with their own terms, so maps can't be published here. Make your own with the map maker and share them privately with the people you play with. Please don't upload maps anywhere public.
+
+Until you add maps, the game's own Combat Simulator arenas are all there.
+
+## Get it
+
+From the [Releases](https://github.com/hasmeni/perfectearth/releases) page:
+
+| File | What it is |
+|---|---|
+| `PerfectEarth-0.5.1-public-arm64-v8a.apk` | The Android app, for 64-bit ARM devices (Android 8 or newer) |
+| `PerfectEarth-MapMaker-0.5.1-public.zip` | The map maker for Windows 10 or 11, 64-bit. Node.js is included; nothing to install |
+
+### Android
+
+1. Install the APK. Your device may ask you to allow installs from your browser or file manager.
+2. Open **Perfect Earth** and pick your ROM file when asked.
+3. Choose **Play**.
+
+### Make and add maps
+
+1. Unzip the map maker and double-click **Start Map Maker.bat**. It opens in your browser. The included **Map Maker Guide** explains each step.
+2. Find a place, draw the area (150 to 400 metres across works best), name it, choose **Build level**, then **Save zip**.
+3. Copy the zip to your device. In Perfect Earth choose **Add maps**, then **Add maps from a zip**.
+4. In the game: **Combat Simulator**, **Advanced Setup**, **Arena**, then **R1** for the **Mods** tab.
+
+### Play over LAN
+
+- Everyone must be on the same Wi-Fi or network, and everyone needs the **same copy** of each map zip.
+- **Android with Android:** host from the LAN menu, and the others see the room and join.
+- **Windows PCs** can join too with [Dab's Mod v3.15.1](https://github.com/DabDavis/perfect-dark-dabs-mod/releases/tag/v3.15.1), exactly that version. Unzip each map zip and copy its `pdearth5_...` folder into the game's `mods` folder.
+
+### How well it runs
+
+| Device | Result |
+|---|---|
+| Retroid Pocket 6 | Smooth, including LAN |
+| Retroid Pocket 5 | Good, with a little stutter in LAN games |
+| Logitech G Cloud | Plays, but with a lot of lag |
+
+Smaller, daytime maps run best on slower devices. Bluetooth controllers should work, but haven't been tested.
+
+**Known gaps:** **Check for updates** in the game doesn't work on Android. A Windows PC doesn't always see rooms an Android device hosts. If that happens, try hosting from the PC.
+
+## Build it yourself
+
+### The Android app
+
+You need:
+
+- **JDK 17**
+- **Android SDK** with platform 35
+- **Android NDK** `27.0.12077973`
+- **CMake** `3.22.1`, from the SDK manager
+- **Python 3**, for the language packs. Point Gradle at it with `-Ppython=C:/path/to/python.exe`
+
+```
+cd app
+gradlew assembleDebug -PnoMaps -Pabis=arm64-v8a
+```
+
+The APK lands in `app/app/build/outputs/apk/debug/`. `-PnoMaps` builds it without maps. Without it, the build packs the maps in a `maps` folder beside `app` into the APK, for your own use.
+
+`build-apk.ps1` makes the signed release build, which needs the project's release key. A release build without the key comes out unsigned.
+
+### The map maker
+
+With Node.js 22 installed, from this folder:
+
+```
+node mapmaker/tools/server.mjs
+```
+
+Then open http://127.0.0.1:8067. Maps are saved in `maps/`. `python package-mapmaker.py public` makes the Windows zip, using the `node.exe` installed on the PC.
+
+### What's where
+
+| Folder | What it is |
+|---|---|
+| `app/` | The Android app: launcher, ROM import, maps, credits screen |
+| `engine/` | The game engine, Dab's Mod v3.15.1 with the Android and LAN changes |
+| `SDL2/` | SDL 2.32.10 |
+| `mapmaker/` | The map maker: map pipeline, web page and local server |
+| `earth64-main/` | The parts of Earth 64 the map maker uses |
+
+## Credits
+
+Perfect Earth exists thanks to:
+
+- **Perfect Dark** by Rare, published by Microsoft. This project isn't affiliated with Rare, Microsoft or Nintendo.
+- **The Perfect Dark decompilation** by Ryan Dwyer and contributors (MIT).
+- **The Perfect Dark PC port** by fgsfds and contributors, including its LAN play.
+- **Dab's Mod** by DabDavis, the version of the PC port this app runs.
+- **Earth 64** by supermochi64 and contributors (MIT), the base of the map maker.
+- **Map data:**
+  - © OpenStreetMap contributors (ODbL), served by OpenFreeMap
+  - building footprints from the Overture Maps Foundation
+  - land cover from ESA WorldCover
+  - satellite imagery © Google
+  - terrain from AWS Terrain Tiles
+- **Libraries:** SDL, ENet, Recast, HDiffPatch, stb_image, minimp3, LZMA, UnRAR, Leaflet and Node.js.
+
+The full credits and licence texts are in [CREDITS.txt](CREDITS.txt).
+
+## Licence
+
+The Perfect Earth code is under the MIT licence: see [LICENSE](LICENSE). The projects it builds on keep their own licences, in their folders and in CREDITS.txt.

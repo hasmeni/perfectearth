@@ -1,0 +1,49 @@
+{
+  "v": 1, "iso2": "AF", "name": "Afghanistan",
+  "languages": [
+    { "code": "fa-AF", "name": "Dari", "script": "Arab", "dir": "rtl", "role": "primary" },
+    { "code": "ps", "name": "Pashto", "script": "Arab", "dir": "rtl", "role": "co-official" },
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "secondary" }
+  ],
+  "scripts": ["Arab", "Latn"],
+  "textFeatures": ["rtl", "arabic-joining", "stacked-bilingual", "bidi-mixed"],
+  "fontFeel": { "Arab": "Naskh and Nastaliq, hand-painted on metal" },
+  "regions": [
+    { "name": "Pashtun south and east", "admin1": ["Kandahar", "Nangarhar", "Helmand", "Khost", "Paktia", "Kunar", "Zabul", "Uruzgan"], "languages": ["ps", "fa-AF"], "bilingual": "stacked",
+      "vocab": { "pharmacy": ["درملتون"], "hospital": ["روغتون"], "school": ["ښوونځی"] } }
+  ],
+  "bilingual": "stacked",
+  "numerals": "eastern-arabic",
+  "streetSign": { "shape": "rect", "mount": "pole", "pattern": "{suffix} {name}", "prefixes": ["سرک", "جاده", "کوچه", "چهارراهی", "میدان"], "suffixes": [], "notes": "Informal addressing; few signs." },
+  "traffic": { "convention": "vienna", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh", "drivingSide": "right", "centreLine": "none", "crosswalk": "none",
+               "notes": "Sparse signs; concrete T-wall blast barriers, Hesco gabions and checkpoints dominate city streets." },
+  "shops": { "density": 0.7, "styles": ["painted metal board", "flex banner"], "blade": 0.05, "neon": 0.0, "colors": ["#16a34a", "#1d4ed8", "#dc2626", "#ffffff"] },
+  "vocab": {
+    "pharmacy": ["دواخانه"], "bakery": ["نانوایی"], "butcher": ["قصابی"], "restaurant": ["رستورانت"], "hotel": ["هوتل"], "bank": ["بانک"], "police": ["پولیس"],
+    "hospital": ["شفاخانه"], "school": ["مکتب"], "mosque": ["مسجد"], "market": ["بازار"], "convenience": ["دوکان"], "phone_shop": ["موبایل"], "money_changer": ["صرافی"]
+  },
+  "translit": { "pharmacy": "dawakhana", "bakery": "nanwayi", "butcher": "qassabi", "hospital": "shafakhana", "school": "maktab", "convenience": "dukan", "money_changer": "sarafi" },
+  "shopNames": ["نانوایی برادران", "Kabul Kabob House", "قصابی حاجی", "صرافی امین", "Ariana Mobile", "دواخانه شفا", "هوتل پامیر", "Herat Carpets"],
+  "streetNames": ["جاده میوند", "Jada-e Maiwand", "Darulaman Road", "Shahr-e Naw", "Chicken Street", "Salang Watt", "Kot-e Sangi", "Charahi Ansari"],
+  "brandsGeneric": ["tandoor bakery with flat breads hung on nails"],
+  "props": [
+    { "id": "blast_wall", "desc": "concrete T-wall blast barriers 3.5 m tall, grey or muralled", "where": "government and embassy streets (Kabul)", "per100m": 15, "colors": ["#9c9a92"], "size": [1.5, 1.2, 3.5], "priority": 1 },
+    { "id": "street_vendor_cart", "desc": "wooden pushcart (karachi) with fruit pyramids", "where": "kerbs", "per100m": 3, "colors": ["#8b5a2b", "#e8b33d"], "size": [1.8, 0.9, 1.0], "priority": 1 },
+    { "id": "food_stall", "desc": "nanwai bakery front with tandoor oven and breads hung on nails", "where": "every block", "per100m": 1, "colors": ["#c49a6c", "#5a4636"], "size": [2, 1.5, 2.5], "priority": 1 },
+    { "id": "generator", "desc": "diesel generator outside shops", "where": "shop fronts", "per100m": 1, "colors": ["#2563eb", "#9e9e9e"], "size": [1.2, 0.7, 0.9], "priority": 2 }
+  ],
+  "vehicles": { "taxi": "yellow and white Toyota Corolla", "bus": "Hiace minivans", "twoWheelers": 0.2, "iconic": ["jingle truck", "auto-rickshaw (Jalalabad, Kandahar)", "Toyota Hilux", "donkey cart"], "plate": "unverified" },
+  "lively": [
+    { "id": "kite", "desc": "kite flying from rooftops and hills", "where": "roofs", "per100m": 1 },
+    { "id": "pigeon", "desc": "pigeons at shrines", "where": "shrines", "per100m": 1 }
+  ],
+  "groundFloor": { "shutters": 0.6, "awnings": 0.4, "grilles": 0.3, "notes": "Mud brick and concrete behind high walls; steel gates; shutters and tin awnings in bazaars." },
+  "palette": ["#cdb38b", "#8a6a46", "#2aa3a3", "#ffffff", "#16a34a", "#1d4ed8"],
+  "flag": ["#ffffff", "#000000"],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Afghanistan",
+    "https://en.wikipedia.org/wiki/Jingle_truck",
+    "https://en.wikipedia.org/wiki/Kabul",
+    "https://en.wikipedia.org/wiki/Flag_of_Afghanistan"
+  ]
+}

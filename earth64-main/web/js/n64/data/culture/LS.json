@@ -1,0 +1,31 @@
+{
+  "v": 1, "iso2": "LS", "name": "Lesotho",
+  "languages": [
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "st", "name": "Sesotho", "script": "Latn", "dir": "ltr", "role": "co-official" }
+  ],
+  "scripts": ["Latn"],
+  "regions": [],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": { "bg": "#ffffff", "fg": "#111111", "border": "#111111", "shape": "rect", "mount": "post", "pattern": "{name} {suffix}", "prefixes": [], "suffixes": ["Road", "Street", "Way"], "notes": "few street signs" },
+  "traffic": { "convention": "sadc", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh", "drivingSide": "left", "centreLine": "white", "crosswalk": "zebra", "notes": "" },
+  "shops": { "density": 0.3, "styles": ["painted signboard", "brand-colour wall"], "blade": 0.05, "neon": 0.01, "colors": ["#00209f", "#009543", "#ffffff"] },
+  "vocab": {
+    "butcher": ["Butchery"], "bar": ["Bottle Store", "Bar"], "convenience": ["Café", "General Dealer"], "supermarket": ["Supermarket"], "hotel": ["Hotel", "Lodge"], "police": ["Police"], "hospital": ["Hospital", "Clinic"],
+    "school": ["Primary School", "High School"], "church": ["Church"], "welcome": ["Kena ka khotso", "Welcome"]
+  },
+  "shopNames": ["Lerato Café", "Thabo General Dealer", "Khotso Butchery", "Mokorotlo Bottle Store", "Maluti Supermarket"],
+  "streetNames": ["Kingsway", "Moshoeshoe Road", "Pioneer Road", "Main North 1", "Constitution Road"],
+  "brandsGeneric": ["Basotho hat shape", "Basotho blanket"],
+  "props": [
+    { "id": "rondavel", "desc": "round stone hut with thatched roof", "where": "villages", "per100m": 3, "colors": ["#8d7b68", "#c8a96e"], "size": [5, 5, 4.5], "priority": 1 },
+    { "id": "basotho_hat_building", "desc": "conical woven-hat-shaped building (craft centre)", "where": "Maseru centre", "per100m": 0.01, "colors": ["#c8a96e"], "size": [12, 12, 10], "priority": 3 }
+  ],
+  "vehicles": { "taxi": "white minibus taxis, '4+1' sedan taxis", "bus": "minibuses", "twoWheelers": 0.02, "iconic": ["Basotho pony", "4+1 taxi"], "plate": "not verified" },
+  "lively": [ { "id": "blanket_people", "desc": "people wrapped in colourful Basotho blankets, shepherds with ponies", "where": "everywhere", "per100m": 2 } ],
+  "groundFloor": { "shutters": 0.3, "awnings": 0.3, "grilles": 0.5, "notes": "" },
+  "palette": ["#8d7b68", "#c8a96e", "#9fa8b0", "#d32f2f", "#1e88e5"],
+  "flag": ["#00209f", "#ffffff", "#009543", "#000000"],
+  "sources": ["https://en.wikipedia.org/wiki/Mokorotlo", "https://en.wikipedia.org/wiki/Basotho_blanket", "https://en.wikipedia.org/wiki/Maseru", "https://en.wikipedia.org/wiki/Road_signs_in_South_Africa"]
+}

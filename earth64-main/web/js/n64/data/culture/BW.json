@@ -1,0 +1,32 @@
+{
+  "v": 1, "iso2": "BW", "name": "Botswana",
+  "languages": [
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "tn", "name": "Setswana", "script": "Latn", "dir": "ltr", "role": "secondary" }
+  ],
+  "scripts": ["Latn"],
+  "regions": [],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": { "bg": "#ffffff", "fg": "#111111", "border": "#111111", "shape": "rect", "mount": "post", "pattern": "{name} {suffix}", "prefixes": [], "suffixes": ["Road", "Drive", "Crescent", "Avenue", "Way"] },
+  "traffic": { "convention": "sadc", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh", "drivingSide": "left", "centreLine": "white", "crosswalk": "zebra", "notes": "livestock warnings, veterinary fences" },
+  "shops": { "density": 0.4, "styles": ["painted signboard", "mall fascia"], "blade": 0.05, "neon": 0.01, "colors": ["#6da9d2", "#000000", "#ffffff"] },
+  "vocab": {
+    "butcher": ["Butchery"], "bar": ["Bar", "Bottle Store"], "supermarket": ["Supermarket"], "convenience": ["Tuck Shop"], "hotel": ["Lodge", "Hotel"], "bank": ["Bank"], "police": ["Police Station"],
+    "hospital": ["Hospital", "Clinic"], "school": ["Primary School", "Junior Secondary School"], "market": ["Market"], "hairdresser": ["Salon"], "church": ["Church"], "town_hall": ["Kgotla"], "welcome": ["Re a go amogela", "Welcome"]
+  },
+  "shopNames": ["Kagiso Tuck Shop", "Lesedi Butchery", "Boitumelo Salon", "Tumelo Bottle Store", "Pula Hardware", "Mpho General Dealer"],
+  "streetNames": ["Khama Crescent", "Nelson Mandela Drive", "Queens Road", "Kaunda Road", "Independence Avenue", "Molepolole Road", "Mmaraka Road"],
+  "brandsGeneric": ["combi with blue public-transport plates"],
+  "props": [
+    { "id": "kgotla", "desc": "kgotla: semicircle of wooden poles or stone wall around a shade tree with benches", "where": "village centre", "per100m": 0.02, "colors": ["#8d6e63", "#c8b68a"], "size": [20, 15, 2], "priority": 1 },
+    { "id": "kraal", "desc": "cattle kraal of thorn branches or poles", "where": "villages", "per100m": 0.5, "colors": ["#8d6e63"], "size": [15, 15, 1.5], "priority": 2 },
+    { "id": "acacia", "desc": "flat-topped thorn trees", "where": "everywhere", "per100m": 2, "colors": ["#7c8b4a"], "size": [6, 6, 6], "priority": 2 }
+  ],
+  "vehicles": { "taxi": "taxis and combis with blue plates", "bus": "combis", "twoWheelers": 0.02, "iconic": ["combi", "4x4 bakkie", "donkey cart"], "plate": "public transport blue plates; private white/yellow B 123 ABC (not fully verified)" },
+  "lively": [ { "id": "cow", "desc": "cattle, donkeys and goats wandering", "where": "roads, villages", "per100m": 1 } ],
+  "groundFloor": { "shutters": 0.3, "awnings": 0.3, "grilles": 0.6, "notes": "" },
+  "palette": ["#e0c999", "#c8b68a", "#7c8b4a", "#6da9d2", "#9e9e9e"],
+  "flag": ["#6da9d2", "#000000", "#ffffff"],
+  "sources": ["https://en.wikipedia.org/wiki/Road_signs_in_South_Africa", "https://en.wikipedia.org/wiki/Kgotla", "https://en.wikipedia.org/wiki/Gaborone", "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Botswana"]
+}

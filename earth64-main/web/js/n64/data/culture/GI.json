@@ -1,0 +1,70 @@
+{
+  "v": 1, "iso2": "GI", "name": "Gibraltar",
+  "languages": [
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "es", "name": "Spanish (and Llanito)", "script": "Latn", "dir": "ltr", "role": "secondary" }
+  ],
+  "regions": [
+    { "name": "Old town and Main Street", "bbox": [-5.358, 36.132, -5.347, 36.147], "languages": ["en", "es"], "bilingual": "separate-signs", "notes": "official signs English; separate heritage ceramic tiles with old Spanish/Llanito names (Calle Real = Main Street)" }
+  ],
+  "bilingual": "separate-signs",
+  "numerals": "western",
+  "streetSign": {
+    "bg": "#ffffff", "fg": "#000000", "border": "#000000", "shape": "rect", "mount": "wall",
+    "pattern": "{name} {suffix}", "prefixes": ["Calle"],
+    "suffixes": ["Street", "Lane", "Road", "Ramp", "Steps", "Passage", "Range", "Gates", "Avenue"],
+    "notes": "Official plates UK style (white, black capitals; details from field knowledge). Heritage signs (2025, 107 places): one white ceramic tile with red border and red letters, old Spanish/English/Llanito name and a QR code, beside the official sign.",
+    "variants": [ { "name": "heritage ceramic tile", "bg": "#ffffff", "fg": "#c8102e", "border": "#c8102e" } ]
+  },
+  "traffic": {
+    "convention": "uk", "stop": "STOP", "warning": "triangle", "speedUnit": "mph",
+    "drivingSide": "right", "centreLine": "white", "crosswalk": "zebra-belisha",
+    "notes": "British signs and markings but right-hand traffic since 1929. mph from field knowledge."
+  },
+  "shops": {
+    "density": 0.8,
+    "styles": ["painted fascia", "applied letters", "lightbox"],
+    "blade": 0.3, "neon": 0.03,
+    "colors": ["#1a1a1a", "#d0021b", "#1f2a44", "#ffffff"],
+    "notes": "Main Street dense: jewellers, electronics, tobacco and duty-free spirits, British chains and pubs, Spanish cafés."
+  },
+  "vocab": {
+    "pharmacy": ["Pharmacy", "Chemist"], "bakery": ["Bakery"], "restaurant": ["Restaurant"], "cafe": ["Café"], "bar": ["Bar"],
+    "supermarket": ["Supermarket"], "hotel": ["Hotel"], "bank": ["Bank"], "atm": ["Cash Machine"], "post": ["Post Office"],
+    "police": ["Police"], "hospital": ["Hospital"], "school": ["School"], "toilet": ["Toilets"], "exit": ["Exit"], "entrance": ["Entrance"],
+    "open": ["Open"], "closed": ["Closed"], "parking": ["Car Park"], "taxi": ["Taxi"], "bus_stop": ["Bus Stop"],
+    "pub": ["Pub"], "fast_food": ["Fish & Chips"], "church": ["Church", "Cathedral"], "mosque": ["Mosque"], "town_hall": ["City Hall"], "museum": ["Museum"],
+    "no_parking": ["No Parking"], "one_way": ["One Way"], "sale": ["Sale"], "for_rent": ["To Let"],
+    "duty_free": ["Duty Free", "Tax Free"]
+  },
+  "shopNames": ["Main Street Jewellers", "Rock Electronics", "The Admiral's Arms", "Casemates Tavern", "Calle Real Café", "Gibraltar Spirits", "Tobacco & Wines", "The Royal Anchor", "Café La Laguna", "Bastion Pharmacy", "Rock Gifts", "Sea View Restaurant"],
+  "streetNames": ["Main Street", "Irish Town", "Engineer Lane", "Line Wall Road", "Cannon Lane", "Governor's Street", "Town Range", "Library Ramp", "Devil's Gap Road", "Queensway", "Europa Road", "Winston Churchill Avenue", "City Mill Lane", "Bell Lane", "Horse Barrack Lane", "Castle Street"],
+  "brandsGeneric": ["red pillar box", "red K6 phone box", "UK-style road signs with right-hand traffic", "white-red ceramic heritage street tile", "Barbary macaques"],
+  "props": [
+    { "id": "post_box", "desc": "red pillar box with royal cypher (George V boxes survive)", "where": "Main Street, corners", "per100m": 0.3, "colors": ["#d0021b", "#1a1a1a"], "size": [0.55, 0.55, 1.6], "priority": 1 },
+    { "id": "phone_box", "desc": "red K6 phone box", "where": "Main Street, squares", "per100m": 0.1, "colors": ["#d0021b", "#1a1a1a"], "size": [0.9, 0.9, 2.5], "priority": 1 },
+    { "id": "memorial", "desc": "old cannons on fortress walls and bastions", "where": "old town walls, Casemates", "per100m": 0.2, "colors": ["#2b2b2b"], "size": [0.6, 2.5, 0.8], "priority": 2 },
+    { "id": "belisha_beacon", "desc": "amber globe on black-and-white pole at zebras", "where": "zebra crossings", "per100m": 0.2, "colors": ["#ffb000", "#1a1a1a", "#ffffff"], "size": [0.3, 0.3, 2.5], "priority": 2 },
+    { "id": "flag_pole", "desc": "Union and Gibraltar flags (white-red, red castle, gold key)", "where": "Main Street, public buildings", "per100m": 0.3, "colors": ["#da000c", "#ffffff", "#f8c300", "#012169"], "size": [0.1, 0.1, 6], "priority": 3 }
+  ],
+  "vehicles": {
+    "twoWheelers": 0.2,
+    "iconic": ["scooters and motorbikes", "border queue cars"],
+    "plate": "white front, yellow rear, UK typeface 'G 1234 A', blue band with 'GBZ' (no stars since 2021)"
+  },
+  "lively": [
+    { "id": "street_animals", "desc": "Barbary macaques on the Upper Rock and in upper town lanes", "where": "upper town, Rock", "per100m": 0.5 },
+    { "id": "cafe_tables", "desc": "café tables and parasols", "where": "Casemates Square, Main Street", "per100m": 2 },
+    { "id": "parked_scooters", "desc": "scooters parked in rows", "where": "old town", "per100m": 3 }
+  ],
+  "groundFloor": { "shutters": 0.4, "awnings": 0.2, "grilles": 0.05, "notes": "Genoese/Andalusian houses with green wooden shutters and iron balconies, pastel render; British Georgian military buildings; modern towers on reclaimed land." },
+  "palette": ["#d8cfbd", "#ecd9a0", "#e0a48a", "#3d6b45", "#d0021b", "#da000c", "#ffffff"],
+  "flag": ["#ffffff", "#da000c", "#f8c300"],
+  "sources": [
+    "https://www.gibraltar.gov.gi/press-releases/heritage-project-to-install-gibraltarian-street-names-in-a-celebration-of-multilingualism-and-cultural-identity-7712025-11343",
+    "https://www.ministryforheritage.gi/heritage-and-antiquities/category/street-names-75",
+    "https://en.wikipedia.org/wiki/Streets_in_Gibraltar",
+    "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Gibraltar",
+    "https://en.wikipedia.org/wiki/Pillar_box"
+  ]
+}

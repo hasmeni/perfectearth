@@ -1,0 +1,172 @@
+{
+ "v": 1,
+ "iso2": "NR",
+ "name": "Nauru",
+ "languages": [
+  {
+   "code": "na",
+   "name": "Nauruan",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "primary"
+  },
+  {
+   "code": "en",
+   "name": "English",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "co-official"
+  }
+ ],
+ "scripts": [
+  "Latn"
+ ],
+ "bilingual": "none",
+ "numerals": "western",
+ "streetSign": {
+  "shape": "rect",
+  "mount": "pole",
+  "pattern": "{name}",
+  "prefixes": [],
+  "suffixes": [],
+  "notes": "One ring road (about 19 km); districts rather than streets."
+ },
+ "traffic": {
+  "convention": "australia-nz",
+  "stop": "STOP",
+  "warning": "diamond",
+  "speedUnit": "kmh",
+  "drivingSide": "left",
+  "centreLine": "white",
+  "crosswalk": "none",
+  "notes": "Ring road; Australian-style signs."
+ },
+ "shops": {
+  "density": 0.15,
+  "styles": [
+   "painted board"
+  ],
+  "blade": 0.0,
+  "neon": 0.0,
+  "colors": [
+   "#002b7f",
+   "#ffc61e"
+  ]
+ },
+ "vocab": {
+  "welcome": [
+   "Ekamawir omo"
+  ],
+  "convenience": [
+   "Store"
+  ]
+ },
+ "shopNames": [
+  "Capelle & Partner",
+  "Aiwo Store",
+  "Denig Mart"
+ ],
+ "streetNames": [
+  "Island Ring Road"
+ ],
+ "props": [
+  {
+   "id": "phosphate_cantilever",
+   "desc": "rusting phosphate loading cantilever over the reef",
+   "where": "Aiwo coast",
+   "per100m": 0.01,
+   "colors": [
+    "#8a5a3a",
+    "#9e9e9e"
+   ],
+   "size": [
+    10,
+    60,
+    25
+   ],
+   "priority": 2
+  },
+  {
+   "id": "coral_pinnacles",
+   "desc": "grey limestone pinnacles left by phosphate mining",
+   "where": "inland plateau",
+   "per100m": 5,
+   "colors": [
+    "#bdb6a8"
+   ],
+   "size": [
+    2,
+    2,
+    4
+   ],
+   "priority": 1
+  },
+  {
+   "id": "rain_tank",
+   "desc": "poly or concrete water tank beside houses",
+   "where": "houses",
+   "per100m": 2,
+   "colors": [
+    "#2f5e3a",
+    "#1f2a44",
+    "#c0c0c0"
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "priority": 2
+  }
+ ],
+ "vehicles": {
+  "taxi": "none",
+  "bus": "few",
+  "twoWheelers": 0.2,
+  "iconic": [
+   "pickup"
+  ],
+  "plate": "unverified"
+ },
+ "lively": [
+  {
+   "id": "chicken",
+   "desc": "free-range chickens",
+   "where": "village roads",
+   "per100m": 3
+  },
+  {
+   "id": "street_dog",
+   "desc": "village dogs",
+   "where": "everywhere",
+   "per100m": 1.5
+  },
+  {
+   "id": "palm_tree",
+   "desc": "coconut palms",
+   "where": "everywhere",
+   "per100m": 6
+  }
+ ],
+ "groundFloor": {
+  "shutters": 0.1,
+  "awnings": 0.2,
+  "grilles": 0.2,
+  "notes": "Low concrete houses along the coast."
+ },
+ "palette": [
+  "#002b7f",
+  "#ffc61e",
+  "#bdb6a8",
+  "#2ec4d6"
+ ],
+ "flag": [
+  "#002b7f",
+  "#ffc61e",
+  "#ffffff"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Nauru",
+  "https://en.wikipedia.org/wiki/Phosphate_mining_in_Nauru"
+ ]
+}

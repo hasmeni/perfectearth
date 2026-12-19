@@ -1,0 +1,32 @@
+{
+  "v": 1, "iso2": "MW", "name": "Malawi",
+  "languages": [
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "ny", "name": "Chichewa", "script": "Latn", "dir": "ltr", "role": "secondary" }
+  ],
+  "scripts": ["Latn"],
+  "regions": [],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": { "bg": "#ffffff", "fg": "#111111", "border": "#111111", "shape": "rect", "mount": "post", "pattern": "{name} {suffix}", "prefixes": [], "suffixes": ["Road", "Street", "Avenue", "Highway"], "notes": "few street signs; Lilongwe uses numbered Areas" },
+  "traffic": { "convention": "sadc", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh", "drivingSide": "left", "centreLine": "white", "crosswalk": "zebra", "notes": "" },
+  "shops": { "density": 0.5, "styles": ["painted signboard", "brand-colour wall"], "blade": 0.05, "neon": 0.01, "colors": ["#ce1126", "#339e35", "#000000", "#ffffff"] },
+  "vocab": {
+    "butcher": ["Butchery"], "restaurant": ["Restaurant"], "bar": ["Bottle Store", "Bar"], "convenience": ["Grocery"], "hotel": ["Rest House", "Lodge", "Hotel"], "bank": ["Bank"], "police": ["Police"],
+    "hospital": ["Hospital", "Chipatala"], "school": ["Primary School", "Sukulu"], "market": ["Market", "Msika"], "barber": ["Barber Shop"], "hairdresser": ["Salon"], "church": ["Church"], "mosque": ["Mosque"], "welcome": ["Takulandirani", "Welcome"]
+  },
+  "shopNames": ["Chikondi Grocery", "Madalitso Bottle Store", "Tiyamike Salon", "Kondwani Barber Shop", "Mphatso Rest House", "Blessings Hardware", "Ufulu Butchery"],
+  "streetNames": ["Victoria Avenue", "Glyn Jones Road", "Haile Selassie Road", "Kamuzu Highway", "Paul Kagame Road", "Chilembwe Road", "Presidential Way"],
+  "brandsGeneric": ["kabaza bicycle taxi"],
+  "props": [
+    { "id": "bicycle_taxi", "desc": "kabaza: bicycle with a padded cushion on the rear carrier", "where": "towns, roads", "per100m": 1.5, "colors": ["#212121", "#c62828", "#1565c0"], "size": [0.6, 1.8, 1.1], "priority": 1 },
+    { "id": "fish_drying_rack", "desc": "wooden racks of small fish drying in the sun", "where": "Lake Malawi shore villages", "per100m": 2, "colors": ["#8d6e63", "#bdbdbd"], "size": [3, 1.5, 1], "priority": 2 },
+    { "id": "market_tarp", "desc": "wooden market stalls with tarps", "where": "markets", "per100m": 5, "colors": ["#8d6e63", "#1565c0"], "size": [2, 2, 2.2], "priority": 2 }
+  ],
+  "vehicles": { "taxi": "kabaza bicycle and motorbike taxis", "bus": "minibuses; matola pickups", "twoWheelers": 0.4, "iconic": ["kabaza", "matola pickup"], "plate": "not verified" },
+  "lively": [ { "id": "head_loads", "desc": "people carrying loads on heads, bikes with goods", "where": "roads", "per100m": 3 } ],
+  "groundFloor": { "shutters": 0.4, "awnings": 0.4, "grilles": 0.4, "notes": "" },
+  "palette": ["#a0522d", "#c8a96e", "#9e9e9e", "#2e7d32", "#4fc3f7"],
+  "flag": ["#000000", "#ce1126", "#339e35"],
+  "sources": ["https://en.wikipedia.org/wiki/Road_signs_in_South_Africa", "https://en.wikipedia.org/wiki/Chewa_language", "https://en.wikipedia.org/wiki/Bicycle_taxi", "https://en.wikipedia.org/wiki/Lilongwe"]
+}

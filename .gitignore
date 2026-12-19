@@ -1,0 +1,39 @@
+# Never in this repository ------------------------------------------------
+# The release key and its password
+signing/
+*.jks
+*.keystore
+keystore.properties
+# ROMs: bring your own, never commit one
+*.z64
+*.n64
+*.v64
+# Maps: they hold satellite photos, which may not be published
+maps/
+/pdearth*/
+# Built apps and packages: they go on the Releases page, not in git
+*.apk
+*.aab
+*.zip
+release/
+backups/
+offdrive/
+
+# Build output -------------------------------------------------------------
+out/
+cxx/
+build/
+.gradle/
+.cxx/
+local.properties
+node_modules/
+__pycache__/
+*.log
+earth64-main/out/
+release-work/*
+!release-work/Start Map Maker.bat
+!release-work/CREDITS.txt
+!release-work/node-license/
+release-work/public/*
+!release-work/public/
+!release-work/public/CREDITS.txt

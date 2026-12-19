@@ -1,0 +1,62 @@
+{
+  "v": 1, "iso2": "LR", "name": "Liberia",
+  "languages": [
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "primary" }
+  ],
+  "regions": [],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": {
+    "shape": "rect", "mount": "pole",
+    "pattern": "{name} {suffix}", "prefixes": [], "suffixes": ["Street", "Boulevard", "Drive", "Road", "Avenue"],
+    "notes": "US-style names; 325 new street-name signs in Monrovia in 2020, colours not documented."
+  },
+  "traffic": {
+    "convention": "vienna", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh", "drivingSide": "right",
+    "notes": "Mixed US influence: pentagonal school-zone sign; older rules in mph (30 mph quoted 2020), Wikipedia lists km/h or mph. Police at junctions."
+  },
+  "shops": {
+    "density": 0.6,
+    "styles": ["painted wall lettering", "painted metal board", "lightbox fascia (Lebanese supermarkets)", "operator-coloured shop"],
+    "blade": 0.05, "neon": 0.02,
+    "colors": ["#ffffff", "#bf0a30", "#002868", "#ff7900", "#f2c200", "#ffd400"]
+  },
+  "vocab": {
+    "pharmacy": ["Pharmacy", "Medicine Store"], "restaurant": ["Cook Shop", "Restaurant"], "bar": ["Bar"],
+    "supermarket": ["Supermarket"], "convenience": ["Provision Store"], "hotel": ["Hotel", "Guest House"], "bank": ["Bank"],
+    "post": ["Post Office"], "police": ["Police"], "hospital": ["Hospital", "Clinic"], "school": ["School"], "market": ["Market"],
+    "barber": ["Barber Shop"], "hairdresser": ["Beauty Salon"], "fuel": ["Gas Station"], "church": ["Church"], "mosque": ["Mosque"],
+    "taxi": ["Taxi"], "car_repair": ["Garage", "Spare Parts"], "phone_shop": ["Mobile Money"]
+  },
+  "shopNames": ["Ma Satta Cook Shop", "Bendu Cook Shop", "God's Time Provision Store", "Broad Street Pharmacy", "Liberty Barber Shop", "Sinkor Supermarket", "Grace Beauty Salon", "Money Exchange", "Unity Spare Parts", "Mamba Point Guest House"],
+  "streetNames": ["Broad Street", "Carey Street", "Randall Street", "Gurley Street", "Benson Street", "Newport Street", "Ashmun Street", "Tubman Boulevard", "UN Drive", "Somalia Drive", "Camp Johnson Road"],
+  "brandsGeneric": ["money changer table", "operator-coloured shop wall", "Lebanese supermarket lightbox"],
+  "props": [
+    { "id": "umbrella_stall", "desc": "umbrella table: money changers, phone credit, snacks", "where": "corners, Broad Street", "per100m": 2.5, "colors": ["#f2c200", "#ff7900"], "size": [1.2, 0.8, 2.2], "priority": 1 },
+    { "id": "generator", "desc": "generator outside nearly every shop", "where": "shop fronts", "per100m": 1, "colors": ["#c8102e", "#f2c200"], "size": [0.7, 0.5, 0.5], "priority": 1 },
+    { "id": "wire_tangle", "desc": "cable bundles on poles", "where": "everywhere", "per100m": 4, "colors": ["#222222"], "size": [0.3, 0.3, 8], "priority": 2 },
+    { "id": "container_shop", "desc": "container and zinc shacks as shops", "where": "roadside", "per100m": 0.8, "colors": ["#8d8a85", "#1f4e9c"], "size": [6, 2.4, 2.6], "priority": 2 },
+    { "id": "water_sachet_seller", "desc": "cool box with water sachets", "where": "junctions", "per100m": 1, "colors": ["#2a6db0"], "size": [0.5, 0.4, 0.4], "priority": 3 }
+  ],
+  "vehicles": {
+    "taxi": "yellow #f2c200 shared taxis",
+    "twoWheelers": 0.2,
+    "iconic": ["kekeh tricycles", "yellow taxis", "pen-pen motorbike taxis (outside the centre)"],
+    "plate": "US size 6x12 in; since 2021 reportedly black on orange with LIBERIA and flag on top, letter + digits (weak source)"
+  },
+  "lively": [
+    { "id": "plastic_chairs", "desc": "chairs in front of cook shops", "where": "streets", "per100m": 2 },
+    { "id": "market_crowd", "desc": "Waterside market crowd and tarps", "where": "markets", "per100m": 1 },
+    { "id": "head_porters", "desc": "head pans with goods", "where": "roads", "per100m": 2 }
+  ],
+  "groundFloor": { "shutters": 0.5, "awnings": 0.3, "grilles": 0.5, "notes": "Concrete houses with zinc roofs, burglar bars, verandas; old Americo-Liberian houses with columns." },
+  "palette": ["#a8502e", "#8d8a85", "#8a5a3c", "#3c7a38", "#f2c200", "#f28c28", "#bf0a30", "#002868"],
+  "flag": ["#bf0a30", "#ffffff", "#002868"],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Liberia",
+    "https://matriculasdelmundo.com/en/liberia.html",
+    "https://www.kupi.com/en/explore/liberia/monrovia",
+    "https://en.wikipedia.org/wiki/Comparison_of_traffic_signs_in_English-speaking_territories",
+    "https://en.m.wikivoyage.org/wiki/Monrovia"
+  ]
+}

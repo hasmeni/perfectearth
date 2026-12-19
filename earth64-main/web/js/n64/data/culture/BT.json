@@ -1,0 +1,46 @@
+{
+  "v": 1, "iso2": "BT", "name": "Bhutan",
+  "languages": [
+    { "code": "dz", "name": "Dzongkha", "script": "Tibt", "dir": "ltr", "role": "primary" },
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "co-official" }
+  ],
+  "scripts": ["Tibt", "Latn"],
+  "textFeatures": ["tibetan-stacking", "stacked-bilingual"],
+  "fontFeel": { "Tibt": "Uchen (Jomolhari-like), Dzongkha equal or larger than English", "Latn": "plain serif or sans on painted boards" },
+  "bilingual": "stacked",
+  "numerals": "western",
+  "streetSign": { "shape": "rect", "mount": "pole", "pattern": "{name} Lam", "prefixes": [], "suffixes": ["Lam", "ལམ་"], "notes": "Few street signs; Thimphu streets 'Norzin Lam' and the like." },
+  "traffic": { "convention": "uk-derived", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh", "drivingSide": "left", "centreLine": "white", "crosswalk": "zebra",
+               "notes": "Thimphu has no traffic lights: a policeman in an ornate painted pavilion at the Norzin Lam junction. Yellow safety-slogan boards on mountain roads." },
+  "shops": { "density": 0.5, "styles": ["painted wooden board with traditional border", "metal-framed wooden board"], "blade": 0.0, "neon": 0.0, "colors": ["#7a1f1f", "#ffcc33", "#1e5a8c", "#2e7d32", "#ffffff"] },
+  "vocab": {
+    "restaurant": ["ཟ་ཁང་", "Restaurant"], "hotel": ["མགྲོན་ཁང་", "Hotel"], "bank": ["དངུལ་ཁང་", "Bank"], "hospital": ["སྨན་ཁང་", "Hospital"],
+    "school": ["སློབ་གྲྭ་", "School"], "temple": ["ལྷ་ཁང་", "Lhakhang"], "convenience": ["ཚོང་ཁང་", "General Shop"], "market": ["ཁྲོམ་", "Market"]
+  },
+  "translit": { "restaurant": "zakhang", "hotel": "drönkhang", "bank": "ngülkhang", "hospital": "menkhang", "school": "lobdra", "temple": "lhakhang", "convenience": "tshongkhang", "market": "throm" },
+  "shopNames": ["Druk General Shop", "Tashi Delek Restaurant", "Norbu Handicrafts", "Pema Bar & Shop", "Kuenga Hotel", "Dorji Archery Store", "Yangchen Tshongkhang", "Zangmo Grocery"],
+  "streetNames": ["Norzin Lam", "Chang Lam", "Doebum Lam", "Chorten Lam", "Wogzin Lam", "Gatoen Lam", "Desi Lam"],
+  "brandsGeneric": ["painted wooden shop board with Dzongkha over English"],
+  "props": [
+    { "id": "prayer_flags", "desc": "horizontal lung-ta in five colours and tall vertical white dar-cho banners on wooden poles", "where": "ridges, bridges, chortens", "per100m": 3, "colors": ["#1e40af", "#ffffff", "#dc2626", "#16a34a", "#facc15"], "size": [0.5, 0.05, 8], "priority": 1 },
+    { "id": "chorten", "desc": "whitewashed stupa with a red band and gilded spire", "where": "road junctions, bridges", "per100m": 0.2, "colors": ["#ffffff", "#7a1f1f", "#d4a017"], "size": [3, 3, 5], "priority": 1 },
+    { "id": "prayer_wheel", "desc": "row of copper prayer wheels, or a water-driven wheel house over a stream", "where": "temples, streams", "per100m": 0.2, "colors": ["#b87333", "#7a1f1f"], "size": [2, 0.6, 1.8], "priority": 2 },
+    { "id": "police_box", "desc": "ornate painted traffic-police pavilion with a traditional roof", "where": "Thimphu main junction", "per100m": 0.01, "colors": ["#7a1f1f", "#ffcc33", "#2e7d32"], "size": [2.5, 2.5, 4], "priority": 3 }
+  ],
+  "vehicles": { "taxi": "small cars with yellow plates (black text)", "bus": "small Coaster-type minibuses", "twoWheelers": 0.05, "iconic": ["Mahindra pickup", "Tata truck on mountain roads"],
+                "plate": "private red with white letters 'BP-1-A1234'; taxi yellow with black; government red with yellow" },
+  "lively": [
+    { "id": "street_dog", "desc": "dogs sleeping on pavements", "where": "towns", "per100m": 2 },
+    { "id": "prayer_flags", "desc": "fluttering flags", "where": "everywhere", "per100m": 2 }
+  ],
+  "groundFloor": { "shutters": 0.2, "awnings": 0.0, "grilles": 0.1, "notes": "Whitewashed walls, maroon kemar band, painted timber windows (rabsel); all buildings in traditional style." },
+  "palette": ["#ffffff", "#7a1f1f", "#ffcc33", "#ff4e12", "#2e7d32", "#8b5a2b", "#1e5a8c"],
+  "flag": ["#ffcc33", "#ff4e12", "#ffffff"],
+  "sources": [
+    "https://thimphucity.bt/wp-content/uploads/2025/03/Signage-Guide-Final.pdf",
+    "https://www.moice.gov.bt/wp-content/uploads/2023/03/Commercial-Rules-and-Regulations-1997.pdf",
+    "https://www.cambridge.org/core/journals/english-today/article/from-dzongkha-to-english/819F22977039EAC4CAA1AA1F1DDCBEC4",
+    "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Bhutan",
+    "https://en.wikipedia.org/wiki/Architecture_of_Bhutan"
+  ]
+}

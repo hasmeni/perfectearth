@@ -1,0 +1,31 @@
+{
+  "v": 1, "iso2": "GY", "name": "Guyana",
+  "languages": [ { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "primary" } ],
+  "scripts": ["Latn"],
+  "regions": [],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": { "bg": "#ffffff", "fg": "#111111", "border": "#111111", "shape": "rect", "mount": "post or wall", "pattern": "{name} {suffix}", "prefixes": [], "suffixes": ["Street", "Road", "Avenue", "Drive"], "notes": "often missing; village name boards along the coastal road" },
+  "traffic": { "convention": "uk-derived", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh", "drivingSide": "left", "centreLine": "white", "crosswalk": "zebra", "notes": "" },
+  "shops": { "density": 0.5, "styles": ["painted board", "painted wall"], "blade": 0.1, "neon": 0.02, "colors": ["#009e49", "#fcd116", "#ce1126", "#ffffff"] },
+  "vocab": {
+    "pharmacy": ["Pharmacy", "Drug Store"], "bakery": ["Bakery"], "restaurant": ["Restaurant", "Cook Shop", "Roti Shop"], "bar": ["Rum Shop", "Bar"], "supermarket": ["Supermarket"],
+    "convenience": ["Grocery", "Variety Store", "Snackette"], "hotel": ["Hotel", "Guest House"], "bank": ["Bank"], "police": ["Police Station"], "hospital": ["Hospital"], "school": ["Primary School", "Secondary School"],
+    "toilet": ["Toilet"], "barber": ["Barber Shop"], "car_repair": ["Mechanic Shop"], "fuel": ["Gas Station"], "mosque": ["Masjid"], "church": ["Church"], "temple": ["Mandir"], "market": ["Market"]
+  },
+  "shopNames": ["Ramdass Variety Store", "Sweet Hand Cook Shop", "Uncle Bob Rum Shop", "Singh's Hardware", "Mohamed Roti Shop", "Golden Dragon Chinese Restaurant", "Shiloh Snackette", "Best Price Grocery", "Cool Cuts Barber Shop"],
+  "streetNames": ["Regent Street", "Water Street", "Main Street", "Camp Street", "Church Street", "Brickdam", "Vlissengen Road", "Sheriff Street", "Lamaha Street", "Robb Street", "Middle Street", "Public Road"],
+  "brandsGeneric": ["decorated route minibus", "jhandi prayer flags"],
+  "props": [
+    { "id": "stilt_house", "desc": "white timber house on stilts with Demerara (top-hinged fretwork) shutters", "where": "Georgetown and coastal villages", "per100m": 6, "colors": ["#ffffff", "#2e7d32", "#c62828"], "size": [8, 10, 7], "priority": 1 },
+    { "id": "prayer_flags", "desc": "jhandi: tall bamboo poles with coloured triangular flags in yards", "where": "Hindu homes", "per100m": 2, "colors": ["#ff1744", "#ffd600", "#ffffff", "#ff6d00"], "size": [0.6, 0.05, 6], "priority": 1 },
+    { "id": "water_tank", "desc": "black plastic water vat beside house", "where": "yards", "per100m": 4, "colors": ["#1b1b1b"], "size": [1.2, 1.2, 1.5], "priority": 2 },
+    { "id": "canal", "desc": "drainage canal with small bridges in front of houses", "where": "street sides", "per100m": 0, "colors": ["#4e6b3a"], "size": [2, 100, 1], "priority": 2 }
+  ],
+  "vehicles": { "taxi": "cars with hire ('H') plates", "bus": "decorated minibuses with large route numbers", "twoWheelers": 0.15, "iconic": ["route minibus", "donkey cart"], "plate": "not verified" },
+  "lively": [ { "id": "street_dog", "desc": "dogs", "where": "everywhere", "per100m": 0.7 }, { "id": "cricket_kids", "desc": "street cricket", "where": "residential roads", "per100m": 0.2 } ],
+  "groundFloor": { "shutters": 0.4, "awnings": 0.2, "grilles": 0.5, "notes": "open under-house space on stilts, Demerara windows" },
+  "palette": ["#ffffff", "#2e7d32", "#c62828", "#8d6e63", "#4e6b3a"],
+  "flag": ["#009e49", "#fcd116", "#ce1126", "#ffffff", "#000000"],
+  "sources": ["https://en.wikipedia.org/wiki/Georgetown,_Guyana", "https://en.wikipedia.org/wiki/Hinduism_in_Trinidad_and_Tobago", "https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic"]
+}

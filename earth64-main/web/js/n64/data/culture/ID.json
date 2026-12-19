@@ -1,0 +1,101 @@
+{
+  "v": 1, "iso2": "ID", "name": "Indonesia",
+  "languages": [
+    { "code": "id", "name": "Indonesian", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "tourist" }
+  ],
+  "scripts": ["Latn", "Bali", "Java", "Sund", "Arab"],
+  "textFeatures": ["stacked-bilingual", "brahmic-shaping", "rtl", "arabic-joining"],
+  "fontFeel": { "Latn": "bold sans capitals; Clearview/Highway Gothic on road signs; hand-painted cart lettering", "Bali": "Aksara Bali line on street and government signs", "Java": "Aksara Jawa line in Yogyakarta" },
+  "regions": [
+    { "name": "Bali", "bbox": [114.4, -8.9, 115.75, -8.05], "admin1": ["Bali"], "languages": ["ban-Bali", "id"], "bilingual": "stacked", "scripts": ["Bali", "Latn"],
+      "notes": "Balinese script with Latin on street signs, government offices, temples (provincial rule from 2018). Penjor poles, canang offerings, candi bentar split gates, house shrines, poleng cloth, brick and carved stone." },
+    { "name": "Yogyakarta and Surakarta", "bbox": [110.0, -8.2, 110.9, -7.5], "admin1": ["Yogyakarta"], "languages": ["id", "jv-Java"], "bilingual": "stacked", "scripts": ["Latn", "Java"],
+      "notes": "Javanese script line on street-name signs and public buildings; becak, andong horse carts, batik shops, joglo roofs." },
+    { "name": "West Java (Bandung)", "bbox": [106.3, -7.8, 108.8, -5.9], "admin1": ["West Java"], "languages": ["id", "su-Sund"], "bilingual": "stacked", "scripts": ["Latn", "Sund"], "notes": "Sundanese script on some street and government signs." },
+    { "name": "Aceh", "bbox": [95.0, 2.0, 98.3, 6.1], "admin1": ["Aceh"], "languages": ["id", "ms-Arab"], "bilingual": "stacked", "scripts": ["Latn", "Arab"], "notes": "Jawi under the Latin on street and government signs; many mosques, women in hijab, coffee shops (warung kopi) full of men." },
+    { "name": "Jakarta", "bbox": [106.68, -6.37, 106.98, -6.08], "languages": ["id", "en"], "bilingual": "none", "notes": "Blue bajaj, angkot/mikrolet, light-blue taxis, Chinese signs in Glodok, B plates." }
+  ],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": {
+    "bg": "#1f7a46", "fg": "#ffffff", "border": "#ffffff", "shape": "rect", "mount": "single post or T frame at corners",
+    "pattern": "JL. {NAME} / Kel. {kelurahan} Kec. {kecamatan}", "prefixes": ["Jl.", "Jalan", "Gg.", "Gang", "Lorong", "Jalan Raya", "Komplek", "Perumahan"], "suffixes": [],
+    "notes": "Green with white text; regional script line added in Bali, Yogyakarta, West Java, Aceh. Kampung gates painted red-white with RT/RW.",
+    "houseNumber": { "bg": "#ffffff", "fg": "#111111", "shape": "rect" }
+  },
+  "traffic": {
+    "convention": "mixed", "stop": "STOP", "warning": "diamond", "speedUnit": "kmh", "drivingSide": "left",
+    "centreLine": "white", "crosswalk": "zebra",
+    "notes": "Yellow diamond warnings, round European regulatory signs, Clearview official font. Black-white painted kerbs; footbridges (JPO) over main roads; text plates Dilarang Parkir, Hati-hati."
+  },
+  "shops": {
+    "density": 0.8, "styles": ["printed vinyl spanduk banner", "warung kiosk with hanging sachets", "painted cart lettering", "ruko fascia board", "lightbox"],
+    "blade": 0.05, "neon": 0.02,
+    "colors": ["#ce1126", "#ffd200", "#1f4fa0", "#2e7d4f", "#ffffff", "#ff7a00"]
+  },
+  "vocab": {
+    "pharmacy": ["APOTEK"], "bakery": ["TOKO ROTI"], "butcher": ["DAGING"], "restaurant": ["RUMAH MAKAN", "WARUNG MAKAN", "RESTORAN"],
+    "cafe": ["WARUNG KOPI", "KAFE", "KEDAI KOPI"], "bar": ["BAR"], "supermarket": ["SWALAYAN", "SUPERMARKET"], "convenience": ["MINIMARKET", "TOKO KELONTONG"],
+    "hotel": ["HOTEL", "PENGINAPAN", "LOSMEN"], "bank": ["BANK"], "atm": ["ATM"], "post": ["KANTOR POS"], "police": ["POLSEK", "POLISI"],
+    "hospital": ["RUMAH SAKIT", "KLINIK", "PUSKESMAS"], "school": ["SD NEGERI", "SEKOLAH"], "toilet": ["TOILET", "WC"], "exit": ["KELUAR"], "entrance": ["MASUK"],
+    "open": ["BUKA"], "closed": ["TUTUP"], "parking": ["PARKIR", "P"], "taxi": ["TAKSI"], "bus_stop": ["HALTE"], "metro": ["MRT", "KRL"], "station": ["STASIUN"],
+    "market": ["PASAR"], "barber": ["PANGKAS RAMBUT", "CUKUR RAMBUT"], "hairdresser": ["SALON"], "clothes": ["PAKAIAN", "BUTIK"], "shoes": ["SEPATU"],
+    "kiosk": ["WARUNG", "KIOS"], "pub": ["BAR"], "fast_food": ["BAKSO", "MIE AYAM", "NASI GORENG", "SATE", "MARTABAK", "GORENGAN"],
+    "laundry": ["LAUNDRY KILOAN", "BINATU"], "phone_shop": ["PULSA", "KONTER HP"], "car_repair": ["BENGKEL", "TAMBAL BAN"], "fuel": ["SPBU", "BENSIN ECERAN"],
+    "mosque": ["MASJID", "MUSHOLLA"], "church": ["GEREJA"], "temple": ["PURA", "VIHARA", "KLENTENG"], "town_hall": ["KANTOR BUPATI", "BALAI KOTA", "KANTOR KELURAHAN"],
+    "museum": ["MUSEUM"], "no_parking": ["DILARANG PARKIR"], "one_way": ["SATU ARAH"], "sale": ["DISKON", "OBRAL"], "for_rent": ["DISEWAKAN", "DIKONTRAKKAN"],
+    "for_sale": ["DIJUAL"], "welcome": ["SELAMAT DATANG"], "photocopy": ["FOTOKOPI"], "water_refill": ["AIR ISI ULANG"]
+  },
+  "shopNames": [
+    "WARUNG BU SITI", "RUMAH MAKAN PADANG SALERO MINANG", "BAKSO PAK KUMIS", "MIE AYAM BANGKA", "SATE MADURA CAK UDIN", "MARTABAK BANGKA ASLI",
+    "APOTEK SEHAT", "TOKO KELONTONG BERKAH", "LAUNDRY KILOAN BERSIH", "BENGKEL MOTOR JAYA", "PANGKAS RAMBUT MADURA", "KONTER PULSA BAROKAH",
+    "FOTOKOPI MURAH", "TOKO EMAS SINAR", "WARUNG KOPI MANDIRI", "SALON CANTIK", "TOKO BANGUNAN SUMBER REJEKI", "PENGINAPAN MELATI", "AYAM GORENG MBOK SRI"
+  ],
+  "streetNames": [
+    "Jl. Sudirman", "Jl. Diponegoro", "Jl. Gajah Mada", "Jl. Ahmad Yani", "Jl. Merdeka", "Jl. Pahlawan", "Jl. Pemuda", "Jl. Gatot Subroto",
+    "Jl. Hayam Wuruk", "Jl. Imam Bonjol", "Jl. Kartini", "Jl. Pasar Baru", "Gg. Mawar", "Gg. Melati II", "Jl. Raya Bogor", "Jl. Malioboro", "Jl. Teuku Umar"
+  ],
+  "brandsGeneric": ["convenience store with blue/yellow/red stripes", "Padang restaurant with stacked dishes and horn-roof motif", "PULSA kiosk painted in phone-network colours", "light-blue taxi"],
+  "props": [
+    { "id": "street_vendor_cart", "desc": "gerobak food cart with glass case and painted name (BAKSO, MIE AYAM, NASI GORENG), bell or gong", "where": "gang mouths, pavements, schools", "per100m": 2.5, "colors": ["#c0c0c0", "#2e7d4f", "#1f4fa0", "#ce1126", "#ffd200"], "size": [1.5, 0.6, 1.7], "priority": 1 },
+    { "id": "warung", "desc": "small kiosk shop with tin awning, sachet strips hanging, jars of snacks, bench in front", "where": "every few houses in kampungs", "per100m": 3, "colors": ["#2e7d4f", "#ffd200", "#ce1126", "#8a6a4a"], "size": [3.0, 2.0, 2.6], "priority": 1 },
+    { "id": "kampung_gate", "desc": "gapura arch at a gang entrance painted red-white with SELAMAT DATANG and RT/RW", "where": "alley entrances", "per100m": 0.5, "colors": ["#ce1126", "#ffffff"], "size": [4.0, 0.5, 4.0], "priority": 1 },
+    { "id": "spanduk_banner", "desc": "printed vinyl tarp banner tied to fences and poles", "where": "fences, poles, shop fronts", "per100m": 3, "colors": ["#ce1126", "#1f4fa0", "#ffd200", "#ffffff"], "size": [3.0, 0.02, 1.0], "priority": 1 },
+    { "id": "parked_motorbikes", "desc": "scooters and underbones parked under every awning", "where": "everywhere", "per100m": 20, "colors": ["#1a1a1a", "#ffffff", "#ce1126", "#1f4fa0"], "size": [0.7, 1.8, 1.1], "priority": 1 },
+    { "id": "pos_ronda", "desc": "small open wooden/concrete watch hut with a slit drum (kentongan)", "where": "neighbourhood corners", "per100m": 0.3, "colors": ["#8a6a4a", "#ffffff", "#ce1126"], "size": [2.0, 2.0, 2.5], "priority": 2 },
+    { "id": "mosque", "desc": "mosque or musholla with a dome and loudspeakers on a pole", "where": "every neighbourhood", "per100m": 0.1, "colors": ["#2e7d4f", "#d4a017", "#ffffff"], "size": [12.0, 12.0, 10.0], "priority": 2 },
+    { "id": "flag_pole", "desc": "red-and-white flags on bamboo poles in front of houses (August), red-white umbul-umbul", "where": "house fronts, roads", "per100m": 6, "colors": ["#ce1126", "#ffffff"], "size": [0.9, 0.05, 4.0], "priority": 2 },
+    { "id": "fuel_rack", "desc": "Pertamini mini petrol pump or a rack of bottled petrol (BENSIN ECERAN)", "where": "roadsides outside towns", "per100m": 0.5, "colors": ["#ce1126", "#1f4fa0", "#ffd200"], "size": [0.8, 0.6, 1.8], "priority": 2 },
+    { "id": "open_gutter", "desc": "open concrete gutter along the street with slab bridges to each gate", "where": "street edges", "per100m": 100, "colors": ["#8f8c84", "#3f5a3a"], "size": [0.6, 1.0, 0.6], "priority": 2 },
+    { "id": "utility_pole", "desc": "concrete or steel pole with cable bundles", "where": "streets", "per100m": 3, "colors": ["#a8a69f", "#111111"], "size": [0.3, 0.3, 10.0], "priority": 2 },
+    { "id": "penjor", "desc": "tall curved bamboo pole with palm-leaf decoration (Bali)", "where": "Bali roadsides, Galungan", "per100m": 6, "colors": ["#d9c38a", "#9b8a4a"], "size": [0.3, 2.0, 8.0], "priority": 2 },
+    { "id": "shrine", "desc": "Bali house/temple shrine on a stone base with offerings, poleng checked cloth", "where": "Bali compounds, junctions, trees", "per100m": 2, "colors": ["#6e6a60", "#a0522d", "#111111", "#ffffff", "#d4a017"], "size": [1.0, 1.0, 2.2], "priority": 2 }
+  ],
+  "vehicles": {
+    "taxi": "#4fa3d9 light-blue sedans dominate in Jakarta; white/silver fleets", "bus": "TransJakarta-style BRT, angkot minivans in route colours",
+    "twoWheelers": 0.8, "iconic": ["angkot minivan", "blue bajaj", "becak", "ojek rider in green jacket", "gerobak cart"],
+    "plate": "white with black (private, since 2022; older black with white common), yellow (public transport), red (government); B 1234 XYZ"
+  },
+  "lively": [
+    { "id": "bird_cage", "desc": "songbird cages hung from poles and eaves", "where": "house fronts", "per100m": 2 },
+    { "id": "chicken", "desc": "chickens and fighting cocks in bell cages", "where": "kampungs, villages", "per100m": 1 },
+    { "id": "cat", "desc": "street cats", "where": "everywhere", "per100m": 1 },
+    { "id": "laundry_line", "desc": "laundry across alleys and on fences", "where": "gangs", "per100m": 5 },
+    { "id": "parking_attendant", "desc": "tukang parkir in orange vest with whistle", "where": "shop fronts, markets", "per100m": 0.5 },
+    { "id": "canang_offerings", "desc": "small palm-leaf offering trays on steps and pavements (Bali)", "where": "Bali doorsteps", "per100m": 6 }
+  ],
+  "groundFloor": { "shutters": 0.5, "awnings": 0.6, "grilles": 0.6, "notes": "Ruko shophouses with roller shutters and folding grilles; houses with tiled terraces and galvanised gates; warung awnings of tin or tarp." },
+  "palette": ["#c0603a", "#ede3cc", "#b7d7b0", "#a9c8e0", "#f2f0ea", "#b8b8b8", "#2e7d4f", "#1f7a46", "#ce1126", "#6e6a60"],
+  "flag": ["#ce1126", "#ffffff"],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Road_signs_in_Indonesia",
+    "https://en.wikipedia.org/wiki/Stop_sign",
+    "https://en.wikipedia.org/wiki/Balinese_script",
+    "https://en.wikipedia.org/wiki/Javanese_script",
+    "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Indonesia",
+    "https://en.wikipedia.org/wiki/Angkot",
+    "https://en.wikipedia.org/wiki/Warung",
+    "https://en.wikipedia.org/wiki/Penjor"
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "v": 1, "iso2": "IE", "name": "Ireland",
+  "languages": [
+    { "code": "ga", "name": "Irish", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "co-official" }
+  ],
+  "regions": [
+    { "name": "Donegal Gaeltacht", "bbox": [-8.55, 54.75, -7.9, 55.3], "languages": ["ga"], "bilingual": "none", "notes": "road and place signs Irish only (e.g. Gaoth Dobhair, An Clochán Liath)" },
+    { "name": "Connemara Gaeltacht", "bbox": [-10.2, 53.2, -9.0, 53.55], "languages": ["ga"], "bilingual": "none", "notes": "Irish-only signs: An Spidéal, An Cheathrú Rua; pubs named 'Tigh ...'" },
+    { "name": "Mayo Gaeltacht (Iorras)", "bbox": [-10.1, 54.0, -9.5, 54.35], "languages": ["ga"], "bilingual": "none", "notes": "Irish-only signs" },
+    { "name": "Corca Dhuibhne (Dingle peninsula)", "bbox": [-10.5, 52.05, -10.0, 52.3], "languages": ["ga"], "bilingual": "none", "notes": "Irish-only signs; Dingle = An Daingean" },
+    { "name": "Múscraí (Cork Gaeltacht)", "bbox": [-9.25, 51.85, -8.95, 52.0], "languages": ["ga"], "bilingual": "none", "notes": "Irish-only signs (Baile Bhuirne)" },
+    { "name": "An Rinn (Waterford Gaeltacht)", "bbox": [-7.65, 52.0, -7.55, 52.08], "languages": ["ga"], "bilingual": "none", "notes": "Irish-only signs" },
+    { "name": "Dublin City", "bbox": [-6.45, 53.2, -6.05, 53.45], "languages": ["ga", "en"], "bilingual": "stacked", "notes": "street plates cast iron, raised white letters on blue, Irish above English, postal district ('BAILE ÁTHA CLIATH 2 / DUBLIN 2'); older green-white enamel plates with Cló Gaelach Irish; Dublin Bus yellow-blue double-deckers, Luas trams" },
+    { "name": "South Dublin County", "bbox": [-6.55, 53.2, -6.25, 53.35], "languages": ["ga", "en"], "bilingual": "stacked", "notes": "street plates Moss Green RAL 6005 with white letters" }
+  ],
+  "bilingual": "stacked",
+  "numerals": "western",
+  "streetSign": {
+    "bg": "#1f4e9c", "fg": "#ffffff", "border": "#ffffff", "shape": "rect", "mount": "wall",
+    "pattern": "{name_ga}\n{name_en}", "prefixes": ["Sráid", "Bóthar", "Ascaill", "Lána", "Plás", "Cearnóg", "Céibh", "Ardán", "Garrán", "Páirc", "Cúirt"],
+    "suffixes": ["Street", "Road", "Avenue", "Lane", "Place", "Square", "Quay", "Terrace", "Grove", "Park", "Court", "Drive", "Close"],
+    "size": [0.9, 0.3],
+    "font": "Transport Medium capitals condensed to 62 %",
+    "notes": "Irish above English, same height and colour (South Dublin rule). Dublin City: raised white letters on blue, postal district; South Dublin: white on Moss Green RAL 6005 (#0f4336); old Dublin green-and-white enamel with Gaelic-script Irish. Irish name is often not a translation (Sráid Darmhagh = Durham Street). In Gaeltacht areas Irish only.",
+    "variants": [ { "name": "South Dublin / many councils green", "bg": "#0f4336", "fg": "#ffffff" }, { "name": "old Dublin enamel", "bg": "#ffffff", "fg": "#1f5c3a" } ],
+    "houseNumber": { "notes": "no standard plate: brass or painted numerals on doors and fanlights (colourful Georgian doors in Dublin); rural houses use names and Eircodes" }
+  },
+  "traffic": {
+    "convention": "uk", "stop": "STOP", "warning": "diamond", "speedUnit": "kmh",
+    "drivingSide": "left", "centreLine": "white", "crosswalk": "zebra-belisha",
+    "notes": "Warning signs are yellow diamonds with black border/symbol. Speed limits km/h with 'km/h' under the number. Yield sign 'YIELD' / 'GÉILL SLÍ'. Direction signs: Irish mixed-case oblique Transport above English upright capitals; national routes white on green with yellow N-number, regional/local black on white, motorway blue. Yellow broken hard-shoulder edge lines on national roads. Since March 2024 new crossings may use a blue pedestrian sign on fluorescent yellow-green board instead of Belisha beacons."
+  },
+  "shops": {
+    "density": 0.6,
+    "styles": ["hand-painted timber fascia", "gold serif letters on dark painted front", "lightbox convenience fascia", "pub hanging sign"],
+    "blade": 0.2, "neon": 0.03,
+    "colors": ["#1f4d36", "#8b1e2b", "#1a1a1a", "#1f3f7a", "#e0b13a", "#efe6cf"],
+    "notes": "Country towns: each shop front painted a different strong colour, family name in big letters ('J. Murphy', 'O'Connor's Bar & Lounge'), 'Grocery & Bar'. Pubs everywhere. Bookmakers and chippers. Green cross pharmacies. An Post green signage."
+  },
+  "vocab": {
+    "pharmacy": ["Cógaslann", "Pharmacy"], "bakery": ["Bácús", "Bakery"], "butcher": ["Búistéir", "Butchers"],
+    "restaurant": ["Bialann", "Restaurant"], "cafe": ["Caife", "Café"], "bar": ["Bar", "Lounge"],
+    "supermarket": ["Ollmhargadh", "Supermarket"], "convenience": ["Siopa", "Shop", "Newsagent"], "hotel": ["Óstán", "Hotel", "B&B"],
+    "bank": ["Banc", "Bank"], "atm": ["ATM"], "post": ["Oifig an Phoist", "Post Office", "An Post"], "police": ["Garda", "Garda Síochána"],
+    "hospital": ["Ospidéal", "Hospital"], "school": ["Scoil", "School"], "toilet": ["Leithris", "Toilets"],
+    "exit": ["Bealach Amach", "Exit"], "entrance": ["Bealach Isteach", "Entrance"], "open": ["Oscailte", "Open"], "closed": ["Dúnta", "Closed"],
+    "parking": ["Páirceáil", "Car Park"], "taxi": ["Tacsaí", "Taxi"], "bus_stop": ["Stad Bus", "Bus Stop"], "metro": ["Luas"],
+    "station": ["Stáisiún", "Station"], "market": ["Margadh", "Market"], "barber": ["Barbers"],
+    "hairdresser": ["Hair Salon"], "clothes": ["Fashion"], "shoes": ["Shoes"], "kiosk": ["Newsagent"],
+    "pub": ["Teach Tábhairne", "Bar", "Pub"], "fast_food": ["Chipper", "Fish & Chips", "Takeaway"], "laundry": ["Launderette"],
+    "phone_shop": ["Phone Repairs"], "car_repair": ["Garage", "NCT"], "fuel": ["Petrol", "Diesel"],
+    "mosque": ["Mosque"], "church": ["Séipéal", "Church"], "temple": [], "town_hall": ["Halla an Bhaile", "Town Hall"], "museum": ["Músaem", "Museum"],
+    "no_parking": ["Ná Páirceáil", "No Parking"], "one_way": ["Aon Treo", "One Way"], "sale": ["Sale"],
+    "for_rent": ["To Let"],
+    "yield": ["GÉILL SLÍ", "YIELD"], "city_centre": ["An Lár", "CITY CENTRE"], "slow": ["GO MALL", "SLOW"], "welcome": ["Fáilte"]
+  },
+  "translit": { "Baile Átha Cliath": "Dublin", "Corcaigh": "Cork", "Gaillimh": "Galway", "Luimneach": "Limerick", "Port Láirge": "Waterford", "An Daingean": "Dingle", "Cill Airne": "Killarney" },
+  "shopNames": ["O'Connor's Bar", "Murphy's Bar & Lounge", "The Riverside Tavern", "Tigh Mháire", "J. Kelly Grocery & Bar", "Doyle's Pharmacy", "Main Street Pharmacy", "Ryan's Butchers", "Walsh's Bakery", "The Corner Shop", "Paddy's Chipper", "Golden Dragon Takeaway", "Fitzgerald's Hardware", "Byrne's Newsagent", "Siopa an Phobail", "Caife na Cathrach", "Murray's Barbers", "Hair by Siobhán", "Quinn's Hotel", "Kennedy's Butchers", "Daly's Pub", "Brennan's Bakery", "McCarthy's Bar"],
+  "streetNames": ["Main Street", "Church Street", "Bridge Street", "Market Street", "Mill Street", "Castle Street", "Chapel Street", "Station Road", "Green Street", "The Square", "O'Connell Street", "Pearse Street", "Patrick Street", "John Street", "New Street", "Abbey Street", "Quay Street", "Sráid an Mhuilinn", "Bóthar na Trá", "An Phríomhshráid", "Sráid an Droichid"],
+  "brandsGeneric": ["green post box with harp", "green cross pharmacy", "yellow diamond warning sign", "blue lamp GARDA over station door", "Dublin Bus yellow-blue double-decker", "painted country pub front with gold letters"],
+  "props": [
+    { "id": "post_box", "desc": "green cast-iron pillar or wall box; old UK boxes keep VR/GR cypher, Free State ones 'SÉ', harp or 'P&T'", "where": "street corners, walls in villages", "per100m": 0.3, "colors": ["#00704a", "#1a1a1a", "#ffffff"], "size": [0.55, 0.55, 1.6], "priority": 1 },
+    { "id": "belisha_beacon", "desc": "amber globe on black-and-white pole at zebras, often with dual flashing amber lights; new crossings: blue pedestrian sign on fluorescent yellow-green board", "where": "zebra crossings", "per100m": 0.2, "colors": ["#ffb000", "#1a1a1a", "#ffffff", "#c6ff00", "#1f4e9c"], "size": [0.3, 0.3, 2.5], "priority": 1 },
+    { "id": "bus_stop_pole", "desc": "pole with 'Bus Stop / Stad Bus' flag and a timetable", "where": "bus routes", "per100m": 0.2, "colors": ["#f5c400", "#1f3f7a", "#ffffff"], "size": [0.4, 0.1, 2.6], "priority": 2 },
+    { "id": "shrine", "desc": "Marian grotto: blue-and-white Virgin statue in a stone niche with flowers", "where": "village edges, crossroads", "per100m": 0.03, "colors": ["#4f81bd", "#ffffff", "#8c8c8c"], "size": [1.5, 1.0, 2.5], "priority": 2 },
+    { "id": "street_lamp", "desc": "grey steel lamp columns; ornate cast-iron lamps in Dublin squares", "where": "every 30 m", "per100m": 3, "colors": ["#6d6d6d", "#1a1a1a"], "size": [0.25, 0.25, 7], "priority": 1 },
+    { "id": "bin", "desc": "wheelie bins (black, green, brown) at houses; council litter bins", "where": "residential fronts", "per100m": 3, "colors": ["#1a1a1a", "#2f6b2f", "#6b4a2b"], "size": [0.6, 0.7, 1.05], "priority": 2 },
+    { "id": "pharmacy_sign", "desc": "green cross LED sign", "where": "pharmacies", "per100m": 0.15, "colors": ["#00a651"], "size": [0.6, 0.1, 0.6], "priority": 2 },
+    { "id": "memorial", "desc": "stone Celtic high cross or 1916 memorial", "where": "town squares, graveyards", "per100m": 0.03, "colors": ["#9a9690"], "size": [1, 0.5, 3], "priority": 3 },
+    { "id": "flag_pole", "desc": "Irish tricolour on public buildings; GAA county flags on houses and poles in summer", "where": "public buildings, houses", "per100m": 0.2, "colors": ["#169b62", "#ffffff", "#ff883e"], "size": [0.1, 0.1, 6], "priority": 3 }
+  ],
+  "vehicles": {
+    "taxi": "any colour saloon or estate with yellow-and-blue 'TAXI' roof sign and licence number; SPSV door stickers",
+    "bus": "Dublin Bus yellow-and-blue double-deckers (newer TFI green-yellow livery); Bus Éireann red-white coaches; Luas trams in Dublin",
+    "twoWheelers": 0.02,
+    "iconic": ["Dublin double-decker bus", "Luas tram", "Garda car with Battenburg checks", "tractor with trailer on rural roads", "An Post green van"],
+    "plate": "white front and rear, EU band 'IRL', Irish county name across the top ('BAILE ÁTHA CLIATH'), format '241-D-12345'"
+  },
+  "lively": [
+    { "id": "potted_plants", "desc": "hanging baskets and flower boxes on pub fronts; Tidy Towns flower beds", "where": "town centres", "per100m": 2 },
+    { "id": "bunting", "desc": "GAA county-colour flags and bunting on houses and poles", "where": "villages in summer", "per100m": 1 },
+    { "id": "shop_display", "desc": "newspaper boards, buckets of flowers, hardware outside shops", "where": "main streets", "per100m": 1 },
+    { "id": "street_animals", "desc": "sheep on rural roads in the west, cattle", "where": "rural west", "per100m": 0.5 }
+  ],
+  "groundFloor": { "shutters": 0.1, "awnings": 0.1, "grilles": 0.03, "notes": "Rendered terraces painted strong colours with contrast trim; timber shop fronts in one colour with gold letters; Georgian brick with fanlights in Dublin; pebble-dash bungalows and stone walls in the countryside." },
+  "palette": ["#1f4d36", "#8b1e2b", "#8c3f2c", "#efe6cf", "#e0b13a", "#6fa6c9", "#00704a", "#4d5459"],
+  "flag": ["#169b62", "#ffffff", "#ff883e"],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Road_signs_in_Ireland",
+    "https://dublin.moderngov.co.uk/documents/s10673/Street%20nameplates.pdf",
+    "https://www.sdcc.ie/en/services/planning-building-control/bonds-taking-in-charge/completion/taking-in-charge-policy-standards/sdcc-tic-17-nameplate-specification.pdf",
+    "https://www.rte.ie/brainstorm/2025/0219/1497548-ireland-bilingual-street-signs-gaeilge-history-design/",
+    "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Ireland",
+    "https://en.wikipedia.org/wiki/Pillar_box"
+  ]
+}

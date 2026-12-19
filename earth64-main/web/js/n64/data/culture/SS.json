@@ -1,0 +1,409 @@
+{
+ "v": 1,
+ "iso2": "SS",
+ "name": "South Sudan",
+ "languages": [
+  {
+   "code": "en",
+   "name": "English",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "primary"
+  },
+  {
+   "code": "pga",
+   "name": "Juba Arabic",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "secondary"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Juba",
+   "bbox": [
+    31.5,
+    4.75,
+    31.7,
+    4.95
+   ],
+   "languages": [
+    "en"
+   ],
+   "bilingual": "none",
+   "notes": "English signs; boda bodas, rickshaws, NGO 4x4s; markets Konyo Konyo, Custom, Jebel"
+  }
+ ],
+ "bilingual": "none",
+ "numerals": "western",
+ "streetSign": {
+  "shape": "rect",
+  "mount": "pole",
+  "pattern": "{name} {suffix}",
+  "prefixes": [],
+  "suffixes": [
+   "Road",
+   "Street"
+  ],
+  "notes": "street signs nearly absent; no verified design"
+ },
+ "traffic": {
+  "convention": "vienna",
+  "stop": "STOP",
+  "warning": "triangle",
+  "speedUnit": "kmh",
+  "drivingSide": "right",
+  "centreLine": "white",
+  "crosswalk": "zebra",
+  "notes": "Right-hand traffic since 1973; English STOP; few signs; murram (laterite) roads with potholes beyond the paved trunks."
+ },
+ "shops": {
+  "density": 0.4,
+  "styles": [
+   "painted board",
+   "billboard",
+   "container shop",
+   "sheet-metal kiosk"
+  ],
+  "blade": 0.02,
+  "neon": 0.01,
+  "colors": [
+   "#ffffff",
+   "#d52b1e",
+   "#1f4e9c",
+   "#ffcc00"
+  ],
+  "notes": "English wording; many container and kiosk shops run by East African traders."
+ },
+ "vocab": {
+  "pharmacy": [
+   "Pharmacy"
+  ],
+  "bakery": [
+   "Bakery"
+  ],
+  "butcher": [
+   "Butchery"
+  ],
+  "restaurant": [
+   "Restaurant"
+  ],
+  "cafe": [
+   "Café"
+  ],
+  "bar": [
+   "Bar"
+  ],
+  "supermarket": [
+   "Supermarket"
+  ],
+  "convenience": [
+   "Shop",
+   "General Store"
+  ],
+  "hotel": [
+   "Hotel",
+   "Lodge"
+  ],
+  "bank": [
+   "Bank"
+  ],
+  "atm": [
+   "ATM"
+  ],
+  "post": [
+   "Post Office"
+  ],
+  "police": [
+   "Police"
+  ],
+  "hospital": [
+   "Hospital",
+   "Clinic"
+  ],
+  "school": [
+   "School",
+   "Primary School"
+  ],
+  "toilet": [
+   "Toilet"
+  ],
+  "exit": [
+   "Exit"
+  ],
+  "entrance": [
+   "Entrance"
+  ],
+  "open": [
+   "Open"
+  ],
+  "closed": [
+   "Closed"
+  ],
+  "parking": [
+   "Parking"
+  ],
+  "taxi": [
+   "Taxi"
+  ],
+  "bus_stop": [
+   "Bus Stop"
+  ],
+  "metro": [],
+  "station": [
+   "Bus Park"
+  ],
+  "market": [
+   "Market"
+  ],
+  "barber": [
+   "Barber"
+  ],
+  "hairdresser": [
+   "Saloon",
+   "Beauty Salon"
+  ],
+  "clothes": [
+   "Boutique"
+  ],
+  "shoes": [
+   "Shoes"
+  ],
+  "kiosk": [
+   "Kiosk"
+  ],
+  "pub": [
+   "Bar"
+  ],
+  "fast_food": [
+   "Fast Food"
+  ],
+  "laundry": [
+   "Dry Cleaner"
+  ],
+  "phone_shop": [
+   "Mobile Money",
+   "Phone Shop"
+  ],
+  "car_repair": [
+   "Garage"
+  ],
+  "fuel": [
+   "Petrol Station",
+   "Fuel Station"
+  ],
+  "mosque": [
+   "Mosque"
+  ],
+  "church": [
+   "Church",
+   "Cathedral"
+  ],
+  "temple": [],
+  "town_hall": [
+   "County Office"
+  ],
+  "museum": [
+   "Museum"
+  ],
+  "no_parking": [
+   "No Parking"
+  ],
+  "one_way": [
+   "One Way"
+  ],
+  "sale": [
+   "Sale"
+  ],
+  "for_rent": [
+   "For Rent"
+  ]
+ },
+ "shopNames": [
+  "Juba Pharmacy",
+  "New Sudan Pharmacy",
+  "Konyo Konyo General Store",
+  "Unity Restaurant",
+  "Nile Lodge",
+  "Jebel Supermarket",
+  "Hope Mobile Money",
+  "Bright Star Saloon",
+  "Equatoria Hardware",
+  "Peace Garage",
+  "Mama Grace Restaurant",
+  "Freedom Bar"
+ ],
+ "streetNames": [
+  "Airport Road",
+  "Ministries Road",
+  "Hai Malakal Road",
+  "Juba-Nimule Road",
+  "Yei Road",
+  "Bilpam Road",
+  "Market Street",
+  "Hospital Road",
+  "Gudele Road",
+  "Munuki Road"
+ ],
+ "brandsGeneric": [
+  "bank roadside sign with arrow",
+  "mobile money painted kiosk",
+  "NGO logo on white 4x4"
+ ],
+ "props": [
+  {
+   "id": "container_shop",
+   "desc": "shipping container used as a shop or phone-credit stand",
+   "where": "main roads, markets",
+   "per100m": 0.5,
+   "colors": [
+    "#c0392b",
+    "#2a6fd6"
+   ],
+   "size": [
+    6,
+    2.4,
+    2.6
+   ],
+   "priority": 2
+  },
+  {
+   "id": "umbrella_stall",
+   "desc": "table under a big parasol selling phone credit, snacks or cigarettes",
+   "where": "junctions, markets",
+   "per100m": 2,
+   "colors": [
+    "#ffcc00",
+    "#d52b1e"
+   ],
+   "size": [
+    2.0,
+    2.0,
+    2.2
+   ],
+   "priority": 1
+  },
+  {
+   "id": "wire_tangle",
+   "desc": "wooden or concrete poles with loose cable bundles",
+   "where": "everywhere in town",
+   "per100m": 2.5,
+   "colors": [
+    "#6e6e66",
+    "#1a1a1a"
+   ],
+   "size": [
+    0.3,
+    0.3,
+    9
+   ],
+   "priority": 1
+  },
+  {
+   "id": "generator",
+   "desc": "diesel generator by shops and compounds",
+   "where": "shopfronts, compounds",
+   "per100m": 0.8,
+   "colors": [
+    "#2a6f3a",
+    "#555555"
+   ],
+   "size": [
+    1.5,
+    0.8,
+    1.1
+   ],
+   "priority": 2
+  },
+  {
+   "id": "security_booth",
+   "desc": "guard hut at compound gates, walls with razor wire",
+   "where": "NGO and government compounds",
+   "per100m": 0.3,
+   "colors": [
+    "#d0c8b0"
+   ],
+   "size": [
+    1.5,
+    1.5,
+    2.4
+   ],
+   "priority": 2
+  },
+  {
+   "id": "water_tank",
+   "desc": "water tanker trucks and plastic tanks",
+   "where": "residential streets",
+   "per100m": 0.5,
+   "colors": [
+    "#2a6fd6",
+    "#1a1a1a"
+   ],
+   "size": [
+    1.2,
+    1.2,
+    1.5
+   ],
+   "priority": 3
+  }
+ ],
+ "vehicles": {
+  "bus": "shared minibuses (some painted yellow, not a verified rule)",
+  "twoWheelers": 0.5,
+  "iconic": [
+   "boda boda motorbike taxis",
+   "auto-rickshaws",
+   "white NGO/UN Land Cruisers",
+   "water tanker trucks"
+  ],
+  "plate": "black on white, front and rear; separate taxi plates since 2007; format undocumented"
+ },
+ "lively": [
+  {
+   "id": "street_animals",
+   "desc": "long-horned cattle and goats in town",
+   "where": "outskirts, open ground",
+   "per100m": 1.5
+  },
+  {
+   "id": "parked_scooters",
+   "desc": "boda boda stands",
+   "where": "junctions, markets",
+   "per100m": 4
+  },
+  {
+   "id": "market_crowd",
+   "desc": "stalls under tarps",
+   "where": "markets",
+   "per100m": 8
+  }
+ ],
+ "groundFloor": {
+  "shutters": 0.3,
+  "awnings": 0.2,
+  "grilles": 0.3,
+  "notes": "Single-storey block or mud buildings with corrugated roofs, containers, tukul round huts with conical thatch; walled compounds with razor wire."
+ },
+ "palette": [
+  "#a8552d",
+  "#cdb38a",
+  "#8c8c86",
+  "#b69a5e",
+  "#4e7a3a"
+ ],
+ "flag": [
+  "#000000",
+  "#ffffff",
+  "#da121a",
+  "#078930",
+  "#0f47af",
+  "#fcdd09"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Languages_of_South_Sudan",
+  "https://en.wikipedia.org/wiki/Juba_Arabic",
+  "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_South_Sudan",
+  "https://eyeradio.org/ces-wants-rickshaws-bikes-operation-managed-to-avoid-jams/",
+  "https://commons.wikimedia.org/wiki/Category:Signs_in_Juba"
+ ]
+}

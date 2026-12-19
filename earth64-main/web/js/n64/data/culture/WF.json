@@ -1,0 +1,241 @@
+{
+ "v": 1,
+ "iso2": "WF",
+ "name": "Wallis and Futuna",
+ "languages": [
+  {
+   "code": "fr",
+   "name": "French",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "primary"
+  },
+  {
+   "code": "wls",
+   "name": "Wallisian",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "secondary"
+  }
+ ],
+ "scripts": [
+  "Latn"
+ ],
+ "bilingual": "none",
+ "numerals": "western",
+ "streetSign": {
+  "bg": "#1f3f8a",
+  "fg": "#ffffff",
+  "border": "#ffffff",
+  "shape": "rect",
+  "mount": "wall",
+  "pattern": "{prefix} {name}",
+  "prefixes": [
+   "Rue",
+   "Avenue",
+   "Boulevard",
+   "Route"
+  ],
+  "suffixes": [],
+  "notes": "French-style; outside towns few signs."
+ },
+ "traffic": {
+  "convention": "vienna",
+  "stop": "STOP",
+  "warning": "triangle",
+  "speedUnit": "kmh",
+  "drivingSide": "right",
+  "centreLine": "white",
+  "crosswalk": "zebra",
+  "notes": "French Vienna signs. "
+ },
+ "shops": {
+  "density": 0.4,
+  "styles": [
+   "painted fascia",
+   "lightbox"
+  ],
+  "blade": 0.1,
+  "neon": 0.02,
+  "colors": [
+   "#ef4135",
+   "#ffffff",
+   "#0055a4",
+   "#ffffff"
+  ]
+ },
+ "vocab": {
+  "pharmacy": [
+   "Pharmacie"
+  ],
+  "bakery": [
+   "Boulangerie"
+  ],
+  "restaurant": [
+   "Restaurant"
+  ],
+  "supermarket": [
+   "Supermarché"
+  ],
+  "convenience": [
+   "Magasin",
+   "Libre-service"
+  ],
+  "bank": [
+   "Banque"
+  ],
+  "post": [
+   "Poste",
+   "OPT"
+  ],
+  "police": [
+   "Gendarmerie"
+  ],
+  "hospital": [
+   "Hôpital"
+  ],
+  "school": [
+   "École"
+  ],
+  "toilet": [
+   "Toilettes"
+  ],
+  "town_hall": [
+   "Mairie"
+  ],
+  "church": [
+   "Église"
+  ],
+  "open": [
+   "Ouvert"
+  ],
+  "closed": [
+   "Fermé"
+  ],
+  "parking": [
+   "Parking"
+  ],
+  "market": [
+   "Marché"
+  ]
+ },
+ "shopNames": [
+  "Pharmacie de la Mairie",
+  "Boulangerie du Port",
+  "Magasin Chin Lee",
+  "Snack Chez Mimi",
+  "Libre-service du Lagon",
+  "Quincaillerie Centrale",
+  "Snack La Baie"
+ ],
+ "streetNames": [
+  "Rue du Général de Gaulle",
+  "Avenue du Maréchal Foch",
+  "Rue de Sébastopol",
+  "Rue des Écoles",
+  "Route de Ceinture",
+  "Rue Jeanne d'Arc"
+ ],
+ "props": [
+  {
+   "id": "street_name_post",
+   "desc": "French blue enamel 'Rue …' plaque",
+   "where": "corners (Papeete, Nouméa)",
+   "per100m": 1,
+   "colors": [
+    "#1f3f8a",
+    "#ffffff"
+   ],
+   "size": [
+    0.6,
+    0.02,
+    0.25
+   ],
+   "priority": 2
+  },
+  {
+   "id": "church",
+   "desc": "large church with a bell tower, white or pastel",
+   "where": "every village",
+   "per100m": 0.2,
+   "colors": [
+    "#ffffff"
+   ],
+   "size": [
+    12,
+    25,
+    15
+   ],
+   "priority": 1
+  },
+  {
+   "id": "food_stall",
+   "desc": "roadside produce stall: timber table under an iron or thatch roof with coconuts, taro, bananas",
+   "where": "roadsides",
+   "per100m": 0.8,
+   "colors": [
+    "#8b5a2b",
+    "#2e7d32",
+    "#f2c14e"
+   ],
+   "size": [
+    2,
+    1.2,
+    2.2
+   ],
+   "priority": 1
+  }
+ ],
+ "vehicles": {
+  "taxi": "white cars with roof 'TAXI'",
+  "bus": "minibuses",
+  "twoWheelers": 0.15,
+  "iconic": [
+   "Peugeot/Renault cars",
+   "pickup"
+  ],
+  "plate": "French-style plates (unverified details)"
+ },
+ "lively": [
+  {
+   "id": "chicken",
+   "desc": "free-range chickens",
+   "where": "village roads",
+   "per100m": 3
+  },
+  {
+   "id": "street_dog",
+   "desc": "village dogs",
+   "where": "everywhere",
+   "per100m": 1.5
+  },
+  {
+   "id": "palm_tree",
+   "desc": "coconut palms",
+   "where": "everywhere",
+   "per100m": 6
+  }
+ ],
+ "groundFloor": {
+  "shutters": 0.3,
+  "awnings": 0.4,
+  "grilles": 0.2,
+  "notes": "Concrete with iron roofs; French-style shops in towns."
+ },
+ "palette": [
+  "#ef4135",
+  "#ffffff",
+  "#0055a4",
+  "#2ec4d6",
+  "#2e7d32",
+  "#f4f1e8"
+ ],
+ "flag": [
+  "#ef4135",
+  "#ffffff",
+  "#0055a4"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Wallis_and_Futuna"
+ ]
+}

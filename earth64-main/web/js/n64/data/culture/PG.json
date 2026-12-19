@@ -1,0 +1,309 @@
+{
+ "v": 1,
+ "iso2": "PG",
+ "name": "Papua New Guinea",
+ "languages": [
+  {
+   "code": "tpi",
+   "name": "Tok Pisin",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "primary"
+  },
+  {
+   "code": "en",
+   "name": "English",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "co-official"
+  },
+  {
+   "code": "ho",
+   "name": "Hiri Motu",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "co-official"
+  }
+ ],
+ "scripts": [
+  "Latn"
+ ],
+ "bilingual": "separate-signs",
+ "numerals": "western",
+ "streetSign": {
+  "shape": "rect",
+  "mount": "pole",
+  "pattern": "{name} {suffix}",
+  "prefixes": [],
+  "suffixes": [
+   "Street",
+   "Road",
+   "Drive",
+   "Avenue"
+  ],
+  "notes": "Port Moresby and Lae have English street names; few signs elsewhere."
+ },
+ "traffic": {
+  "convention": "australia-nz",
+  "stop": "STOP",
+  "warning": "diamond",
+  "speedUnit": "kmh",
+  "drivingSide": "left",
+  "centreLine": "white",
+  "crosswalk": "zebra",
+  "notes": "Australian-style signs, sparse. Public notices often in Tok Pisin (e.g. 'Tambu' = forbidden); 'No betel nut' notices common."
+ },
+ "shops": {
+  "density": 0.4,
+  "styles": [
+   "hand-painted board",
+   "painted wall",
+   "steel cage storefront"
+  ],
+  "blade": 0.0,
+  "neon": 0.0,
+  "colors": [
+   "#ce1126",
+   "#fcd116",
+   "#000000",
+   "#1d4ed8"
+  ]
+ },
+ "vocab": {
+  "hospital": [
+   "Haus Sik",
+   "Hospital"
+  ],
+  "church": [
+   "Haus Lotu",
+   "Church"
+  ],
+  "convenience": [
+   "Stoa",
+   "Store",
+   "Trade Store"
+  ],
+  "market": [
+   "Maket",
+   "Market"
+  ],
+  "school": [
+   "Skul",
+   "School"
+  ],
+  "police": [
+   "Polis",
+   "Police"
+  ],
+  "bank": [
+   "Haus Moni",
+   "Bank"
+  ],
+  "fast_food": [
+   "Kai Bar"
+  ],
+  "toilet": [
+   "Toilet"
+  ],
+  "no_entry": [
+   "Tambu"
+  ],
+  "bus_stop": [
+   "Bus Stop"
+  ]
+ },
+ "shopNames": [
+  "Wantok Trade Store",
+  "Highlands Kai Bar",
+  "Boroko Supermarket",
+  "Sepik Trading",
+  "Moresby Hardware",
+  "Lae Fresh Market",
+  "Kumul Store",
+  "Paradise Kai Bar",
+  "Bilum Corner"
+ ],
+ "streetNames": [
+  "Waigani Drive",
+  "Champion Parade",
+  "Douglas Street",
+  "Hubert Murray Highway",
+  "Okuk Highway",
+  "Independence Drive",
+  "Spring Garden Road"
+ ],
+ "brandsGeneric": [
+  "Kai Bar takeaway sign",
+  "trade store with steel cage front"
+ ],
+ "props": [
+  {
+   "id": "security_fence",
+   "desc": "razor-wire topped steel or chain-link fence with a guard hut",
+   "where": "shops, compounds",
+   "per100m": 8,
+   "colors": [
+    "#9e9e9e",
+    "#3a3a3a"
+   ],
+   "size": [
+    3,
+    0.1,
+    2.8
+   ],
+   "priority": 1
+  },
+  {
+   "id": "betel_stall",
+   "desc": "small table of buai (betel nut), daka and lime sold by the roadside, red spit stains on ground",
+   "where": "roadsides, markets",
+   "per100m": 2,
+   "colors": [
+    "#2e7d32",
+    "#c1121f",
+    "#8b5a2b"
+   ],
+   "size": [
+    1,
+    0.6,
+    0.8
+   ],
+   "priority": 1
+  },
+  {
+   "id": "market_tarp",
+   "desc": "market with umbrellas and tarps over produce on the ground",
+   "where": "town markets",
+   "per100m": 1,
+   "colors": [
+    "#1d4ed8",
+    "#c1121f",
+    "#fcd116"
+   ],
+   "size": [
+    3,
+    3,
+    2.2
+   ],
+   "priority": 2
+  },
+  {
+   "id": "food_stall",
+   "desc": "roadside produce stall: timber table under an iron or thatch roof with coconuts, taro, bananas",
+   "where": "roadsides",
+   "per100m": 0.8,
+   "colors": [
+    "#8b5a2b",
+    "#2e7d32",
+    "#f2c14e"
+   ],
+   "size": [
+    2,
+    1.2,
+    2.2
+   ],
+   "priority": 1
+  },
+  {
+   "id": "rain_tank",
+   "desc": "poly or concrete water tank beside houses",
+   "where": "houses",
+   "per100m": 2,
+   "colors": [
+    "#2f5e3a",
+    "#1f2a44",
+    "#c0c0c0"
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "priority": 2
+  },
+  {
+   "id": "utility_pole",
+   "desc": "wooden power pole with few wires",
+   "where": "roadside",
+   "per100m": 2,
+   "colors": [
+    "#7d7064"
+   ],
+   "size": [
+    0.3,
+    0.3,
+    9
+   ],
+   "priority": 2
+  }
+ ],
+ "vehicles": {
+  "taxi": "white sedans",
+  "bus": "PMV (public motor vehicle) Toyota Coaster minibuses and Hiace vans, open-tray trucks carrying people",
+  "twoWheelers": 0.02,
+  "iconic": [
+   "PMV Coaster bus",
+   "Toyota Land Cruiser 10-seater",
+   "Hilux with passengers in the tray"
+  ],
+  "plate": "unverified"
+ },
+ "lively": [
+  {
+   "id": "chicken",
+   "desc": "free-range chickens",
+   "where": "village roads",
+   "per100m": 3
+  },
+  {
+   "id": "street_dog",
+   "desc": "village dogs",
+   "where": "everywhere",
+   "per100m": 1.5
+  },
+  {
+   "id": "palm_tree",
+   "desc": "coconut palms",
+   "where": "everywhere",
+   "per100m": 6
+  },
+  {
+   "id": "betel_stains",
+   "desc": "red betel-nut spit stains on pavements and walls",
+   "where": "towns",
+   "per100m": 10
+  },
+  {
+   "id": "bilum",
+   "desc": "people carrying string bilum bags",
+   "where": "markets",
+   "per100m": 4
+  }
+ ],
+ "groundFloor": {
+  "shutters": 0.3,
+  "awnings": 0.3,
+  "grilles": 0.7,
+  "notes": "Steel cages and mesh on shopfronts; razor wire; stilt houses in villages and over water (Hanuabada)."
+ },
+ "palette": [
+  "#ce1126",
+  "#fcd116",
+  "#000000",
+  "#2e7d32",
+  "#8b5a2b",
+  "#9e9e9e"
+ ],
+ "flag": [
+  "#ce1126",
+  "#000000",
+  "#fcd116",
+  "#ffffff"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Tok_Pisin",
+  "https://en.wikipedia.org/wiki/Betel_nut_chewing",
+  "https://en.wikipedia.org/wiki/Transport_in_Papua_New_Guinea",
+  "https://en.wikipedia.org/wiki/Hanuabada"
+ ]
+}

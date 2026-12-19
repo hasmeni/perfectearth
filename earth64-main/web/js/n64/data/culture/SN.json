@@ -1,0 +1,91 @@
+{
+  "v": 1, "iso2": "SN", "name": "Senegal",
+  "languages": [
+    { "code": "fr", "name": "French", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "wo", "name": "Wolof", "script": "Latn", "dir": "ltr", "role": "secondary", "notes": "hand-painted boards, car rapides, shop names; needs ñ ŋ ë à é ó" },
+    { "code": "ar", "name": "Arabic", "script": "Arab", "dir": "rtl", "role": "secondary", "notes": "mosques, daaras, pious formulas" }
+  ],
+  "regions": [
+    { "name": "Dakar peninsula", "bbox": [-17.55, 14.6, -17.2, 14.9], "languages": ["fr", "wo"], "bilingual": "none", "notes": "blue addressing plates with neighbourhood, street and code (PE-44); yellow-black taxis, blue-yellow car rapides; Plateau colonial arcades; sand streets in Pikine/Guédiawaye" },
+    { "name": "Touba and Diourbel (Mouride heartland)", "bbox": [-16.3, 14.5, -15.6, 15.0], "languages": ["fr", "wo", "ar"], "bilingual": "none", "notes": "Great Mosque of Touba, Bamba portraits everywhere, very pious shop names; sand streets, horse carts" },
+    { "name": "Saint-Louis island", "bbox": [-16.52, 16.0, -16.49, 16.05], "languages": ["fr", "wo"], "bilingual": "none", "notes": "colonial two-storey houses with wooden balconies, pastel lime wash, painted pirogues at Guet Ndar" },
+    { "name": "Casamance", "bbox": [-16.8, 12.3, -14.5, 13.1], "languages": ["fr", "dyo", "mnk"], "bilingual": "none", "notes": "green and wet: rice fields, mango and palm trees, thatched impluvium houses, Diola names, more churches" },
+    { "name": "Senegal river valley and east", "bbox": [-16.0, 13.0, -11.3, 16.7], "languages": ["fr", "ff", "ar"], "bilingual": "none", "notes": "Sahel fabric (sahel_markets.md), Pulaar names, banco villages" }
+  ],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": {
+    "bg": "#1f4e9c", "shape": "rect", "mount": "wall",
+    "pattern": "{prefix} {name}", "prefixes": ["Rue", "Avenue", "Boulevard", "Place", "Allées", "Corniche", "Route de"], "suffixes": [],
+    "notes": "Enamel blue plates at intersections (addressing programme since 2008), three lines: neighbourhood ('Point E'), street ('Rue de Saint-Louis' or 'Rue 12'), code in brackets '(PE-44)'. Lettering colour not stated in sources. On walls or posts at corners.",
+    "houseNumber": { "bg": "#1f4e9c", "shape": "rect", "notes": "enamel numbers from the same programme; painted on walls elsewhere" }
+  },
+  "traffic": {
+    "convention": "vienna", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh",
+    "drivingSide": "right", "centreLine": "white", "crosswalk": "zebra",
+    "notes": "French-style signs and supplementary plates; roundabouts with monuments in Dakar; BRT bus lanes and TER stations (2020s); suburbs on sand with no markings and horse carts."
+  },
+  "shops": {
+    "density": 0.7,
+    "styles": ["painted wall", "painted board", "operator-painted shopfront", "lightbox (pharmacy, bank)", "vinyl banner"],
+    "blade": 0.05, "neon": 0.01,
+    "colors": ["#ff7900", "#1dc4ff", "#00853f", "#ffffff", "#f7c600", "#111111"],
+    "notes": "Sufi imagery (Bamba portraits) on boards and walls; orange operator shopfronts; light-blue mobile-money agent boards."
+  },
+  "vocab": {
+    "pharmacy": ["Pharmacie"], "bakery": ["Boulangerie"], "butcher": ["Boucherie", "Dibiterie"],
+    "restaurant": ["Restaurant", "Gargote"], "cafe": ["Café Touba", "Tangana"], "bar": ["Bar"],
+    "supermarket": ["Supermarché"], "convenience": ["Boutique", "Alimentation"], "hotel": ["Hôtel", "Auberge", "Résidence"],
+    "bank": ["Banque"], "atm": ["Distributeur", "GAB"], "post": ["La Poste"], "police": ["Commissariat", "Police", "Gendarmerie"],
+    "hospital": ["Hôpital", "Clinique", "Centre de santé", "Poste de santé"], "school": ["École", "Lycée", "Daara"],
+    "toilet": ["Toilettes"], "exit": ["Sortie"], "entrance": ["Entrée"], "open": ["Ouvert"], "closed": ["Fermé"],
+    "parking": ["Parking"], "taxi": ["Taxi"], "bus_stop": ["Arrêt"], "metro": ["TER", "BRT"], "station": ["Gare", "Gare routière"],
+    "market": ["Marché"], "barber": ["Salon de coiffure", "Coiffure Hommes"], "hairdresser": ["Coiffure Dames", "Salon de beauté"],
+    "clothes": ["Couture", "Prêt-à-porter"], "shoes": ["Chaussures"], "kiosk": ["Kiosque", "Tangana"], "pub": ["Bar"],
+    "fast_food": ["Fast-Food", "Chawarma", "Dibiterie"], "laundry": ["Pressing"], "phone_shop": ["Multiservices", "Transfert d'argent", "Télécentre"],
+    "car_repair": ["Garage", "Mécanique", "Vulcanisation"], "fuel": ["Station"], "mosque": ["Mosquée"], "church": ["Église", "Paroisse"],
+    "temple": [], "town_hall": ["Mairie", "Hôtel de ville"], "museum": ["Musée"], "no_parking": ["Stationnement interdit"],
+    "one_way": ["Sens unique"], "sale": ["Soldes", "Promo"], "for_rent": ["À louer"]
+  },
+  "shopNames": ["Boutique Serigne Touba", "Boutique Diallo", "Alimentation Baye Fall", "Dibiterie Chez Mbaye", "Quincaillerie Ndiaye et Frères", "Pharmacie Teranga", "Boulangerie Jàmm", "Tangana Chez Pape", "Café Touba Keur Serigne", "Salon de coiffure Ndeye Fatou", "Couture Thiam", "Multiservices Keur Massar", "Restaurant Le Teranga", "Pressing Alhamdoulillah", "Fast-Food Chawarma Beyrouth", "Garage Mbaye et Fils", "Keur Yaye Restaurant", "Boutique Bou Ndaw", "Vulcanisation Touba", "Auberge Jërëjëf"],
+  "streetNames": ["Avenue Cheikh Anta Diop", "Avenue Blaise Diagne", "Avenue Lamine Guèye", "Boulevard du Général de Gaulle", "Avenue Léopold Sédar Senghor", "Rue de Saint-Louis", "Rue 10", "Rue 12", "Rue 22", "Corniche Ouest", "Route de Ouakam", "Route de Rufisque", "Allées du Centenaire", "Avenue Bourguiba", "Rue Carnot", "Rue Moussé Diop", "Place de l'Indépendance", "Rue Félix Faure", "Avenue Malick Sy", "Rue Lat Dior"],
+  "brandsGeneric": ["blue-yellow car rapide with eyes and 'ALHAMDOULILAH'", "yellow-black taxi", "black-and-white Bamba portrait mural", "orange operator shopfront", "light-blue mobile-money board", "blue enamel addressing plate with code (PE-44)", "green cross pharmacy lightbox"],
+  "props": [
+    { "id": "tea_stall", "desc": "attaya: charcoal brazier, small enamel teapot and a tray of glasses on a mat or bench, men sitting around", "where": "outside shops, corners, all day", "per100m": 2, "colors": ["#2f6fb5", "#c0c0c0", "#6b4a2b"], "size": [0.6, 0.4, 0.3], "priority": 1 },
+    { "id": "street_vendor_cart", "desc": "Café Touba seller: pushcart or table with big aluminium kettles and plastic cups", "where": "bus stops, corners, mornings", "per100m": 1, "colors": ["#c0c0c0", "#ffffff"], "size": [1.2, 0.6, 1.0], "priority": 1 },
+    { "id": "kiosk", "desc": "tangana breakfast shack or small painted wooden kiosk with a bench", "where": "corners, near markets", "per100m": 1, "colors": ["#2f6fb5", "#f7c600", "#00853f"], "size": [2.5, 1.5, 2.3], "priority": 2 },
+    { "id": "umbrella_stall", "desc": "credit / mobile-money table under an orange or light-blue umbrella", "where": "junctions, markets", "per100m": 2, "colors": ["#ff7900", "#1dc4ff"], "size": [2.0, 2.0, 2.2], "priority": 1 },
+    { "id": "phone_credit_kiosk", "desc": "shop or kiosk painted entirely in the orange operator's colours or with a light-blue agent board", "where": "every block", "per100m": 1, "colors": ["#ff7900", "#1dc4ff", "#ffffff"], "size": [2.5, 2.0, 2.6], "priority": 2 },
+    { "id": "market_stall", "desc": "wooden stall with tin or tarp roof (Sandaga, HLM, Tilène markets), cloth and fruit", "where": "markets", "per100m": 3, "colors": ["#6b4a2b", "#b8bcbf"], "size": [2.5, 2.0, 2.3], "priority": 2 },
+    { "id": "water_sachet_seller", "desc": "seller with a cool box of 'eau en sachet' and bissap/bouye juice bags", "where": "bus stops, traffic", "per100m": 1, "colors": ["#1f5aa6", "#c8102e"], "size": [0.6, 0.4, 0.4], "priority": 3 },
+    { "id": "utility_pole", "desc": "concrete poles with cable bundles", "where": "all streets", "per100m": 2.5, "colors": ["#8f8f8a"], "size": [0.3, 0.3, 9], "priority": 2 }
+  ],
+  "vehicles": {
+    "taxi": "#f7c600 yellow and #111111 black (some blue-yellow), old saloons with painted slogans; shared 'clando' cars in suburbs",
+    "bus": "car rapide (Renault/Saviem SG2) blue #1f6fb5 and yellow #ffd200 with hand-painted Sufi images, eyes and 'ALHAMDOULILAH'; white Ndiaga Ndiaye Mercedes 508D; blue-and-white Tata (AFTU) buses; Dakar Dem Dikk buses; BRT",
+    "twoWheelers": 0.15,
+    "iconic": ["car rapide", "Ndiaga Ndiaye", "yellow-black taxi", "horse carts (charrettes)", "painted fishing pirogues", "Peugeot 505 sept-place bush taxis"],
+    "plate": "since 2019 black on white with blue strip, flag and 'SN', 'AA-123-BC' + region/department code; old plates white on blue 'DK-1234-A'"
+  },
+  "lively": [
+    { "id": "street_animals", "desc": "sheep and goats in sand streets and on rooftops (many before Tabaski), horse carts", "where": "suburbs, towns, villages", "per100m": 2 },
+    { "id": "graffiti", "desc": "painted Sufi portraits (Cheikh Ahmadou Bamba in white, Baye Fall figures) and Dakar street-art murals", "where": "walls, shop boards", "per100m": 1.5 },
+    { "id": "hand_painted_signs", "desc": "painted boutique, dibiterie and salon boards with Wolof names", "where": "every street", "per100m": 3 },
+    { "id": "plastic_chairs", "desc": "benches and plastic chairs round the attaya set outside shops", "where": "corners", "per100m": 2 },
+    { "id": "market_crowd", "desc": "Sandaga, HLM and Colobane markets with cloth, wax print, electronics", "where": "markets", "per100m": 10 },
+    { "id": "posters", "desc": "laamb (wrestling) posters, religious event posters (Magal), election posters", "where": "walls", "per100m": 2 }
+  ],
+  "groundFloor": { "shutters": 0.5, "awnings": 0.25, "grilles": 0.5, "notes": "Concrete buildings painted ochre, sand or white, steel shutters, unfinished upper floors; Plateau colonial arcades; Saint-Louis wooden balconies; boutiques with a counter and grille open to the street." },
+  "palette": ["#d9c29a", "#c8873a", "#efe9dc", "#f7c600", "#111111", "#1f6fb5", "#ffd200", "#d98b7a"],
+  "flag": ["#00853f", "#fdef42", "#e31b23"],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Senegal",
+    "https://en.wikipedia.org/wiki/Transport_in_Senegal",
+    "https://en.wikipedia.org/wiki/Ndiaga_Ndiaye",
+    "https://en.wikipedia.org/wiki/Car_rapide",
+    "http://dakarbus.blogspot.com/p/dakar-transportation-guide.html",
+    "https://wiki.openstreetmap.org/wiki/FR:WikiProject_S%C3%A9n%C3%A9gal/Conventions_de_marquage_des_rues",
+    "https://girod-group.co.uk/portfolio/plans-adressage-email-afrique/",
+    "https://fr.allafrica.com/stories/200508020600.html"
+  ]
+}

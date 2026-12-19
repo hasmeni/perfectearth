@@ -1,0 +1,239 @@
+{
+ "v": 1,
+ "iso2": "SB",
+ "name": "Solomon Islands",
+ "languages": [
+  {
+   "code": "en",
+   "name": "English",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "primary"
+  },
+  {
+   "code": "pis",
+   "name": "Solomons Pijin",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "secondary"
+  }
+ ],
+ "scripts": [
+  "Latn"
+ ],
+ "bilingual": "none",
+ "numerals": "western",
+ "streetSign": {
+  "shape": "rect",
+  "mount": "pole",
+  "pattern": "{name}",
+  "prefixes": [],
+  "suffixes": [
+   "Road",
+   "Street",
+   "Highway"
+  ],
+  "notes": "Honiara has few signed streets; Mendana Avenue and Kukum Highway."
+ },
+ "traffic": {
+  "convention": "uk-derived",
+  "stop": "STOP",
+  "warning": "triangle",
+  "speedUnit": "kmh",
+  "drivingSide": "left",
+  "centreLine": "white",
+  "crosswalk": "zebra",
+  "notes": "Very few signs."
+ },
+ "shops": {
+  "density": 0.4,
+  "styles": [
+   "painted board",
+   "steel cage storefront"
+  ],
+  "blade": 0.0,
+  "neon": 0.0,
+  "colors": [
+   "#0051ba",
+   "#215b33",
+   "#fcd116"
+  ]
+ },
+ "vocab": {
+  "convenience": [
+   "Store",
+   "Stoa"
+  ],
+  "market": [
+   "Market",
+   "Maket"
+  ],
+  "hospital": [
+   "Hospital"
+  ],
+  "church": [
+   "Church"
+  ],
+  "police": [
+   "Police"
+  ]
+ },
+ "shopNames": [
+  "Honiara Central Store",
+  "Point Cruz Trading",
+  "Kukum Kai Bar",
+  "Guadalcanal Hardware",
+  "Malaita Store"
+ ],
+ "streetNames": [
+  "Mendana Avenue",
+  "Kukum Highway",
+  "Hibiscus Avenue",
+  "Point Cruz Road",
+  "Chinatown Street"
+ ],
+ "props": [
+  {
+   "id": "betel_stall",
+   "desc": "betel nut sellers on tables, red spit stains",
+   "where": "roadsides",
+   "per100m": 2,
+   "colors": [
+    "#2e7d32",
+    "#c1121f"
+   ],
+   "size": [
+    1,
+    0.6,
+    0.8
+   ],
+   "priority": 1
+  },
+  {
+   "id": "leaf_house",
+   "desc": "sago-palm leaf house on stilts",
+   "where": "villages",
+   "per100m": 1.5,
+   "colors": [
+    "#b08d57",
+    "#6b4f2a"
+   ],
+   "size": [
+    6,
+    5,
+    4
+   ],
+   "priority": 1
+  },
+  {
+   "id": "food_stall",
+   "desc": "roadside produce stall: timber table under an iron or thatch roof with coconuts, taro, bananas",
+   "where": "roadsides",
+   "per100m": 0.8,
+   "colors": [
+    "#8b5a2b",
+    "#2e7d32",
+    "#f2c14e"
+   ],
+   "size": [
+    2,
+    1.2,
+    2.2
+   ],
+   "priority": 1
+  },
+  {
+   "id": "rain_tank",
+   "desc": "poly or concrete water tank beside houses",
+   "where": "houses",
+   "per100m": 2,
+   "colors": [
+    "#2f5e3a",
+    "#1f2a44",
+    "#c0c0c0"
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "priority": 2
+  },
+  {
+   "id": "church",
+   "desc": "large church with a bell tower, white or pastel",
+   "where": "every village",
+   "per100m": 0.2,
+   "colors": [
+    "#ffffff",
+    "#0051ba"
+   ],
+   "size": [
+    12,
+    25,
+    15
+   ],
+   "priority": 1
+  }
+ ],
+ "vehicles": {
+  "taxi": "white sedans",
+  "bus": "Hiace minibuses with 'B' plates",
+  "twoWheelers": 0.02,
+  "iconic": [
+   "Hiace minibus",
+   "Hilux with passengers in tray"
+  ],
+  "plate": "unverified"
+ },
+ "lively": [
+  {
+   "id": "chicken",
+   "desc": "free-range chickens",
+   "where": "village roads",
+   "per100m": 3
+  },
+  {
+   "id": "street_dog",
+   "desc": "village dogs",
+   "where": "everywhere",
+   "per100m": 1.5
+  },
+  {
+   "id": "palm_tree",
+   "desc": "coconut palms",
+   "where": "everywhere",
+   "per100m": 6
+  },
+  {
+   "id": "betel_stains",
+   "desc": "red betel spit stains",
+   "where": "town pavements",
+   "per100m": 8
+  }
+ ],
+ "groundFloor": {
+  "shutters": 0.3,
+  "awnings": 0.3,
+  "grilles": 0.6,
+  "notes": "Grilled shops; leaf houses on stilts in villages."
+ },
+ "palette": [
+  "#0051ba",
+  "#215b33",
+  "#fcd116",
+  "#b08d57",
+  "#2e7d32"
+ ],
+ "flag": [
+  "#0051ba",
+  "#215b33",
+  "#fcd116",
+  "#ffffff"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Pijin_language",
+  "https://en.wikipedia.org/wiki/Honiara",
+  "https://en.wikipedia.org/wiki/Betel_nut_chewing"
+ ]
+}

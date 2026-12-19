@@ -1,0 +1,32 @@
+{
+  "v": 1, "iso2": "ZM", "name": "Zambia",
+  "languages": [
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "bem", "name": "Bemba", "script": "Latn", "dir": "ltr", "role": "secondary" },
+    { "code": "ny", "name": "Nyanja", "script": "Latn", "dir": "ltr", "role": "secondary" }
+  ],
+  "scripts": ["Latn"],
+  "regions": [],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": { "bg": "#ffffff", "fg": "#111111", "border": "#111111", "shape": "rect", "mount": "post", "pattern": "{name} {suffix}", "prefixes": [], "suffixes": ["Road", "Avenue", "Street", "Way", "Drive", "Boulevard"] },
+  "traffic": { "convention": "sadc", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh", "drivingSide": "left", "centreLine": "white", "crosswalk": "zebra", "notes": "disc stop sign until 2016" },
+  "shops": { "density": 0.5, "styles": ["painted signboard", "brand-colour wall", "tuntemba stall"], "blade": 0.05, "neon": 0.01, "colors": ["#198a00", "#de2010", "#ef7d00", "#000000"] },
+  "vocab": {
+    "butcher": ["Butchery"], "restaurant": ["Restaurant"], "bar": ["Bar", "Bottle Store"], "convenience": ["Grocery", "Tuntemba"], "hotel": ["Lodge", "Hotel"], "bank": ["Bank"], "police": ["Police Station"],
+    "hospital": ["Hospital", "Clinic"], "school": ["Primary School", "Secondary School"], "market": ["Market"], "hairdresser": ["Salon"], "church": ["Church"], "welcome": ["Mwaiseni", "Welcome"]
+  },
+  "shopNames": ["Mwila Grocery", "Chanda Bottle Store", "Mutale Salon", "Bwalya Butchery", "Kalulu Lodge", "Blessed Hardware", "Lusaka Tuntemba"],
+  "streetNames": ["Cairo Road", "Independence Avenue", "Great East Road", "Church Road", "Burma Road", "Los Angeles Boulevard", "Freedom Way", "Addis Ababa Drive"],
+  "brandsGeneric": ["blue Lusaka minibus"],
+  "props": [
+    { "id": "kiosk", "desc": "tuntemba: small timber roadside stall with tin roof", "where": "roadsides, compounds", "per100m": 2, "colors": ["#8d6e63", "#9e9e9e"], "size": [1.8, 1.2, 2.1], "priority": 1 },
+    { "id": "charcoal_sacks", "desc": "charcoal bags for sale on the roadside", "where": "outskirts", "per100m": 0.5, "colors": ["#ffffff", "#212121"], "size": [0.5, 0.5, 1], "priority": 3 }
+  ],
+  "vehicles": { "taxi": "taxis with coloured band", "bus": "blue Toyota HiAce minibuses (Lusaka)", "twoWheelers": 0.1, "iconic": ["blue minibus", "bicycle"], "plate": "not verified" },
+  "lively": [ { "id": "head_loads", "desc": "vendors with loads on heads", "where": "markets", "per100m": 2 } ],
+  "groundFloor": { "shutters": 0.4, "awnings": 0.4, "grilles": 0.6, "notes": "" },
+  "palette": ["#a0522d", "#9575cd", "#1e5fae", "#9e9e9e", "#c8a96e"],
+  "flag": ["#198a00", "#de2010", "#000000", "#ef7d00"],
+  "sources": ["https://en.wikipedia.org/wiki/Stop_sign", "https://en.wikipedia.org/wiki/Road_signs_in_South_Africa", "https://en.wikipedia.org/wiki/Lusaka"]
+}

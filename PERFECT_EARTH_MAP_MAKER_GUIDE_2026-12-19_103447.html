@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Perfect Earth map maker: guide for friends</title>
+<style>
+  @page { size: A4; margin: 15mm 14mm; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #fff; color: #1c2230; font: 10.5pt/1.5 "Segoe UI", system-ui, sans-serif; }
+  main { max-width: 860px; margin: 0 auto; padding: 26px 22px 44px; }
+  h1 { font-size: 21pt; margin: 0 0 6px; color: #b3261e; }
+  h2 { font-size: 14pt; margin: 22px 0 8px; color: #1c2230; page-break-after: avoid; }
+  h3 { font-size: 11.5pt; margin: 14px 0 6px; color: #3a4357; }
+  hr { border: 0; border-top: 2px solid #e4e7ee; margin: 18px 0; }
+  p { margin: 6px 0; }
+  ul, ol { padding-left: 22px; margin: 6px 0; }
+  li { margin: 3px 0; }
+  table { width: 100%; border-collapse: collapse; margin: 8px 0; font-size: 9.5pt; }
+  tr { page-break-inside: avoid; }
+  th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid #e4e7ee; vertical-align: top; }
+  th { background: #f4f6fa; color: #3a4357; }
+  code { background: #f0f2f6; padding: 1px 4px; border-radius: 3px; font: 9pt Consolas, ui-monospace, monospace; }
+  pre { background: #f0f2f6; padding: 10px 12px; border-radius: 4px; overflow-x: auto; white-space: pre-wrap; page-break-inside: avoid; }
+  pre code { background: none; padding: 0; font-size: 8.5pt; }
+  em { color: #5b6476; }
+</style>
+</head>
+<body>
+<main>
+<h1>Perfect Earth map maker: guide for friends</h1>
+<p><strong>Written:</strong> Saturday 19 December 2026, 10:34 AM</p>
+<p>The map maker turns a real place into a Perfect Earth map. You draw a box on a satellite map, give it a name, and it builds the map. Then you add it on your Android device or Windows PC. It runs on your own Windows PC: nothing to install, and no ROM needed.</p>
+<h2>What you need</h2>
+<table><thead><tr><th></th><th></th></tr></thead><tbody><tr><td><strong>Windows</strong></td><td>Windows 10 or 11, 64-bit</td></tr><tr><td><strong>Internet</strong></td><td>To fetch the map data and photos while building</td></tr><tr><td><strong>Space</strong></td><td>About 150 MB, plus 5 to 25 MB for each map you make</td></tr><tr><td><strong>A web browser</strong></td><td>Any modern one. The map maker opens in it</td></tr></tbody></table>
+<h2>Install</h2>
+<ol><li>Copy <code>PerfectEarth-MapMaker-0.5.1.zip</code> to your PC.</li><li>Right-click the zip and choose <strong>Properties</strong>. If there's an <strong>Unblock</strong> box at the bottom, tick it and choose <strong>OK</strong>. This stops Windows asking about each file.</li><li>Right-click the zip, choose <strong>Extract All</strong>, and extract it somewhere with a short path, for example <code>C:\Games</code>.</li></ol>
+<p>You get a folder named <code>PerfectEarth-MapMaker-0.5.1</code>.</p>
+<h2>Start it</h2>
+<ol><li>Open the folder and double-click <strong>Start Map Maker.bat</strong>.</li><li>If Windows shows <strong>"Windows protected your PC"</strong>, choose <strong>More info</strong>, then <strong>Run anyway</strong>.</li><li>A black window opens, then the map maker opens in your browser. If the browser doesn't open, go to <strong>http://127.0.0.1:8067</strong> yourself.</li></ol>
+<p>Keep the black window open while you use the map maker. Close it to stop.</p>
+<h2>Make a map</h2>
+<ol><li><strong>Find the place.</strong> Type it in the search box and choose <strong>Go</strong>, or drag and zoom the map.</li><li><strong>Draw the area.</strong> Choose <strong>Draw area</strong>, then drag a box over the map. The size shows underneath. 150 to 400 metres across works best. The limit is 640 metres.</li><li><strong>Name it.</strong> Use a name of your own, not one of the 17 maps that come with the app. See <strong>Names</strong> below.</li><li><strong>Pick the look.</strong> <strong>Time and weather</strong> offers day, dusk, night or fog. <strong>Music</strong> picks a Perfect Dark tune. Leave either alone to let the map maker choose.</li><li><strong>Build it.</strong> Choose <strong>Build level</strong>. It takes a minute or two. Progress shows underneath. It ends with <strong>done</strong>.</li><li><strong>Save it.</strong> Under <strong>Your maps</strong>, choose <strong>Save zip</strong> next to the map. Your browser saves the zip, usually to <strong>Downloads</strong>.</li></ol>
+<p>The map is also kept in the <code>maps</code> folder inside the map maker's folder.</p>
+<h3>Names</h3>
+<ul><li>Only the first 10 letters and numbers count, ignoring spaces and capitals. "Main Street Park" and "Mainstreet Plaza" count as the same name, so the second replaces the first.</li><li>Don't use the name of a map that comes with the app, such as "London" or "Times Square". Yours would replace that map on your device, and LAN games with friends wouldn't load it.</li></ul>
+<h2>Add your map to the game</h2>
+<p><strong>On Android:</strong></p>
+<ol><li>Copy the zip to your device, for example into <strong>Download</strong>.</li><li>Open Perfect Earth. On the start screen, choose <strong>Add maps</strong>, then <strong>Add maps from a zip</strong>, and pick the zip.</li><li>Choose <strong>Done</strong>, then <strong>Play</strong>.</li><li>In the game, go to <strong>Combat Simulator</strong>, <strong>Advanced Setup</strong>, <strong>Arena</strong>, and press <strong>R1</strong> for the <strong>Mods</strong> tab.</li></ol>
+<p><strong>On Windows (Dab's Mod v3.15.1):</strong> unzip it and copy the <code>pdearth5_...</code> folder into the game's <code>mods</code> folder.</p>
+<p><strong>Playing together:</strong> everyone needs the same zip. Send yours to the others, and make sure everyone adds the same copy. If a map is rebuilt, its zip changes, so send the new one to everyone.</p>
+<h2>Tips for good maps</h2>
+<ul><li><strong>City centres work best.</strong> Their buildings are well mapped, with heights. Some suburbs and villages only have outlines, so buildings come out at a guessed height.</li><li><strong>Smaller is smoother.</strong> A large, dense area draws more and runs slower, especially on slower devices like the Retroid Pocket 5. 200 to 300 metres is a good start.</li><li><strong>Night maps</strong> have lit windows and street lamps. They look great but draw a little more.</li><li><strong>Rooftops:</strong> concrete ramps with handrails lead up to several roofs on each map.</li></ul>
+<h2>If something goes wrong</h2>
+<table><thead><tr><th>Problem</th><th>What to do</th></tr></thead><tbody><tr><td><strong>The browser shows "can't connect"</strong></td><td>The black window must still be open. Wait a few seconds and reload the page</td></tr><tr><td><strong>The black window closes at once</strong></td><td>Unzip the whole package again, and start it from the unzipped folder, not from inside the zip</td></tr><tr><td><strong>"Area is too big" or "too small"</strong></td><td>Keep it between 60 and 640 metres across</td></tr><tr><td><strong>"A build is already running"</strong></td><td>Wait for the first one to finish. It builds one map at a time</td></tr><tr><td><strong>A build fails partway</strong></td><td>Usually the internet connection. Choose <strong>Build level</strong> again</td></tr><tr><td><strong>The game says "There is no PD Earth map in that zip"</strong></td><td>Use the zip from <strong>Save zip</strong>. Don't unzip and zip it again yourself</td></tr><tr><td><strong>A map runs slowly</strong></td><td>Build it again with a smaller area, or in day instead of night</td></tr></tbody></table>
+<h2>What it sends over the internet</h2>
+<p>The place you search for, and the area you draw. It fetches map data, building data and satellite photos for that area. It sends nothing about you, and it doesn't need an account.</p>
+<h2>Please keep maps among friends</h2>
+<p>The satellite photos in each map come from Google, and other parts come from mapping projects with their own rules. Sharing maps among friends is fine, but please don't publish them or put them up for download.</p>
+<h2>Credits</h2>
+<ul><li><strong>Map maker:</strong> based on Earth 64 by supermochi64 and contributors (MIT licence).</li><li><strong>Map data:</strong> © OpenStreetMap contributors (ODbL), served by OpenFreeMap; building footprints from Overture Maps Foundation; land cover ESA WorldCover 2021; satellite imagery © Google; terrain from AWS Terrain Tiles. The map behind the drawing box is © Esri, Maxar, Earthstar Geographics. Search by Nominatim.</li><li><strong>Runs on:</strong> Node.js (its licence is in the <code>node</code> folder) and Leaflet.</li><li><strong>Perfect Dark</strong> is © Rare, published by Microsoft. This is an unofficial fan tool, not affiliated with Rare, Microsoft or Nintendo.</li></ul>
+<p>The full credits are in <code>CREDITS.txt</code>.</p>
+</main>
+</body>
+</html>

@@ -1,0 +1,83 @@
+{
+  "v": 1, "iso2": "CY", "name": "Cyprus",
+  "languages": [
+    { "code": "el", "name": "Greek", "script": "Grek", "dir": "ltr", "role": "primary" },
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "secondary" },
+    { "code": "tr", "name": "Turkish", "script": "Latn", "dir": "ltr", "role": "co-official" }
+  ],
+  "regions": [
+    { "name": "Northern Cyprus (Turkish-administered)", "bbox": [32.6, 35.0, 34.6, 35.7], "languages": ["tr", "en"], "bilingual": "none", "notes": "Turkish signs in the Turkish style: 'DUR' octagon instead of STOP (STOP sometimes alone or beside DUR), red crescent on first-aid signs; street signs Turkish only, or Turkish/Greek/English near the Green Line; Turkish and TRNC flags everywhere, a giant flag on the Kyrenia mountains; mosques; still left-hand traffic; private plates white front and rear with a light-blue left stripe (since 2018), rental plates black on red with a Z prefix. Vocab as in TR.json",
+      "stop": "DUR", "streetSign": { "suffixes": ["Sokak", "Sk.", "Caddesi", "Cd.", "Bulvarı", "Meydanı"] } },
+    { "name": "Nicosia old town (Green Line)", "bbox": [33.35, 35.16, 33.38, 35.18], "languages": ["el", "en", "tr"], "bilingual": "stacked", "notes": "Venetian walls, UN buffer zone with sandbags and barrels, crossing points" },
+    { "name": "Akrotiri and Dhekelia (UK bases)", "bbox": [32.85, 34.55, 33.95, 35.1], "languages": ["en", "el", "tr"], "bilingual": "stacked", "notes": "some signs also in Turkish" }
+  ],
+  "bilingual": "stacked",
+  "numerals": "western",
+  "streetSign": {
+    "bg": "#ffffff", "fg": "#1b3f8b", "border": "#1b3f8b", "shape": "rect", "mount": "wall",
+    "pattern": "{name}",
+    "prefixes": ["Οδός", "Λεωφόρος", "Πλατεία"],
+    "suffixes": [],
+    "size": [0.6, 0.3],
+    "font": "Arial (per Wikipedia), Greek line over an English/Latin line",
+    "notes": "Street name signs in the Republic are in Greek and English (Arial typeface). Colours vary by municipality; white with blue text is common. Greek names in the genitive with 'Οδός' / 'Street', 'Λεωφόρος' / 'Avenue'."
+  },
+  "traffic": {
+    "convention": "vienna", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh",
+    "drivingSide": "left", "centreLine": "white", "crosswalk": "zebra",
+    "notes": "UK-based sign design (former British colony) with Greek and Latin text; white-field warning triangles (not amber as in Greece); joined the Vienna Convention in 2016. Left-hand traffic. Zebra crossings with UK-style details. Double yellow kerb lines for no parking."
+  },
+  "shops": {
+    "density": 0.6,
+    "styles": ["lightbox fascia", "individual letters", "vinyl banner", "projecting blade"],
+    "blade": 0.25, "neon": 0.05,
+    "colors": ["#00a651", "#1b3f8b", "#ffffff", "#d57a00", "#e2001a"],
+    "notes": "Greek and English side by side or English only in tourist areas (Limassol, Paphos, Ayia Napa); Russian signs in Limassol. Periptera, kafeneia, tavernas, pharmacies with green crosses."
+  },
+  "vocab": {
+    "pharmacy": ["ΦΑΡΜΑΚΕΙΟ", "PHARMACY"], "bakery": ["ΑΡΤΟΠΟΙΕΙΟ", "BAKERY"], "butcher": ["ΚΡΕΟΠΩΛΕΙΟ", "BUTCHER"],
+    "restaurant": ["ΤΑΒΕΡΝΑ", "ΕΣΤΙΑΤΟΡΙΟ", "RESTAURANT"], "cafe": ["ΚΑΦΕΝΕΙΟ", "CAFÉ"], "bar": ["BAR"],
+    "supermarket": ["ΥΠΕΡΑΓΟΡΑ", "SUPERMARKET"], "convenience": ["ΠΕΡΙΠΤΕΡΟ", "KIOSK"], "hotel": ["ΞΕΝΟΔΟΧΕΙΟ", "HOTEL"],
+    "bank": ["ΤΡΑΠΕΖΑ", "BANK"], "atm": ["ATM"], "post": ["ΤΑΧΥΔΡΟΜΕΙΟ", "POST OFFICE"], "police": ["ΑΣΤΥΝΟΜΙΑ", "POLICE"],
+    "hospital": ["ΝΟΣΟΚΟΜΕΙΟ", "HOSPITAL"], "school": ["ΣΧΟΛΕΙΟ"], "toilet": ["ΤΟΥΑΛΕΤΕΣ", "WC"],
+    "exit": ["ΕΞΟΔΟΣ", "EXIT"], "entrance": ["ΕΙΣΟΔΟΣ", "ENTRANCE"], "open": ["ΑΝΟΙΚΤΟ", "OPEN"], "closed": ["ΚΛΕΙΣΤΟ", "CLOSED"],
+    "parking": ["ΧΩΡΟΣ ΣΤΑΘΜΕΥΣΗΣ", "PARKING"], "taxi": ["ΤΑΞΙ", "TAXI"], "bus_stop": ["ΣΤΑΣΗ", "BUS STOP"], "market": ["ΑΓΟΡΑ", "MARKET"],
+    "barber": ["ΚΟΥΡΕΙΟ"], "hairdresser": ["ΚΟΜΜΩΤΗΡΙΟ"], "kiosk": ["ΠΕΡΙΠΤΕΡΟ"], "fast_food": ["ΣΟΥΒΛΑΚΙΑ", "KEBAB"],
+    "car_repair": ["ΣΥΝΕΡΓΕΙΟ"], "fuel": ["ΠΡΑΤΗΡΙΟ ΚΑΥΣΙΜΩΝ"], "church": ["ΙΕΡΟΣ ΝΑΟΣ"], "mosque": ["ΤΖΑΜΙ", "CAMİİ"],
+    "town_hall": ["ΔΗΜΑΡΧΕΙΟ", "TOWN HALL"], "museum": ["ΜΟΥΣΕΙΟ", "MUSEUM"], "sale": ["ΕΚΠΤΩΣΕΙΣ", "SALE"], "for_rent": ["ΕΝΟΙΚΙΑΖΕΤΑΙ", "TO LET"], "for_sale": ["ΠΩΛΕΙΤΑΙ", "FOR SALE"]
+  },
+  "shopNames": ["ΚΑΦΕΝΕΙΟ Ο ΚΥΠΡΟΣ", "ΤΑΒΕΡΝΑ Η ΑΥΛΗ", "ΑΡΤΟΠΟΙΕΙΟ ΧΑΡΑΛΑΜΠΟΥΣ", "ΦΑΡΜΑΚΕΙΟ ΑΝΔΡΕΟΥ", "ΠΕΡΙΠΤΕΡΟ Ο ΣΤΑΘΗΣ", "ΚΡΕΟΠΩΛΕΙΟ ΓΕΩΡΓΙΟΥ", "ΚΟΥΡΕΙΟ ΠΑΜΠΟΣ", "ΣΟΥΒΛΑΚΙΑ Ο ΝΤΙΝΟΣ", "Olive Tree Taverna", "Sea Breeze Café", "Kiosk 24h", "Lemon Grove Apartments"],
+  "streetNames": ["Λεωφόρος Μακαρίου Γ'", "Οδός Λήδρας", "Οδός Ονασαγόρου", "Λεωφόρος Αρχιεπισκόπου Κυπριανού", "Οδός Αγίου Ανδρέα", "Οδός Ευαγόρου", "Λεωφόρος Γρίβα Διγενή", "Οδός 28ης Οκτωβρίου", "Πλατεία Ελευθερίας", "Οδός Ανεξαρτησίας", "Οδός Κολοκοτρώνη", "Οδός Αθηνών"],
+  "brandsGeneric": ["green pharmacy cross", "yellow pillar or wall post box (British style)", "Greek-English stacked signs", "black-and-white zebra with beacons"],
+  "props": [
+    { "id": "post_box", "desc": "British-style cast-iron pillar or wall box painted yellow (red before 1960, a few red ones remain)", "where": "corners, post offices", "per100m": 0.1, "colors": ["#ffd200", "#1e1e1e"], "size": [0.5, 0.5, 1.6], "priority": 1 },
+    { "id": "kiosk", "desc": "periptero: kiosk with hanging goods and a fridge, as in Greece", "where": "corners", "per100m": 0.3, "colors": ["#c9c9c9", "#1b3f8b"], "size": [1.6, 1.6, 2.6], "priority": 1 },
+    { "id": "water_tank", "desc": "solar water heaters and white tanks on every flat roof", "where": "all roofs", "per100m": 6, "colors": ["#e8e8e8", "#2b3a4a"], "size": [2, 1.5, 1.5], "priority": 1 },
+    { "id": "pharmacy_sign", "desc": "green neon cross", "where": "pharmacies", "per100m": 0.3, "colors": ["#00a651"], "size": [0.7, 0.12, 0.7], "priority": 2 },
+    { "id": "shrine", "desc": "kandylaki roadside mini-church with an icon", "where": "road edges", "per100m": 0.05, "colors": ["#e8e8e8", "#1b3f8b"], "size": [0.4, 0.35, 1.5], "priority": 2 },
+    { "id": "flag_pole", "desc": "Cypriot and Greek flags side by side in the south; Turkish and TRNC flags in the north", "where": "public buildings, churches, schools", "per100m": 0.1, "colors": ["#d57a00", "#ffffff", "#0d5eaf", "#e30a17"], "size": [0.1, 0.1, 6], "priority": 2 },
+    { "id": "checkpoint", "desc": "Green Line: UN buffer zone with sandbags, oil drums, barbed wire, blue UN signs, crossing booths", "where": "Nicosia old town edge", "per100m": 0.1, "colors": ["#c2b280", "#5b92e5"], "size": [3, 2, 2.5], "priority": 3 }
+  ],
+  "vehicles": {
+    "taxi": "no single colour found; taxi plates are yellow front and rear",
+    "bus": "not verified",
+    "twoWheelers": 0.15,
+    "iconic": ["right-hand-drive Japanese cars", "red rental plates", "yellow taxi plates", "UN white vehicles in Nicosia"],
+    "plate": "white EU plate with CY band, format ABC 123; older plates white front / yellow rear; taxis yellow both; rentals red both. North: white front and rear with a light-blue left stripe, rentals black on red"
+  },
+  "lively": [
+    { "id": "street_animals", "desc": "street cats", "where": "everywhere", "per100m": 1.5 },
+    { "id": "cafe_tables", "desc": "kafeneio chairs under vines and mulberry trees, old men playing tavli", "where": "village squares", "per100m": 2 },
+    { "id": "potted_plants", "desc": "pots and painted tins on steps and flat roofs, lemon trees in yards", "where": "villages, old towns", "per100m": 4 }
+  ],
+  "groundFloor": { "shutters": 0.6, "awnings": 0.4, "grilles": 0.1, "notes": " Old towns: yellow limestone and mud-brick with wooden doors and shutters, wooden balconies; modern flat-roofed concrete houses with rooftop tanks; arcaded shops in Nicosia." },
+  "palette": ["#e8d6a8", "#d8c08a", "#f2f0ea", "#d57a00", "#4e5b31", "#b5523b"],
+  "flag": ["#ffffff", "#d57a00", "#4e5b31"],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Road_signs_in_Cyprus",
+    "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Cyprus",
+    "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Northern_Cyprus",
+    "https://en.wikipedia.org/wiki/Post_box",
+    "https://en.wikipedia.org/wiki/United_Nations_Buffer_Zone_in_Cyprus"
+  ]
+}

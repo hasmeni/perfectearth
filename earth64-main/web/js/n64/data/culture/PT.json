@@ -1,0 +1,95 @@
+{
+  "v": 1, "iso2": "PT", "name": "Portugal",
+  "languages": [
+    { "code": "pt", "name": "Portuguese", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "tourist" }
+  ],
+  "regions": [
+    { "name": "Miranda do Douro (Mirandese)", "bbox": [-6.55, 41.3, -6.15, 41.65], "languages": ["pt", "mwl"], "bilingual": "stacked", "notes": "some place and street signs also in Mirandese" },
+    { "name": "Lisbon", "bbox": [-9.23, 38.69, -9.09, 38.8], "languages": ["pt"], "bilingual": "none", "notes": "steep hills, yellow trams, calçada mosaic pavements, azulejo facades, stone street plaques with the parish (freguesia) name; tuk-tuks in Alfama" },
+    { "name": "Porto", "bbox": [-8.69, 41.13, -8.55, 41.19], "languages": ["pt"], "bilingual": "none", "notes": "granite, narrow tall houses with tiled fronts and iron balconies, steep lanes to the river" },
+    { "name": "Algarve", "bbox": [-9.0, 36.95, -7.4, 37.5], "languages": ["pt", "en"], "bilingual": "none", "notes": "whitewashed houses with coloured trim bands and ornate chimneys; English widely on tourist signs" },
+    { "name": "Madeira and Azores", "bbox": [-31.3, 32.6, -16.2, 39.8], "languages": ["pt"], "bilingual": "none", "notes": "black basalt with white render (Azores), calçada in basalt and limestone" }
+  ],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": {
+    "bg": "#ffffff", "fg": "#111111", "border": "#111111", "shape": "rect", "mount": "wall",
+    "pattern": "{type} {name}",
+    "prefixes": ["Rua", "R.", "Avenida", "Av.", "Praça", "Pç.", "Largo", "Travessa", "Tv.", "Beco", "Calçada", "Estrada", "Alameda", "Escadinhas", "Rampa", "Pátio", "Caminho", "Praceta"],
+    "suffixes": [],
+    "size": [0.7, 0.45],
+    "font": "serif or sans capitals, black",
+    "notes": " Lisbon: a white limestone slab carved with black capitals, the freguesia (parish) name in small type, with a thin border and often the city ship crest, fixed on the corner wall at 2.5-3 m; many towns use blue-and-white azulejo tile panels (blue letters on white tiles, a blue ornamental border); newer areas have enamel or plastic plates with the name and the namesake's dates ('Rua Dr. António José de Almeida (Médico 1866-1929)').",
+    "houseNumber": { "bg": "#ffffff", "fg": "#1b3f8b", "shape": "rect", "notes": " a single painted azulejo tile with a blue number, or a carved stone number over the door; '1º Esq.' / '2º Dto.' for flats" }
+  },
+  "traffic": {
+    "convention": "vienna", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh",
+    "drivingSide": "right", "centreLine": "white", "crosswalk": "zebra",
+    "notes": "Transport typeface (the Motorway font for exit and route numbers). White-field triangles. Motorway signs blue; zebra crossings very common, set into the black-and-white calçada pavements. Lisbon tram tracks and overhead wire in the old hills."
+  },
+  "shops": {
+    "density": 0.6,
+    "styles": ["individual letters", "painted shopfront", "azulejo-tiled shop front", "lightbox", "projecting blade"],
+    "blade": 0.3, "neon": 0.05,
+    "colors": ["#00a651", "#1b3f8b", "#ffffff", "#d2232a", "#1f4d3a", "#e0a400"],
+    "notes": "Pharmacies with green crosses. Small family shops: Pastelaria (with pastéis de nata in the window), Padaria, Café, Tasca, Mercearia, Talho, Drogaria, Retrosaria, Papelaria/Tabacaria. Old shops keep tiled fronts and carved stone door frames."
+  },
+  "vocab": {
+    "pharmacy": ["Farmácia"], "bakery": ["Padaria", "Pastelaria"], "butcher": ["Talho"],
+    "restaurant": ["Restaurante", "Tasca", "Churrasqueira", "Marisqueira"], "cafe": ["Café", "Pastelaria"], "bar": ["Bar", "Cervejaria"],
+    "supermarket": ["Supermercado"], "convenience": ["Mercearia", "Minimercado"], "hotel": ["Hotel", "Pensão", "Residencial", "Alojamento Local"],
+    "bank": ["Banco"], "atm": ["Multibanco"], "post": ["CTT Correios", "Correios"], "police": ["Polícia", "PSP", "GNR"],
+    "hospital": ["Hospital", "Urgência", "Centro de Saúde"], "school": ["Escola", "Escola Básica", "Liceu"], "toilet": ["WC", "Casa de banho"],
+    "exit": ["Saída"], "entrance": ["Entrada"], "open": ["Aberto"], "closed": ["Fechado"], "parking": ["Parque", "Estacionamento"],
+    "taxi": ["Táxi"], "bus_stop": ["Paragem"], "metro": ["Metro"], "station": ["Estação"], "market": ["Mercado"],
+    "barber": ["Barbearia"], "hairdresser": ["Cabeleireiro"], "clothes": ["Pronto a Vestir", "Roupa"], "shoes": ["Sapataria"],
+    "kiosk": ["Quiosque", "Tabacaria"], "pub": ["Pub", "Bar"], "fast_food": ["Snack-Bar", "Bifanas", "Kebab"], "laundry": ["Lavandaria"],
+    "phone_shop": ["Telemóveis"], "car_repair": ["Oficina", "Pneus"], "fuel": ["Bombas de gasolina", "Posto de abastecimento"],
+    "mosque": ["Mesquita"], "church": ["Igreja"], "temple": ["Templo"], "town_hall": ["Câmara Municipal", "Junta de Freguesia"], "museum": ["Museu"],
+    "no_parking": ["Proibido estacionar"], "one_way": ["Sentido único"], "sale": ["Saldos"], "for_rent": ["Arrenda-se", "Aluga-se"],
+    "for_sale": ["Vende-se"], "tobacco": ["Tabacaria"]
+  },
+  "shopNames": ["Café Central", "Pastelaria Doce Lar", "Pastelaria Alvorada", "Padaria Nova", "Farmácia Central", "Farmácia Moderna", "Tasca do Zé", "Restaurante O Cantinho", "Churrasqueira Lusitana", "Marisqueira do Porto", "Mercearia Fernandes", "Talho Silva", "Drogaria Popular", "Sapataria Lopes", "Cabeleireiro Sónia", "Barbearia Antiga", "Papelaria Tabacaria Pereira", "Pensão Residencial Ribeira", "Cervejaria A Esquina", "Snack-Bar O Amigo", "Retrosaria Costa", "Oficina Auto Santos", "Frutaria Gomes", "Minimercado Rodrigues", "Lavandaria Rápida"],
+  "streetNames": ["Rua Direita", "Rua da Liberdade", "Avenida da República", "Rua 25 de Abril", "Largo da Igreja", "Praça do Comércio", "Rua de Santo António", "Rua do Comércio", "Travessa da Fonte", "Rua Nova", "Avenida 5 de Outubro", "Rua da Escola", "Rua Luís de Camões", "Rua Almeida Garrett", "Beco do Forno", "Calçada do Combro", "Rua dos Bombeiros Voluntários", "Rua de São João", "Largo do Município", "Rua Infante Dom Henrique", "Estrada Nacional", "Rua do Castelo", "Avenida dos Combatentes", "Rua da Misericórdia", "Escadinhas da Saúde"],
+  "brandsGeneric": ["green pharmacy cross", "red post box with a horn-blowing rider emblem", "white MB on blue (cash machine) sign", "red M (Lisbon Metro)"],
+  "props": [
+    { "id": "post_box", "desc": "red CTT box: a cylindrical pillar or a wall box with the horn-blowing rider emblem; blue boxes for Correio Azul", "where": "corners, post offices", "per100m": 0.15, "colors": ["#d2232a", "#1b3f8b"], "size": [0.45, 0.45, 1.3], "priority": 1 },
+    { "id": "pharmacy_sign", "desc": "green cross, LED or neon, on a bracket", "where": "pharmacies", "per100m": 0.3, "colors": ["#00a651"], "size": [0.7, 0.12, 0.7], "priority": 1 },
+    { "id": "kiosk", "desc": "quiosque: small cast-iron Art Nouveau kiosk, often green, serving coffee and drinks, with tables around it (Lisbon)", "where": "squares, miradouros (viewpoints)", "per100m": 0.05, "colors": ["#2f4f3a", "#e8dcc4"], "size": [2.5, 2.5, 3.5], "priority": 2 },
+    { "id": "bollard", "desc": "dark cast-iron or stone bollards along narrow pavements", "where": "old towns, along tram lines", "per100m": 6, "colors": ["#2b2b2b", "#d8cdb4"], "size": [0.15, 0.15, 0.8], "priority": 2 },
+    { "id": "street_lamp", "desc": "black cast-iron wall lanterns and lamp posts in historic quarters", "where": "old towns", "per100m": 3.5, "colors": ["#1e1e1e"], "size": [0.4, 0.6, 4], "priority": 1 },
+    { "id": "tram_pole", "desc": "tram catenary poles and wall rosettes holding the overhead wire across lanes", "where": "Lisbon and Porto tram lines", "per100m": 3, "colors": ["#4a4a4a"], "size": [0.2, 0.2, 7], "priority": 2 },
+    { "id": "fountain", "desc": "stone chafariz (public fountain) with spouts and a basin, often with azulejos", "where": "squares, village centres", "per100m": 0.05, "colors": ["#d8cdb4", "#1b3f8b"], "size": [3, 1.5, 3], "priority": 2 },
+    { "id": "shrine", "desc": "azulejo panel of a saint on the facade, or a small roadside alminha with painted souls in flames", "where": "corners, village roads", "per100m": 0.1, "colors": ["#1b3f8b", "#ffffff"], "size": [0.8, 0.2, 1.0], "priority": 2 },
+    { "id": "recycling_container", "desc": "ecoponto: three bins together, green igloo (vidro), yellow (embalagens), blue (papel); also underground bins with steel posts", "where": "every few blocks", "per100m": 0.5, "colors": ["#2f7d32", "#ffd200", "#1f4e9c"], "size": [1.4, 1.4, 1.6], "priority": 2 },
+    { "id": "bench", "desc": "wooden slat benches and stone benches at viewpoints", "where": "squares, miradouros", "per100m": 0.5, "colors": ["#6b4a2b"], "size": [1.8, 0.6, 0.8], "priority": 3 }
+  ],
+  "vehicles": {
+    "taxi": "#efe6cf (beige/cream, the current standard) or the older black with a green roof (#1e1e1e / #2f7d32), lit TÁXI roof sign",
+    "bus": "Lisbon Carris yellow (#f2c200) buses and trams; Porto STCP buses",
+    "twoWheelers": 0.15,
+    "iconic": ["yellow Lisbon trams (Remodelado, line 28)", "Lisbon funiculars", "tuk-tuks in Lisbon old town", "Renault and Peugeot small cars", "fishing boats in harbours"],
+    "plate": "white EU plate with a P band and a yellow right band showing year and month of registration; format AA-00-AA (since 2020)"
+  },
+  "lively": [
+    { "id": "laundry_line", "desc": "washing on lines across windows and between houses", "where": "Alfama, Mouraria, Porto Ribeira, villages", "per100m": 4 },
+    { "id": "cafe_tables", "desc": "café tables on the calçada, quiosque terraces", "where": "squares, viewpoints", "per100m": 2 },
+    { "id": "potted_plants", "desc": "pots on steps and windowsills, bougainvillea", "where": "old quarters", "per100m": 3 },
+    { "id": "bunting", "desc": "paper garlands and streamers over lanes for the June saints' festivals, sardine grills outside", "where": "Lisbon and Porto old quarters, June", "per100m": 2 },
+    { "id": "street_animals", "desc": "cats and sea gulls", "where": "old quarters, harbours", "per100m": 0.5 }
+  ],
+  "groundFloor": { "shutters": 0.4, "awnings": 0.2, "grilles": 0.2, "notes": "Azulejo-tiled facades (blue-white, green, ochre patterns), stone door and window frames, wrought-iron balconies; wooden shutters inside the windows; shop roll shutters; render in pastel yellow, pink, blue and white. Pavement: calçada portuguesa black-and-white mosaic." },
+  "palette": ["#f2e6c8", "#e8b86a", "#d98a7a", "#1b3f8b", "#ffffff", "#b5523b", "#2b2b2b"],
+  "flag": ["#006600", "#ff0000", "#ffcc00"],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Road_signs_in_Portugal",
+    "https://en.wikipedia.org/wiki/Comparison_of_European_road_signs",
+    "https://en.wikipedia.org/wiki/Post_box",
+    "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Portugal",
+    "https://en.wikipedia.org/wiki/Portuguese_pavement",
+    "https://en.wikipedia.org/wiki/Azulejo",
+    "https://en.wikipedia.org/wiki/Lisbon_tramway_network",
+    "https://en.wikipedia.org/wiki/Mirandese_language"
+  ]
+}

@@ -1,0 +1,365 @@
+{
+ "v": 1,
+ "iso2": "ST",
+ "name": "São Tomé and Príncipe",
+ "languages": [
+  {
+   "code": "pt",
+   "name": "Portuguese",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "primary"
+  }
+ ],
+ "regions": [
+  {
+   "name": "São Tomé city",
+   "bbox": [
+    6.68,
+    0.3,
+    6.76,
+    0.36
+   ],
+   "languages": [
+    "pt"
+   ],
+   "bilingual": "none",
+   "notes": "colonial pastel bay-front grid; yellow taxis; market"
+  },
+  {
+   "name": "Príncipe",
+   "bbox": [
+    7.3,
+    1.52,
+    7.47,
+    1.72
+   ],
+   "languages": [
+    "pt"
+   ],
+   "bilingual": "none",
+   "notes": "tiny Santo António town; very few vehicles"
+  }
+ ],
+ "bilingual": "none",
+ "numerals": "western",
+ "streetSign": {
+  "shape": "rect",
+  "mount": "wall",
+  "pattern": "{prefix} {name}",
+  "prefixes": [
+   "Rua",
+   "Avenida",
+   "Praça",
+   "Largo"
+  ],
+  "suffixes": [],
+  "notes": "Portuguese wording; no verified colour"
+ },
+ "traffic": {
+  "convention": "vienna",
+  "stop": "STOP",
+  "warning": "triangle",
+  "speedUnit": "kmh",
+  "drivingSide": "right",
+  "centreLine": "white",
+  "crosswalk": "zebra",
+  "notes": "Few signs; narrow roads through plantations (roças)."
+ },
+ "shops": {
+  "density": 0.3,
+  "styles": [
+   "small painted sign",
+   "painted fascia"
+  ],
+  "blade": 0.03,
+  "neon": 0.0,
+  "colors": [
+   "#ffffff",
+   "#12ad2b",
+   "#ffce00",
+   "#d21034"
+  ],
+  "notes": "Portuguese wording; low density."
+ },
+ "vocab": {
+  "pharmacy": [
+   "Farmácia"
+  ],
+  "bakery": [
+   "Padaria"
+  ],
+  "butcher": [],
+  "restaurant": [
+   "Restaurante"
+  ],
+  "cafe": [
+   "Café"
+  ],
+  "bar": [
+   "Bar"
+  ],
+  "supermarket": [
+   "Supermercado"
+  ],
+  "convenience": [
+   "Loja",
+   "Mercearia"
+  ],
+  "hotel": [
+   "Hotel",
+   "Pensão"
+  ],
+  "bank": [
+   "Banco"
+  ],
+  "atm": [
+   "Multibanco",
+   "ATM"
+  ],
+  "post": [
+   "Correios"
+  ],
+  "police": [
+   "Polícia"
+  ],
+  "hospital": [
+   "Hospital"
+  ],
+  "school": [
+   "Escola"
+  ],
+  "toilet": [
+   "Casa de banho",
+   "WC"
+  ],
+  "exit": [
+   "Saída"
+  ],
+  "entrance": [
+   "Entrada"
+  ],
+  "open": [
+   "Aberto"
+  ],
+  "closed": [
+   "Fechado"
+  ],
+  "parking": [
+   "Estacionamento"
+  ],
+  "taxi": [
+   "Táxi"
+  ],
+  "bus_stop": [
+   "Paragem"
+  ],
+  "metro": [],
+  "station": [],
+  "market": [
+   "Mercado"
+  ],
+  "barber": [
+   "Barbearia"
+  ],
+  "hairdresser": [
+   "Cabeleireiro"
+  ],
+  "clothes": [
+   "Loja de roupa"
+  ],
+  "shoes": [
+   "Sapataria"
+  ],
+  "kiosk": [
+   "Quiosque"
+  ],
+  "pub": [
+   "Bar"
+  ],
+  "fast_food": [],
+  "laundry": [
+   "Lavandaria"
+  ],
+  "phone_shop": [],
+  "car_repair": [
+   "Oficina"
+  ],
+  "fuel": [
+   "Bomba de gasolina"
+  ],
+  "mosque": [],
+  "church": [
+   "Igreja",
+   "Sé"
+  ],
+  "temple": [],
+  "town_hall": [
+   "Câmara Distrital"
+  ],
+  "museum": [
+   "Museu"
+  ],
+  "no_parking": [
+   "Proibido estacionar"
+  ],
+  "one_way": [
+   "Sentido único"
+  ],
+  "sale": [
+   "Promoção"
+  ],
+  "for_rent": [
+   "Aluga-se"
+  ]
+ },
+ "shopNames": [
+  "Farmácia Central",
+  "Mercearia Boa Esperança",
+  "Padaria São Tomé",
+  "Restaurante Leve-Leve",
+  "Bar Equador",
+  "Loja Ilhéu",
+  "Cabeleireiro Bela",
+  "Oficina Trindade",
+  "Supermercado Baía",
+  "Pensão Príncipe"
+ ],
+ "streetNames": [
+  "Avenida Marginal 12 de Julho",
+  "Praça da Independência",
+  "Rua de Moçambique",
+  "Avenida Kwame Nkrumah",
+  "Rua 3 de Fevereiro",
+  "Rua de Angola",
+  "Largo do Mercado",
+  "Avenida da Independência",
+  "Rua de Santo António",
+  "Rua da Sé"
+ ],
+ "brandsGeneric": [
+  "green cross farmácia sign"
+ ],
+ "props": [
+  {
+   "id": "umbrella_stall",
+   "desc": "table under a big parasol selling phone credit, snacks or cigarettes",
+   "where": "junctions, markets",
+   "per100m": 2,
+   "colors": [
+    "#ffcc00",
+    "#12ad2b"
+   ],
+   "size": [
+    2.0,
+    2.0,
+    2.2
+   ],
+   "priority": 1
+  },
+  {
+   "id": "pharmacy_sign",
+   "desc": "green cross lightbox over the pharmacy fascia",
+   "where": "every few blocks",
+   "per100m": 0.3,
+   "colors": [
+    "#00a651",
+    "#ffffff"
+   ],
+   "size": [
+    0.8,
+    0.2,
+    0.8
+   ],
+   "priority": 1
+  },
+  {
+   "id": "wire_tangle",
+   "desc": "wooden or concrete poles with loose cable bundles",
+   "where": "everywhere in town",
+   "per100m": 2.5,
+   "colors": [
+    "#6e6e66",
+    "#1a1a1a"
+   ],
+   "size": [
+    0.3,
+    0.3,
+    9
+   ],
+   "priority": 1
+  },
+  {
+   "id": "street_lamp",
+   "desc": "old colonial lamp posts on the bay-front",
+   "where": "Avenida Marginal",
+   "per100m": 1.5,
+   "colors": [
+    "#4a4a4a"
+   ],
+   "size": [
+    0.2,
+    0.2,
+    6
+   ],
+   "priority": 3
+  }
+ ],
+ "vehicles": {
+  "taxi": "#f2c200 (yellow; individual and shared)",
+  "bus": "hiace collective minibuses",
+  "twoWheelers": 0.3,
+  "iconic": [
+   "yellow taxis",
+   "hiace minibuses",
+   "motoqueiros",
+   "fishing canoes"
+  ],
+  "plate": "white on black, STP-12-34AA, 520x110 mm"
+ },
+ "lively": [
+  {
+   "id": "market_crowd",
+   "desc": "central market crowds",
+   "where": "market",
+   "per100m": 6
+  },
+  {
+   "id": "parked_scooters",
+   "desc": "motoqueiros waiting",
+   "where": "market, junctions",
+   "per100m": 2
+  },
+  {
+   "id": "laundry_line",
+   "desc": "washing on lines by wooden houses",
+   "where": "villages",
+   "per100m": 2
+  }
+ ],
+ "groundFloor": {
+  "shutters": 0.5,
+  "awnings": 0.2,
+  "grilles": 0.1,
+  "notes": "Portuguese colonial two-storey houses with wooden shutters and verandas, peeling pastel paint; wooden stilt houses in villages."
+ },
+ "palette": [
+  "#e6a3a0",
+  "#e8c86a",
+  "#8fbf8a",
+  "#efeae0",
+  "#2f5d2f",
+  "#f2c200"
+ ],
+ "flag": [
+  "#12ad2b",
+  "#ffce00",
+  "#d21034",
+  "#000000"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe",
+  "https://www.saotomeexpert.pt/en/sao-tome-taxi/",
+  "https://www.iexplore.com/articles/travel-guides/africa/sao-tome-and-principe/transportation"
+ ]
+}

@@ -1,0 +1,33 @@
+{
+  "v": 1, "iso2": "BI", "name": "Burundi",
+  "languages": [
+    { "code": "fr", "name": "French", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "rn", "name": "Kirundi", "script": "Latn", "dir": "ltr", "role": "co-official" },
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "secondary" }
+  ],
+  "scripts": ["Latn"],
+  "regions": [],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": { "bg": "#1f5fae", "fg": "#ffffff", "border": "#ffffff", "shape": "rect", "mount": "post", "pattern": "{type} {name}", "prefixes": ["Avenue", "Boulevard", "Chaussée", "Rue"], "suffixes": [], "notes": "colours not verified" },
+  "traffic": { "convention": "vienna", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh", "drivingSide": "right", "centreLine": "white", "crosswalk": "zebra", "notes": "Italian/French-style signs" },
+  "shops": { "density": 0.5, "styles": ["painted board", "brand-colour wall"], "blade": 0.05, "neon": 0.01, "colors": ["#ce1126", "#1eb53a", "#ffffff"] },
+  "vocab": {
+    "pharmacy": ["Pharmacie"], "bakery": ["Boulangerie"], "restaurant": ["Restaurant"], "bar": ["Cabaret", "Bar"], "convenience": ["Alimentation", "Boutique"], "hotel": ["Hôtel"], "bank": ["Banque"],
+    "police": ["Police"], "hospital": ["Hôpital", "Ibitaro"], "school": ["École", "Ishure"], "market": ["Marché", "Isoko"], "hairdresser": ["Salon de Coiffure"], "kiosk": ["Kiosque"],
+    "car_repair": ["Garage"], "church": ["Église"], "welcome": ["Kaze", "Bienvenue"]
+  },
+  "shopNames": ["Alimentation La Paix", "Boutique Amahoro", "Pharmacie du Lac", "Salon de Coiffure Élégance", "Cabaret Chez Jean", "Quincaillerie Tanganyika", "Boulangerie Kaze"],
+  "streetNames": ["Boulevard de l'Uprona", "Chaussée Prince Louis Rwagasore", "Avenue de la Liberté", "Boulevard du 28 Novembre", "Avenue du Large", "Avenue de l'Industrie", "3ème Avenue"],
+  "brandsGeneric": ["taxi-vélo bicycle taxi"],
+  "props": [
+    { "id": "bicycle_taxi", "desc": "taxi-vélo: bicycle with padded rear seat", "where": "towns", "per100m": 1, "colors": ["#212121", "#ce1126"], "size": [0.6, 1.8, 1.1], "priority": 1 },
+    { "id": "painted_wall", "desc": "brand-colour painted shop walls", "where": "shop rows", "per100m": 2, "colors": ["#ce1126", "#1eb53a", "#fdd835"], "size": [6, 0.05, 3.5], "priority": 2 }
+  ],
+  "vehicles": { "taxi": "taxi-vélos, motos, tuk-tuks", "bus": "minibuses", "twoWheelers": 0.4, "iconic": ["taxi-vélo", "tuk-tuk"], "plate": "not verified" },
+  "lively": [ { "id": "head_loads", "desc": "people carrying loads on heads", "where": "roadsides", "per100m": 2 } ],
+  "groundFloor": { "shutters": 0.5, "awnings": 0.3, "grilles": 0.4, "notes": "" },
+  "palette": ["#a0522d", "#2e7d32", "#b5523b", "#f5f5f5"],
+  "flag": ["#ce1126", "#1eb53a", "#ffffff"],
+  "sources": ["https://en.wikipedia.org/wiki/Stop_sign", "https://en.wikipedia.org/wiki/Bujumbura", "https://en.wikipedia.org/wiki/Languages_of_Burundi"]
+}

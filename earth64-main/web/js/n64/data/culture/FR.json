@@ -1,0 +1,109 @@
+{
+  "v": 1, "iso2": "FR", "name": "France",
+  "languages": [
+    { "code": "fr", "name": "French", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "tourist" }
+  ],
+  "regions": [
+    { "name": "Brittany (Breton)", "bbox": [-5.2, 47.2, -1.0, 48.9], "languages": ["fr", "br"], "bilingual": "stacked", "notes": "French on top, Breton below (often italic or another colour): 'Rue de l'Église / Straed an Iliz'. Strongest in Finistère and Morbihan; Rennes and Nantes also bilingual on many signs and the Rennes metro" },
+    { "name": "Alsace (Alsatian)", "bbox": [6.8, 47.4, 8.25, 49.1], "languages": ["fr", "gsw"], "bilingual": "stacked", "notes": "Strasbourg and Mulhouse old towns: French name above, the Alsatian name below in smaller type, e.g. 'Rue des Juifs / Judegass'. German-looking half-timbering, storks, 'Winstub' signs" },
+    { "name": "Northern Basque Country", "bbox": [-1.8, 42.9, -0.75, 43.6], "languages": ["fr", "eu"], "bilingual": "stacked", "notes": "French over Basque on place and street signs: 'Bayonne / Baiona'; red-green-white ikurriña colours on shutters and timber" },
+    { "name": "Corsica", "bbox": [8.5, 41.3, 9.6, 43.05], "languages": ["fr", "co"], "bilingual": "stacked", "notes": "road signs give Corsican and French; the French name is often sprayed out by activists. Street plates in Bastia and Ajaccio bilingual" },
+    { "name": "Occitania (Toulouse)", "bbox": [1.3, 43.55, 1.5, 43.65], "languages": ["fr", "oc"], "bilingual": "stacked", "notes": "Toulouse centre street plates have a second Occitan line: 'Rue du Taur / Carrièra del Taur'" },
+    { "name": "Nice (Niçard)", "bbox": [7.2, 43.68, 7.32, 43.73], "languages": ["fr", "oc"], "bilingual": "stacked", "notes": "old-town plates French over Niçard: 'Rue Droite / Carriera Drecha'" },
+    { "name": "Northern Catalonia (Roussillon)", "bbox": [1.7, 42.33, 3.2, 42.95], "languages": ["fr", "ca"], "bilingual": "stacked", "notes": "'Perpignan / Perpinyà' place signs; Catalan on some street plates" },
+    { "name": "French Flanders", "bbox": [2.1, 50.6, 3.0, 51.1], "languages": ["fr", "vls"], "bilingual": "stacked", "notes": "Flemish place names under French on entry signs only" },
+    { "name": "Paris", "bbox": [2.22, 48.81, 2.47, 48.91], "languages": ["fr"], "bilingual": "none", "notes": "blue enamel street plates with green frame and arrondissement line; Haussmann facades; Morris columns, Wallace fountains, green kiosks, Vélib docks, Guimard metro entrances" }
+  ],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": {
+    "bg": "#1b3f8b", "fg": "#ffffff", "border": "#1f5a3a", "shape": "rect", "mount": "wall",
+    "pattern": "{type} {name}",
+    "prefixes": ["Rue", "Avenue", "Boulevard", "Place", "Impasse", "Allée", "Chemin", "Quai", "Cours", "Passage", "Route", "Square", "Villa", "Rond-Point", "Sentier", "Montée"],
+    "suffixes": [],
+    "size": [0.6, 0.25],
+    "font": "white condensed sans capitals (Paris enamel plates); elsewhere a plain grotesque",
+    "notes": "Paris: dark-blue enamel plate with a thin white line and a dark green frame, white capitals; the top line in small type gives the arrondissement ('4e Arrt'); fixed flat on the corner building at first-floor height, about 2.5-3.5 m up. Elsewhere each town picks its own: blue with white, white with black or blue, or engraved stone in old towns. Plates on walls are much more common than on poles; in suburbs and villages a small plate on two short posts or on a lamp post.",
+    "houseNumber": { "bg": "#1b3f8b", "fg": "#ffffff", "shape": "rect", "notes": "Paris: small blue enamel plate with white digit and green frame, about 0.15 x 0.12 m, beside the door; 'bis' and 'ter' suffixes (12 bis)" }
+  },
+  "traffic": {
+    "convention": "vienna", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh",
+    "drivingSide": "right", "centreLine": "white", "crosswalk": "zebra",
+    "notes": "Caractères typeface. Town entry: white rectangle, red border, black name; town exit has a red diagonal bar. Priority to the right ('priorité à droite') in many towns, so few signs at small junctions; roundabouts ('giratoires') everywhere with 'Vous n'avez pas la priorité' plates. Motorway signs blue, main roads green, local white. Zebra bars are wide, white; city crossings are often raised. 30 km/h is the default in Paris. Road works signs yellow. Traffic lights are slim dark-grey or black heads on a short pole, often with a small repeater light at eye level for drivers."
+  },
+  "shops": {
+    "density": 0.65,
+    "styles": ["painted wooden shopfront (devanture) with gilded letters", "individual letters on fascia", "lightbox", "projecting blade", "canvas awning with the name on the valance"],
+    "blade": 0.35, "neon": 0.05,
+    "colors": ["#1f4d3a", "#7a1f2b", "#1b2a4a", "#000000", "#d4a72c", "#ffffff", "#00a651"],
+    "notes": "The green LED pharmacy cross (often animated, showing time and temperature) is everywhere and one of the strongest national cues. Bar-tabacs have the red diamond 'carotte' sign with TABAC in white. PMU betting bars have a green-and-white PMU sign. Boulangeries often have old painted wooden fronts. Awnings in dark red or green with the name on the edge."
+  },
+  "vocab": {
+    "pharmacy": ["Pharmacie"], "bakery": ["Boulangerie", "Boulangerie Pâtisserie"], "butcher": ["Boucherie", "Boucherie Charcuterie"],
+    "restaurant": ["Restaurant", "Brasserie", "Bistrot"], "cafe": ["Café"], "bar": ["Bar", "Bar Tabac"],
+    "supermarket": ["Supermarché"], "convenience": ["Alimentation Générale", "Épicerie", "Supérette"], "hotel": ["Hôtel"],
+    "bank": ["Banque"], "atm": ["Distributeur de billets"], "post": ["La Poste"], "police": ["Police", "Gendarmerie"],
+    "hospital": ["Hôpital", "Urgences"], "school": ["École", "École élémentaire", "Collège", "Lycée"], "toilet": ["Toilettes", "WC"],
+    "exit": ["Sortie"], "entrance": ["Entrée"], "open": ["Ouvert"], "closed": ["Fermé"], "parking": ["Parking"],
+    "taxi": ["Taxi"], "bus_stop": ["Arrêt de bus"], "metro": ["Métro"], "station": ["Gare", "Gare SNCF"], "market": ["Marché", "Halles"],
+    "barber": ["Barbier"], "hairdresser": ["Coiffure", "Coiffeur"], "clothes": ["Prêt-à-porter", "Vêtements"], "shoes": ["Chaussures"],
+    "kiosk": ["Presse", "Journaux"], "pub": ["Pub", "Bar"], "fast_food": ["Kebab", "Snack", "Sandwicherie"], "laundry": ["Laverie", "Pressing"],
+    "phone_shop": ["Téléphonie"], "car_repair": ["Garage", "Carrosserie"], "fuel": ["Station-service"],
+    "mosque": ["Mosquée"], "church": ["Église"], "temple": ["Temple"], "town_hall": ["Mairie", "Hôtel de Ville"], "museum": ["Musée"],
+    "no_parking": ["Stationnement interdit"], "one_way": ["Sens interdit", "Sens unique"], "sale": ["Soldes"], "for_rent": ["À louer"],
+    "tobacco": ["Tabac"], "florist": ["Fleuriste"], "cheese": ["Fromagerie"], "real_estate": ["Immobilier", "Agence immobilière"], "optician": ["Opticien"], "for_sale": ["À vendre"]
+  },
+  "shopNames": ["Boulangerie du Marché", "Au Bon Pain", "Boucherie Martin", "Pharmacie du Centre", "Pharmacie de la Gare", "Café de la Paix", "Café du Commerce", "Le Bistrot du Coin", "Bar Tabac Le Balto", "Brasserie de la Poste", "Le Relais", "Le Saint-Germain", "Hôtel de France", "Hôtel du Nord", "Fromagerie Dubois", "Coiffure Élodie", "Fleurs et Jardins", "Pressing de la Mairie", "Optique Lefèvre", "Librairie Papeterie", "Chez Paul", "Pizzeria Napoli", "Le Petit Marché", "Primeur des Halles", "Agence Immobilière du Parc"],
+  "streetNames": ["Rue de la République", "Rue Victor Hugo", "Avenue Jean Jaurès", "Rue de la Gare", "Grande Rue", "Rue de l'Église", "Place de la Mairie", "Rue Pasteur", "Avenue du Général de Gaulle", "Rue Gambetta", "Boulevard de la Liberté", "Rue du Moulin", "Rue des Écoles", "Place du Marché", "Rue Jules Ferry", "Rue du 8 Mai 1945", "Rue Nationale", "Chemin des Vignes", "Impasse des Lilas", "Allée des Tilleuls", "Rue Émile Zola", "Quai de la Loire", "Rue du Château", "Rue de Verdun", "Avenue Foch"],
+  "brandsGeneric": ["green LED pharmacy cross", "red diamond TABAC carrot sign", "yellow post box with a blue arrow-bird logo", "green and white PMU sign", "white M in a circle (Métro)", "red-white SNCF station sign"],
+  "props": [
+    { "id": "pharmacy_sign", "desc": "green LED cross on a projecting bracket, double-sided, often animated", "where": "one per pharmacy, very common", "per100m": 0.4, "colors": ["#00a651", "#004d26"], "size": [0.8, 0.15, 0.8], "priority": 1 },
+    { "id": "tabac_sign", "desc": "red elongated diamond ('carotte') with white TABAC, projecting from the facade at the corner, lit", "where": "bar-tabacs at corners", "per100m": 0.25, "colors": ["#d2232a", "#ffffff"], "size": [0.45, 0.12, 1.0], "priority": 1 },
+    { "id": "post_box", "desc": "yellow La Poste box on a short pedestal or wall, rounded top, blue logo and slot", "where": "corners, outside post offices", "per100m": 0.2, "colors": ["#ffcc00", "#1b3f8b"], "size": [0.45, 0.35, 1.3], "priority": 1 },
+    { "id": "advertising_column", "desc": "colonne Morris: dark green cast-iron column with a hexagonal-tiled dome and finial, posters for theatres", "where": "Paris and big-city pavements and squares", "per100m": 0.1, "colors": ["#1f4d3a", "#e8e2cf"], "size": [1.3, 1.3, 4.0], "priority": 1 },
+    { "id": "drinking_fountain", "desc": "Wallace fountain: dark green cast-iron canopy held by four caryatids", "where": "Paris squares and wide pavements", "per100m": 0.03, "colors": ["#1f4d3a"], "size": [0.9, 0.9, 2.7], "priority": 2 },
+    { "id": "kiosk", "desc": "Paris newspaper kiosk: dark green hexagonal or rectangular kiosk with a domed roof and magazines on the shutters", "where": "boulevards, squares", "per100m": 0.05, "colors": ["#1f4d3a", "#c9b36b"], "size": [2.5, 1.8, 3.2], "priority": 2 },
+    { "id": "bollard", "desc": "potelet: brown-grey cast-iron bollard with a ring and ball top (Paris), or simple grey posts elsewhere", "where": "lines along every pavement edge", "per100m": 12, "colors": ["#4a3f35", "#6b6b6b"], "size": [0.12, 0.12, 0.9], "priority": 1 },
+    { "id": "bin", "desc": "Paris 'Bagatelle': a green hoop holding a clear plastic bag; elsewhere grey or green steel bins", "where": "lamp posts, every 50 m", "per100m": 2, "colors": ["#1f6b3a", "#cfcfcf"], "size": [0.4, 0.3, 0.9], "priority": 2 },
+    { "id": "tree_guard", "desc": "cast-iron radial tree grate on the pavement around plane trees, often with a low railing", "where": "boulevards lined with plane trees", "per100m": 8, "colors": ["#2b2b2b"], "size": [1.4, 1.4, 0.05], "priority": 2 },
+    { "id": "bike_share_dock", "desc": "Vélib dock row with grey-green and blue bikes, a totem terminal", "where": "Paris, every few hundred metres", "per100m": 0.15, "colors": ["#7fa04b", "#1b3f8b"], "size": [10, 1.5, 1.2], "priority": 3 },
+    { "id": "recycling_container", "desc": "green glass igloo or rectangular container (verre)", "where": "car parks, village squares", "per100m": 0.1, "colors": ["#2f7d32"], "size": [1.4, 1.4, 1.6], "priority": 2 },
+    { "id": "street_lamp", "desc": "Paris: dark green or black lantern on a fluted cast-iron post or wall bracket; elsewhere grey modern poles", "where": "every 25-30 m", "per100m": 3.5, "colors": ["#1f2b24", "#7a7a7a"], "size": [0.4, 0.4, 5], "priority": 1 },
+    { "id": "memorial", "desc": "monument aux morts: stone war memorial with a soldier or obelisk and a list of names, behind a low chain", "where": "every village, by the church or mairie", "per100m": 0.02, "colors": ["#cfc6b2"], "size": [2, 2, 4], "priority": 2 },
+    { "id": "flag_pole", "desc": "tricolour (and EU flag) on brackets over the mairie door, 'Liberté Égalité Fraternité' carved above", "where": "town halls, schools", "per100m": 0.02, "colors": ["#002395", "#ffffff", "#ed2939"], "size": [0.05, 1.5, 1.2], "priority": 2 },
+    { "id": "bench", "desc": "Paris double bench: green cast iron with wooden slats; elsewhere wood or steel", "where": "boulevards, squares", "per100m": 0.6, "colors": ["#1f4d3a", "#7a5a3a"], "size": [1.8, 0.7, 0.85], "priority": 3 },
+    { "id": "bus_shelter", "desc": "glass shelter with a back-lit poster panel and a slim roof", "where": "bus stops", "per100m": 0.2, "colors": ["#7a7a7a", "#cfe0e6"], "size": [3.5, 1.5, 2.5], "priority": 2 }
+  ],
+  "vehicles": {
+    "taxi": "any colour (often black, grey or white saloon or hybrid) with a roof light; Paris roof light reads 'TAXI PARISIEN'",
+    "bus": "Paris RATP: white-and-turquoise or green-grey low-floor buses; other cities their own colours; trams in most big cities",
+    "twoWheelers": 0.2,
+    "iconic": ["Renault Clio", "Peugeot 208", "Citroën 2CV (rare, tourist)", "Citroën vans", "Vespa-type scooters in the south", "La Poste yellow vans", "Vélib bikes"],
+    "plate": "white EU plate with an F band on the left and a blue band on the right with the region logo and department number; format AB-123-CD"
+  },
+  "lively": [
+    { "id": "cafe_tables", "desc": "café terrace: small round tables and rattan chairs all facing the street, under an awning", "where": "every café and brasserie", "per100m": 4 },
+    { "id": "shop_display", "desc": "fruit and veg on stepped displays outside the 'primeur', flower buckets outside florists", "where": "shopping streets", "per100m": 1 },
+    { "id": "parked_scooters", "desc": "scooters and motorbikes parked on the pavement", "where": "cities, especially Paris and the south", "per100m": 3 },
+    { "id": "graffiti", "desc": "tags on metal shop shutters and walls", "where": "cities", "per100m": 2 },
+    { "id": "market_crowd", "desc": "open-air market under striped awnings, crates and parasols", "where": "squares on market days", "per100m": 0.5 },
+    { "id": "potted_plants", "desc": "geraniums on wrought-iron balconies", "where": "Haussmann and provincial facades", "per100m": 2 }
+  ],
+  "groundFloor": { "shutters": 0.5, "awnings": 0.35, "grilles": 0.05, "notes": "Shops close with metal roll shutters (rideaux métalliques), usually tagged. Houses have wooden or metal hinged shutters (volets battants) in the provinces, painted blue-grey, green, red-brown or lavender in the south; Paris Haussmann blocks have folding iron shutters and wrought-iron balconies on the 2nd and 5th floors. Limestone ashlar in Paris, rendered walls elsewhere, half-timber in Normandy and Alsace, granite in Brittany." },
+  "palette": ["#e8dcc4", "#cfc2a6", "#7a8a96", "#1f4d3a", "#7a1f2b", "#4a5560", "#b8b8b0"],
+  "flag": ["#002395", "#ffffff", "#ed2939"],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Road_signs_in_France",
+    "https://en.wikipedia.org/wiki/Comparison_of_European_road_signs",
+    "https://en.wikipedia.org/wiki/Street_name_sign",
+    "https://fr.wikipedia.org/wiki/Plaque_de_rue",
+    "https://en.wikipedia.org/wiki/Morris_column",
+    "https://en.wikipedia.org/wiki/Wallace_fountain",
+    "https://fr.wikipedia.org/wiki/Carotte_(tabac)",
+    "https://en.wikipedia.org/wiki/Post_box",
+    "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_France",
+    "https://en.wikipedia.org/wiki/Breton_language",
+    "https://commons.wikimedia.org/wiki/Category:Street_signs_in_Paris"
+  ]
+}

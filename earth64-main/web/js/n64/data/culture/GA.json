@@ -1,0 +1,392 @@
+{
+ "v": 1,
+ "iso2": "GA",
+ "name": "Gabon",
+ "languages": [
+  {
+   "code": "fr",
+   "name": "French",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "primary"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Libreville",
+   "bbox": [
+    9.38,
+    0.3,
+    9.55,
+    0.52
+   ],
+   "languages": [
+    "fr"
+   ],
+   "bilingual": "none",
+   "notes": "red-white taxis with door numbers; seafront boulevard; mapanes plank-house valleys"
+  },
+  {
+   "name": "Port-Gentil",
+   "bbox": [
+    8.7,
+    -0.8,
+    8.85,
+    -0.65
+   ],
+   "languages": [
+    "fr"
+   ],
+   "bilingual": "none",
+   "notes": "oil town; own taxi colours (not verified)"
+  }
+ ],
+ "bilingual": "none",
+ "numerals": "western",
+ "streetSign": {
+  "shape": "rect",
+  "mount": "pole",
+  "pattern": "{prefix} {name}",
+  "prefixes": [
+   "Boulevard",
+   "Avenue",
+   "Rue",
+   "PK"
+  ],
+  "suffixes": [],
+  "notes": "rare; no verified colour"
+ },
+ "traffic": {
+  "convention": "vienna",
+  "stop": "STOP",
+  "warning": "triangle",
+  "speedUnit": "kmh",
+  "drivingSide": "right",
+  "centreLine": "white",
+  "crosswalk": "zebra",
+  "notes": "Seafront dual carriageway in Libreville; red-white kerbs."
+ },
+ "shops": {
+  "density": 0.45,
+  "styles": [
+   "painted fascia",
+   "lightbox",
+   "hand-painted board"
+  ],
+  "blade": 0.05,
+  "neon": 0.02,
+  "colors": [
+   "#ffffff",
+   "#009e60",
+   "#fcd116",
+   "#3a75c4",
+   "#d0242b"
+  ],
+  "notes": "French wording."
+ },
+ "vocab": {
+  "pharmacy": [
+   "Pharmacie"
+  ],
+  "bakery": [
+   "Boulangerie"
+  ],
+  "butcher": [
+   "Boucherie"
+  ],
+  "restaurant": [
+   "Restaurant"
+  ],
+  "cafe": [
+   "Café"
+  ],
+  "bar": [
+   "Bar"
+  ],
+  "supermarket": [
+   "Supermarché"
+  ],
+  "convenience": [
+   "Alimentation",
+   "Boutique"
+  ],
+  "hotel": [
+   "Hôtel",
+   "Auberge"
+  ],
+  "bank": [
+   "Banque"
+  ],
+  "atm": [
+   "Guichet automatique"
+  ],
+  "post": [
+   "Poste"
+  ],
+  "police": [
+   "Police",
+   "Gendarmerie"
+  ],
+  "hospital": [
+   "Hôpital",
+   "Centre de santé"
+  ],
+  "school": [
+   "École",
+   "Lycée"
+  ],
+  "toilet": [
+   "Toilettes"
+  ],
+  "exit": [
+   "Sortie"
+  ],
+  "entrance": [
+   "Entrée"
+  ],
+  "open": [
+   "Ouvert"
+  ],
+  "closed": [
+   "Fermé"
+  ],
+  "parking": [
+   "Parking"
+  ],
+  "taxi": [
+   "Taxi"
+  ],
+  "bus_stop": [
+   "Arrêt"
+  ],
+  "metro": [],
+  "station": [
+   "Gare routière"
+  ],
+  "market": [
+   "Marché"
+  ],
+  "barber": [
+   "Coiffure Hommes"
+  ],
+  "hairdresser": [
+   "Salon de coiffure"
+  ],
+  "clothes": [
+   "Boutique",
+   "Couture"
+  ],
+  "shoes": [
+   "Chaussures"
+  ],
+  "kiosk": [
+   "Kiosque"
+  ],
+  "pub": [
+   "Bar"
+  ],
+  "fast_food": [
+   "Snack"
+  ],
+  "laundry": [
+   "Pressing"
+  ],
+  "phone_shop": [
+   "Téléphonie",
+   "Transfert"
+  ],
+  "car_repair": [
+   "Garage"
+  ],
+  "fuel": [
+   "Station-service"
+  ],
+  "mosque": [
+   "Mosquée"
+  ],
+  "church": [
+   "Église",
+   "Paroisse"
+  ],
+  "temple": [
+   "Temple"
+  ],
+  "town_hall": [
+   "Mairie"
+  ],
+  "museum": [
+   "Musée"
+  ],
+  "no_parking": [
+   "Stationnement interdit"
+  ],
+  "one_way": [
+   "Sens unique"
+  ],
+  "sale": [
+   "Promo"
+  ],
+  "for_rent": [
+   "À louer"
+  ]
+ },
+ "shopNames": [
+  "Pharmacie du Bord de Mer",
+  "Alimentation Akébé",
+  "Boulangerie de Louis",
+  "Quincaillerie de l'Estuaire",
+  "Snack Le Glass",
+  "Bar Le Komo",
+  "Coiffure Élégance",
+  "Pressing Express",
+  "Ets Nzé et Fils",
+  "Restaurant L'Okoumé"
+ ],
+ "streetNames": [
+  "Boulevard Triomphal",
+  "Boulevard de l'Indépendance",
+  "Avenue de Cointet",
+  "Rue Pierre Barro",
+  "Avenue du Colonel Parant",
+  "Rue de Glass",
+  "Boulevard de Nzeng-Ayong",
+  "PK 8",
+  "Rue du Marché de Mont-Bouët",
+  "Avenue de Lowe"
+ ],
+ "brandsGeneric": [
+  "green cross pharmacy",
+  "red-white taxis with door numbers"
+ ],
+ "props": [
+  {
+   "id": "kerb_paint",
+   "desc": "red and white painted kerbs at roundabouts and medians",
+   "where": "main roads, roundabouts",
+   "per100m": 1.5,
+   "colors": [
+    "#c8102e",
+    "#ffffff"
+   ],
+   "size": [
+    1.0,
+    0.3,
+    0.25
+   ],
+   "priority": 2
+  },
+  {
+   "id": "umbrella_stall",
+   "desc": "table under a big parasol selling phone credit, snacks or cigarettes",
+   "where": "junctions, markets",
+   "per100m": 2,
+   "colors": [
+    "#ffcc00",
+    "#ff6600"
+   ],
+   "size": [
+    2.0,
+    2.0,
+    2.2
+   ],
+   "priority": 1
+  },
+  {
+   "id": "wire_tangle",
+   "desc": "wooden or concrete poles with loose cable bundles",
+   "where": "everywhere in town",
+   "per100m": 2.5,
+   "colors": [
+    "#6e6e66",
+    "#1a1a1a"
+   ],
+   "size": [
+    0.3,
+    0.3,
+    9
+   ],
+   "priority": 1
+  },
+  {
+   "id": "pharmacy_sign",
+   "desc": "green cross lightbox over the pharmacy fascia",
+   "where": "every few blocks",
+   "per100m": 0.3,
+   "colors": [
+    "#00a651",
+    "#ffffff"
+   ],
+   "size": [
+    0.8,
+    0.2,
+    0.8
+   ],
+   "priority": 1
+  },
+  {
+   "id": "billboard",
+   "desc": "roadside billboards (beer, telecom, government)",
+   "where": "main roads",
+   "per100m": 0.3,
+   "colors": [
+    "#ffcc00",
+    "#d52b1e",
+    "#ffffff"
+   ],
+   "size": [
+    6,
+    0.4,
+    5
+   ],
+   "priority": 2
+  }
+ ],
+ "vehicles": {
+  "taxi": "Libreville #d0242b red and white (red roof and bonnet top on white body in new fleets) with door number; Owendo white and purple; clandos yellow",
+  "twoWheelers": 0.05,
+  "iconic": [
+   "red-white shared taxis",
+   "taxi-bus",
+   "clandos"
+  ],
+  "plate": "black on yellow, AB-123-CD, CEMAC emblem upper left, flag-map and RG"
+ },
+ "lively": [
+  {
+   "id": "plastic_chairs",
+   "desc": "bar terraces with plastic chairs",
+   "where": "bars, evenings",
+   "per100m": 2
+  },
+  {
+   "id": "market_crowd",
+   "desc": "Mont-Bouët market stalls",
+   "where": "markets",
+   "per100m": 8
+  }
+ ],
+ "groundFloor": {
+  "shutters": 0.4,
+  "awnings": 0.3,
+  "grilles": 0.4,
+  "notes": "Concrete blocks with arcades and grilles; plank houses with corrugated roofs in mapanes."
+ },
+ "palette": [
+  "#d0242b",
+  "#f4f4f0",
+  "#2f5d2f",
+  "#b0552e",
+  "#2a6f9a"
+ ],
+ "flag": [
+  "#009e60",
+  "#fcd116",
+  "#3a75c4"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Gabon",
+  "https://fr.wikivoyage.org/wiki/Gabon",
+  "https://www.gabonreview.com/ils-nont-pratiquement-aucune-depense-la-colere-des-taximen-de-libreville-contre-les-transporteurs-particuliers/",
+  "https://commons.wikimedia.org/wiki/Category:Taxis_in_Gabon"
+ ]
+}

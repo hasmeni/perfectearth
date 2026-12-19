@@ -1,0 +1,741 @@
+{
+ "v": 1,
+ "iso2": "LB",
+ "name": "Lebanon",
+ "languages": [
+  {
+   "code": "ar",
+   "name": "Arabic",
+   "script": "Arab",
+   "dir": "rtl",
+   "role": "primary"
+  },
+  {
+   "code": "fr",
+   "name": "French",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "secondary"
+  },
+  {
+   "code": "en",
+   "name": "English",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "secondary"
+  },
+  {
+   "code": "hy",
+   "name": "Armenian",
+   "script": "Armn",
+   "dir": "ltr",
+   "role": "secondary"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Bourj Hammoud (Armenian district)",
+   "bbox": [
+    35.535,
+    33.885,
+    35.55,
+    33.9
+   ],
+   "languages": [
+    "ar",
+    "hy",
+    "fr",
+    "en"
+   ],
+   "bilingual": "stacked",
+   "notes": "Armenian script on shops and churches; dense wires"
+  },
+  {
+   "name": "Achrafieh / Gemmayzeh / Mar Mikhael",
+   "bbox": [
+    35.515,
+    33.885,
+    35.535,
+    33.9
+   ],
+   "languages": [
+    "fr",
+    "en",
+    "ar"
+   ],
+   "bilingual": "stacked",
+   "notes": "French and English shop names dominate; Ottoman-era houses with triple arches; Virgin Mary niches"
+  },
+  {
+   "name": "Dahieh (southern suburbs) and South Lebanon",
+   "bbox": [
+    35.2,
+    33.05,
+    35.52,
+    33.87
+   ],
+   "languages": [
+    "ar"
+   ],
+   "bilingual": "none",
+   "notes": "party flags (yellow, green) and martyr portraits on poles"
+  },
+  {
+   "name": "Tripoli old city",
+   "bbox": [
+    35.835,
+    34.43,
+    35.85,
+    34.445
+   ],
+   "languages": [
+    "ar"
+   ],
+   "bilingual": "none",
+   "notes": "Mamluk souqs, soap makers"
+  }
+ ],
+ "bilingual": "stacked",
+ "numerals": "western",
+ "streetSign": {
+  "bg": "#1d4f91",
+  "fg": "#ffffff",
+  "border": "#ffffff",
+  "shape": "rect",
+  "mount": "wall",
+  "pattern": "{prefix} {name}",
+  "prefixes": [
+   "شارع",
+   "جادة",
+   "ساحة",
+   "زاروب",
+   "Rue",
+   "Avenue",
+   "Place"
+  ],
+  "suffixes": [],
+  "size": [
+   0.6,
+   0.35
+  ],
+  "notes": "Beirut blue-and-white plates in Arabic and French with district, Secteur number and street number (e.g. 'Ras Beyrouth / Secteur 36 / Manara / Rue 59'); buildings known by names ('بناية / Immeuble')."
+ },
+ "traffic": {
+  "convention": "vienna",
+  "warning": "triangle",
+  "speedUnit": "kmh",
+  "drivingSide": "right",
+  "centreLine": "white",
+  "crosswalk": "zebra",
+  "stop": "قف",
+  "stopSecond": "STOP",
+  "notes": "Faded markings, few working lights, army checkpoints with barrels"
+ },
+ "shops": {
+  "density": 0.8,
+  "styles": [
+   "lightbox",
+   "LED letters",
+   "painted shutter",
+   "French or English only name boards"
+  ],
+  "blade": 0.2,
+  "neon": 0.1,
+  "colors": [
+   "#ed1c24",
+   "#00a651",
+   "#ffffff",
+   "#111111",
+   "#c8a24a"
+  ]
+ },
+ "vocab": {
+  "pharmacy": [
+   "صيدلية",
+   "Pharmacie",
+   "Pharmacy"
+  ],
+  "bakery": [
+   "فرن",
+   "فرن مناقيش",
+   "Boulangerie",
+   "Bakery"
+  ],
+  "butcher": [
+   "ملحمة",
+   "Boucherie"
+  ],
+  "restaurant": [
+   "مطعم",
+   "Restaurant"
+  ],
+  "cafe": [
+   "مقهى",
+   "كافيه",
+   "Café"
+  ],
+  "bar": [
+   "Bar",
+   "Pub"
+  ],
+  "supermarket": [
+   "سوبر ماركت",
+   "Supermarché",
+   "Supermarket"
+  ],
+  "convenience": [
+   "بقالة",
+   "ميني ماركت",
+   "Mini Market"
+  ],
+  "hotel": [
+   "فندق",
+   "Hôtel",
+   "Hotel"
+  ],
+  "bank": [
+   "بنك",
+   "مصرف",
+   "Banque",
+   "Bank"
+  ],
+  "atm": [
+   "صراف آلي"
+  ],
+  "post": [
+   "بريد"
+  ],
+  "police": [
+   "شرطة"
+  ],
+  "hospital": [
+   "مستشفى"
+  ],
+  "school": [
+   "مدرسة"
+  ],
+  "toilet": [
+   "دورة مياه",
+   "حمامات"
+  ],
+  "exit": [
+   "خروج",
+   "مخرج"
+  ],
+  "entrance": [
+   "دخول",
+   "مدخل"
+  ],
+  "open": [
+   "مفتوح"
+  ],
+  "closed": [
+   "مغلق"
+  ],
+  "parking": [
+   "موقف سيارات"
+  ],
+  "taxi": [
+   "تاكسي",
+   "أجرة"
+  ],
+  "bus_stop": [
+   "موقف حافلات"
+  ],
+  "metro": [
+   "مترو"
+  ],
+  "station": [
+   "محطة"
+  ],
+  "market": [
+   "سوق"
+  ],
+  "barber": [
+   "حلاق",
+   "صالون حلاقة",
+   "Coiffeur"
+  ],
+  "hairdresser": [
+   "صالون تجميل",
+   "كوافير",
+   "Coiffure"
+  ],
+  "clothes": [
+   "ملابس",
+   "ألبسة"
+  ],
+  "shoes": [
+   "أحذية"
+  ],
+  "kiosk": [
+   "كشك"
+  ],
+  "pub": [],
+  "fast_food": [
+   "فلافل",
+   "شاورما",
+   "مناقيش",
+   "Snack"
+  ],
+  "laundry": [
+   "مصبغة",
+   "دراي كلين",
+   "Pressing"
+  ],
+  "phone_shop": [
+   "خلوي",
+   "موبايلات"
+  ],
+  "car_repair": [
+   "ورشة",
+   "ميكانيك",
+   "Garage"
+  ],
+  "fuel": [
+   "محطة وقود"
+  ],
+  "mosque": [
+   "مسجد",
+   "جامع"
+  ],
+  "church": [
+   "كنيسة"
+  ],
+  "temple": [
+   "معبد"
+  ],
+  "town_hall": [
+   "البلدية"
+  ],
+  "museum": [
+   "متحف"
+  ],
+  "no_parking": [
+   "ممنوع الوقوف"
+  ],
+  "one_way": [
+   "اتجاه واحد"
+  ],
+  "sale": [
+   "تنزيلات",
+   "عروض",
+   "Soldes",
+   "Sale"
+  ],
+  "for_rent": [
+   "للإيجار",
+   "À louer",
+   "For Rent"
+  ]
+ },
+ "translit": {
+  "pharmacy": [
+   "saydaliyya"
+  ],
+  "bakery": [
+   "furn",
+   "furn mana'ish"
+  ],
+  "butcher": [
+   "malhama"
+  ],
+  "restaurant": [
+   "mat'am"
+  ],
+  "cafe": [
+   "maqha",
+   "kafeh"
+  ],
+  "supermarket": [
+   "super market"
+  ],
+  "convenience": [
+   "baqala"
+  ],
+  "hotel": [
+   "funduq"
+  ],
+  "bank": [
+   "bank",
+   "masraf"
+  ],
+  "atm": [
+   "sarraf ali"
+  ],
+  "post": [
+   "barid"
+  ],
+  "police": [
+   "shurta"
+  ],
+  "hospital": [
+   "mustashfa"
+  ],
+  "school": [
+   "madrasa"
+  ],
+  "toilet": [
+   "dawrat miyah",
+   "hammamat"
+  ],
+  "exit": [
+   "khuruj",
+   "makhraj"
+  ],
+  "entrance": [
+   "dukhul",
+   "madkhal"
+  ],
+  "open": [
+   "maftuh"
+  ],
+  "closed": [
+   "mughlaq"
+  ],
+  "parking": [
+   "mawqif sayyarat"
+  ],
+  "taxi": [
+   "taksi",
+   "ujra"
+  ],
+  "bus_stop": [
+   "mawqif hafilat"
+  ],
+  "market": [
+   "suq"
+  ],
+  "barber": [
+   "hallaq",
+   "salun hilaqa"
+  ],
+  "kiosk": [
+   "kushk"
+  ],
+  "mosque": [
+   "masjid",
+   "jami'"
+  ],
+  "town_hall": [
+   "al-baladiyya"
+  ],
+  "museum": [
+   "mathaf"
+  ],
+  "no_parking": [
+   "mamnu' al-wuquf"
+  ],
+  "one_way": [
+   "ittijah wahid"
+  ],
+  "sale": [
+   "tanzilat"
+  ],
+  "for_rent": [
+   "lil-ijar"
+  ],
+  "fast_food": [
+   "falafel",
+   "shawarma",
+   "mana'ish"
+  ],
+  "laundry": [
+   "masbagha"
+  ],
+  "phone_shop": [
+   "khalawi"
+  ]
+ },
+ "shopNames": [
+  "فرن مناقيش الضيعة",
+  "صيدلية الأرز",
+  "سناك أبو طوني",
+  "حلويات الحلاب",
+  "صيرفة الحمرا",
+  "ملحمة الجبل",
+  "مصبغة النجمة",
+  "Pharmacie du Cèdre",
+  "Boulangerie Saint Antoine",
+  "Snack Abou Tony",
+  "Café Gemmayzeh",
+  "Mini Market Rizk",
+  "Coiffure Rita",
+  "Pressing Étoile",
+  "Change Hamra",
+  "Garage Haddad",
+  "Bijouterie Nassar",
+  "Supermarché Le Charme"
+ ],
+ "shopNamesTranslit": [
+  "Furn Mana'ish ad-Day'a",
+  "Saydaliyyat al-Arz",
+  "Snack Abu Tony",
+  "Halawiyyat al-Hallab",
+  "Sayrafat al-Hamra",
+  "Malhamat al-Jabal",
+  "Masbaghat an-Najma"
+ ],
+ "streetNames": [
+  "شارع الحمرا",
+  "جادة شارل ديغول",
+  "شارع بلس",
+  "شارع المعرض",
+  "ساحة الشهداء",
+  "ساحة رياض الصلح",
+  "شارع غورو",
+  "شارع مار مخايل",
+  "شارع الأشرفية",
+  "زاروب الطمليس",
+  "Rue Hamra",
+  "Avenue Charles de Gaulle",
+  "Rue Bliss",
+  "Rue Gouraud",
+  "Rue Monot",
+  "Place des Martyrs",
+  "Rue Sursock"
+ ],
+ "brandsGeneric": [
+  "red-plate Mercedes service taxi",
+  "generator cable tangle",
+  "Virgin Mary corner niche",
+  "party flags by district",
+  "cedar flag"
+ ],
+ "props": [
+  {
+   "id": "generator",
+   "desc": "neighbourhood diesel generator (اشتراك) in a fenced corner, meters and cables to every flat",
+   "where": "fenced corners, shop doors",
+   "per100m": 0.6,
+   "colors": [
+    "#2f5d3a",
+    "#c8c2b4",
+    "#222222"
+   ],
+   "size": [
+    3,
+    1.5,
+    2
+   ],
+   "priority": 1
+  },
+  {
+   "id": "wire_tangle",
+   "desc": "sagging bundles of black cables slung between buildings and poles at 4-6 m",
+   "where": "across streets and alleys",
+   "per100m": 5,
+   "colors": [
+    "#1b1b1b"
+   ],
+   "size": [
+    0.1,
+    12,
+    0.6
+   ],
+   "priority": 1
+  },
+  {
+   "id": "shrine",
+   "desc": "glass-fronted Virgin Mary or saint niche with flowers and a light on a corner",
+   "where": "Christian districts",
+   "per100m": 0.4,
+   "colors": [
+    "#ffffff",
+    "#1d4f91",
+    "#c8a24a"
+   ],
+   "size": [
+    0.6,
+    0.3,
+    1
+   ],
+   "priority": 2
+  },
+  {
+   "id": "flag_bunting",
+   "desc": "political party flags and leader portraits by district (yellow, green, orange, blue, red-white)",
+   "where": "lamp posts, balconies",
+   "per100m": 2,
+   "colors": [
+    "#f2c300",
+    "#00843d",
+    "#f08a24",
+    "#1d4f91"
+   ],
+   "size": [
+    0.6,
+    8,
+    0.5
+   ],
+   "priority": 2
+  },
+  {
+   "id": "post_box",
+   "desc": "yellow post boxes of the postal operator (photo-based)",
+   "where": "post offices",
+   "per100m": 0.05,
+   "colors": [
+    "#f7c600",
+    "#1d4f91"
+   ],
+   "size": [
+    0.4,
+    0.3,
+    0.5
+   ],
+   "priority": 3
+  },
+  {
+   "id": "kiosk",
+   "desc": "roadside coffee kiosk ('إكسبرس') with plastic chairs",
+   "where": "roadsides",
+   "per100m": 0.3,
+   "colors": [
+    "#ffffff",
+    "#ed1c24"
+   ],
+   "size": [
+    2,
+    2,
+    2.5
+   ],
+   "priority": 2
+  },
+  {
+   "id": "water_tank",
+   "desc": "black and white plastic tanks; solar panels on roofs since 2022",
+   "where": "flat roofs",
+   "per100m": 3,
+   "colors": [
+    "#222222",
+    "#e8e4da"
+   ],
+   "size": [
+    1.1,
+    1.1,
+    1.4
+   ],
+   "priority": 1
+  },
+  {
+   "id": "satellite_dish",
+   "desc": "white or grey dishes 0.6-1.2 m on roofs, balconies and facades, many per building",
+   "where": "roofs, balconies",
+   "per100m": 3,
+   "colors": [
+    "#e8e8e4",
+    "#9a9a96"
+   ],
+   "size": [
+    0.9,
+    0.4,
+    0.9
+   ],
+   "priority": 1
+  },
+  {
+   "id": "flag_pole",
+   "desc": "red-white cedar flags",
+   "where": "public buildings, roundabouts, lamp posts",
+   "per100m": 0.3,
+   "colors": [
+    "#ed1c24",
+    "#ffffff",
+    "#00a651"
+   ],
+   "size": [
+    0.15,
+    0.15,
+    8
+   ],
+   "priority": 2
+  },
+  {
+   "id": "security_booth",
+   "desc": "army booth with sandbags and concrete barriers",
+   "where": "ministries, junctions",
+   "per100m": 0.1,
+   "colors": [
+    "#6b7a3a",
+    "#c8c2b4"
+   ],
+   "size": [
+    1.5,
+    1.5,
+    2.4
+   ],
+   "priority": 3
+  }
+ ],
+ "vehicles": {
+  "taxi": "service shared taxis: old Mercedes W123/W124 and Toyotas with red plates, no fixed colour; private yellow airport taxis",
+  "bus": "Kia and Toyota minibuses on routes",
+  "twoWheelers": 0.15,
+  "iconic": [
+   "old Mercedes service taxi",
+   "delivery scooters",
+   "Kia minibus",
+   "BMW and Mercedes"
+  ],
+  "plate": "white, black characters, blue band with cedar, 'لبنان' and class code, Latin region letter; red plates taxis and public transport; green rentals"
+ },
+ "lively": [
+  {
+   "id": "cafe_tables",
+   "desc": "café tables in Beirut",
+   "where": "Hamra, Gemmayzeh, Mar Mikhael",
+   "per100m": 3
+  },
+  {
+   "id": "shisha_corner",
+   "desc": "low stools, plastic chairs and water pipes outside a coffee house; backgammon boards",
+   "where": "cafés, corners",
+   "per100m": 1
+  },
+  {
+   "id": "potted_plants",
+   "desc": "balconies with plants and washing",
+   "where": "balconies",
+   "per100m": 3
+  },
+  {
+   "id": "street_animals",
+   "desc": "street cats on steps, bins and car bonnets",
+   "where": "everywhere",
+   "per100m": 2
+  },
+  {
+   "id": "posters",
+   "desc": "party and obituary posters",
+   "where": "walls",
+   "per100m": 2
+  }
+ ],
+ "groundFloor": {
+  "shutters": 0.8,
+  "awnings": 0.3,
+  "grilles": 0.4,
+  "notes": "Ottoman and Mandate houses with triple arched windows, ochre sandstone, red tile roofs; 1960s concrete blocks with deep balconies and green wooden shutters; war-damaged shells; glass towers downtown."
+ },
+ "palette": [
+  "#d6b37a",
+  "#a9a49b",
+  "#4f6e4b",
+  "#b4532a",
+  "#00a651",
+  "#ed1c24"
+ ],
+ "flag": [
+  "#ed1c24",
+  "#ffffff",
+  "#00a651"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Lebanon",
+  "https://www.alamy.com/stock-photo-street-sign-in-french-and-arabic-in-beirut-lebanon-135344154.html",
+  "https://www.bloomberg.com/news/articles/2017-11-20/mapping-the-many-languages-of-beirut",
+  "https://en.wikipedia.org/wiki/Transport_in_Beirut",
+  "https://www.welcomepickups.com/beirut/taxi/"
+ ]
+}

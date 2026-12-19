@@ -1,0 +1,876 @@
+{
+ "v": 1,
+ "iso2": "CA",
+ "name": "Canada",
+ "languages": [
+  {
+   "code": "en",
+   "name": "English",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "primary"
+  },
+  {
+   "code": "fr",
+   "name": "French",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "co-official"
+  }
+ ],
+ "scripts": [
+  "Latn",
+  "Cans"
+ ],
+ "textFeatures": [
+  "stacked-bilingual"
+ ],
+ "fontFeel": {
+  "Latn": "Clearview or Highway Gothic on road signs (Ontario uses Clearview on newer guide signs); Quebec uses its own Tome V letterforms; mixed case",
+  "Cans": "Unified Canadian Aboriginal Syllabics (Inuktitut), simple geometric strokes, same cap height as Latin"
+ },
+ "regions": [
+  {
+   "name": "Québec",
+   "admin1": [
+    "Quebec"
+   ],
+   "bbox": [
+    -79.8,
+    44.99,
+    -57.1,
+    62.6
+   ],
+   "languages": [
+    "fr"
+   ],
+   "bilingual": "none",
+   "notes": "French only by law (Charter of the French Language): ARRÊT on STOP signs (some older \"ARRÊT STOP\" or \"STOP\"), \"rue\", \"boulevard\", \"avenue\", \"chemin\", \"rang\" (rural concession road) before the name. Montréal: white-on-blue enamel address plates, street blades with \"rue\" small before the name; outside staircases on plexes. Commercial signs must have French predominant; English allowed smaller.",
+   "vocab": {
+    "pharmacy": [
+     "Pharmacie"
+    ],
+    "bakery": [
+     "Boulangerie",
+     "Boulangerie-Pâtisserie"
+    ],
+    "butcher": [
+     "Boucherie"
+    ],
+    "restaurant": [
+     "Restaurant"
+    ],
+    "cafe": [
+     "Café",
+     "Snack"
+    ],
+    "bar": [
+     "Bar",
+     "Brasserie"
+    ],
+    "supermarket": [
+     "Épicerie",
+     "Marché d'alimentation"
+    ],
+    "convenience": [
+     "Dépanneur"
+    ],
+    "hotel": [
+     "Hôtel"
+    ],
+    "bank": [
+     "Banque",
+     "Caisse populaire"
+    ],
+    "atm": [
+     "Distributeur",
+     "DAB"
+    ],
+    "post": [
+     "Postes Canada"
+    ],
+    "police": [
+     "Police",
+     "Sûreté du Québec"
+    ],
+    "hospital": [
+     "Hôpital",
+     "Urgence"
+    ],
+    "school": [
+     "École"
+    ],
+    "toilet": [
+     "Toilettes",
+     "WC"
+    ],
+    "exit": [
+     "Sortie"
+    ],
+    "entrance": [
+     "Entrée"
+    ],
+    "open": [
+     "Ouvert"
+    ],
+    "closed": [
+     "Fermé"
+    ],
+    "parking": [
+     "Stationnement"
+    ],
+    "taxi": [
+     "Taxi"
+    ],
+    "bus_stop": [
+     "Arrêt d'autobus"
+    ],
+    "station": [
+     "Gare routière"
+    ],
+    "market": [
+     "Marché"
+    ],
+    "barber": [
+     "Barbier"
+    ],
+    "hairdresser": [
+     "Salon de coiffure"
+    ],
+    "clothes": [
+     "Vêtements",
+     "Boutique"
+    ],
+    "shoes": [
+     "Chaussures"
+    ],
+    "kiosk": [
+     "Kiosque"
+    ],
+    "fast_food": [
+     "Casse-croûte",
+     "Restaurant-minute"
+    ],
+    "laundry": [
+     "Buanderie",
+     "Nettoyeur"
+    ],
+    "phone_shop": [
+     "Téléphonie"
+    ],
+    "car_repair": [
+     "Garage",
+     "Mécanique générale",
+     "Pneus"
+    ],
+    "fuel": [
+     "Essence",
+     "Station-service"
+    ],
+    "church": [
+     "Église"
+    ],
+    "town_hall": [
+     "Hôtel de ville"
+    ],
+    "museum": [
+     "Musée"
+    ],
+    "no_parking": [
+     "STATIONNEMENT INTERDIT"
+    ],
+    "one_way": [
+     "SENS UNIQUE"
+    ],
+    "sale": [
+     "SOLDE",
+     "VENTE"
+    ],
+    "for_rent": [
+     "À LOUER"
+    ],
+    "metro": [
+     "Métro"
+    ],
+    "pub": [
+     "Pub",
+     "Taverne"
+    ]
+   },
+   "streetSign": {
+    "bg": "#1f4e9a",
+    "fg": "#ffffff",
+    "shape": "rect",
+    "mount": "pole or building corner",
+    "pattern": "{prefix} {name}",
+    "prefixes": [
+     "rue",
+     "boulevard",
+     "boul.",
+     "avenue",
+     "av.",
+     "chemin",
+     "ch.",
+     "rang",
+     "route",
+     "côte",
+     "montée",
+     "place",
+     "ruelle"
+    ],
+    "suffixes": [
+     "Est",
+     "Ouest",
+     "Nord",
+     "Sud"
+    ],
+    "houseNumber": {
+     "bg": "#1f4e9a",
+     "fg": "#ffffff",
+     "shape": "rect",
+     "notes": "Montréal blue enamelled plate with white digits"
+    }
+   }
+  },
+  {
+   "name": "New Brunswick",
+   "admin1": [
+    "New Brunswick"
+   ],
+   "bbox": [
+    -69.06,
+    44.6,
+    -63.77,
+    48.07
+   ],
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "bilingual": "stacked",
+   "notes": "Officially bilingual province: STOP/ARRÊT stacked on stop signs, bilingual road signs; Acadian flags (French tricolour with gold star) on houses in the north and east."
+  },
+  {
+   "name": "Nunavut",
+   "admin1": [
+    "Nunavut"
+   ],
+   "bbox": [
+    -120.7,
+    51.6,
+    -61.2,
+    83.2
+   ],
+   "languages": [
+    "iu",
+    "en",
+    "ikt",
+    "fr"
+   ],
+   "bilingual": "stacked",
+   "scripts": [
+    "Cans",
+    "Latn"
+   ],
+   "notes": "Signs in Inuktitut syllabics first, then English (and Inuinnaqtun/French). STOP signs read ᓄᖅᑲᕆᑦ above STOP. Iqaluit: houses on stilts/piles, utilidors, no trees, gravel roads, sea containers, ATVs and snowmobiles."
+  },
+  {
+   "name": "Ontario francophone areas (Ottawa, Eastern and Northern Ontario)",
+   "bbox": [
+    -82.0,
+    45.0,
+    -74.3,
+    50.0
+   ],
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "bilingual": "stacked",
+   "notes": "Bilingual municipal signs in Ottawa and Franco-Ontarian towns (e.g. \"Rue Main St\"); some STOP/ARRÊT stop signs; green-and-white Franco-Ontarian flag."
+  },
+  {
+   "name": "Manitoba francophone (Saint-Boniface)",
+   "bbox": [
+    -97.15,
+    49.85,
+    -97.05,
+    49.92
+   ],
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "bilingual": "stacked",
+   "notes": "Bilingual street signs \"rue/Street\"."
+  },
+  {
+   "name": "Toronto Chinatown and Greektown",
+   "bbox": [
+    -79.41,
+    43.645,
+    -79.34,
+    43.685
+   ],
+   "languages": [
+    "en",
+    "zh-Hant",
+    "el"
+   ],
+   "bilingual": "stacked",
+   "notes": "Toronto street blades with Chinese (Spadina/Dundas) or Greek (Danforth) names below the English."
+  }
+ ],
+ "bilingual": "stacked",
+ "numerals": "western",
+ "streetSign": {
+  "bg": "#00704a",
+  "fg": "#ffffff",
+  "border": "#ffffff",
+  "shape": "rect",
+  "mount": "blade pair on a pole at the corner; overhead on signal arms on arterials",
+  "pattern": "{name} {suffix}",
+  "suffixes": [
+   "St",
+   "Ave",
+   "Rd",
+   "Dr",
+   "Cres",
+   "Blvd",
+   "Line",
+   "Sideroad",
+   "Concession",
+   "Way",
+   "Crt",
+   "Pl"
+  ],
+  "prefixes": [],
+  "houseNumber": {
+   "bg": "#000000",
+   "fg": "#ffffff",
+   "shape": "rect",
+   "notes": "rural Ontario: blue reflective 911 number signs on posts at driveways"
+  },
+  "notes": "colour varies by municipality: green common, many cities white-on-blue (Toronto, Vancouver area, Montréal), black or brown in heritage areas"
+ },
+ "traffic": {
+  "convention": "mutcd",
+  "stop": "STOP",
+  "warning": "diamond",
+  "speedUnit": "kmh",
+  "drivingSide": "right",
+  "centreLine": "yellow",
+  "crosswalk": "zebra",
+  "notes": "TAC MUTCDC: US-like (yellow diamonds, white-on-green guide signs) with more symbols; speed limit signs say \"MAXIMUM 50\"; school crosswalk \"X\" overhead pedestrian-crossing signs (white on blue square with walking figure) and \"crossover\" pedestrian signs; moose-crossing diamonds. Québec: ARRÊT, French-only text, red-ring prohibitions."
+ },
+ "shops": {
+  "density": 0.45,
+  "styles": [
+   "lightbox fascia",
+   "channel letters",
+   "awning",
+   "painted window lettering",
+   "Montréal: French-first bilingual signs"
+  ],
+  "blade": 0.1,
+  "neon": 0.15,
+  "colors": [
+   "#d52b1e",
+   "#ffffff",
+   "#1f4e9a",
+   "#00704a",
+   "#000000"
+  ]
+ },
+ "vocab": {
+  "pharmacy": [
+   "Pharmacy",
+   "Drug Mart"
+  ],
+  "bakery": [
+   "Bakery"
+  ],
+  "butcher": [
+   "Meat Market",
+   "Butcher"
+  ],
+  "restaurant": [
+   "Restaurant"
+  ],
+  "cafe": [
+   "Cafe",
+   "Coffee"
+  ],
+  "bar": [
+   "Bar",
+   "Tavern",
+   "Lounge"
+  ],
+  "supermarket": [
+   "Supermarket",
+   "Grocery"
+  ],
+  "convenience": [
+   "Convenience",
+   "Variety"
+  ],
+  "hotel": [
+   "Hotel",
+   "Motel",
+   "Inn"
+  ],
+  "bank": [
+   "Bank"
+  ],
+  "atm": [
+   "ATM"
+  ],
+  "post": [
+   "Canada Post",
+   "Postes Canada"
+  ],
+  "police": [
+   "Police"
+  ],
+  "hospital": [
+   "Hospital",
+   "Emergency"
+  ],
+  "school": [
+   "School",
+   "Elementary School"
+  ],
+  "toilet": [
+   "Washrooms"
+  ],
+  "exit": [
+   "Exit"
+  ],
+  "entrance": [
+   "Entrance"
+  ],
+  "open": [
+   "Open"
+  ],
+  "closed": [
+   "Closed"
+  ],
+  "parking": [
+   "Parking"
+  ],
+  "taxi": [
+   "Taxi"
+  ],
+  "bus_stop": [
+   "Bus Stop"
+  ],
+  "metro": [
+   "Subway"
+  ],
+  "station": [
+   "Station"
+  ],
+  "market": [
+   "Market",
+   "Farmers' Market"
+  ],
+  "barber": [
+   "Barber Shop"
+  ],
+  "hairdresser": [
+   "Hair Salon",
+   "Beauty Salon"
+  ],
+  "clothes": [
+   "Clothing",
+   "Boutique"
+  ],
+  "shoes": [
+   "Shoes"
+  ],
+  "kiosk": [
+   "Newsstand"
+  ],
+  "pub": [
+   "Pub",
+   "Tavern"
+  ],
+  "fast_food": [
+   "Drive-Thru",
+   "Burgers"
+  ],
+  "laundry": [
+   "Laundromat",
+   "Dry Cleaners"
+  ],
+  "phone_shop": [
+   "Wireless",
+   "Cell Phones"
+  ],
+  "car_repair": [
+   "Auto Repair",
+   "Tire & Auto"
+  ],
+  "fuel": [
+   "Gas Bar",
+   "Gas"
+  ],
+  "mosque": [
+   "Masjid",
+   "Islamic Center"
+  ],
+  "church": [
+   "Church",
+   "Baptist Church"
+  ],
+  "temple": [
+   "Temple"
+  ],
+  "town_hall": [
+   "City Hall",
+   "Town Office"
+  ],
+  "museum": [
+   "Museum"
+  ],
+  "no_parking": [
+   "NO PARKING",
+   "NO PARKING ANY TIME"
+  ],
+  "one_way": [
+   "ONE WAY"
+  ],
+  "sale": [
+   "SALE"
+  ],
+  "for_rent": [
+   "FOR RENT",
+   "FOR LEASE"
+  ]
+ },
+ "shopNames": [
+  "Maple Leaf Variety",
+  "Main Street Pharmacy",
+  "Northern Hardware",
+  "Lakeshore Diner",
+  "Corner Convenience",
+  "Golden Wok",
+  "Lakeside Pub",
+  "Royal Bakery",
+  "Bayview Dry Cleaners",
+  "Dépanneur du Coin",
+  "Boulangerie Saint-Laurent",
+  "Pharmacie du Village",
+  "Casse-croûte Chez Ginette",
+  "Brasserie Le Mont-Royal",
+  "Quincaillerie Dupont",
+  "Caisse populaire",
+  "Poutinerie du Coin",
+  "Fish & Chips",
+  "Coffee Shop & Donuts"
+ ],
+ "streetNames": [
+  "Main St",
+  "King St",
+  "Queen St",
+  "Yonge St",
+  "Dundas St",
+  "Bloor St",
+  "Church St",
+  "Victoria St",
+  "Elgin St",
+  "Wellington St",
+  "Maple Ave",
+  "rue Saint-Denis",
+  "rue Sainte-Catherine",
+  "boulevard Saint-Laurent",
+  "rue Notre-Dame",
+  "rue Principale",
+  "chemin du Lac",
+  "rue de l'Église",
+  "avenue du Parc",
+  "rang Saint-Joseph"
+ ],
+ "brandsGeneric": [
+  "coffee-and-doughnut chain with red-and-brown sign",
+  "red Canada Post letter box",
+  "green cross pharmacy",
+  "Québec dépanneur sign with beer/wine (\"Bière et vin\") lettering",
+  "Montréal outside staircases"
+ ],
+ "props": [
+  {
+   "id": "post_box",
+   "desc": "Canada Post street letter box: red steel box with rounded top, white \"Postes Canada Post\" lettering and logo",
+   "where": "corners of main streets",
+   "per100m": 0.2,
+   "colors": [
+    "#da291c",
+    "#ffffff"
+   ],
+   "size": [
+    0.55,
+    0.5,
+    1.3
+   ],
+   "priority": 1
+  },
+  {
+   "id": "community_mailbox",
+   "desc": "grey or cream community mailbox (rows of locked doors on a steel pedestal) instead of house delivery",
+   "where": "suburbs, every 15-20 houses",
+   "per100m": 0.8,
+   "colors": [
+    "#c9c4b8",
+    "#5a5a5a"
+   ],
+   "size": [
+    1.0,
+    0.5,
+    1.6
+   ],
+   "priority": 1
+  },
+  {
+   "id": "fire_hydrant",
+   "desc": "cast-iron hydrant, often red or yellow with coloured caps; many have a tall marker flag/spring rod for snow",
+   "where": "kerbs every 100 m",
+   "per100m": 0.8,
+   "colors": [
+    "#c8102e",
+    "#ffcc00"
+   ],
+   "size": [
+    0.35,
+    0.35,
+    0.85
+   ],
+   "priority": 1
+  },
+  {
+   "id": "utility_pole",
+   "desc": "wooden pole with cross-arms and transformers, as US",
+   "where": "residential streets",
+   "per100m": 2.5,
+   "colors": [
+    "#5a4632"
+   ],
+   "size": [
+    0.3,
+    0.3,
+    12
+   ],
+   "priority": 1
+  },
+  {
+   "id": "outside_staircase",
+   "desc": "Montréal plex: wrought-iron or wooden external staircases curving to the 2nd/3rd floor balconies",
+   "where": "Montréal Plateau, Rosemont, Verdun",
+   "per100m": 10,
+   "colors": [
+    "#1c1c1c",
+    "#5c3a21"
+   ],
+   "size": [
+    1.5,
+    3,
+    6
+   ],
+   "priority": 1,
+   "region": "Québec"
+  },
+  {
+   "id": "snowbank_marker",
+   "desc": "tall orange or red-and-white snow stakes along kerbs and hydrants; snow piles in winter",
+   "where": "everywhere in winter",
+   "per100m": 3,
+   "colors": [
+    "#f47b20"
+   ],
+   "size": [
+    0.05,
+    0.05,
+    1.8
+   ],
+   "priority": 2
+  },
+  {
+   "id": "flag_pole",
+   "desc": "red-white maple-leaf flags on poles; Québec: blue-white fleur-de-lis flag",
+   "where": "public buildings, many houses",
+   "per100m": 0.5,
+   "colors": [
+    "#d52b1e",
+    "#ffffff",
+    "#003da5"
+   ],
+   "size": [
+    0.15,
+    0.15,
+    7
+   ],
+   "priority": 1
+  },
+  {
+   "id": "street_lamp",
+   "desc": "cobra-head luminaires on grey or wooden poles",
+   "where": "every 35 m",
+   "per100m": 2.5,
+   "colors": [
+    "#8a8a8a"
+   ],
+   "size": [
+    0.6,
+    0.3,
+    9
+   ],
+   "priority": 2
+  },
+  {
+   "id": "bin",
+   "desc": "blue recycling boxes and green organics bins at the curb; \"green bin\"",
+   "where": "curbside on pickup day",
+   "per100m": 4,
+   "colors": [
+    "#1f5aa6",
+    "#2e7d32",
+    "#1c1c1c"
+   ],
+   "size": [
+    0.5,
+    0.5,
+    0.9
+   ],
+   "priority": 2
+  },
+  {
+   "id": "bus_shelter",
+   "desc": "glass bus shelter with ad panel",
+   "where": "arterials",
+   "per100m": 0.3,
+   "colors": [
+    "#9a9a9a"
+   ],
+   "size": [
+    3.5,
+    1.5,
+    2.5
+   ],
+   "priority": 3
+  },
+  {
+   "id": "rural_911_sign",
+   "desc": "blue reflective rectangular address-number sign on a post at each driveway",
+   "where": "rural Ontario and other provinces",
+   "per100m": 2,
+   "colors": [
+    "#003da5",
+    "#ffffff"
+   ],
+   "size": [
+    0.3,
+    0.05,
+    1.5
+   ],
+   "priority": 2
+  },
+  {
+   "id": "plug_in_post",
+   "desc": "block-heater electrical outlet posts in parking lots",
+   "where": "Prairies and North",
+   "per100m": 3,
+   "colors": [
+    "#8a8a8a"
+   ],
+   "size": [
+    0.15,
+    0.15,
+    1.0
+   ],
+   "priority": 3
+  }
+ ],
+ "vehicles": {
+  "taxi": "varies by city: Toronto white/various, Montréal mixed with roof lamp; Ottawa blue-and-white (some fleets)",
+  "bus": "Toronto red-and-white streetcars and buses; Montréal STM blue-and-white buses",
+  "twoWheelers": 0.02,
+  "iconic": [
+   "pickup truck",
+   "snow plough",
+   "Toronto red streetcar",
+   "yellow school bus",
+   "snowmobile (north)",
+   "float plane"
+  ],
+  "plate": "provincial: Ontario front and rear, white with blue text and \"Yours to Discover\"; Québec rear only, white with blue text and \"Je me souviens\"; Northwest Territories and Nunavut use polar-bear-shaped plates"
+ },
+ "lively": [
+  {
+   "id": "hockey_net",
+   "desc": "street hockey net in a driveway or a backyard ice rink",
+   "where": "suburbs",
+   "per100m": 0.5
+  },
+  {
+   "id": "canoe_on_car",
+   "desc": "canoe on a car roof, Muskoka chairs on porches",
+   "where": "cottage country",
+   "per100m": 0.5
+  },
+  {
+   "id": "balcony_life",
+   "desc": "Montréal balconies with plants, bikes and chairs on outside staircases",
+   "where": "Montréal",
+   "per100m": 6
+  },
+  {
+   "id": "snow",
+   "desc": "snowbanks along kerbs, shovels, salt stains Nov-Apr",
+   "where": "everywhere in winter",
+   "per100m": 0
+  },
+  {
+   "id": "squirrel",
+   "desc": "black and grey squirrels",
+   "where": "cities",
+   "per100m": 2
+  },
+  {
+   "id": "geese",
+   "desc": "Canada geese on lawns by water",
+   "where": "parks, ponds",
+   "per100m": 1
+  }
+ ],
+ "groundFloor": {
+  "shutters": 0.05,
+  "awnings": 0.3,
+  "grilles": 0.02,
+  "notes": "Main streets like the US: plate glass, awnings, French-first window lettering in Québec. Montréal plexes: ground-floor door at street level plus iron staircases to the upper flats."
+ },
+ "palette": [
+  "#8b3a2b",
+  "#f5f5f0",
+  "#6e6e6e",
+  "#2f4f2f",
+  "#d52b1e",
+  "#1f4e9a",
+  "#c9b79c"
+ ],
+ "flag": [
+  "#d52b1e",
+  "#ffffff"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Road_signs_in_Canada",
+  "https://en.wikipedia.org/wiki/Stop_sign",
+  "https://www.tac-atc.ca/",
+  "https://en.wikipedia.org/wiki/Charter_of_the_French_Language",
+  "https://en.wikipedia.org/wiki/Inuktitut_syllabics",
+  "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Canada",
+  "https://www.ledevoir.com/actualites/societe/1015910/plaques-adresse-bleues-emaillees-symbole-retrouve-montreal",
+  "https://journalmetro.com/actualites-saint-laurent/1442156/panneaux-de-noms-de-rues-bleus-securite-aines/",
+  "https://en.wikipedia.org/wiki/Canada_Post",
+  "https://en.wikipedia.org/wiki/D%C3%A9panneur"
+ ]
+}

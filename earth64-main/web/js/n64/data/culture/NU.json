@@ -1,0 +1,166 @@
+{
+ "v": 1,
+ "iso2": "NU",
+ "name": "Niue",
+ "languages": [
+  {
+   "code": "niu",
+   "name": "Niuean",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "primary"
+  },
+  {
+   "code": "en",
+   "name": "English",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "co-official"
+  }
+ ],
+ "scripts": [
+  "Latn"
+ ],
+ "bilingual": "none",
+ "numerals": "western",
+ "streetSign": {
+  "shape": "rect",
+  "mount": "pole",
+  "pattern": "{name}",
+  "prefixes": [],
+  "suffixes": [],
+  "notes": "Virtually no street signs."
+ },
+ "traffic": {
+  "convention": "australia-nz",
+  "stop": "STOP",
+  "warning": "diamond",
+  "speedUnit": "kmh",
+  "drivingSide": "left",
+  "centreLine": "white",
+  "crosswalk": "none",
+  "notes": "NZ-style."
+ },
+ "shops": {
+  "density": 0.1,
+  "styles": [
+   "painted board"
+  ],
+  "blade": 0.0,
+  "neon": 0.0,
+  "colors": [
+   "#fedd00",
+   "#012169"
+  ]
+ },
+ "vocab": {
+  "welcome": [
+   "Fakaalofa lahi atu"
+  ]
+ },
+ "shopNames": [
+  "Alofi Store",
+  "Swanson Supermarket",
+  "Niue Café"
+ ],
+ "streetNames": [
+  "Alofi Main Road"
+ ],
+ "props": [
+  {
+   "id": "church",
+   "desc": "large church with a bell tower, white or pastel",
+   "where": "every village",
+   "per100m": 0.2,
+   "colors": [
+    "#ffffff"
+   ],
+   "size": [
+    12,
+    25,
+    15
+   ],
+   "priority": 1
+  },
+  {
+   "id": "rain_tank",
+   "desc": "poly or concrete water tank beside houses",
+   "where": "houses",
+   "per100m": 2,
+   "colors": [
+    "#2f5e3a",
+    "#1f2a44",
+    "#c0c0c0"
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "priority": 2
+  },
+  {
+   "id": "yard_grave",
+   "desc": "tiled or painted family tomb in the front yard with flower wreaths",
+   "where": "front yards",
+   "per100m": 1.5,
+   "colors": [
+    "#ffffff"
+   ],
+   "size": [
+    2.2,
+    1.2,
+    1.0
+   ],
+   "priority": 1
+  }
+ ],
+ "vehicles": {
+  "taxi": "none",
+  "bus": "none",
+  "twoWheelers": 0.2,
+  "iconic": [
+   "pickup"
+  ],
+  "plate": "unverified"
+ },
+ "lively": [
+  {
+   "id": "chicken",
+   "desc": "free-range chickens",
+   "where": "village roads",
+   "per100m": 3
+  },
+  {
+   "id": "street_dog",
+   "desc": "village dogs",
+   "where": "everywhere",
+   "per100m": 1.5
+  },
+  {
+   "id": "palm_tree",
+   "desc": "coconut palms",
+   "where": "everywhere",
+   "per100m": 6
+  }
+ ],
+ "groundFloor": {
+  "shutters": 0.1,
+  "awnings": 0.2,
+  "grilles": 0.0,
+  "notes": "Low concrete."
+ },
+ "palette": [
+  "#fedd00",
+  "#012169",
+  "#2e7d32",
+  "#bdb6a8"
+ ],
+ "flag": [
+  "#fedd00",
+  "#012169"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Niue"
+ ]
+}

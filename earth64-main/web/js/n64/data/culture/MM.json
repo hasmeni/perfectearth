@@ -1,0 +1,43 @@
+{
+  "v": 1, "iso2": "MM", "name": "Myanmar",
+  "languages": [
+    { "code": "my", "name": "Burmese", "script": "Mymr", "dir": "ltr", "role": "primary" },
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "secondary" }
+  ],
+  "scripts": ["Mymr", "Latn"],
+  "textFeatures": ["brahmic-shaping", "stacked-bilingual"],
+  "fontFeel": { "Mymr": "round Burmese letters, bold on shop boards", "Latn": "plain sans" },
+  "regions": [
+    { "name": "Shan State", "bbox": [96.2, 19.3, 101.2, 24.2], "languages": ["my", "shn", "en"], "bilingual": "stacked", "notes": "Shan script on some signs; Chinese in the northeast; hill markets." },
+    { "name": "Mon State", "bbox": [96.8, 14.9, 98.2, 17.6], "languages": ["my", "mnw", "en"], "bilingual": "stacked", "notes": "Mon script on some signs and monasteries." }
+  ],
+  "bilingual": "stacked",
+  "numerals": "burmese",
+  "streetSign": { "bg": "#1f4fa0", "fg": "#ffffff", "shape": "rect", "mount": "post", "pattern": "{name}လမ်း / {roman} Street", "prefixes": [], "suffixes": ["လမ်း", "Road", "Street"],
+    "notes": "Yangon downtown and Mandalay use numbered streets; sign colour not verified." },
+  "traffic": { "convention": "mixed", "stop": "ရပ်", "warning": "triangle", "speedUnit": "kmh", "drivingSide": "right", "centreLine": "white", "crosswalk": "zebra",
+    "notes": "Right-hand traffic but mostly right-hand-drive cars. Warning sign shape not verified." },
+  "shops": { "density": 0.7, "styles": ["painted board", "vinyl fascia", "teashop sign"], "blade": 0.1, "neon": 0.02, "colors": ["#fecb00", "#34b233", "#ea2839", "#1f4fa0", "#ffffff"] },
+  "vocab": {
+    "pharmacy": ["ဆေးဆိုင်"], "restaurant": ["စားသောက်ဆိုင်"], "cafe": ["လက်ဖက်ရည်ဆိုင်"], "hotel": ["ဟိုတယ်", "Hotel"], "bank": ["ဘဏ်", "Bank"],
+    "post": ["စာတိုက်"], "police": ["ရဲစခန်း"], "hospital": ["ဆေးရုံ", "Hospital"], "school": ["ကျောင်း"], "toilet": ["အိမ်သာ", "Toilet"], "market": ["ဈေး", "Market"],
+    "temple": ["ဘုရား"]
+  },
+  "translit": { "cafe": "lahpet yay saing", "market": "zay", "temple": "hpaya", "stop": "yat" },
+  "shopNames": ["ရွှေလက်ဖက်ရည်ဆိုင်", "မြန်မာစားသောက်ဆိုင်", "ကျန်းမာရေးဆေးဆိုင်", "ရွှေဟိုတယ်", "ငွေရတုစားသောက်ဆိုင်", "Golden Land Teashop"],
+  "streetNames": ["၁၉ လမ်း / 19th Street", "ဗိုလ်ချုပ်လမ်း / Bogyoke Road", "ကုန်သည်လမ်း / Merchant Road", "အနော်ရထာလမ်း / Anawrahta Road", "၃၅ လမ်း / 35th Street", "မဟာဗန္ဓုလလမ်း / Maha Bandula Road"],
+  "brandsGeneric": ["teashop with low stools and kettles", "betel-quid stall"],
+  "props": [
+    { "id": "plastic_chairs", "desc": "low plastic stools and tables of teashops on the pavement", "where": "teashops", "per100m": 10, "colors": ["#ea2839", "#1f4fa0", "#34b233"], "size": [0.3, 0.3, 0.3], "priority": 1 },
+    { "id": "betel_stall", "desc": "small table or box stall selling betel quid, red stains around", "where": "pavements, corners", "per100m": 1.5, "colors": ["#8a6a4a", "#3f7a3a", "#9b1b1b"], "size": [0.8, 0.5, 0.9], "priority": 1 },
+    { "id": "shrine", "desc": "small golden stupa or roadside pagoda shrine", "where": "junctions, villages, hills", "per100m": 0.2, "colors": ["#d9a521", "#ffffff"], "size": [1.5, 1.5, 3.0], "priority": 1 },
+    { "id": "mail_string", "desc": "ropes with clips lowered from upper floors to pick up newspapers and keys", "where": "Yangon downtown blocks", "per100m": 2, "colors": ["#c9a86a"], "size": [0.05, 0.05, 10.0], "priority": 3 },
+    { "id": "trishaw", "desc": "saiq-ka bicycle with back-to-back sidecar seats", "where": "towns", "per100m": 0.5, "colors": ["#1f4fa0", "#ea2839", "#c0c0c0"], "size": [1.2, 1.8, 1.2], "priority": 2 }
+  ],
+  "vehicles": { "taxi": "used Japanese sedans (colour varies)", "bus": "ex-Japanese buses, pickup-truck buses", "twoWheelers": 0.5, "iconic": ["right-hand-drive Japanese car", "pickup bus", "trishaw"], "plate": "Burmese numerals (details not verified)" },
+  "lively": [ { "id": "monks", "desc": "monks in maroon and nuns in pink on alms rounds", "where": "everywhere", "per100m": 0.5 }, { "id": "street_dog", "desc": "stray dogs", "where": "everywhere", "per100m": 1 } ],
+  "groundFloor": { "shutters": 0.5, "awnings": 0.5, "grilles": 0.4, "notes": "Colonial arcades and stained concrete blocks with shop ground floors; wooden houses on stilts outside cities." },
+  "palette": ["#d9a521", "#7a1f1f", "#e8a0b0", "#b9ab8f", "#a8a69f", "#9b1b1b", "#3f7a3a", "#fecb00"],
+  "flag": ["#fecb00", "#34b233", "#ea2839", "#ffffff"],
+  "sources": ["https://en.wikipedia.org/wiki/Stop_sign", "https://en.wikipedia.org/wiki/Burmese_alphabet", "https://en.wikipedia.org/wiki/Burmese_numerals", "https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic", "https://en.wikipedia.org/wiki/Trishaw"]
+}

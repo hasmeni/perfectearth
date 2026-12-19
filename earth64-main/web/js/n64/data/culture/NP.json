@@ -1,0 +1,58 @@
+{
+  "v": 1, "iso2": "NP", "name": "Nepal",
+  "languages": [
+    { "code": "ne", "name": "Nepali", "script": "Deva", "dir": "ltr", "role": "primary" },
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "secondary" }
+  ],
+  "scripts": ["Deva", "Latn"],
+  "textFeatures": ["indic-shaping", "stacked-bilingual"],
+  "fontFeel": { "Deva": "bold sans or hand-painted Devanagari", "Latn": "mixed; trekking-shop boards in condensed caps" },
+  "regions": [
+    { "name": "Kathmandu valley Newar towns", "bbox": [85.2, 27.6, 85.5, 27.8], "languages": ["ne", "new", "en"], "bilingual": "stacked", "notes": "Heritage boards may add Nepal Bhasa; brick squares, pagoda temples." },
+    { "name": "Thamel tourist quarter", "bbox": [85.305, 27.71, 85.316, 27.72], "languages": ["en", "ne"], "bilingual": "stacked", "notes": "Sign forest: dense projecting boards, banners and cable tangles." }
+  ],
+  "bilingual": "stacked",
+  "numerals": "devanagari",
+  "streetSign": { "shape": "rect", "mount": "pole", "pattern": "{name} {suffix}", "prefixes": [], "suffixes": ["Marg", "मार्ग", "Sadak", "सडक", "Tole", "टोल", "Chowk", "चोक"],
+                  "notes": "Many streets unnamed; neighbourhoods by tole and chowk." },
+  "traffic": { "convention": "uk-derived", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh", "drivingSide": "left", "centreLine": "white", "crosswalk": "zebra",
+               "notes": "Few signals; traffic police on podiums." },
+  "shops": { "density": 0.8, "styles": ["flex banner", "painted board", "projecting board (Thamel)"], "blade": 0.25, "neon": 0.03, "colors": ["#dc143c", "#003893", "#f7c600", "#16a34a", "#ffffff"] },
+  "vocab": {
+    "pharmacy": ["औषधि पसल", "फार्मेसी", "Pharmacy"], "bakery": ["बेकरी", "Bakery"], "restaurant": ["भोजनालय", "रेस्टुरेन्ट", "Restaurant"], "cafe": ["चिया पसल", "Cafe"],
+    "convenience": ["किराना पसल", "Kirana Pasal"], "hotel": ["होटल", "Hotel", "Guest House"], "bank": ["बैंक", "Bank"], "post": ["हुलाक", "Post Office"],
+    "police": ["प्रहरी", "Police"], "hospital": ["अस्पताल", "Hospital"], "school": ["विद्यालय", "School"], "toilet": ["शौचालय", "Toilet"], "open": ["खुला"], "closed": ["बन्द"],
+    "bus_stop": ["बस बिसौनी", "Bus Stop"], "market": ["बजार", "Market"], "temple": ["मन्दिर", "Temple"], "barber": ["सैलुन", "Salon"], "clothes": ["कपडा पसल"],
+    "fast_food": ["खाजा घर", "Momo"], "fuel": ["पेट्रोल पम्प"], "town_hall": ["नगरपालिका"], "museum": ["सङ्ग्रहालय", "Museum"]
+  },
+  "translit": { "pharmacy": "aushadhi pasal", "post": "hulak", "police": "prahari", "convenience": "kirana pasal", "fast_food": "khaja ghar", "bus_stop": "bas bisauni" },
+  "shopNames": ["हिमालयन खाजा घर", "Everest Momo Center", "श्री कृष्ण किराना पसल", "Namaste Trekking Gear", "Annapurna Guest House", "नेपाल फेन्सी स्टोर", "Lumbini Pharmacy", "Thakali Bhanchha Ghar", "Gorkha Barber", "Sagarmatha Bakery"],
+  "streetNames": ["Durbar Marg", "Kanti Path", "Tripureshwor Marg", "New Road", "Asan Tole", "Indra Chowk", "Lakeside Road", "Ring Road", "Putali Sadak", "Jhochhen Tole"],
+  "brandsGeneric": ["red-and-blue Nepal Telecom board", "trekking shop banners"],
+  "props": [
+    { "id": "cable_bundle", "desc": "huge sagging cable tangles on concrete poles", "where": "every street", "per100m": 10, "colors": ["#111111"], "size": [0.5, 0.5, 30], "priority": 1 },
+    { "id": "chorten", "desc": "small stone chaitya (miniature stupa), 1 to 2 m, in courtyards, with tika and flowers", "where": "squares, courtyards", "per100m": 0.5, "colors": ["#9c9a92", "#dc143c"], "size": [1.0, 1.0, 1.8], "priority": 1 },
+    { "id": "shrine", "desc": "Ganesh wall shrine smeared red with tika, with marigolds and a small bell", "where": "walls, corners", "per100m": 0.7, "colors": ["#c1121f", "#f7a400"], "size": [0.8, 0.4, 1.2], "priority": 1 },
+    { "id": "prayer_flags", "desc": "lung-ta prayer flags in blue, white, red, green and yellow, strung diagonally", "where": "stupas, rooftops, passes", "per100m": 2, "colors": ["#1e40af", "#ffffff", "#dc2626", "#16a34a", "#facc15"], "size": [10, 0.01, 0.3], "priority": 1 },
+    { "id": "temple_gate", "desc": "multi-tiered pagoda temple with carved struts and brass finial", "where": "squares (Durbar squares)", "per100m": 0.1, "colors": ["#7b3f1e", "#5a3a22", "#d4a017"], "size": [6, 6, 12], "priority": 2 },
+    { "id": "fountain", "desc": "dhunge dhara: sunken stone water spout with carved makara heads", "where": "neighbourhoods", "per100m": 0.1, "colors": ["#7a7368"], "size": [3, 3, 1.5], "priority": 2 },
+    { "id": "rooftop_water_tank", "desc": "black plastic tanks on roofs", "where": "roofs", "per100m": 6, "colors": ["#1c1c1c"], "size": [1.0, 1.0, 1.2], "priority": 2 }
+  ],
+  "vehicles": { "taxi": "small white Suzuki/Hyundai taxis with black plates (white text)", "bus": "colourful Tata buses, microbuses, white/green Safa tempo EVs", "twoWheelers": 0.65,
+                "iconic": ["Safa tempo electric three-wheeler", "microbus", "decorated Tata bus"], "plate": "new: white with black Latin text 'PROVINCE X AB 0123'; old: private red with white Devanagari, public black with white" },
+  "lively": [
+    { "id": "cow", "desc": "cows resting in lanes", "where": "streets", "per100m": 0.5 },
+    { "id": "pigeon", "desc": "pigeon flocks at temple squares", "where": "squares", "per100m": 2 },
+    { "id": "street_dog", "desc": "dogs", "where": "everywhere", "per100m": 1 },
+    { "id": "marigold_garland", "desc": "marigolds and rice offerings on shrines", "where": "shrines", "per100m": 1 }
+  ],
+  "groundFloor": { "shutters": 0.6, "awnings": 0.3, "grilles": 0.2, "notes": "Newar brick with carved wooden windows; open-fronted shops on raised plinths." },
+  "palette": ["#9a3b26", "#5a3a22", "#d4a017", "#dc143c", "#003893", "#9e9e9e", "#f7a400"],
+  "flag": ["#dc143c", "#003893", "#ffffff"],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Nepal",
+    "https://en.wikipedia.org/wiki/Newar_architecture",
+    "https://en.wikipedia.org/wiki/Prayer_flag",
+    "https://en.wikipedia.org/wiki/Dhunge_dhara"
+  ]
+}

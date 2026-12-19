@@ -1,0 +1,66 @@
+{
+  "v": 1, "iso2": "SM", "name": "San Marino",
+  "languages": [
+    { "code": "it", "name": "Italian", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "tourist" }
+  ],
+  "regions": [
+    { "name": "Città di San Marino (walled city)", "bbox": [12.44, 43.93, 12.455, 43.945], "languages": ["it", "en"], "bilingual": "none", "notes": "streets called Contrada; stone walls, towers, souvenir and crossbow shops" }
+  ],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": {
+    "shape": "rect", "mount": "wall",
+    "pattern": "{name}", "prefixes": ["Contrada", "Via", "Piazza", "Piazzale", "Salita", "Strada", "Vicolo"],
+    "suffixes": [],
+    "notes": "Colours not found in sources. 'Contrada' is the old-city street word."
+  },
+  "traffic": {
+    "convention": "vienna", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh",
+    "drivingSide": "right", "centreLine": "white", "crosswalk": "zebra",
+    "font": "Alfabeto Normale / Alfabeto Stretto",
+    "notes": "Italian-model signs; destinations in capitals."
+  },
+  "shops": {
+    "density": 0.7,
+    "styles": ["painted wooden sign", "wrought-iron bracket sign", "individual letters"],
+    "blade": 0.4, "neon": 0.01,
+    "colors": ["#ffffff", "#5eb6e4", "#7a1f2b", "#2b2b2b"],
+    "notes": "souvenirs, crossbows and replica weapons, duty-free liquor, ceramics, stamps and coins"
+  },
+  "vocab": {
+    "pharmacy": ["Farmacia"], "bakery": ["Panetteria", "Forno"], "butcher": ["Macelleria"], "restaurant": ["Ristorante", "Trattoria"], "cafe": ["Bar", "Caffè"], "bar": ["Bar"],
+    "supermarket": ["Supermercato"], "hotel": ["Hotel", "Albergo"], "bank": ["Banca"], "atm": ["Bancomat"], "post": ["Poste San Marino"], "police": ["Gendarmeria", "Polizia Civile"],
+    "hospital": ["Ospedale"], "school": ["Scuola"], "toilet": ["Bagni", "WC"], "exit": ["Uscita"], "entrance": ["Ingresso"], "open": ["Aperto"], "closed": ["Chiuso"],
+    "parking": ["Parcheggio"], "taxi": ["Taxi"], "bus_stop": ["Fermata"], "market": ["Mercato"], "hairdresser": ["Parrucchiere"], "clothes": ["Abbigliamento"],
+    "shoes": ["Calzature"], "fuel": ["Distributore"], "church": ["Chiesa", "Basilica"], "town_hall": ["Palazzo Pubblico"], "museum": ["Museo"],
+    "no_parking": ["Divieto di sosta"], "one_way": ["Senso unico"], "sale": ["Saldi"], "for_rent": ["Affittasi"], "souvenir": ["Souvenir"]
+  },
+  "shopNames": ["Bar del Titano", "Ristorante La Rocca", "Trattoria della Contrada", "Souvenir Tre Torri", "Armeria Balestrieri", "Liquori Duty Free", "Ceramiche Sammarinesi", "Filatelia Numismatica", "Albergo del Monte", "Farmacia della Libertà"],
+  "streetNames": ["Piazza della Libertà", "Contrada del Collegio", "Contrada Omagnano", "Contrada Santa Croce", "Contrada Omerelli", "Piazza Garibaldi", "Salita alla Rocca", "Via Roma", "Via Giacomo Matteotti", "Strada Panoramica"],
+  "brandsGeneric": ["white post box", "white plate with blue characters and coat of arms", "white and light-blue flag", "three towers emblem"],
+  "props": [
+    { "id": "post_box", "desc": "white letter box (colour from Wikipedia list; shape not confirmed)", "where": "old city, post offices", "per100m": 0.1, "colors": ["#ffffff"], "priority": 2 },
+    { "id": "flag_pole", "desc": "white and light-blue flags on towers, walls and the Palazzo Pubblico", "where": "walls, squares", "per100m": 0.5, "colors": ["#ffffff", "#5eb6e4"], "size": [0.1, 0.1, 6], "priority": 1 },
+    { "id": "planter", "desc": "flowerpots on stone steps and walls", "where": "old city lanes", "per100m": 2, "colors": ["#b5562e", "#3a5a3a"], "size": [0.5, 0.5, 0.5], "priority": 3 }
+  ],
+  "vehicles": {
+    "taxi": "not confirmed",
+    "bus": "not confirmed",
+    "twoWheelers": 0.15,
+    "iconic": ["tour coaches below the walls", "Italian cars"],
+    "plate": "white with blue characters (RAL 5017 since 2023), arms on the left, a letter and up to four digits; 390x120 mm, front 300x100 mm since 2023; no country code on the 2023 plate"
+  },
+  "lively": [
+    { "id": "shop_display", "desc": "souvenirs, crossbows and ceramics displayed outside shops", "where": "old city", "per100m": 4 },
+    { "id": "cafe_tables", "desc": "terraces with views", "where": "old city", "per100m": 1.5 }
+  ],
+  "groundFloor": { "shutters": 0.4, "awnings": 0.1, "grilles": 0.05, "notes": "sandstone and limestone, arcades, small windows" },
+  "palette": ["#ffffff", "#5eb6e4", "#c9b99a", "#9a958c", "#b5562e", "#3a5a3a"],
+  "flag": ["#ffffff", "#5eb6e4"],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Comparison_of_European_road_signs",
+    "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_San_Marino",
+    "https://en.wikipedia.org/wiki/Post_box"
+  ]
+}

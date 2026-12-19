@@ -1,0 +1,31 @@
+{
+  "v": 1, "iso2": "SZ", "name": "Eswatini",
+  "languages": [
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "ss", "name": "siSwati", "script": "Latn", "dir": "ltr", "role": "co-official" }
+  ],
+  "scripts": ["Latn"],
+  "regions": [],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": { "bg": "#ffffff", "fg": "#111111", "border": "#111111", "shape": "rect", "mount": "post", "pattern": "{name} {suffix}", "prefixes": [], "suffixes": ["Street", "Road", "Avenue"] },
+  "traffic": { "convention": "sadc", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh", "drivingSide": "left", "centreLine": "white", "crosswalk": "zebra", "notes": "" },
+  "shops": { "density": 0.35, "styles": ["painted signboard", "brand-colour wall"], "blade": 0.05, "neon": 0.01, "colors": ["#3e5eb9", "#ffd900", "#b10c0c"] },
+  "vocab": {
+    "butcher": ["Butchery"], "bar": ["Bottle Store", "Bar"], "convenience": ["Tuck Shop"], "supermarket": ["Supermarket"], "hotel": ["Hotel", "Lodge"], "police": ["Police Station"], "hospital": ["Hospital", "Clinic"],
+    "school": ["Primary School", "High School"], "market": ["Market"], "church": ["Church"], "welcome": ["Siyanemukela", "Welcome"]
+  },
+  "shopNames": ["Sibusiso Tuck Shop", "Nomsa Butchery", "Lutsango Bottle Store", "Ezulwini Craft Market"],
+  "streetNames": ["Gwamile Street", "Allister Miller Street", "Msunduza Street", "Ngwane Street", "Mhlakuvane Street"],
+  "brandsGeneric": ["beehive grass hut"],
+  "props": [
+    { "id": "beehive_hut", "desc": "dome-shaped grass hut thatched to the ground", "where": "cultural and rural villages", "per100m": 1, "colors": ["#c8a96e"], "size": [4, 4, 3], "priority": 1 },
+    { "id": "kraal", "desc": "cattle kraal of poles", "where": "rural", "per100m": 0.5, "colors": ["#8d6e63"], "size": [12, 12, 1.5], "priority": 2 }
+  ],
+  "vehicles": { "taxi": "white minibus taxis", "bus": "kombis", "twoWheelers": 0.02, "iconic": ["kombi"], "plate": "not verified" },
+  "lively": [ { "id": "cow", "desc": "cattle on roads", "where": "rural", "per100m": 0.5 } ],
+  "groundFloor": { "shutters": 0.3, "awnings": 0.3, "grilles": 0.5, "notes": "" },
+  "palette": ["#4f7942", "#c8a96e", "#a0522d", "#3e5eb9"],
+  "flag": ["#3e5eb9", "#ffd900", "#b10c0c", "#000000", "#ffffff"],
+  "sources": ["https://en.wikipedia.org/wiki/Mbabane", "https://en.wikipedia.org/wiki/Swazi_people", "https://en.wikipedia.org/wiki/Road_signs_in_South_Africa"]
+}

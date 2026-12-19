@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "iso2": "TJ",
+  "name": "Tajikistan",
+  "languages": [
+    {"code": "tg", "name": "Tajik", "script": "Cyrl", "dir": "ltr", "role": "primary"},
+    {"code": "ru", "name": "Russian", "script": "Cyrl", "dir": "ltr", "role": "secondary"},
+    {"code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "tourist"}
+  ],
+  "regions": [
+    {"name": "Dushanbe", "bbox": [68.65, 38.5, 68.9, 38.65], "languages": ["tg", "ru"], "bilingual": "none", "notes": "plane-tree avenues with aryks, new marble and gilded state buildings, big flagpole"},
+    {"name": "Khujand / Sughd (Uzbek minority)", "bbox": [68.8, 39.9, 70.5, 40.6], "languages": ["tg", "uz", "ru"], "bilingual": "none", "notes": "Fergana-valley bazaars and mahallas"},
+    {"name": "Pamir (GBAO)", "admin1": ["Gorno-Badakhshan"], "bbox": [70.5, 36.7, 75.2, 39.5], "languages": ["tg", "ru"], "bilingual": "none", "notes": "mountain villages of stone and flat roofs; Pamiri languages are not written on signs"}
+  ],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": {
+    "shape": "rect",
+    "mount": "wall",
+    "pattern": "{type} {name}",
+    "prefixes": ["кӯчаи", "хиёбони", "майдони"],
+    "suffixes": [],
+    "notes": "Tajik izafat puts the type word first: 'кӯчаи Айнӣ', 'хиёбони Рӯдакӣ'. Colours not verified."
+  },
+  "traffic": {
+    "convention": "vienna",
+    "stop": "STOP",
+    "warning": "triangle",
+    "speedUnit": "kmh",
+    "drivingSide": "right",
+    "centreLine": "white",
+    "crosswalk": "zebra",
+    "notes": "Soviet GOST-derived signs."
+  },
+  "shops": {
+    "density": 0.4,
+    "styles": ["vinyl banner fascia", "painted fascia"],
+    "blade": 0.05,
+    "neon": 0.02,
+    "colors": ["#cc0000", "#006600", "#f8c300", "#ffffff"],
+    "notes": "Tajik Cyrillic with ӣ ӯ ҳ ҷ қ ғ, Russian on some."
+  },
+  "vocab": {
+    "pharmacy": ["Дорухона"],
+    "bakery": ["Нонвойхона", "Нон"],
+    "butcher": ["Гӯшт"],
+    "restaurant": ["Тарабхона", "Ресторан"],
+    "cafe": ["Қаҳвахона", "Кафе", "Чойхона"],
+    "supermarket": ["Супермаркет"],
+    "convenience": ["Мағоза"],
+    "hotel": ["Меҳмонхона"],
+    "bank": ["Бонк"],
+    "atm": ["Банкомат"],
+    "post": ["Почта"],
+    "police": ["Милитсия"],
+    "hospital": ["Беморхона"],
+    "school": ["Мактаб"],
+    "toilet": ["Ҳоҷатхона"],
+    "exit": ["Баромад"],
+    "entrance": ["Даромад"],
+    "open": ["Кушода"],
+    "closed": ["Пӯшида"],
+    "taxi": ["Таксӣ"],
+    "bus_stop": ["Истгоҳ"],
+    "station": ["Вокзал"],
+    "market": ["Бозор"],
+    "barber": ["Сартарошхона"],
+    "clothes": ["Либос"],
+    "shoes": ["Пойафзол"],
+    "mosque": ["Масҷид"],
+    "church": ["Калисо"],
+    "town_hall": ["Ҳукумат"],
+    "museum": ["Осорхона"],
+    "sale": ["Тахфиф"]
+  },
+  "shopNames": ["Дорухона", "Мағоза", "Нонвойхона", "Чойхона", "Тарабхона «Ҳисор»", "Меҳмонхона", "Сартарошхона", "Самбуса", "Шашлик", "Оши палав"],
+  "streetNames": ["хиёбони Рӯдакӣ", "хиёбони Исмоили Сомонӣ", "кӯчаи Айнӣ", "кӯчаи Шотемур", "кӯчаи Бохтар", "кӯчаи Лоҳутӣ", "кӯчаи Пушкин", "кӯчаи Мирзо Турсунзода"],
+  "brandsGeneric": ["red-white-green flag with crown", "presidential portraits and slogans", "teahouse with painted wooden columns"],
+  "props": [
+    {"id": "aryk", "desc": "open concrete irrigation channel along the street edge between road and tree row, 0.4-0.8 m wide, 0.3-0.6 m deep, small slab bridges at gates", "where": "residential and central streets with tree rows", "per100m": 1.5, "colors": ["#9a968c", "#5c6b4a"], "size": [0.6, 10, 0.5], "priority": 1, "notes": "size is one 10 m channel segment; height = depth below ground"},
+    {"id": "gas_pipe", "desc": "yellow-painted steel gas pipe along the facade at 2-3 m, arching over gateways and drives, red-handled valves", "where": "low-rise houses, private-house streets, courtyard gateways", "per100m": 0.6, "colors": ["#f2c200", "#c8102e"], "size": [0.08, 0.08, 20], "priority": 2},
+    {"id": "tapchan", "desc": "raised wooden platform bed with low rail, carpets, kurpacha cushions and a low table, under a vine trellis", "where": "chaikhanas, courtyards, roadside cafés", "per100m": 0.3, "colors": ["#8b5a2b", "#b22222", "#1f4e9c"], "size": [2.0, 2.0, 0.5], "priority": 2},
+    {"id": "tandoor_oven", "desc": "clay tandyr oven for flat bread and samsa, a 1-1.2 m dome or barrel, often plastered white", "where": "bakeries, bazaars, courtyards", "per100m": 0.15, "colors": ["#d8c3a5", "#f4f4f0"], "size": [1.0, 1.0, 1.1], "priority": 2},
+    {"id": "street_vendor_cart", "desc": "shashlik grill (mangal): long steel trough on legs with skewers and smoke", "where": "cafés, bazaars, roadsides", "per100m": 0.2, "colors": ["#3c3c3c", "#a0522d"], "size": [1.2, 0.35, 0.9], "priority": 2},
+    {"id": "kiosk", "desc": "steel or plastic box kiosk (ларёк) with roll-down shutter and a window full of goods and price cards; rows of them by stops and metro exits", "where": "bus stops, metro exits, estate edges, markets", "per100m": 0.2, "colors": ["#e6e6e6", "#1f4e9c", "#c8102e"], "size": [2.5, 2.0, 2.6], "priority": 1},
+    {"id": "dumpster", "desc": "container yard: 3-6 steel bins 0.75-1.1 m3 with lids, green/blue/grey, in a three-sided brick or sheet-metal pen", "where": "courtyards and estate roads", "per100m": 0.2, "colors": ["#3d6b3d", "#4a6fa5", "#8a8a8a"], "size": [1.3, 0.9, 1.2], "priority": 2},
+    {"id": "bench", "desc": "entrance bench (лавочка): wooden slats on concrete or steel legs, one each side of a block entrance", "where": "beside every apartment-block entrance, courtyards, stops", "per100m": 0.5, "colors": ["#7a5230", "#3c3c3c"], "size": [1.8, 0.5, 0.8], "priority": 2},
+    {"id": "whitewashed_trunk", "desc": "tree trunks limewashed white to 1-1.5 m (renewed each spring)", "where": "street trees, courtyards, parks, villages", "per100m": 4, "colors": ["#f4f4f0"], "size": [0.3, 0.3, 1.3], "priority": 2},
+    {"id": "kerb_paint", "desc": "kerb stones painted black and white (main roads) or all white", "where": "main roads, junctions, courtyard paths", "per100m": 2, "colors": ["#ffffff", "#111111"], "size": [1.0, 0.15, 0.15], "priority": 3},
+    {"id": "utility_pole", "desc": "concrete pole with slotted square section, wires and a cobra-head street lamp on the same pole", "where": "every street, every 30-40 m", "per100m": 2.5, "colors": ["#b8b4aa"], "size": [0.3, 0.3, 9], "priority": 1},
+    {"id": "street_lamp", "desc": "grey steel or concrete pole 9-10 m, cobra-head arm, orange sodium light (LED in big cities)", "where": "both sides of main roads every 30-40 m", "per100m": 2.5, "colors": ["#8a8a8a", "#ffb347"], "size": [0.3, 0.3, 10], "priority": 1},
+    {"id": "portrait_billboard", "desc": "portraits of the president with slogans", "where": "avenues, public buildings", "per100m": 0.08, "colors": ["#cc0000", "#006600"], "size": [4, 0.3, 6], "priority": 2}
+  ],
+  "vehicles": {
+    "taxi": "no uniform colour; Opel and Mercedes share taxis",
+    "bus": "Damas and Sprinter route vans; trolleybuses in Dushanbe",
+    "twoWheelers": 0.02,
+    "iconic": ["Opel Astra / Vectra", "Mercedes 190 and W124", "Damas van", "Lada"],
+    "plate": "white, black '1234AB56' with flag and 'TJ'; region code at the end"
+  },
+  "lively": [
+    {"id": "market_crowd", "desc": "bazaars with fruit, bread and dried apricots", "where": "bazaars", "per100m": 0},
+    {"id": "cafe_tables", "desc": "chaikhana tapchans", "where": "tea houses", "per100m": 1},
+    {"id": "street_animals", "desc": "donkeys, sheep and cows in villages", "where": "villages", "per100m": 0.5}
+  ],
+  "groundFloor": {
+    "shutters": 0.2,
+    "awnings": 0.1,
+    "grilles": 0.2,
+    "notes": "Soviet blocks; mud-brick courtyard houses behind painted steel gates; marble state buildings in Dushanbe."
+  },
+  "palette": ["#d8c3a5", "#e8e1cf", "#c9c3b5", "#cc0000", "#006600", "#f8c300"],
+  "flag": ["#cc0000", "#ffffff", "#006600", "#f8c300"],
+  "sources": ["https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Tajikistan", "https://en.wikipedia.org/wiki/Tajik_alphabet", "https://en.wikipedia.org/wiki/Dushanbe", "https://en.wikipedia.org/wiki/Marshrutka", "https://en.wikipedia.org/wiki/Aryk"]
+}

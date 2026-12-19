@@ -1,0 +1,96 @@
+{
+  "v": 1, "iso2": "FI", "name": "Finland",
+  "languages": [
+    { "code": "fi", "name": "Finnish", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "sv", "name": "Swedish", "script": "Latn", "dir": "ltr", "role": "co-official" },
+    { "code": "se", "name": "North Sámi", "script": "Latn", "dir": "ltr", "role": "secondary" },
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "tourist" }
+  ],
+  "regions": [
+    { "name": "Helsinki capital region (Helsinki, Espoo, Vantaa)", "bbox": [24.5, 60.1, 25.3, 60.4], "languages": ["fi", "sv"], "bilingual": "stacked", "notes": "Finnish on top, Swedish below on every street sign (Mannerheimintie / Mannerheimvägen); inner city serif 'Katukoru' lettering; green-white trams" },
+    { "name": "Turku / Åbo and south-west coast", "bbox": [21.3, 59.8, 23.0, 60.7], "languages": ["fi", "sv"], "bilingual": "stacked", "notes": "Turku Finnish first; Pargas / Parainen and Kimitoön / Kemiönsaari Swedish first" },
+    { "name": "Western Uusimaa (Raseborg, Ingå)", "bbox": [23.0, 59.8, 24.3, 60.2], "languages": ["sv", "fi"], "bilingual": "stacked", "notes": "Swedish-majority: Swedish name on top (Ekenäs / Tammisaari)" },
+    { "name": "Ostrobothnia coast (Vaasa, Korsholm, Jakobstad, Närpes)", "bbox": [21.0, 62.2, 23.5, 64.0], "languages": ["sv", "fi"], "bilingual": "stacked", "notes": "Swedish first in Swedish-majority municipalities (Jakobstad / Pietarsaari, Korsholm / Mustasaari), Finnish first in Vaasa / Vasa; Korsnäs Swedish only" },
+    { "name": "Åland", "bbox": [19.3, 59.7, 21.1, 60.6], "languages": ["sv"], "bilingual": "none", "notes": "autonomous and Swedish only; some Swedish-style sign designs; post boxes white with a yellow stripe; own flag (blue, yellow-red cross)" },
+    { "name": "Sámi homeland (Utsjoki, Inari, Enontekiö, north Sodankylä)", "bbox": [20.5, 67.6, 29.4, 70.1], "languages": ["fi", "se", "smn", "sms"], "bilingual": "stacked", "notes": "up to four languages on signs in Inari: Inari / Anár / Aanaar / Aanar; Utsjoki / Ohcejohka; reindeer warnings" }
+  ],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": {
+    "bg": "#ffffff", "fg": "#000000", "border": "#000000", "shape": "rect", "mount": "wall",
+    "pattern": "{name_majority}\n{name_minority}", "prefixes": [],
+    "suffixes": ["katu", "tie", "kuja", "polku", "tori", "aukio", "puistikko", "ranta", "rinne", "kaari", "gatan", "vägen", "gränden", "torget", "stigen"],
+    "size": [0.9, 0.18],
+    "font": "Helvetica Medium capitals (national recommendation); Helsinki inner city serif 'Katukoru' (Cheltenham-like)",
+    "notes": "Kuntaliitto recommendation: white plate, black Helvetica Medium, capital height about 61 mm, plate heights 90/180/270 mm. In bilingual municipalities two lines, majority language on top. Helsinki inner-city plate colour not confirmed by a source.",
+    "houseNumber": { "notes": "lit number boxes on apartment blocks; stair letters A, B, C on block doors (addresses like 'Aleksanterinkatu 12 A 5')" }
+  },
+  "traffic": {
+    "convention": "vienna", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh",
+    "drivingSide": "right", "centreLine": "white", "crosswalk": "zebra",
+    "notes": "Warning triangles and prohibition discs have a yellow/orange field. Direction signs white on blue (ordinary roads), green on motorways. Bilingual place names on signs, majority language first. STOP and TAXI are English. Moose and reindeer warnings; Sámi on signs in northern Lapland. Gender-neutral pictograms since 2020."
+  },
+  "shops": {
+    "density": 0.45,
+    "styles": ["lightbox", "individual letters on fascia", "grocery chain fascia", "kiosk hatch with menu boards"],
+    "blade": 0.15, "neon": 0.02,
+    "colors": ["#ffffff", "#f39200", "#007a3d", "#e2001a", "#002f6c", "#2b2b2b"],
+    "notes": "Grocery-chain fascias dominate small towns; Grilli night kiosks; 'Ale' sale posters; bilingual shop signs in Swedish-speaking areas."
+  },
+  "vocab": {
+    "pharmacy": ["Apteekki", "Apotek"], "bakery": ["Leipomo", "Bageri"], "butcher": ["Lihakauppa"],
+    "restaurant": ["Ravintola", "Restaurang"], "cafe": ["Kahvila", "Kafé"], "bar": ["Baari", "Pubi"],
+    "supermarket": ["Market", "Supermarket"], "convenience": ["Kioski", "Lähikauppa"], "hotel": ["Hotelli", "Hotell"],
+    "bank": ["Pankki", "Bank"], "atm": ["Pankkiautomaatti"], "post": ["Posti", "Post"], "police": ["Poliisi", "Polis"],
+    "hospital": ["Sairaala", "Sjukhus"], "school": ["Koulu", "Skola"], "toilet": ["WC"],
+    "exit": ["Uloskäynti", "Utgång"], "entrance": ["Sisäänkäynti", "Ingång"], "open": ["Avoinna", "Öppet"], "closed": ["Suljettu", "Stängt"],
+    "parking": ["Pysäköinti", "Parkering"], "taxi": ["Taksi", "Taxi"], "bus_stop": ["Pysäkki", "Hållplats"], "metro": ["Metro"],
+    "station": ["Rautatieasema", "Järnvägsstation"], "market": ["Kauppatori", "Torget", "Kauppahalli"], "barber": ["Parturi"],
+    "hairdresser": ["Kampaamo", "Parturi-Kampaamo"], "clothes": ["Vaatteet", "Muoti"], "shoes": ["Kengät"], "kiosk": ["Kioski"],
+    "pub": ["Pubi", "Baari"], "fast_food": ["Grilli", "Kebab", "Pizzeria"], "laundry": ["Pesula"],
+    "phone_shop": ["Puhelinkorjaamo"], "car_repair": ["Autokorjaamo"], "fuel": ["Huoltoasema"],
+    "mosque": ["Moskeija"], "church": ["Kirkko", "Kyrka"], "temple": ["Temppeli"], "town_hall": ["Kaupungintalo", "Stadshus"], "museum": ["Museo", "Museum"],
+    "no_parking": ["Pysäköinti kielletty"], "one_way": ["Yksisuuntainen"], "sale": ["ALE", "Tarjous"],
+    "for_rent": ["Vuokrataan", "Uthyres"],
+    "library": ["Kirjasto", "Bibliotek"], "sauna": ["Sauna"]
+  },
+  "shopNames": ["Kahvila Kanerva", "Leipomo Lehtinen", "Torin Grilli", "Grilli-Kioski", "Parturi-Kampaamo Saksi", "Kukkakauppa Ruusu", "Kenkä-Virtanen", "Rautakauppa Nieminen", "Ravintola Kultainen Kala", "Pizzeria Roma", "Kebab Pizzeria Ankara", "Apteekki Keskusta", "Kirjakauppa Kirjava", "Autokorjaamo Mäkinen", "Hotelli Seurahuone", "Pubi Ankkuri", "Café Ankaret", "Bageri Lindén", "Sushi Bar", "Lähikauppa Kulma", "Optikko Laine", "Kauppahalli"],
+  "streetNames": ["Kauppakatu", "Kirkkokatu", "Rautatienkatu", "Asemakatu", "Koulukatu", "Puistokatu", "Rantakatu", "Torikatu", "Mannerheimintie", "Aleksanterinkatu", "Hämeenkatu", "Satamakatu", "Koivukuja", "Mäntytie", "Kuusitie", "Tehtaankatu", "Pohjoisesplanadi", "Myllytie", "Järvitie", "Kalliotie", "Storgatan", "Strandvägen"],
+  "brandsGeneric": ["yellow post box with blue horn", "blue fast-mail box", "yellow TAKSI roof sign", "Grilli night kiosk", "kauppatori market tents", "green cross Apteekki"],
+  "props": [
+    { "id": "post_box", "desc": "yellow box with blue post-horn emblem on a grey post, often paired with a blue box for faster mail", "where": "outside shops, corners", "per100m": 0.1, "colors": ["#ffcc00", "#00529b", "#9a9a9a"], "size": [0.45, 0.3, 0.55], "priority": 1 },
+    { "id": "kiosk", "desc": "Grilli kiosk: small box kiosk with a serving hatch, menu boards and a few stools", "where": "market squares, petrol stations, town centres", "per100m": 0.1, "colors": ["#ffffff", "#e2001a", "#ffcc00"], "size": [4, 2.5, 2.8], "priority": 2 },
+    { "id": "market_stall", "desc": "kauppatori: orange or white tents with produce, fish and coffee", "where": "market squares", "per100m": 0.5, "colors": ["#f39200", "#ffffff"], "size": [3, 3, 2.5], "priority": 2 },
+    { "id": "car_heater_post", "desc": "grey electrical posts with sockets for engine block heaters at every parking space", "where": "residential and workplace car parks", "per100m": 3, "colors": ["#8a8a8a", "#1a1a1a"], "size": [0.2, 0.2, 1.2], "priority": 2 },
+    { "id": "bus_stop_pole", "desc": "pole with the bus-stop sign (bus symbol) and a timetable case; sign colour not verified", "where": "bus routes", "per100m": 0.2, "colors": ["#9a9a9a"], "size": [0.4, 0.1, 2.5], "priority": 2 },
+    { "id": "flag_pole", "desc": "white flag pole with the blue-cross flag at houses and apartment blocks", "where": "gardens, blocks", "per100m": 0.5, "colors": ["#ffffff", "#002f6c"], "size": [0.1, 0.1, 9], "priority": 2 },
+    { "id": "street_lamp", "desc": "grey poles; catenary lamps hung across streets", "where": "every 30 m", "per100m": 3, "colors": ["#6d6d6d"], "size": [0.2, 0.2, 7], "priority": 1 },
+    { "id": "bike_rack", "desc": "galvanised racks; yellow city bikes in Helsinki", "where": "centres, stations", "per100m": 1, "colors": ["#a0a0a0", "#ffcc00"], "size": [2, 0.5, 0.8], "priority": 3 }
+  ],
+  "vehicles": {
+    "taxi": "any colour, yellow 'TAKSI' or 'TAXI' roof sign",
+    "bus": "Helsinki blue (HSL) buses; green-white Helsinki trams; Tampere trams; regional buses in operator colours",
+    "twoWheelers": 0.04,
+    "iconic": ["Helsinki trams", "orange metro trains", "snowploughs", "estate cars with studded tyres"],
+    "plate": "white, black letters 'ABC-123', EU band 'FIN'"
+  },
+  "lively": [
+    { "id": "market_crowd", "desc": "market square with tents and coffee in the morning", "where": "town centres", "per100m": 1 },
+    { "id": "cafe_tables", "desc": "summer terraces", "where": "centres, June-August", "per100m": 1 },
+    { "id": "parked_bikes", "desc": "bikes at racks", "where": "centres, stations", "per100m": 2 },
+    { "id": "potted_plants", "desc": "flowers and window candles", "where": "windows, balconies", "per100m": 1 }
+  ],
+  "groundFloor": { "shutters": 0.0, "awnings": 0.1, "grilles": 0.0, "notes": "Pastel stone blocks in Helsinki (Art Nouveau, Neoclassical); wooden towns with red and yellow houses (Porvoo, Rauma); brick and concrete suburbs. Large shop windows, no shutters." },
+  "palette": ["#d5a24a", "#ead9a0", "#d9a49a", "#7b7f82", "#8b2a1f", "#2f4f3a", "#002f6c", "#f4f6f7"],
+  "flag": ["#ffffff", "#002f6c"],
+  "translit": { "Helsinki": "Helsingfors", "Turku": "Åbo", "Espoo": "Esbo", "Vantaa": "Vanda", "Vaasa": "Vasa", "Porvoo": "Borgå", "Raasepori": "Raseborg", "Pietarsaari": "Jakobstad", "Inari": "Anár / Aanaar / Aanar", "Utsjoki": "Ohcejohka" },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Road_signs_in_Finland",
+    "https://www.virrat.fi/client/virrat/userfiles/ohje-tiennimikilpi-haja-asutusalueella.pdf",
+    "https://www.kylttikeskus.fi/tienviitta-kadunnimikilpi-90-mm",
+    "https://www.kirjastot.fi/kysy/mika-on-helsingin-keskustan-vanhempien?language_content_entity=fi",
+    "https://hri.fi/data/en/dataset/helsingin-nimisto",
+    "https://atlantbib.org/da/nordens-postkasser",
+    "https://geometas.com/metas/regions/nordics/"
+  ]
+}

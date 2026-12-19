@@ -1,0 +1,70 @@
+{
+  "v": 1, "iso2": "CV", "name": "Cape Verde",
+  "languages": [
+    { "code": "pt", "name": "Portuguese", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "kea", "name": "Cape Verdean Creole", "script": "Latn", "dir": "ltr", "role": "secondary" },
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "tourist" }
+  ],
+  "regions": [
+    { "name": "Sal and Boa Vista tourist towns", "bbox": [-23.2, 15.9, -22.6, 16.9], "languages": ["pt", "en", "it"], "bilingual": "separate-signs", "notes": "resort signs in English/Italian; taxis blue with yellow stripes" }
+  ],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": {
+    "shape": "rect", "mount": "wall",
+    "pattern": "{prefix} {name}", "prefixes": ["Rua", "Avenida", "Praça", "Largo", "Travessa"], "suffixes": [],
+    "notes": "Portuguese-style wall plates on corners; colours not documented."
+  },
+  "traffic": {
+    "convention": "vienna", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh", "drivingSide": "right",
+    "notes": "Portuguese sign system; basalt cobbled roads (calçada) in towns and between villages."
+  },
+  "shops": {
+    "density": 0.45,
+    "styles": ["painted fascia", "small lightbox", "vinyl banner"],
+    "blade": 0.1, "neon": 0.02,
+    "colors": ["#ffffff", "#003893", "#cf2027", "#f7d116", "#0a8f3c"]
+  },
+  "vocab": {
+    "pharmacy": ["Farmácia"], "bakery": ["Padaria"], "butcher": ["Talho"], "restaurant": ["Restaurante"], "cafe": ["Pastelaria", "Café"],
+    "bar": ["Bar"], "supermarket": ["Supermercado"], "convenience": ["Mini-Mercado", "Loja"], "hotel": ["Hotel", "Pensão", "Residencial"],
+    "bank": ["Banco"], "post": ["Correios"], "police": ["Polícia Nacional"], "hospital": ["Hospital", "Centro de Saúde"],
+    "school": ["Escola"], "toilet": ["WC"], "market": ["Mercado"], "barber": ["Barbearia"], "hairdresser": ["Cabeleireiro"],
+    "clothes": ["Loja de Roupa"], "laundry": ["Lavandaria"], "car_repair": ["Oficina"], "fuel": ["Bomba de Gasolina"],
+    "church": ["Igreja"], "town_hall": ["Câmara Municipal"], "museum": ["Museu"], "taxi": ["Táxi"], "parking": ["Estacionamento"],
+    "for_rent": ["Aluga-se"], "sale": ["Vende-se"]
+  },
+  "shopNames": ["Farmácia Africana", "Padaria Mindelo", "Mini-Mercado Morabeza", "Restaurante Sodade", "Bar Morna", "Pastelaria Praça Nova", "Peixaria do Porto", "Barbearia Plateau", "Residencial Santa Maria", "Talho Central", "Loja Kriola", "Lavandaria Sal Rei"],
+  "streetNames": ["Avenida Marginal", "Rua Libertadores de África", "Rua de Lisboa", "Avenida Amílcar Cabral", "Rua 5 de Julho", "Praça Nova", "Praça Alexandre Albuquerque", "Rua Cristiano de Sena Barcelos", "Largo do Pelourinho", "Travessa da Igreja"],
+  "brandsGeneric": ["green cross pharmacy", "yellow 'aluguer' sign on white minivans"],
+  "props": [
+    { "id": "bench", "desc": "stone or wooden benches around the praça", "where": "squares", "per100m": 1, "colors": ["#e8e2d6", "#3b3734"], "size": [1.8, 0.5, 0.8], "priority": 2 },
+    { "id": "street_lamp", "desc": "plain or ornate iron lamp posts on squares and the Marginal", "where": "centres", "per100m": 3, "colors": ["#2b2b2b"], "size": [0.3, 0.3, 5], "priority": 2 },
+    { "id": "kiosk", "desc": "small kiosk on the square selling snacks, lottery and papers", "where": "praças", "per100m": 0.2, "colors": ["#ffffff", "#5b8fc7"], "size": [2.5, 2.5, 3], "priority": 3 },
+    { "id": "water_tank", "desc": "plastic or concrete water tanks on flat roofs", "where": "roofs", "per100m": 2, "colors": ["#2b2b2b", "#2a6db0"], "size": [1.2, 1.2, 1.4], "priority": 2 }
+  ],
+  "vehicles": {
+    "taxi": "beige/cream in Praia and most islands; blue with yellow stripes on Sal and Boa Vista",
+    "bus": "aluguer/hiace: white Toyota Hiace minivans with a yellow 'aluguer' sign; city buses in Praia and Mindelo",
+    "twoWheelers": 0.05,
+    "iconic": ["white Hiace aluguers", "pick-ups with benches", "painted fishing boats", "cobbled roads"],
+    "plate": "white on black, 520 x 110 mm, 'ST-12-AB' (island code first); government black on yellow"
+  },
+  "lively": [
+    { "id": "street_animals", "desc": "goats on the hills, dogs and chickens in lanes", "where": "outskirts, villages", "per100m": 1 },
+    { "id": "laundry_line", "desc": "washing on flat rooftops and balconies", "where": "residential", "per100m": 2 },
+    { "id": "cafe_tables", "desc": "bar tables on squares and the waterfront", "where": "Mindelo, Santa Maria", "per100m": 1 },
+    { "id": "potted_plants", "desc": "bougainvillea and pots on steps", "where": "residential", "per100m": 2 }
+  ],
+  "groundFloor": { "shutters": 0.3, "awnings": 0.15, "grilles": 0.3, "notes": "Bright painted facades with white trims and wrought-iron balconies in historic centres; unfinished block houses with rebar on flat roofs in suburbs." },
+  "palette": ["#3b3734", "#8b6f4e", "#f0c24a", "#e48f9b", "#5b8fc7", "#6fb07a", "#f5f1e8", "#1f6fa5"],
+  "flag": ["#003893", "#ffffff", "#cf2027", "#f7d116"],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Cape_Verde",
+    "https://en.wikipedia.org/wiki/Transport_in_Cape_Verde",
+    "https://www.caboverdeexpert.com/santiago-getting-around/",
+    "https://www.roafly.com/blog/cape-verde-transport-guide",
+    "https://boe.incv.cv/Bulletins/Download/308",
+    "https://en.wikipedia.org/wiki/City_center_of_Mindelo"
+  ]
+}

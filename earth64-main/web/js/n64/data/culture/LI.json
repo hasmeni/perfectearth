@@ -1,0 +1,67 @@
+{
+  "v": 1, "iso2": "LI", "name": "Liechtenstein",
+  "languages": [
+    { "code": "de", "name": "German (Swiss spelling, no ß)", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "tourist" }
+  ],
+  "regions": [
+    { "name": "Malbun ski resort", "bbox": [9.58, 47.08, 9.65, 47.12], "languages": ["de"], "bilingual": "none", "notes": "Alpine ski village, see regions/alpine.md" }
+  ],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": {
+    "shape": "rect", "mount": "wall",
+    "pattern": "{name}", "prefixes": [],
+    "suffixes": ["strasse", "gasse", "weg", "platz"],
+    "notes": "Colours not found in sources; use the Swiss German pattern. Swiss spelling ss. Vaduz main pedestrian street is 'Städtle'."
+  },
+  "traffic": {
+    "convention": "vienna", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh",
+    "drivingSide": "right", "centreLine": "white", "crosswalk": "zebra",
+    "font": "ASTRA-Frutiger since 2003 (one Wikipedia page says SNV: conflicting)",
+    "notes": "Swiss sign system and numbering. Pedestrian crossings follow the Swiss model (observed: yellow). Blue lines disc parking, white paid, yellow-edged disabled bays. Signs to St. Gallen and Chur carry the CH oval."
+  },
+  "shops": {
+    "density": 0.4,
+    "styles": ["individual letters on fascia", "lightbox"],
+    "blade": 0.15, "neon": 0.02,
+    "colors": ["#ffffff", "#002b7f", "#ce1126", "#2b2b2b"],
+    "notes": "small-town Swiss look; banks, trust companies, stamp and souvenir shops in Vaduz"
+  },
+  "vocab": {
+    "pharmacy": ["Apotheke"], "bakery": ["Bäckerei"], "butcher": ["Metzgerei"], "restaurant": ["Restaurant", "Gasthaus"], "cafe": ["Café"], "bar": ["Bar"],
+    "supermarket": ["Supermarkt"], "hotel": ["Hotel"], "bank": ["Bank"], "atm": ["Bancomat"], "post": ["Post"], "police": ["Landespolizei", "Polizei"],
+    "hospital": ["Spital"], "school": ["Schule"], "toilet": ["WC"], "exit": ["Ausgang"], "entrance": ["Eingang"], "open": ["Offen"], "closed": ["Geschlossen"],
+    "parking": ["Parkplatz"], "taxi": ["Taxi"], "bus_stop": ["Haltestelle"], "market": ["Markt"], "hairdresser": ["Coiffeur"],
+    "church": ["Kirche"], "town_hall": ["Rathaus", "Gemeindehaus"], "museum": ["Museum"], "no_parking": ["Parkieren verboten"], "one_way": ["Einbahnstrasse"]
+  },
+  "shopNames": ["Bäckerei Wolf", "Metzgerei Frick", "Apotheke am Städtle", "Gasthaus Löwen", "Hotel Engel", "Café Matt", "Coiffeur Marxer", "Weinkellerei Vaduz", "Briefmarken und Souvenirs", "Sportgeschäft Malbun"],
+  "streetNames": ["Städtle", "Äulestrasse", "Landstrasse", "Herrengasse", "Fürst-Franz-Josef-Strasse", "Kirchstrasse", "Dorfstrasse", "Feldstrasse", "Bahnhofstrasse", "Rheinstrasse"],
+  "brandsGeneric": ["yellow post box", "black licence plate with white letters", "blue-red flag with gold crown", "green cross pharmacy"],
+  "props": [
+    { "id": "post_box", "desc": "yellow Liechtenstein Post letter box", "where": "village centres, post offices", "per100m": 0.2, "colors": ["#ffcc00", "#000000"], "size": [0.4, 0.3, 0.5], "priority": 1 },
+    { "id": "flag_pole", "desc": "national flag, blue over red with a gold crown", "where": "public buildings, Vaduz castle", "per100m": 0.2, "colors": ["#002b7f", "#ce1126", "#ffd83d"], "size": [0.1, 0.1, 8], "priority": 2 },
+    { "id": "fountain", "desc": "village trough fountain", "where": "village squares", "per100m": 0.05, "colors": ["#8a8a84"], "size": [3, 0.8, 1.8], "priority": 3 },
+    { "id": "hiking_signpost", "desc": "Swiss-style yellow hiking blades", "where": "path junctions", "per100m": 0.05, "colors": ["#f9d300", "#000000"], "size": [0.6, 0.15, 2.5], "priority": 3 }
+  ],
+  "vehicles": {
+    "taxi": "not confirmed",
+    "bus": "LIEmobil regional buses (livery not confirmed)",
+    "twoWheelers": 0.05,
+    "iconic": ["black FL plates", "Swiss and Austrian cars"],
+    "plate": "white characters on black (unique in Europe), 'FL 12345'; rear 500x110 or 300x160 mm, front 300x80 mm, rounded corners, gold-red arms sticker"
+  },
+  "lively": [
+    { "id": "flower_boxes", "desc": "geranium window boxes on village houses", "where": "villages", "per100m": 3 },
+    { "id": "cafe_tables", "desc": "terraces in the Vaduz Städtle", "where": "Vaduz centre", "per100m": 1.5 }
+  ],
+  "groundFloor": { "shutters": 0.4, "awnings": 0.15, "grilles": 0.0, "notes": "modern white and grey cubes in Vaduz; rendered farmhouses and chalets in villages" },
+  "palette": ["#002b7f", "#ce1126", "#ffd83d", "#f2efe8", "#5d8c3a", "#111111"],
+  "flag": ["#002b7f", "#ce1126", "#ffd83d"],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Liechtenstein",
+    "https://en.wikipedia.org/wiki/Comparison_of_European_road_signs",
+    "https://en.wikipedia.org/wiki/Road_signs_in_Switzerland",
+    "https://en.wikipedia.org/wiki/Post_box"
+  ]
+}

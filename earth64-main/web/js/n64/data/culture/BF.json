@@ -1,0 +1,70 @@
+{
+  "v": 1, "iso2": "BF", "name": "Burkina Faso",
+  "languages": [
+    { "code": "fr", "name": "French", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "mos", "name": "Mooré", "script": "Latn", "dir": "ltr", "role": "secondary", "notes": "slogans, names; needs ɛ ɩ ʋ" },
+    { "code": "dyu", "name": "Dioula", "script": "Latn", "dir": "ltr", "role": "secondary" }
+  ],
+  "regions": [
+    { "name": "Sahel north (Dori, Djibo, Gorom-Gorom)", "bbox": [-2.5, 13.5, 2.5, 15.1], "languages": ["fr", "ff"], "bilingual": "none", "notes": "Fulfulde; Sahel market look, sand, cattle and goats, banco" },
+    { "name": "West (Bobo-Dioulasso)", "bbox": [-5.5, 10.5, -3.0, 12.5], "languages": ["fr", "dyu"], "bilingual": "none", "notes": "greener, mango trees; Sudano-Sahelian banco mosque" },
+    { "name": "Kassena south (Tiébélé, Pô)", "bbox": [-1.5, 10.9, -0.6, 11.3], "languages": ["fr"], "bilingual": "none", "notes": "painted mud houses with red/black/white geometric murals" }
+  ],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": {
+    "shape": "rect", "mount": "wall",
+    "pattern": "{prefix} {name}", "prefixes": ["Avenue", "Boulevard", "Rue", "Place"], "suffixes": [],
+    "notes": "Named main roads, numbered residential streets; colours not documented."
+  },
+  "traffic": {
+    "convention": "vienna", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh", "drivingSide": "right",
+    "notes": "Very many two-wheelers; mopeds fill road edges and wait in front at lights. Laterite side streets."
+  },
+  "shops": {
+    "density": 0.6,
+    "styles": ["painted metal board", "painted wall lettering", "operator-coloured shop", "beer-branded maquis sign"],
+    "blade": 0.05, "neon": 0.02,
+    "colors": ["#ffffff", "#2f8f3f", "#ef2b2d", "#f2c200", "#1f4e9c", "#ff7900"]
+  },
+  "vocab": {
+    "pharmacy": ["Pharmacie"], "bakery": ["Boulangerie"], "butcher": ["Boucherie"], "restaurant": ["Restaurant", "Maquis"],
+    "bar": ["Maquis", "Buvette"], "cafe": ["Kiosque"], "convenience": ["Alimentation", "Boutique"], "hotel": ["Hôtel"],
+    "bank": ["Banque"], "post": ["Poste"], "police": ["Police", "Commissariat"], "hospital": ["Hôpital", "CSPS"],
+    "school": ["École"], "market": ["Marché", "Yaar"], "hairdresser": ["Salon de Coiffure"], "clothes": ["Couture"],
+    "car_repair": ["Garage", "Mécanicien", "Vulcanisateur"], "fuel": ["Station"], "mosque": ["Mosquée"], "church": ["Église"],
+    "town_hall": ["Mairie"], "taxi": ["Taxi"], "phone_shop": ["Télécentre"]
+  },
+  "shopNames": ["Maquis Le Bon Coin", "Pharmacie de la Paix", "Alimentation Wend-Panga", "Garage Neeba", "Vulcanisateur", "Pièces Détachées Moto", "Couture Wendkouni", "Kiosque Café Omelette", "Boulangerie Faso", "Salon de Coiffure La Grâce", "Buvette Laafi", "Restaurant Le Sahel"],
+  "streetNames": ["Avenue Kwame Nkrumah", "Avenue de la Nation", "Boulevard Charles de Gaulle", "Avenue de l'Indépendance", "Avenue Yennenga", "Rue de la Chance", "Boulevard Tensoba Zoobdo"],
+  "brandsGeneric": ["green cross pharmacy", "beer-branded maquis board", "operator-coloured shop wall"],
+  "props": [
+    { "id": "umbrella_stall", "desc": "table under umbrella with phone credit or snacks", "where": "corners", "per100m": 2, "colors": ["#f2c200", "#ff7900"], "size": [1.2, 0.8, 2.2], "priority": 1 },
+    { "id": "fuel_bottle_stand", "desc": "bottles of petrol on a wooden rack, for mopeds", "where": "roadside", "per100m": 1, "colors": ["#d89c2a"], "size": [1.0, 0.4, 1.0], "priority": 2 },
+    { "id": "whitewashed_trunk", "desc": "neem and mango trees with white-painted trunks", "where": "avenues, compounds", "per100m": 3, "colors": ["#f2f2f2", "#4f7a3a"], "size": [0.4, 0.4, 8], "priority": 2 },
+    { "id": "utility_pole", "desc": "concrete pole with wire bundles", "where": "paved streets", "per100m": 4, "colors": ["#a9a39a"], "size": [0.25, 0.25, 9], "priority": 2 },
+    { "id": "tea_stall", "desc": "tea brazier and benches", "where": "compound fronts", "per100m": 1, "colors": ["#2a6db0"], "size": [1.5, 1.5, 0.9], "priority": 3 }
+  ],
+  "vehicles": {
+    "taxi": "green #2f8f3f shared 'taxi vert'; few white or yellow metered taxis",
+    "twoWheelers": 0.85,
+    "iconic": ["moped crowds", "green taxis", "bicycles", "donkey carts"],
+    "plate": "private: black on reflective lemon yellow, '12 AB 1234'; public transport white on blue (2019 reform)"
+  },
+  "lively": [
+    { "id": "parked_scooters", "desc": "dense rows of mopeds and motorbikes", "where": "everywhere", "per100m": 15 },
+    { "id": "plastic_chairs", "desc": "maquis plastic chairs and tables under sheds", "where": "streets", "per100m": 3 },
+    { "id": "hand_painted_signs", "desc": "painted cinema and barber boards", "where": "shop fronts", "per100m": 1.5 },
+    { "id": "street_animals", "desc": "goats, donkeys", "where": "residential, village", "per100m": 2 }
+  ],
+  "groundFloor": { "shutters": 0.6, "awnings": 0.3, "grilles": 0.3, "notes": "Cement or banco compounds with steel gates; shop rows with steel doors and sheet-metal sheds in front." },
+  "palette": ["#b4532e", "#c99a5b", "#a0704a", "#4f7a3a", "#2f8f3f", "#f4e04d", "#ebe4d4"],
+  "flag": ["#ef2b2d", "#009e49", "#fcd116"],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Burkina_Faso",
+    "https://lefaso.net/spip.php?article91467=",
+    "https://en.m.wikivoyage.org/wiki/Ouagadougou",
+    "https://wikitravel.org/en/Ouagadougou",
+    "https://www.researchgate.net/publication/375915982_Urban_Transport_in_Bamako_and_Ouagadougou_Case_study_of_two_rapidly_growing_West_African_cities"
+  ]
+}

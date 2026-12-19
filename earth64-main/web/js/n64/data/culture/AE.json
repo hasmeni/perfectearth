@@ -1,0 +1,743 @@
+{
+ "v": 1,
+ "iso2": "AE",
+ "name": "United Arab Emirates",
+ "languages": [
+  {
+   "code": "ar",
+   "name": "Arabic",
+   "script": "Arab",
+   "dir": "rtl",
+   "role": "primary"
+  },
+  {
+   "code": "en",
+   "name": "English",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "co-official"
+  },
+  {
+   "code": "hi",
+   "name": "Hindi",
+   "script": "Deva",
+   "dir": "ltr",
+   "role": "secondary"
+  },
+  {
+   "code": "ml",
+   "name": "Malayalam",
+   "script": "Mlym",
+   "dir": "ltr",
+   "role": "secondary"
+  },
+  {
+   "code": "ur",
+   "name": "Urdu",
+   "script": "Arab",
+   "dir": "rtl",
+   "role": "secondary"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Dubai",
+   "bbox": [
+    54.9,
+    24.6,
+    55.6,
+    25.35
+   ],
+   "languages": [
+    "ar",
+    "en"
+   ],
+   "bilingual": "side",
+   "notes": "cream taxis with franchise roof colours; white community street signs, green D-route signs; Makani plates"
+  },
+  {
+   "name": "Abu Dhabi and Al Ain",
+   "bbox": [
+    51,
+    22.6,
+    55.9,
+    24.6
+   ],
+   "languages": [
+    "ar",
+    "en"
+   ],
+   "bilingual": "stacked",
+   "notes": "silver taxis with yellow roof sign; Onwani blue-and-white street signs and blue building number plates; red code field on plates"
+  },
+  {
+   "name": "Deira / Karama / Rolla (old commercial districts)",
+   "bbox": [
+    55.29,
+    25.24,
+    55.34,
+    25.29
+   ],
+   "languages": [
+    "ar",
+    "en",
+    "ml",
+    "hi",
+    "ur",
+    "tl"
+   ],
+   "bilingual": "side",
+   "notes": "dense uniform lightbox rows, South Asian shop notices, souqs"
+  }
+ ],
+ "bilingual": "side",
+ "numerals": "western",
+ "numeralsNotes": "western in daily use; speed signs show both sets",
+ "streetSign": {
+  "bg": "#ffffff",
+  "fg": "#1b1b1b",
+  "border": "#1d4f91",
+  "shape": "rect",
+  "mount": "pole",
+  "pattern": "{name}",
+  "prefixes": [
+   "شارع",
+   "طريق",
+   "سكة"
+  ],
+  "suffixes": [
+   "Street",
+   "Road"
+  ],
+  "font": "Boutros Advertisers Naskh + Transport",
+  "notes": "Dubai community signs white with Arabic and English; Abu Dhabi Onwani signs blue and white at every junction (major roads purple). Numbered streets common ('Street 15 / شارع ١٥'). Dubai's new colour-coded signs with QR codes roll out 2026-2030 (blue near the sea, gold in desert areas).",
+  "houseNumber": {
+   "bg": "#1d4f91",
+   "fg": "#ffffff",
+   "shape": "rect",
+   "notes": "Abu Dhabi blue address plates with QR code; Dubai Makani plate with a 10-digit number and QR"
+  }
+ },
+ "traffic": {
+  "convention": "vienna",
+  "warning": "triangle",
+  "speedUnit": "kmh",
+  "drivingSide": "right",
+  "centreLine": "white",
+  "crosswalk": "zebra",
+  "stop": "قف",
+  "stopSecond": "STOP",
+  "notes": "Direction signs blue between emirates, green within an emirate, brown tourist/local. Solid yellow line on the left edge of divided roads; red and amber studs; yellow kerb = no stopping; black-yellow/black-white kerbs. Speed cameras; camel and sand dune warnings."
+ },
+ "shops": {
+  "density": 0.65,
+  "styles": [
+   "uniform lightbox row",
+   "Arabic-English split board",
+   "mall facade letters",
+   "window stickers"
+  ],
+  "blade": 0.05,
+  "neon": 0.1,
+  "colors": [
+   "#d62828",
+   "#1d4f91",
+   "#00843d",
+   "#ffffff",
+   "#c8a24a",
+   "#111111"
+  ]
+ },
+ "vocab": {
+  "pharmacy": [
+   "صيدلية",
+   "Pharmacy"
+  ],
+  "bakery": [
+   "مخبز",
+   "Bakery"
+  ],
+  "butcher": [
+   "ملحمة"
+  ],
+  "restaurant": [
+   "مطعم",
+   "Restaurant"
+  ],
+  "cafe": [
+   "كافتيريا",
+   "مقهى",
+   "Cafe",
+   "Cafeteria"
+  ],
+  "bar": [],
+  "supermarket": [
+   "سوبر ماركت",
+   "Supermarket"
+  ],
+  "convenience": [
+   "بقالة",
+   "Grocery"
+  ],
+  "hotel": [
+   "فندق",
+   "Hotel"
+  ],
+  "bank": [
+   "بنك",
+   "مصرف",
+   "Bank"
+  ],
+  "atm": [
+   "صراف آلي",
+   "ATM"
+  ],
+  "post": [
+   "بريد"
+  ],
+  "police": [
+   "شرطة",
+   "Police"
+  ],
+  "hospital": [
+   "مستشفى",
+   "Hospital"
+  ],
+  "school": [
+   "مدرسة",
+   "School"
+  ],
+  "toilet": [
+   "دورات مياه",
+   "Toilets"
+  ],
+  "exit": [
+   "خروج",
+   "مخرج",
+   "Exit"
+  ],
+  "entrance": [
+   "دخول",
+   "مدخل",
+   "Entrance"
+  ],
+  "open": [
+   "مفتوح",
+   "Open"
+  ],
+  "closed": [
+   "مغلق",
+   "Closed"
+  ],
+  "parking": [
+   "موقف سيارات",
+   "Parking"
+  ],
+  "taxi": [
+   "تاكسي",
+   "أجرة",
+   "Taxi"
+  ],
+  "bus_stop": [
+   "موقف حافلات",
+   "Bus Stop"
+  ],
+  "metro": [
+   "مترو",
+   "Metro"
+  ],
+  "station": [
+   "محطة"
+  ],
+  "market": [
+   "سوق",
+   "Market"
+  ],
+  "barber": [
+   "صالون حلاقة رجالي",
+   "Gents Salon"
+  ],
+  "hairdresser": [
+   "صالون تجميل",
+   "كوافير"
+  ],
+  "clothes": [
+   "خياط",
+   "ملابس",
+   "Tailoring"
+  ],
+  "shoes": [
+   "أحذية"
+  ],
+  "kiosk": [
+   "كشك"
+  ],
+  "pub": [],
+  "fast_food": [
+   "كافتيريا",
+   "شاورما"
+  ],
+  "laundry": [
+   "مغسلة ملابس",
+   "Laundry"
+  ],
+  "phone_shop": [
+   "هواتف متحركة",
+   "Mobile Phones"
+  ],
+  "car_repair": [
+   "ورشة",
+   "قطع غيار",
+   "Auto Spare Parts",
+   "Garage"
+  ],
+  "fuel": [
+   "محطة وقود",
+   "Petrol Station"
+  ],
+  "mosque": [
+   "مسجد",
+   "جامع"
+  ],
+  "church": [
+   "كنيسة"
+  ],
+  "temple": [
+   "معبد"
+  ],
+  "town_hall": [
+   "البلدية"
+  ],
+  "museum": [
+   "متحف",
+   "Museum"
+  ],
+  "no_parking": [
+   "ممنوع الوقوف"
+  ],
+  "one_way": [
+   "اتجاه واحد"
+  ],
+  "sale": [
+   "تخفيضات",
+   "عروض",
+   "Sale"
+  ],
+  "for_rent": [
+   "للإيجار",
+   "For Rent"
+  ]
+ },
+ "translit": {
+  "pharmacy": [
+   "saydaliyya"
+  ],
+  "bakery": [
+   "makhbaz"
+  ],
+  "butcher": [
+   "malhama"
+  ],
+  "restaurant": [
+   "mat'am"
+  ],
+  "cafe": [
+   "kafitiriya",
+   "maqha"
+  ],
+  "supermarket": [
+   "super market"
+  ],
+  "convenience": [
+   "baqala"
+  ],
+  "hotel": [
+   "funduq"
+  ],
+  "bank": [
+   "bank",
+   "masraf"
+  ],
+  "atm": [
+   "sarraf ali"
+  ],
+  "post": [
+   "barid"
+  ],
+  "police": [
+   "shurta"
+  ],
+  "hospital": [
+   "mustashfa"
+  ],
+  "school": [
+   "madrasa"
+  ],
+  "toilet": [
+   "dawrat miyah",
+   "hammamat"
+  ],
+  "exit": [
+   "khuruj",
+   "makhraj"
+  ],
+  "entrance": [
+   "dukhul",
+   "madkhal"
+  ],
+  "open": [
+   "maftuh"
+  ],
+  "closed": [
+   "mughlaq"
+  ],
+  "parking": [
+   "mawqif sayyarat"
+  ],
+  "taxi": [
+   "taksi",
+   "ujra"
+  ],
+  "bus_stop": [
+   "mawqif hafilat"
+  ],
+  "market": [
+   "suq"
+  ],
+  "barber": [
+   "hallaq",
+   "salun hilaqa"
+  ],
+  "kiosk": [
+   "kushk"
+  ],
+  "mosque": [
+   "masjid",
+   "jami'"
+  ],
+  "town_hall": [
+   "al-baladiyya"
+  ],
+  "museum": [
+   "mathaf"
+  ],
+  "no_parking": [
+   "mamnu' al-wuquf"
+  ],
+  "one_way": [
+   "ittijah wahid"
+  ],
+  "sale": [
+   "takhfidat",
+   "'urud"
+  ],
+  "for_rent": [
+   "lil-ijar"
+  ],
+  "fast_food": [
+   "kafitiriya",
+   "shawarma"
+  ]
+ },
+ "shopNames": [
+  "كافتيريا الوادي",
+  "بقالة الخليج",
+  "خياط النجمة للخياطة",
+  "مغسلة الفجر",
+  "صالون حلاقة الأمير",
+  "مطعم كيرلا",
+  "هواتف متحركة الريم",
+  "قطع غيار السيارات الوطنية",
+  "مجوهرات الذهب",
+  "صرافة الأمان",
+  "مركز طباعة المستندات",
+  "صيدلية الشفاء",
+  "مخبز القمر",
+  "Al Wadi Cafeteria",
+  "Gulf Grocery",
+  "Star Tailoring",
+  "Al Fajr Laundry",
+  "Prince Gents Salon",
+  "Kerala Restaurant",
+  "Typing Centre",
+  "General Trading LLC",
+  "Gold & Jewellery"
+ ],
+ "shopNamesTranslit": [
+  "Kafitiriyat al-Wadi",
+  "Baqalat al-Khaleej",
+  "Khayyat an-Najma lil-Khiyata",
+  "Maghsalat al-Fajr",
+  "Salun Hilaqat al-Amir",
+  "Mat'am Kerala",
+  "Hawatif Mutaharrika ar-Reem",
+  "Qita' Ghiyar as-Sayyarat al-Wataniyya",
+  "Mujawharat adh-Dhahab",
+  "Sirafat al-Aman",
+  "Markaz Tiba'at al-Mustanadat",
+  "Saydaliyyat ash-Shifa'",
+  "Makhbaz al-Qamar"
+ ],
+ "streetNames": [
+  "شارع الشيخ زايد",
+  "شارع الوصل",
+  "شارع جميرا",
+  "شارع الخيل",
+  "شارع حصة",
+  "شارع المكتوم",
+  "شارع الرقة",
+  "شارع الكرامة",
+  "شارع الكورنيش",
+  "شارع حمدان بن محمد",
+  "شارع خليفة بن زايد",
+  "شارع المرور",
+  "شارع ١٥",
+  "شارع ٢٢",
+  "سكة ٤",
+  "طريق الإمارات"
+ ],
+ "brandsGeneric": [
+  "cream taxi with coloured roof",
+  "air-conditioned bus shelter",
+  "cafeteria lightbox",
+  "Gold Souq jewellery sign",
+  "car-park shade sails",
+  "giant UAE flag"
+ ],
+ "props": [
+  {
+   "id": "bus_shelter",
+   "desc": "air-conditioned glass bus shelter with a closed door, route screen and advertising panel",
+   "where": "bus routes",
+   "per100m": 0.2,
+   "colors": [
+    "#cfd6dc",
+    "#ffffff",
+    "#d62828"
+   ],
+   "size": [
+    6,
+    2.5,
+    2.8
+   ],
+   "priority": 1
+  },
+  {
+   "id": "shade_sail",
+   "desc": "fabric car-park shade: tensioned HDPE sail in white, beige or green on steel masts over each bay",
+   "where": "shop fronts, mosques, villas, car parks",
+   "per100m": 1.5,
+   "colors": [
+    "#e6dcc6",
+    "#2f7d4a",
+    "#ffffff"
+   ],
+   "size": [
+    5,
+    5,
+    2.6
+   ],
+   "priority": 1
+  },
+  {
+   "id": "drinking_fountain",
+   "desc": "water cooler: stainless or white box with two push taps, often under a small roof, donated as charity (سقيا)",
+   "where": "outside mosques, villas and shops",
+   "per100m": 0.3,
+   "colors": [
+    "#d9d9d6",
+    "#ffffff"
+   ],
+   "size": [
+    0.6,
+    0.5,
+    1.3
+   ],
+   "priority": 1
+  },
+  {
+   "id": "minaret_speaker",
+   "desc": "four-way horn loudspeakers on the minaret balcony or a pole by the mosque",
+   "where": "mosques",
+   "per100m": 0.25,
+   "colors": [
+    "#d8d8d0"
+   ],
+   "size": [
+    0.6,
+    0.6,
+    0.5
+   ],
+   "priority": 3
+  },
+  {
+   "id": "flag_pole",
+   "desc": "UAE flags (red vertical bar, green-white-black) on lamp posts and giant poles; National Day (2 Dec) bunting",
+   "where": "public buildings, roundabouts, lamp posts",
+   "per100m": 0.6,
+   "colors": [
+    "#ef3340",
+    "#009739",
+    "#ffffff",
+    "#000000"
+   ],
+   "size": [
+    0.15,
+    0.15,
+    8
+   ],
+   "priority": 2
+  },
+  {
+   "id": "portrait_billboard",
+   "desc": "portraits of the President and the rulers on buildings",
+   "where": "building walls, roundabouts, billboards",
+   "per100m": 0.1,
+   "colors": [
+    "#ffffff",
+    "#c8b89a"
+   ],
+   "size": [
+    6,
+    0.2,
+    9
+   ],
+   "priority": 2
+  },
+  {
+   "id": "kerb_paint",
+   "desc": "black-yellow and black-white kerbs",
+   "where": "kerbs, medians, junction corners",
+   "per100m": 6,
+   "colors": [
+    "#111111",
+    "#f2c300",
+    "#ffffff"
+   ],
+   "size": [
+    1,
+    0.15,
+    0.2
+   ],
+   "priority": 1
+  },
+  {
+   "id": "street_lamp",
+   "desc": "tall twin-arm steel poles on medians; uplit palm trees",
+   "where": "medians, both sides",
+   "per100m": 3,
+   "colors": [
+    "#9aa0a6"
+   ],
+   "size": [
+    0.3,
+    0.3,
+    12
+   ],
+   "priority": 2
+  },
+  {
+   "id": "bin",
+   "desc": "green or grey 240 l wheelie bins and metal communal skips",
+   "where": "villa lanes, shop backs",
+   "per100m": 1,
+   "colors": [
+    "#2f6b3a",
+    "#808080"
+   ],
+   "size": [
+    0.6,
+    0.7,
+    1.1
+   ],
+   "priority": 2
+  },
+  {
+   "id": "ac_unit",
+   "desc": "split or window AC boxes on facades, rust streaks and drip stains below",
+   "where": "facades, every flat",
+   "per100m": 5,
+   "colors": [
+    "#e6e4de",
+    "#a8a49a"
+   ],
+   "size": [
+    0.8,
+    0.3,
+    0.6
+   ],
+   "priority": 2
+  }
+ ],
+ "vehicles": {
+  "taxi": "Dubai: cream/sand body (#efe3c2), roof colour by franchise: red Dubai Taxi, yellow National Taxi, blue/purple Kabi, green Arabia Taxi, orange Metro Taxi, pink ladies' taxi. Abu Dhabi/Al Ain: silver with yellow roof sign.",
+  "bus": "RTA red-white buses; Dubai Metro and tram",
+  "twoWheelers": 0.03,
+  "iconic": [
+   "Toyota Land Cruiser",
+   "Nissan Patrol",
+   "luxury cars",
+   "white staff buses",
+   "delivery motorbikes with top boxes",
+   "abra wooden water taxis"
+  ],
+  "plate": "white with black characters; Dubai letter code (A-Z, AA-EE) + up to 5 digits; Abu Dhabi number code in a red field + up to 5 digits; Dubai taxi plates yellow"
+ },
+ "lively": [
+  {
+   "id": "cafe_tables",
+   "desc": "evening shisha and coffee café seating, drive-through cafeterias with cars idling",
+   "where": "commercial strips, corniches",
+   "per100m": 1
+  },
+  {
+   "id": "bunting",
+   "desc": "national-day flag bunting and lights on streets and cars",
+   "where": "main roads (national day season)",
+   "per100m": 2
+  },
+  {
+   "id": "street_animals",
+   "desc": "street cats on steps, bins and car bonnets",
+   "where": "everywhere",
+   "per100m": 0.5
+  },
+  {
+   "id": "market_crowd",
+   "desc": "souq lanes with sacks of spices, textiles and gold windows",
+   "where": "Deira, Bur Dubai souqs",
+   "per100m": 3
+  }
+ ],
+ "groundFloor": {
+  "shutters": 0.2,
+  "awnings": 0.2,
+  "grilles": 0.1,
+  "notes": "4-12 storey concrete in beige, white or pink with glazed shop fronts and the lightbox row; villas behind high walls; old quarters of coral stone and gypsum with wind towers."
+ },
+ "palette": [
+  "#d8c7a3",
+  "#e6d8bd",
+  "#f5f3ee",
+  "#efe3c2",
+  "#6f93ad",
+  "#4f6b3a",
+  "#ef3340",
+  "#009739"
+ ],
+ "flag": [
+  "#ef3340",
+  "#009739",
+  "#ffffff",
+  "#000000"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Road_signs_in_the_United_Arab_Emirates",
+  "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_United_Arab_Emirates",
+  "https://www.damacproperties.com/en/blog/dubai-taxi-roof-colors-explained-what-each-shade-means-0239/",
+  "https://gulfchauffeur.com/guides/dubai-taxi-colours",
+  "https://gulfnews.com/living-in-uae/transport/dubai-new-street-signs-colours-qr-codes-explained-1.500704322",
+  "https://gulfnews.com/uae/transport/finding-your-way-around-abu-dhabi-made-easy-1.1531980",
+  "https://www.dubizzle.com/blog/cars/road-markings-uae/"
+ ]
+}

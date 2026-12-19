@@ -1,0 +1,253 @@
+{
+ "v": 1,
+ "iso2": "TO",
+ "name": "Tonga",
+ "languages": [
+  {
+   "code": "to",
+   "name": "Tongan",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "primary"
+  },
+  {
+   "code": "en",
+   "name": "English",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "co-official"
+  }
+ ],
+ "scripts": [
+  "Latn"
+ ],
+ "bilingual": "stacked",
+ "numerals": "western",
+ "streetSign": {
+  "shape": "rect",
+  "mount": "pole",
+  "pattern": "{name} {suffix}",
+  "prefixes": [],
+  "suffixes": [
+   "Road",
+   "Street",
+   "Hala"
+  ],
+  "notes": "Nuku'alofa streets 'Taufa'ahau Road'."
+ },
+ "traffic": {
+  "convention": "australia-nz",
+  "stop": "STOP",
+  "warning": "diamond",
+  "speedUnit": "kmh",
+  "drivingSide": "left",
+  "centreLine": "white",
+  "crosswalk": "zebra",
+  "notes": "Sparse signs."
+ },
+ "shops": {
+  "density": 0.3,
+  "styles": [
+   "painted board"
+  ],
+  "blade": 0.0,
+  "neon": 0.0,
+  "colors": [
+   "#c10000",
+   "#ffffff"
+  ]
+ },
+ "vocab": {
+  "hospital": [
+   "Falemahaki",
+   "Hospital"
+  ],
+  "school": [
+   "'Apiako",
+   "School"
+  ],
+  "church": [
+   "Siasi",
+   "Church"
+  ],
+  "convenience": [
+   "Falekoloa",
+   "Store"
+  ],
+  "police": [
+   "Polisi",
+   "Police"
+  ],
+  "bank": [
+   "Pangikē",
+   "Bank"
+  ],
+  "market": [
+   "Maketi",
+   "Market"
+  ],
+  "welcome": [
+   "Mālō e lelei"
+  ]
+ },
+ "shopNames": [
+  "Nuku'alofa Store",
+  "Talamahu Market Stall",
+  "Fale Koloa Vava'u",
+  "Tonga Bakery",
+  "Kalia Trading"
+ ],
+ "streetNames": [
+  "Taufa'ahau Road",
+  "Vuna Road",
+  "Salote Road",
+  "Wellington Road",
+  "Hala Fatafehi"
+ ],
+ "props": [
+  {
+   "id": "yard_grave",
+   "desc": "tiled or painted family tomb in the front yard with flower wreaths",
+   "where": "front yards",
+   "per100m": 1.5,
+   "colors": [
+    "#ffffff",
+    "#c10000",
+    "#f4b6c2"
+   ],
+   "size": [
+    2.2,
+    1.2,
+    1.0
+   ],
+   "priority": 1
+  },
+  {
+   "id": "church",
+   "desc": "large church with a bell tower, white or pastel",
+   "where": "every village",
+   "per100m": 0.2,
+   "colors": [
+    "#ffffff",
+    "#c10000"
+   ],
+   "size": [
+    12,
+    25,
+    15
+   ],
+   "priority": 1
+  },
+  {
+   "id": "food_stall",
+   "desc": "roadside produce stall: timber table under an iron or thatch roof with coconuts, taro, bananas",
+   "where": "roadsides",
+   "per100m": 0.8,
+   "colors": [
+    "#8b5a2b",
+    "#2e7d32",
+    "#f2c14e"
+   ],
+   "size": [
+    2,
+    1.2,
+    2.2
+   ],
+   "priority": 1
+  },
+  {
+   "id": "rain_tank",
+   "desc": "poly or concrete water tank beside houses",
+   "where": "houses",
+   "per100m": 2,
+   "colors": [
+    "#2f5e3a",
+    "#1f2a44",
+    "#c0c0c0"
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "priority": 2
+  },
+  {
+   "id": "fale",
+   "desc": "open fale",
+   "where": "villages",
+   "per100m": 1,
+   "colors": [
+    "#b08d57"
+   ],
+   "size": [
+    8,
+    6,
+    5
+   ],
+   "priority": 2
+  }
+ ],
+ "vehicles": {
+  "taxi": "sedans",
+  "bus": "minibuses",
+  "twoWheelers": 0.02,
+  "iconic": [
+   "pickup"
+  ],
+  "plate": "unverified"
+ },
+ "lively": [
+  {
+   "id": "chicken",
+   "desc": "free-range chickens",
+   "where": "village roads",
+   "per100m": 3
+  },
+  {
+   "id": "street_dog",
+   "desc": "village dogs",
+   "where": "everywhere",
+   "per100m": 1.5
+  },
+  {
+   "id": "palm_tree",
+   "desc": "coconut palms",
+   "where": "everywhere",
+   "per100m": 6
+  },
+  {
+   "id": "pig",
+   "desc": "pigs roaming freely",
+   "where": "everywhere",
+   "per100m": 2
+  },
+  {
+   "id": "ta_ovala",
+   "desc": "people in ta'ovala (woven mats worn around the waist)",
+   "where": "streets, churches",
+   "per100m": 1
+  }
+ ],
+ "groundFloor": {
+  "shutters": 0.2,
+  "awnings": 0.3,
+  "grilles": 0.2,
+  "notes": "Timber and concrete houses, Sunday closures."
+ },
+ "palette": [
+  "#c10000",
+  "#ffffff",
+  "#2e7d32",
+  "#b08d57"
+ ],
+ "flag": [
+  "#c10000",
+  "#ffffff"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Tongan_language",
+  "https://en.wikipedia.org/wiki/Nuku%CA%BBalofa",
+  "https://en.wikipedia.org/wiki/Ta%CA%BBovala"
+ ]
+}

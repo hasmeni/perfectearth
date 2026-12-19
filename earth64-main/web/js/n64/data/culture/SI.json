@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "iso2": "SI",
+  "name": "Slovenia",
+  "languages": [
+    {"code": "sl", "name": "Slovenian", "script": "Latn", "dir": "ltr", "role": "primary"},
+    {"code": "it", "name": "Italian", "script": "Latn", "dir": "ltr", "role": "co-official"},
+    {"code": "hu", "name": "Hungarian", "script": "Latn", "dir": "ltr", "role": "co-official"},
+    {"code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "tourist"}
+  ],
+  "regions": [
+    {"name": "Italian coast (Koper, Izola, Piran)", "bbox": [13.55, 45.45, 13.8, 45.6], "languages": ["sl", "it"], "bilingual": "stacked", "notes": "Slovenian / Italian street and place signs: Koper / Capodistria, Piran / Pirano; Venetian houses"},
+    {"name": "Prekmurje Hungarian area (Lendava)", "bbox": [16.2, 46.45, 16.6, 46.75], "languages": ["sl", "hu"], "bilingual": "stacked", "notes": "Lendava / Lendva bilingual signs"}
+  ],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": {
+    "shape": "rect",
+    "mount": "wall",
+    "pattern": "{name} {type}",
+    "prefixes": ["Cesta", "Trg", "Ulica"],
+    "suffixes": ["ulica", "cesta", "trg", "pot", "nabrežje"],
+    "notes": "Wording 'Rožna ulica', 'Rimska cesta', 'Trg republike', 'Ulica X' after people; Ljubljana has metal and some stone plates, on walls and on poles at junctions. Colours not verified."
+  },
+  "traffic": {
+    "convention": "vienna",
+    "stop": "STOP",
+    "warning": "triangle",
+    "speedUnit": "kmh",
+    "drivingSide": "right",
+    "centreLine": "white",
+    "crosswalk": "zebra",
+    "notes": "SNV font; motorway green."
+  },
+  "shops": {
+    "density": 0.4,
+    "styles": ["painted fascia", "individual letters", "lightbox"],
+    "blade": 0.15,
+    "neon": 0.02,
+    "colors": ["#ffffff", "#005da4", "#ed1c24", "#2e8b57"]
+  },
+  "vocab": {
+    "pharmacy": ["Lekarna"],
+    "bakery": ["Pekarna"],
+    "butcher": ["Mesnica"],
+    "restaurant": ["Restavracija", "Gostilna"],
+    "cafe": ["Kavarna", "Bar"],
+    "bar": ["Bar"],
+    "supermarket": ["Supermarket"],
+    "convenience": ["Trgovina"],
+    "hotel": ["Hotel", "Penzion"],
+    "bank": ["Banka"],
+    "atm": ["Bankomat"],
+    "post": ["Pošta"],
+    "police": ["Policija"],
+    "hospital": ["Bolnišnica", "Zdravstveni dom"],
+    "school": ["Šola", "Osnovna šola"],
+    "toilet": ["WC"],
+    "exit": ["Izhod"],
+    "entrance": ["Vhod"],
+    "open": ["Odprto"],
+    "closed": ["Zaprto"],
+    "parking": ["Parkirišče"],
+    "taxi": ["Taksi", "Taxi"],
+    "bus_stop": ["Postajališče"],
+    "station": ["Železniška postaja", "Avtobusna postaja"],
+    "market": ["Tržnica"],
+    "barber": ["Brivnica"],
+    "hairdresser": ["Frizerski salon"],
+    "clothes": ["Oblačila"],
+    "shoes": ["Obutev"],
+    "kiosk": ["Kiosk"],
+    "pub": ["Pivnica"],
+    "fast_food": ["Burek", "Hitra hrana"],
+    "car_repair": ["Avtoservis", "Vulkanizerstvo"],
+    "fuel": ["Bencinski servis"],
+    "church": ["Cerkev"],
+    "town_hall": ["Občina", "Mestna hiša"],
+    "museum": ["Muzej"],
+    "sale": ["Razprodaja", "Popust"],
+    "for_rent": ["Oddamo", "Najem"]
+  },
+  "shopNames": ["Gostilna Pri Lipi", "Kavarna Center", "Pekarna Kruh", "Lekarna", "Mesnica Kovač", "Trgovina", "Frizerski salon Maja", "Pivnica", "Burek", "Cvetličarna", "Avtoservis Novak", "Slaščičarna"],
+  "streetNames": ["Slovenska cesta", "Prešernov trg", "Trg republike", "Rimska cesta", "Rožna ulica", "Cankarjeva ulica", "Trubarjeva cesta", "Gosposka ulica", "Celovška cesta", "Ulica heroja Šaranoviča", "Kidričeva ulica", "Partizanska cesta"],
+  "brandsGeneric": ["green cross 'Lekarna'", "yellow post sign"],
+  "props": [
+    {"id": "post_box", "desc": "yellow letter box with the post horn", "where": "post offices, main streets", "per100m": 0.1, "colors": ["#ffd200", "#1f4e9c"], "size": [0.4, 0.3, 0.55], "priority": 2},
+    {"id": "recycling_container", "desc": "row of coloured recycling containers: glass green, paper blue, plastic yellow", "where": "estate roads, car-park edges, small squares", "per100m": 0.15, "colors": ["#2f7d32", "#1f4e9c", "#f2c200"], "size": [1.5, 1.5, 1.7], "priority": 2},
+    {"id": "kiosk", "desc": "small steel-and-glass newspaper kiosk wrapped in magazine covers, cigarettes and lottery posters", "where": "corners, stops, squares", "per100m": 0.15, "colors": ["#d9d9d9", "#1f4e9c", "#c8102e"], "size": [2.0, 1.5, 2.5], "priority": 2},
+    {"id": "shrine", "desc": "roadside Catholic chapel (kapelica) with a painted interior, or a crucifix", "where": "village roads", "per100m": 0.05, "colors": ["#ffffff", "#b5402a"], "size": [1.5, 1.2, 3.0], "priority": 2},
+    {"id": "planter", "desc": "wooden hayrack (kozolec) at field edges; flower boxes with geraniums on houses", "where": "villages", "per100m": 0.1, "colors": ["#7a5230"], "size": [8, 1.5, 5], "priority": 3},
+    {"id": "bike_rack", "desc": "bike-share docks and hoops", "where": "Ljubljana", "per100m": 0.5, "colors": ["#00a651", "#a0a0a0"], "size": [0.8, 0.05, 0.8], "priority": 3},
+    {"id": "utility_pole", "desc": "concrete pole with wires and a street lamp arm", "where": "residential streets", "per100m": 1, "colors": ["#b8b4aa"], "size": [0.3, 0.3, 9], "priority": 2}
+  ],
+  "vehicles": {
+    "taxi": "mixed, roof TAXI",
+    "bus": "Ljubljana green LPP buses",
+    "twoWheelers": 0.15,
+    "iconic": ["Renault Clio (built in Novo Mesto)", "Ljubljana green bus", "bikes"],
+    "plate": "EU 'SLO' plate, 'LJ 12-34A' style with the regional coat of arms between town code and number"
+  },
+  "lively": [
+    {"id": "cafe_tables", "desc": "riverside café terraces on the Ljubljanica", "where": "old towns", "per100m": 3},
+    {"id": "parked_bikes", "desc": "bikes on railings", "where": "Ljubljana", "per100m": 3},
+    {"id": "flower_boxes", "desc": "geranium window boxes on Alpine houses", "where": "villages", "per100m": 3}
+  ],
+  "groundFloor": {
+    "shutters": 0.4,
+    "awnings": 0.2,
+    "grilles": 0.02,
+    "notes": "Baroque and Plečnik stucco in Ljubljana; Alpine houses with wooden balconies; Venetian coast."
+  },
+  "palette": ["#efe9dc", "#d9cfb8", "#6b8f71", "#b5402a", "#005da4", "#ffffff"],
+  "flag": ["#ffffff", "#005da4", "#ed1c24"],
+  "sources": ["https://www.streetsigns.co.il/signDetails.asp?s=736", "https://en.wikipedia.org/wiki/Koper", "https://en.wikipedia.org/wiki/Lendava", "https://en.wikipedia.org/wiki/Kozolec", "https://en.wikipedia.org/wiki/Post_box", "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Europe", "https://en.wikipedia.org/wiki/Comparison_of_European_road_signs"]
+}

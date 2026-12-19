@@ -1,0 +1,96 @@
+{
+  "v": 1, "iso2": "SE", "name": "Sweden",
+  "languages": [
+    { "code": "sv", "name": "Swedish", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "se", "name": "North Sámi", "script": "Latn", "dir": "ltr", "role": "secondary" },
+    { "code": "fit", "name": "Meänkieli", "script": "Latn", "dir": "ltr", "role": "secondary" },
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "tourist" }
+  ],
+  "regions": [
+    { "name": "Sámi north (Kiruna, Gällivare, Jokkmokk, Arjeplog)", "bbox": [16.0, 65.5, 24.2, 69.1], "languages": ["sv", "se", "smj"], "bilingual": "stacked", "notes": "place-name signs add Sámi: Kiruna / Giron, Jokkmokk / Jåhkåmåhkke, Gällivare / Jiellevárre; Swedish on top" },
+    { "name": "Torne Valley", "bbox": [22.5, 65.7, 24.2, 68.6], "languages": ["sv", "fit", "fi"], "bilingual": "stacked", "notes": "Meänkieli/Finnish names: Haparanda / Haaparanta, Övertorneå / Matarenki" },
+    { "name": "South Sámi area (Jämtland, Härjedalen)", "bbox": [12.0, 62.0, 16.0, 65.0], "languages": ["sv", "sma"], "bilingual": "stacked", "notes": "some South Sámi place names on signs" },
+    { "name": "Stockholm inner city", "bbox": [17.98, 59.30, 18.12, 59.36], "languages": ["sv"], "bilingual": "none", "notes": "white street plates with black Futura condensed: name, rule, big house numbers, block name; T-bana blue T signs" },
+    { "name": "Uppsala", "bbox": [17.55, 59.80, 17.75, 59.90], "languages": ["sv"], "bilingual": "none", "notes": "street plates white on blue" },
+    { "name": "Visby old town", "bbox": [18.28, 57.63, 18.31, 57.65], "languages": ["sv"], "bilingual": "none", "notes": "street plates black Fraktur on white" }
+  ],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": {
+    "bg": "#ffffff", "fg": "#000000", "border": "#000000", "shape": "rect", "mount": "wall",
+    "pattern": "{name}", "prefixes": [],
+    "suffixes": ["gatan", "vägen", "torget", "gränd", "backen", "stigen", "allén", "plan", "esplanaden", "kajen", "leden", "parken"],
+    "size": [0.6, 0.12],
+    "font": "Futura condensed (Stockholm); Tratex on road-sign style plates",
+    "notes": "White with black text, on building corners or poles. Stockholm: street name top, rule, big house numbers and the block (kvarter) name below. Uppsala white on blue; Visby Fraktur.",
+    "variants": [ { "name": "Uppsala classic", "bg": "#1f4e9c", "fg": "#ffffff" } ],
+    "houseNumber": { "notes": "numbers often on the street plate itself in Stockholm; lit number boxes on apartment blocks" }
+  },
+  "traffic": {
+    "convention": "vienna", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh",
+    "drivingSide": "right", "centreLine": "white", "crosswalk": "zebra",
+    "notes": "Warning triangles and prohibition discs have a yellow field. Direction signs white on medium blue (ordinary roads), green on motorways, font Tratex. STOP is the only English text. Elk and reindeer warnings. Edge posts black and white with grey/orange reflectors. White centre line with gaps longer than dashes."
+  },
+  "shops": {
+    "density": 0.45,
+    "styles": ["individual letters on fascia", "lightbox", "window posters"],
+    "blade": 0.15, "neon": 0.02,
+    "colors": ["#ffffff", "#e2001a", "#006aa7", "#fecc02", "#2b2b2b", "#007a3d"],
+    "notes": "Restrained fascias; red 'REA' sale posters in windows; konditori cafés; gatukök/grill kiosks; green-cross Apotek."
+  },
+  "vocab": {
+    "pharmacy": ["Apotek"], "bakery": ["Bageri", "Konditori"], "butcher": ["Slakteri", "Chark"],
+    "restaurant": ["Restaurang"], "cafe": ["Kafé", "Café", "Konditori"], "bar": ["Bar", "Pub"],
+    "supermarket": ["Livsmedel", "Stormarknad"], "convenience": ["Livs", "Närbutik", "Tobak"], "hotel": ["Hotell", "Vandrarhem"],
+    "bank": ["Bank"], "atm": ["Bankomat", "Uttagsautomat"], "post": ["Postombud"], "police": ["Polis"],
+    "hospital": ["Sjukhus", "Vårdcentral"], "school": ["Skola"], "toilet": ["Toalett", "WC"],
+    "exit": ["Utgång"], "entrance": ["Ingång"], "open": ["Öppet"], "closed": ["Stängt"],
+    "parking": ["Parkering"], "taxi": ["Taxi"], "bus_stop": ["Hållplats", "Busshållplats"], "metro": ["Tunnelbana", "T"],
+    "station": ["Station", "Centralstation"], "market": ["Torg", "Saluhall"], "barber": ["Herrfrisör", "Barberare"],
+    "hairdresser": ["Frisör"], "clothes": ["Kläder", "Mode"], "shoes": ["Skor"], "kiosk": ["Kiosk", "Tobak"],
+    "pub": ["Pub", "Krog"], "fast_food": ["Gatukök", "Grill", "Kebab"], "laundry": ["Tvätteri", "Kemtvätt"],
+    "phone_shop": ["Mobilreparation"], "car_repair": ["Bilverkstad"], "fuel": ["Bensinstation", "Mack"],
+    "mosque": ["Moské"], "church": ["Kyrka"], "temple": ["Tempel"], "town_hall": ["Rådhus", "Stadshus"], "museum": ["Museum"],
+    "no_parking": ["Parkering förbjuden"], "one_way": ["Enkelriktat"], "sale": ["REA", "Erbjudande"],
+    "for_rent": ["Uthyres"],
+    "customs": ["Stopp vid tull"]
+  },
+  "shopNames": ["Bageriet", "Konditori Kronan", "Café Linden", "Torgets Livs", "Hörnets Pizzeria", "Grillen", "Gatuköket", "Salong Saxen", "Frisör Lugg", "Lindqvists Skor", "Anderssons Kläder", "Blomsterhandeln", "Järnhandeln", "Bilverkstad Nilsson", "Hotell Stadshotellet", "Pub Ankaret", "Kebab & Pizza", "Sushi Bar", "Tobak & Lotter", "Optiker Berg", "Café Bönan", "Systrarna Karlssons Bageri"],
+  "streetNames": ["Storgatan", "Kyrkogatan", "Drottninggatan", "Kungsgatan", "Järnvägsgatan", "Skolgatan", "Ågatan", "Nygatan", "Strandvägen", "Parkvägen", "Björkvägen", "Lingonvägen", "Stora torget", "Lilla torget", "Prästgatan", "Hamngatan", "Västra Långgatan", "Södra vägen", "Smedjegatan", "Industrivägen", "Furuvägen", "Bergsgatan"],
+  "brandsGeneric": ["yellow post box with blue horn and crown", "blue T in a circle (Stockholm metro)", "green cross Apotek", "red REA posters", "yellow taxi plates ending in T", "state liquor shop with white-green sign"],
+  "props": [
+    { "id": "post_box", "desc": "yellow square box with broken roof and blue horn-and-crown emblem, on a grey post or wall", "where": "outside shops with post counters, corners", "per100m": 0.1, "colors": ["#fecc02", "#00529b", "#9a9a9a"], "size": [0.45, 0.3, 0.6], "priority": 1 },
+    { "id": "flag_pole", "desc": "white flag pole in gardens with the Swedish flag or a blue-yellow pennant", "where": "detached houses, cottages", "per100m": 1, "colors": ["#ffffff", "#006aa7", "#fecc02"], "size": [0.1, 0.1, 8], "priority": 1 },
+    { "id": "bus_shelter", "desc": "glass shelter with a stop pole: Hållplats sign (county design varies), timetable", "where": "bus routes", "per100m": 0.2, "colors": ["#6d6d6d", "#ffffff"], "size": [3, 1.5, 2.5], "priority": 2 },
+    { "id": "recycling_container", "desc": "recycling station row: glass, metal, paper, plastic containers", "where": "supermarket car parks", "per100m": 0.1, "colors": ["#2f7d32", "#1f4e9c", "#fecc02", "#9a9a9a"], "size": [1.6, 1.6, 1.8], "priority": 2 },
+    { "id": "bollard", "desc": "black-and-white edge posts with grey or orange reflectors on rural roads; steel bollards in towns", "where": "road edges", "per100m": 2, "colors": ["#1a1a1a", "#ffffff", "#f26a1b"], "size": [0.12, 0.12, 0.9], "priority": 2 },
+    { "id": "street_lamp", "desc": "grey poles; catenary-hung lamps across streets in centres", "where": "every 30 m", "per100m": 3, "colors": ["#6d6d6d"], "size": [0.2, 0.2, 7], "priority": 1 },
+    { "id": "bike_rack", "desc": "galvanised racks, dense at stations", "where": "centres, stations, schools", "per100m": 1, "colors": ["#a0a0a0"], "size": [2, 0.5, 0.8], "priority": 2 },
+    { "id": "maypole", "desc": "midsummer maypole (majstång): cross with two rings, covered in birch leaves and flowers", "where": "village greens, June", "per100m": 0.01, "colors": ["#4f7d2a", "#ffffff", "#fecc02"], "size": [3, 0.3, 10], "priority": 3 }
+  ],
+  "vehicles": {
+    "taxi": "any colour, 'TAXI' roof sign, yellow licence plates ending in T",
+    "bus": "Stockholm blue/red city buses, regional buses in county colours; trams in Göteborg and Norrköping",
+    "twoWheelers": 0.05,
+    "iconic": ["Volvo estates", "yellow taxi plates", "Stockholm T-bana", "Göteborg trams", "EU-mopeds", "kick-sledges in the north"],
+    "plate": "white, black letters 'ABC 123' or 'ABC 12A', EU band 'S'; taxis yellow ending in T"
+  },
+  "lively": [
+    { "id": "parked_bikes", "desc": "bikes at racks and railings", "where": "centres, stations", "per100m": 3 },
+    { "id": "cafe_tables", "desc": "café terraces with blankets on chairs", "where": "squares, April-September", "per100m": 1.5 },
+    { "id": "bunting", "desc": "Swedish flags on national day and midsummer", "where": "gardens, squares", "per100m": 0.5 },
+    { "id": "potted_plants", "desc": "pots and window candles/Advent stars in winter", "where": "windows", "per100m": 2 }
+  ],
+  "groundFloor": { "shutters": 0.0, "awnings": 0.15, "grilles": 0.0, "notes": "Plastered stone blocks in ochre/salmon/cream in cities; landshövdingehus in Göteborg; red brick in Skåne; Falu-red timber with white trim in the countryside; big shop windows, no shutters." },
+  "palette": ["#8b2a1f", "#d6a04c", "#d98a6c", "#ece2c6", "#5a6670", "#1f5aa6", "#006aa7", "#fecc02"],
+  "flag": ["#006aa7", "#fecc02"],
+  "sources": [
+    "https://sv.wikipedia.org/wiki/Gatunamn_i_Stockholm",
+    "https://www.byggfabriken.se/beslag-inredning/skyltar/gatuskyltar",
+    "https://en.wikipedia.org/wiki/Road_signs_in_Sweden",
+    "https://digitaltmuseum.se/011014735429/i-de-bla-brevladorna-laggs-lokalpost-forsandelser-inom-det-lokala-postnummeromradet",
+    "https://skicka-brev.se/hitta-postlada",
+    "https://geometas.com/metas/regions/nordics/",
+    "https://atlantbib.org/da/nordens-postkasser"
+  ]
+}

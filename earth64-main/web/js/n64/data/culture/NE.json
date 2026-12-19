@@ -1,0 +1,67 @@
+{
+  "v": 1, "iso2": "NE", "name": "Niger",
+  "languages": [
+    { "code": "fr", "name": "French", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "ha", "name": "Hausa", "script": "Latn", "dir": "ltr", "role": "secondary", "notes": "hand-painted slogans; needs ɓ ɗ ƙ" },
+    { "code": "dje", "name": "Zarma", "script": "Latn", "dir": "ltr", "role": "secondary" },
+    { "code": "ar", "name": "Arabic", "script": "Arab", "dir": "rtl", "role": "secondary", "notes": "mosques and Quranic schools" }
+  ],
+  "regions": [
+    { "name": "Hausa east (Maradi, Zinder)", "bbox": [6.0, 12.8, 10.5, 15.0], "languages": ["fr", "ha"], "bilingual": "none", "notes": "Zinder Birni quarter: banco facades with Hausa relief decoration; trade with Nigeria, fuel jerrycans" },
+    { "name": "Aïr and Agadez", "bbox": [5.5, 16.0, 10.5, 20.5], "languages": ["fr"], "bilingual": "none", "notes": "Tamasheq; banco houses, Agadez mud minaret, camels, sand streets" }
+  ],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": {
+    "shape": "rect", "mount": "wall",
+    "pattern": "{prefix} {name}", "prefixes": ["Boulevard", "Avenue", "Rue", "Place"], "suffixes": [],
+    "notes": "Only main roads named; colours not documented. Place few plates."
+  },
+  "traffic": {
+    "convention": "vienna", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh", "drivingSide": "right",
+    "notes": "Few signs; sand side streets; checkpoints at town exits."
+  },
+  "shops": {
+    "density": 0.5,
+    "styles": ["painted metal board", "painted wall lettering", "operator-coloured kiosk"],
+    "blade": 0.03, "neon": 0.01,
+    "colors": ["#ffffff", "#e05206", "#0db02b", "#1f4e9c", "#f2c200"]
+  },
+  "vocab": {
+    "pharmacy": ["Pharmacie"], "bakery": ["Boulangerie"], "butcher": ["Boucherie"], "restaurant": ["Restaurant"],
+    "convenience": ["Alimentation", "Boutique"], "hotel": ["Hôtel"], "bank": ["Banque"], "post": ["Poste"],
+    "police": ["Police", "Commissariat"], "hospital": ["Hôpital", "Centre de Santé Intégré"], "school": ["École", "Médersa"],
+    "market": ["Marché", "Grand Marché"], "hairdresser": ["Salon de Coiffure"], "clothes": ["Couture"], "car_repair": ["Garage"],
+    "fuel": ["Station"], "mosque": ["Mosquée"], "town_hall": ["Mairie"], "taxi": ["Taxi"], "fast_food": ["Dibiterie"],
+    "phone_shop": ["Télécentre"]
+  },
+  "shopNames": ["Alimentation Générale", "Pharmacie du Plateau", "Boutique Baraka", "Quincaillerie du Sahel", "Couture Dan Kassoua", "Garage Moussa", "Dibiterie Chez Issa", "Boulangerie Niamey", "Restaurant Le Fleuve", "Salon de Coiffure Wadata"],
+  "streetNames": ["Boulevard de la République", "Avenue de l'Islam", "Boulevard Mali Béro", "Rue du Commerce", "Avenue de la Mairie", "Boulevard de l'Indépendance", "Avenue du Fleuve Niger"],
+  "brandsGeneric": ["green cross pharmacy", "operator-coloured kiosk"],
+  "props": [
+    { "id": "tea_stall", "desc": "fada: mat and benches, small brazier and teapot, group of young men", "where": "in front of houses", "per100m": 2, "colors": ["#2a6db0", "#c0c0c0"], "size": [2, 2, 0.9], "priority": 1 },
+    { "id": "fuel_bottle_stand", "desc": "bottles and jerrycans of petrol on a rack", "where": "roadside", "per100m": 1, "colors": ["#d89c2a", "#3a6b2a"], "size": [1.0, 0.4, 1.0], "priority": 2 },
+    { "id": "umbrella_stall", "desc": "tablier: small table under an umbrella with sweets, cigarettes, credit", "where": "corners", "per100m": 2, "colors": ["#e05206", "#ffffff"], "size": [1.2, 0.8, 2.2], "priority": 2 },
+    { "id": "utility_pole", "desc": "concrete pole with wire bundles", "where": "paved streets", "per100m": 3, "colors": ["#a9a39a"], "size": [0.25, 0.25, 9], "priority": 2 },
+    { "id": "minaret_speaker", "desc": "loudspeakers on banco or cement minarets", "where": "every few blocks", "per100m": 0.3, "colors": ["#d9d9d9"], "size": [0.5, 0.5, 0.6], "priority": 3 }
+  ],
+  "vehicles": {
+    "taxi": "white and bordeaux #7b1f2b (Niamey), Toyota Corolla/Yaris",
+    "twoWheelers": 0.4,
+    "iconic": ["white-bordeaux taxis", "kabou-kabou moto taxis", "camels", "donkey carts", "overloaded trucks"],
+    "plate": "black on white, 520 x 110 mm, '1A 2345' (first digit region, 8 = Niamey), map and RN on the right; commercial red on orange"
+  },
+  "lively": [
+    { "id": "street_animals", "desc": "goats, sheep, donkeys; camels in Agadez", "where": "everywhere", "per100m": 3 },
+    { "id": "plastic_chairs", "desc": "benches and mats for tea", "where": "house fronts", "per100m": 2 },
+    { "id": "parked_scooters", "desc": "motorbikes in front of shops", "where": "towns", "per100m": 5 }
+  ],
+  "groundFloor": { "shutters": 0.5, "awnings": 0.1, "grilles": 0.2, "notes": "Banco or cement compounds, flat roofs with spouts, steel gates." },
+  "palette": ["#dcc196", "#b07a4f", "#c98a52", "#efeae0", "#7b1f2b", "#3c7a3e"],
+  "flag": ["#e05206", "#ffffff", "#0db02b"],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Niger",
+    "https://www.aeroport-niamey.com/fr/taxis_location_vehicules_niamey.php",
+    "https://en.wikipedia.org/wiki/Niamey_Grand_Market"
+  ]
+}

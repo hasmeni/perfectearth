@@ -1,0 +1,467 @@
+{
+ "v": 1,
+ "iso2": "DO",
+ "name": "Dominican Republic",
+ "languages": [
+  {
+   "code": "es",
+   "name": "Spanish",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "primary"
+  }
+ ],
+ "scripts": [
+  "Latn"
+ ],
+ "regions": [
+  {
+   "name": "Zona Colonial, Santo Domingo",
+   "bbox": [
+    -69.892,
+    18.468,
+    -69.879,
+    18.48
+   ],
+   "languages": [
+    "es"
+   ],
+   "bilingual": "none",
+   "notes": "Oldest European city core in the Americas: coral-stone churches, two-storey stucco houses with wooden balconies, ceramic street plaques, cobbles."
+  }
+ ],
+ "bilingual": "none",
+ "numerals": "western",
+ "streetSign": {
+  "bg": "#ffffff",
+  "fg": "#1c1c1c",
+  "shape": "rect",
+  "mount": "plates on building corners or small posts",
+  "pattern": "{prefix} {name}",
+  "prefixes": [
+   "Calle",
+   "Av.",
+   "Avenida",
+   "Callejón"
+  ],
+  "suffixes": [],
+  "houseNumber": {
+   "bg": "#ffffff",
+   "fg": "#1c1c1c",
+   "shape": "rect",
+   "notes": "\"#45\" painted beside the door"
+  },
+  "notes": "Santo Domingo arterials have blue or green blades; barrios mostly unsigned."
+ },
+ "traffic": {
+  "convention": "latam",
+  "stop": "PARE",
+  "warning": "diamond",
+  "speedUnit": "kmh",
+  "drivingSide": "right",
+  "centreLine": "yellow",
+  "crosswalk": "zebra",
+  "notes": "Yellow diamonds, \"PARE\"; \"policía acostado\" speed bumps; chaotic motoconcho traffic."
+ },
+ "shops": {
+  "density": 0.65,
+  "styles": [
+   "colmado painted in beer-brand colours with the name in big letters",
+   "lottery booth (banca) painted brightly with numbers",
+   "vinyl banners",
+   "car-wash bars with music"
+  ],
+  "blade": 0.05,
+  "neon": 0.05,
+  "colors": [
+   "#c8102e",
+   "#ffd100",
+   "#0055a5",
+   "#00843d"
+  ]
+ },
+ "vocab": {
+  "pharmacy": [
+   "Farmacia"
+  ],
+  "bakery": [
+   "Panadería"
+  ],
+  "butcher": [
+   "Carnicería"
+  ],
+  "restaurant": [
+   "Comedor",
+   "Restaurante"
+  ],
+  "cafe": [
+   "Café",
+   "Cafetería"
+  ],
+  "bar": [
+   "Bar",
+   "Cantina"
+  ],
+  "supermarket": [
+   "Supermercado"
+  ],
+  "convenience": [
+   "Colmado"
+  ],
+  "hotel": [
+   "Hotel",
+   "Hospedaje"
+  ],
+  "bank": [
+   "Banco"
+  ],
+  "atm": [
+   "Cajero Automático",
+   "Cajero"
+  ],
+  "post": [
+   "Correos"
+  ],
+  "police": [
+   "Policía"
+  ],
+  "hospital": [
+   "Hospital",
+   "Urgencias"
+  ],
+  "school": [
+   "Escuela"
+  ],
+  "toilet": [
+   "Sanitarios",
+   "Baños"
+  ],
+  "exit": [
+   "Salida"
+  ],
+  "entrance": [
+   "Entrada"
+  ],
+  "open": [
+   "Abierto"
+  ],
+  "closed": [
+   "Cerrado"
+  ],
+  "parking": [
+   "Parqueo"
+  ],
+  "taxi": [
+   "Taxi"
+  ],
+  "bus_stop": [
+   "Parada"
+  ],
+  "station": [
+   "Estación",
+   "Terminal"
+  ],
+  "market": [
+   "Mercado"
+  ],
+  "barber": [
+   "Barbería"
+  ],
+  "hairdresser": [
+   "Salón de Belleza"
+  ],
+  "clothes": [
+   "Ropa",
+   "Boutique"
+  ],
+  "shoes": [
+   "Zapatería",
+   "Calzado"
+  ],
+  "kiosk": [
+   "Kiosco"
+  ],
+  "fast_food": [
+   "Comida Rápida",
+   "Pollo Frito"
+  ],
+  "laundry": [
+   "Lavandería"
+  ],
+  "phone_shop": [
+   "Celulares",
+   "Recargas"
+  ],
+  "car_repair": [
+   "Taller",
+   "Gomera"
+  ],
+  "fuel": [
+   "Bomba",
+   "Estación de Combustible"
+  ],
+  "church": [
+   "Iglesia",
+   "Parroquia"
+  ],
+  "temple": [
+   "Templo"
+  ],
+  "town_hall": [
+   "Ayuntamiento"
+  ],
+  "museum": [
+   "Museo"
+  ],
+  "no_parking": [
+   "NO ESTACIONARSE",
+   "PROHIBIDO ESTACIONARSE"
+  ],
+  "sale": [
+   "SE VENDE"
+  ],
+  "for_rent": [
+   "SE ALQUILA"
+  ],
+  "metro": [
+   "Metro"
+  ]
+ },
+ "shopNames": [
+  "Colmado La Fe",
+  "Colmado Mi Bendición",
+  "Banca La Suerte",
+  "Banca de Lotería El Millón",
+  "Comedor Doña Rosa",
+  "Farmacia Popular",
+  "Ferretería El Progreso",
+  "Car Wash Los Primos",
+  "Salón de Belleza Yokasta",
+  "Repuestos El Cibao",
+  "Gomera El Gordo",
+  "Panadería La Espiga",
+  "Cafetería El Conde",
+  "Barbería Estilo Dominicano"
+ ],
+ "streetNames": [
+  "Calle El Conde",
+  "Av. Duarte",
+  "Calle Las Damas",
+  "Av. Independencia",
+  "Calle Duarte",
+  "Calle Sánchez",
+  "Calle Mella",
+  "Av. 27 de Febrero",
+  "Calle Restauración",
+  "Calle Principal"
+ ],
+ "brandsGeneric": [
+  "colmado with crates of beer, motoconchos waiting outside and loud bachata",
+  "banca de lotería: small booth painted in a bright colour with lottery numbers"
+ ],
+ "props": [
+  {
+   "id": "caribbean_house",
+   "desc": "single-storey concrete-block or wooden house in a strong pastel, galvanised zinc roof, louvred jalousie windows, curly iron burglar bars, small verandah",
+   "where": "residential streets",
+   "per100m": 6,
+   "colors": [
+    "#8ac5c9",
+    "#f2a6a0",
+    "#f2d16b",
+    "#a8d5a2",
+    "#b0b0b0"
+   ],
+   "size": [
+    9,
+    8,
+    4.5
+   ],
+   "priority": 1
+  },
+  {
+   "id": "rooftop_water_tank",
+   "desc": "black polyethylene water tank on the roof or a stand",
+   "where": "roofs",
+   "per100m": 4,
+   "colors": [
+    "#1c1c1c"
+   ],
+   "size": [
+    1.2,
+    1.2,
+    1.4
+   ],
+   "priority": 2
+  },
+  {
+   "id": "utility_pole",
+   "desc": "wooden or concrete utility pole with sagging lines, street light arm",
+   "where": "roadside every 40 m",
+   "per100m": 2.5,
+   "colors": [
+    "#5a4632",
+    "#a8a59c"
+   ],
+   "size": [
+    0.3,
+    0.3,
+    9
+   ],
+   "priority": 2
+  },
+  {
+   "id": "lottery_booth",
+   "desc": "banca de lotería: 2 x 2 m concrete or metal booth painted bright (pink, green, yellow) with a grilled window and big painted name",
+   "where": "every few blocks",
+   "per100m": 0.6,
+   "colors": [
+    "#e6007e",
+    "#00843d",
+    "#ffd100"
+   ],
+   "size": [
+    2,
+    2,
+    2.5
+   ],
+   "priority": 1
+  },
+  {
+   "id": "colmado",
+   "desc": "corner colmado: open front with counter, beer crates, plastic chairs, rack of goods, painted façade",
+   "where": "every corner",
+   "per100m": 1,
+   "colors": [
+    "#ffd100",
+    "#c8102e",
+    "#0055a5"
+   ],
+   "size": [
+    5,
+    6,
+    3.2
+   ],
+   "priority": 1
+  },
+  {
+   "id": "generator",
+   "desc": "inverter batteries and diesel generators by shops (frequent power cuts)",
+   "where": "shops",
+   "per100m": 0.3,
+   "colors": [
+    "#ffd100",
+    "#1c1c1c"
+   ],
+   "size": [
+    1,
+    0.7,
+    0.8
+   ],
+   "priority": 3
+  },
+  {
+   "id": "food_stall",
+   "desc": "roadside fruit/coconut stand: wooden table or truck bed with green coconuts, machete, umbrella",
+   "where": "roadsides, beaches",
+   "per100m": 0.5,
+   "colors": [
+    "#5a8f2a",
+    "#7a4a2a",
+    "#ffd100"
+   ],
+   "size": [
+    2,
+    1,
+    2.2
+   ],
+   "priority": 2
+  },
+  {
+   "id": "palm_tree",
+   "desc": "coconut palms, leaning",
+   "where": "beaches, yards",
+   "per100m": 2,
+   "colors": [
+    "#6b5a45",
+    "#3d6b2f"
+   ],
+   "size": [
+    4,
+    4,
+    12
+   ],
+   "priority": 2
+  }
+ ],
+ "vehicles": {
+  "taxi": "carros públicos (old shared sedans on fixed routes, route painted on the door); motoconchos (motorbike taxis) everywhere",
+  "bus": "guaguas: minibuses, often Toyota Hiace, with names",
+  "twoWheelers": 0.4,
+  "iconic": [
+   "motoconcho",
+   "guagua",
+   "carro público"
+  ],
+  "plate": "white with blue band, letter prefix by type (unverified detail)"
+ },
+ "lively": [
+  {
+   "id": "dominoes",
+   "desc": "men slamming dominoes on a table outside a shop",
+   "where": "rum shops, corners",
+   "per100m": 0.5
+  },
+  {
+   "id": "street_dog",
+   "desc": "street dogs",
+   "where": "everywhere",
+   "per100m": 1
+  },
+  {
+   "id": "chicken",
+   "desc": "free-range chickens and goats on verges",
+   "where": "villages",
+   "per100m": 2
+  },
+  {
+   "id": "music",
+   "desc": "speaker stacks and music from shops and minibuses",
+   "where": "everywhere",
+   "per100m": 0.5
+  },
+  {
+   "id": "baseball",
+   "desc": "kids playing baseball with sticks on side streets",
+   "where": "barrios",
+   "per100m": 0.5
+  }
+ ],
+ "groundFloor": {
+  "shutters": 0.5,
+  "awnings": 0.2,
+  "grilles": 0.7,
+  "notes": "Concrete houses with front galería (porch) behind iron grilles, painted bright, flat roofs with rebar; Zona Colonial: stone and stucco, wooden balconies."
+ },
+ "palette": [
+  "#8ac5c9",
+  "#ffd100",
+  "#e6007e",
+  "#a8d5a2",
+  "#ffffff",
+  "#c0a080"
+ ],
+ "flag": [
+  "#002d62",
+  "#ce1126",
+  "#ffffff"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic",
+  "https://en.wikipedia.org/wiki/Stop_sign",
+  "https://hablarydecir.com/alto-pare-o-stop/",
+  "https://en.wikipedia.org/wiki/Colmado",
+  "https://en.wikipedia.org/wiki/Motorcycle_taxi",
+  "https://en.wikipedia.org/wiki/Ciudad_Colonial_(Santo_Domingo)"
+ ]
+}

@@ -1,0 +1,556 @@
+{
+ "v": 1,
+ "iso2": "YE",
+ "name": "Yemen",
+ "languages": [
+  {
+   "code": "ar",
+   "name": "Arabic",
+   "script": "Arab",
+   "dir": "rtl",
+   "role": "primary"
+  },
+  {
+   "code": "en",
+   "name": "English",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "tourist"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Old Sanaa",
+   "bbox": [
+    44.2,
+    15.34,
+    44.23,
+    15.36
+   ],
+   "languages": [
+    "ar"
+   ],
+   "bilingual": "none",
+   "notes": "brown tower houses with white gypsum friezes and qamariya stained-glass fanlights"
+  },
+  {
+   "name": "Hadramaut (Shibam, Seiyun, Tarim)",
+   "bbox": [
+    48.3,
+    15.8,
+    49.2,
+    16.2
+   ],
+   "languages": [
+    "ar"
+   ],
+   "bilingual": "none",
+   "notes": "mud-brick high-rise houses, whitewashed tops"
+  },
+  {
+   "name": "Aden",
+   "bbox": [
+    44.9,
+    12.75,
+    45.1,
+    12.9
+   ],
+   "languages": [
+    "ar",
+    "en"
+   ],
+   "bilingual": "stacked",
+   "notes": "colonial and concrete port city"
+  }
+ ],
+ "bilingual": "none",
+ "numerals": "eastern-arabic",
+ "streetSign": {
+  "bg": "#1d4f91",
+  "fg": "#ffffff",
+  "shape": "rect",
+  "mount": "wall",
+  "pattern": "شارع {name}",
+  "prefixes": [
+   "شارع",
+   "ميدان"
+  ],
+  "suffixes": [],
+  "notes": "rare; Arabic wall plates; design not verified"
+ },
+ "traffic": {
+  "convention": "vienna",
+  "warning": "triangle",
+  "speedUnit": "kmh",
+  "drivingSide": "right",
+  "centreLine": "white",
+  "crosswalk": "zebra",
+  "stop": "قف",
+  "notes": "few working lights; armed checkpoints with sandbags"
+ },
+ "shops": {
+  "density": 0.65,
+  "styles": [
+   "hand-painted board",
+   "lightbox",
+   "painted shutter"
+  ],
+  "blade": 0.1,
+  "neon": 0.05,
+  "colors": [
+   "#ce1126",
+   "#00843d",
+   "#f2c300",
+   "#ffffff",
+   "#1d4f91"
+  ]
+ },
+ "vocab": {
+  "pharmacy": [
+   "صيدلية"
+  ],
+  "bakery": [
+   "مخبز",
+   "فرن"
+  ],
+  "butcher": [
+   "ملحمة"
+  ],
+  "restaurant": [
+   "مطعم"
+  ],
+  "cafe": [
+   "مقهى",
+   "كافيه"
+  ],
+  "bar": [],
+  "supermarket": [
+   "سوبر ماركت"
+  ],
+  "convenience": [
+   "بقالة"
+  ],
+  "hotel": [
+   "فندق"
+  ],
+  "bank": [
+   "بنك",
+   "مصرف"
+  ],
+  "atm": [
+   "صراف آلي"
+  ],
+  "post": [
+   "بريد"
+  ],
+  "police": [
+   "شرطة"
+  ],
+  "hospital": [
+   "مستشفى"
+  ],
+  "school": [
+   "مدرسة"
+  ],
+  "toilet": [
+   "دورة مياه",
+   "حمامات"
+  ],
+  "exit": [
+   "خروج",
+   "مخرج"
+  ],
+  "entrance": [
+   "دخول",
+   "مدخل"
+  ],
+  "open": [
+   "مفتوح"
+  ],
+  "closed": [
+   "مغلق"
+  ],
+  "parking": [
+   "موقف سيارات"
+  ],
+  "taxi": [
+   "تاكسي",
+   "أجرة"
+  ],
+  "bus_stop": [
+   "موقف حافلات"
+  ],
+  "metro": [
+   "مترو"
+  ],
+  "station": [
+   "محطة"
+  ],
+  "market": [
+   "سوق",
+   "سوق القات"
+  ],
+  "barber": [
+   "حلاق",
+   "صالون حلاقة"
+  ],
+  "hairdresser": [
+   "صالون تجميل",
+   "كوافير"
+  ],
+  "clothes": [
+   "ملابس",
+   "ألبسة"
+  ],
+  "shoes": [
+   "أحذية"
+  ],
+  "kiosk": [
+   "كشك"
+  ],
+  "pub": [],
+  "fast_food": [
+   "مطعم شعبي",
+   "سلتة"
+  ],
+  "laundry": [
+   "مغسلة",
+   "دراي كلين"
+  ],
+  "phone_shop": [
+   "موبايلات",
+   "هواتف"
+  ],
+  "car_repair": [
+   "ورشة",
+   "ميكانيك"
+  ],
+  "fuel": [
+   "محطة وقود"
+  ],
+  "mosque": [
+   "مسجد",
+   "جامع"
+  ],
+  "church": [
+   "كنيسة"
+  ],
+  "temple": [
+   "معبد"
+  ],
+  "town_hall": [
+   "البلدية"
+  ],
+  "museum": [
+   "متحف"
+  ],
+  "no_parking": [
+   "ممنوع الوقوف"
+  ],
+  "one_way": [
+   "اتجاه واحد"
+  ],
+  "sale": [
+   "تخفيضات",
+   "عروض"
+  ],
+  "for_rent": [
+   "للإيجار"
+  ]
+ },
+ "translit": {
+  "pharmacy": [
+   "saydaliyya"
+  ],
+  "bakery": [
+   "makhbaz"
+  ],
+  "butcher": [
+   "malhama"
+  ],
+  "restaurant": [
+   "mat'am"
+  ],
+  "cafe": [
+   "maqha",
+   "kafeh"
+  ],
+  "supermarket": [
+   "super market"
+  ],
+  "convenience": [
+   "baqala"
+  ],
+  "hotel": [
+   "funduq"
+  ],
+  "bank": [
+   "bank",
+   "masraf"
+  ],
+  "atm": [
+   "sarraf ali"
+  ],
+  "post": [
+   "barid"
+  ],
+  "police": [
+   "shurta"
+  ],
+  "hospital": [
+   "mustashfa"
+  ],
+  "school": [
+   "madrasa"
+  ],
+  "toilet": [
+   "dawrat miyah",
+   "hammamat"
+  ],
+  "exit": [
+   "khuruj",
+   "makhraj"
+  ],
+  "entrance": [
+   "dukhul",
+   "madkhal"
+  ],
+  "open": [
+   "maftuh"
+  ],
+  "closed": [
+   "mughlaq"
+  ],
+  "parking": [
+   "mawqif sayyarat"
+  ],
+  "taxi": [
+   "taksi",
+   "ujra"
+  ],
+  "bus_stop": [
+   "mawqif hafilat"
+  ],
+  "market": [
+   "suq",
+   "suq al-qat"
+  ],
+  "barber": [
+   "hallaq",
+   "salun hilaqa"
+  ],
+  "kiosk": [
+   "kushk"
+  ],
+  "mosque": [
+   "masjid",
+   "jami'"
+  ],
+  "town_hall": [
+   "al-baladiyya"
+  ],
+  "museum": [
+   "mathaf"
+  ],
+  "no_parking": [
+   "mamnu' al-wuquf"
+  ],
+  "one_way": [
+   "ittijah wahid"
+  ],
+  "sale": [
+   "takhfidat",
+   "'urud"
+  ],
+  "for_rent": [
+   "lil-ijar"
+  ],
+  "fast_food": [
+   "mat'am sha'bi",
+   "saltah"
+  ]
+ },
+ "shopNames": [
+  "عسل دوعني",
+  "سوق القات",
+  "مطعم الشيباني",
+  "مخبز صنعاء",
+  "صيدلية الحياة",
+  "بيع الجنابي",
+  "زبيب ولوز",
+  "بقالة الأمانة"
+ ],
+ "streetNames": [
+  "شارع الزبيري",
+  "شارع حدة",
+  "شارع جمال",
+  "ميدان التحرير",
+  "شارع الستين",
+  "شارع تعز",
+  "شارع القيادة",
+  "شارع هائل",
+  "شارع العدل",
+  "شارع المعلا"
+ ],
+ "brandsGeneric": [
+  "yellow taxi plate",
+  "qat bundles",
+  "jambiya dagger shop",
+  "qamariya window"
+ ],
+ "props": [
+  {
+   "id": "generator",
+   "desc": "small generators and solar panels at shops (power cuts)",
+   "where": "fenced corners, shop doors",
+   "per100m": 0.8,
+   "colors": [
+    "#2f5d3a",
+    "#c8c2b4",
+    "#222222"
+   ],
+   "size": [
+    3,
+    1.5,
+    2
+   ],
+   "priority": 1
+  },
+  {
+   "id": "wire_tangle",
+   "desc": "sagging bundles of black cables slung between buildings and poles at 4-6 m",
+   "where": "across streets and alleys",
+   "per100m": 2,
+   "colors": [
+    "#1b1b1b"
+   ],
+   "size": [
+    0.1,
+    12,
+    0.6
+   ],
+   "priority": 1
+  },
+  {
+   "id": "water_tank",
+   "desc": "plastic and metal tanks on roofs",
+   "where": "flat roofs",
+   "per100m": 2,
+   "colors": [
+    "#222222",
+    "#e8e4da"
+   ],
+   "size": [
+    1.1,
+    1.1,
+    1.4
+   ],
+   "priority": 1
+  },
+  {
+   "id": "minaret_speaker",
+   "desc": "four-way horn loudspeakers on the minaret balcony or a pole by the mosque",
+   "where": "mosques",
+   "per100m": 0.3,
+   "colors": [
+    "#d8d8d0"
+   ],
+   "size": [
+    0.6,
+    0.6,
+    0.5
+   ],
+   "priority": 3
+  },
+  {
+   "id": "gas_cylinders",
+   "desc": "grey LPG bottles",
+   "where": "outside groceries, on balconies, on delivery carts",
+   "per100m": 0.8,
+   "colors": [
+    "#8a8a86"
+   ],
+   "size": [
+    0.3,
+    0.3,
+    0.6
+   ],
+   "priority": 2
+  },
+  {
+   "id": "portrait_billboard",
+   "desc": "political murals and slogans on walls (Houthi slogans in the north)",
+   "where": "walls, roundabouts",
+   "per100m": 0.3,
+   "colors": [
+    "#ce1126",
+    "#00843d",
+    "#ffffff"
+   ],
+   "size": [
+    4,
+    0.2,
+    3
+   ],
+   "priority": 2
+  }
+ ],
+ "vehicles": {
+  "taxi": "mustard yellow, or white with yellow; yellow hire plates ('أجرة')",
+  "twoWheelers": 0.15,
+  "iconic": [
+   "Toyota Hilux",
+   "Toyota Land Cruiser",
+   "old Toyota Corolla",
+   "dabab minibuses",
+   "motorbike taxis"
+  ],
+  "plate": "colour by use in several governorates: blue private, yellow hire, red military, green government"
+ },
+ "lively": [
+  {
+   "id": "market_crowd",
+   "desc": "dense crowds and stalls in the souqs (Bab al-Yemen)",
+   "where": "markets",
+   "per100m": 4
+  },
+  {
+   "id": "street_animals",
+   "desc": "goats",
+   "where": "alleys, villages",
+   "per100m": 1
+  },
+  {
+   "id": "plastic_chairs",
+   "desc": "white or red plastic chairs outside shops and cafés",
+   "where": "shop fronts, cafés",
+   "per100m": 1
+  }
+ ],
+ "groundFloor": {
+  "shutters": 0.8,
+  "awnings": 0.2,
+  "grilles": 0.4,
+  "notes": "Sanaa: brown stone and brick tower houses 5-8 storeys with white gypsum friezes; Shibam mud-brick high-rises; elsewhere concrete"
+ },
+ "palette": [
+  "#8a5a3c",
+  "#f2efe6",
+  "#4b4743",
+  "#c8b48f",
+  "#ce1126",
+  "#2a6fb0",
+  "#f2c300"
+ ],
+ "flag": [
+  "#ce1126",
+  "#ffffff",
+  "#000000"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Yemen",
+  "https://tjyemen.wordpress.com/category/b-traveling/",
+  "https://www.worldtravelguide.net/guides/middle-east/yemen/getting-around/",
+  "https://en.wikipedia.org/wiki/Old_City_of_Sana%27a"
+ ]
+}

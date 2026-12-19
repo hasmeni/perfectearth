@@ -1,0 +1,107 @@
+{
+  "v": 1,
+  "iso2": "TM",
+  "name": "Turkmenistan",
+  "languages": [
+    {"code": "tk", "name": "Turkmen", "script": "Latn", "dir": "ltr", "role": "primary"},
+    {"code": "ru", "name": "Russian", "script": "Cyrl", "dir": "ltr", "role": "secondary"},
+    {"code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "tourist"}
+  ],
+  "regions": [
+    {"name": "Ashgabat", "bbox": [58.2, 37.85, 58.5, 38.05], "languages": ["tk", "en"], "bilingual": "none", "notes": "white-marble-clad state buildings, wide empty avenues, golden statues, fountains, white or light cars only; very few shop signs"}
+  ],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": {
+    "shape": "rect",
+    "mount": "pole",
+    "pattern": "{name} {type}",
+    "prefixes": [],
+    "suffixes": ["köçesi", "şaýoly", "meýdany"],
+    "notes": "Ashgabat streets are mostly numbered (e.g. '2011 köçe') and renamed often; design not verified.",
+    "houseNumber": {"shape": "rect"}
+  },
+  "traffic": {
+    "convention": "vienna",
+    "stop": "STOP",
+    "warning": "triangle",
+    "speedUnit": "kmh",
+    "drivingSide": "right",
+    "centreLine": "white",
+    "crosswalk": "zebra",
+    "notes": "Soviet-derived signs with Turkmen Latin text; many traffic police on Ashgabat avenues."
+  },
+  "shops": {
+    "density": 0.2,
+    "styles": ["individual letters", "painted fascia"],
+    "blade": 0.0,
+    "neon": 0.0,
+    "colors": ["#00843d", "#ffffff", "#ffc72c"],
+    "notes": "Few private signs in Ashgabat (shops hidden behind marble facades); bazaars (Altyn Asyr / Tolkuchka) and small town shops more normal."
+  },
+  "vocab": {
+    "pharmacy": ["Dermanhana"],
+    "bakery": ["Çörek"],
+    "butcher": ["Et"],
+    "restaurant": ["Restoran", "Naharhana"],
+    "cafe": ["Kafe"],
+    "supermarket": ["Supermarket", "Söwda merkezi"],
+    "convenience": ["Dükan", "Azyk harytlary"],
+    "hotel": ["Myhmanhana"],
+    "bank": ["Bank"],
+    "atm": ["Bankomat"],
+    "post": ["Poçta"],
+    "police": ["Polisiýa"],
+    "hospital": ["Hassahana"],
+    "school": ["Mekdep"],
+    "exit": ["Çykyş"],
+    "entrance": ["Giriş"],
+    "open": ["Açyk"],
+    "closed": ["Ýapyk"],
+    "taxi": ["Taksi"],
+    "bus_stop": ["Duralga"],
+    "station": ["Wokzal", "Demirýol menzili"],
+    "market": ["Bazar"],
+    "barber": ["Dellekhana"],
+    "mosque": ["Metjit"],
+    "town_hall": ["Häkimligi"],
+    "museum": ["Muzeýi"]
+  },
+  "shopNames": ["Dermanhana", "Azyk harytlary", "Çörek", "Kafe Ýyldyz", "Myhmanhana", "Dellekhana", "Söwda merkezi", "Gül"],
+  "streetNames": ["Görogly köçesi", "Magtymguly şaýoly", "Bitarap Türkmenistan şaýoly", "Atatürk köçesi", "Oguzhan köçesi", "Garaşsyzlyk şaýoly", "Andalyp köçesi", "Arçabil şaýoly"],
+  "brandsGeneric": ["white marble facades with gold trim", "green flag with carpet guls", "presidential portraits"],
+  "props": [
+    {"id": "portrait_billboard", "desc": "large portraits of the president on buildings and billboards", "where": "public buildings, avenues, schools", "per100m": 0.1, "colors": ["#00843d", "#ffc72c"], "size": [4, 0.3, 6], "priority": 1},
+    {"id": "fountain", "desc": "big marble fountains with gold details", "where": "Ashgabat squares and avenues", "per100m": 0.05, "colors": ["#ffffff", "#d4af37"], "size": [10, 10, 3], "priority": 2},
+    {"id": "street_lamp", "desc": "ornate white or gold lamp posts, lit at night along empty avenues", "where": "Ashgabat avenues", "per100m": 3, "colors": ["#ffffff", "#d4af37"], "size": [0.4, 0.4, 8], "priority": 1},
+    {"id": "aryk", "desc": "open concrete irrigation channel along the street edge between road and tree row, 0.4-0.8 m wide, 0.3-0.6 m deep, small slab bridges at gates", "where": "residential and central streets with tree rows", "per100m": 0.5, "colors": ["#9a968c", "#5c6b4a"], "size": [0.6, 10, 0.5], "priority": 1, "notes": "size is one 10 m channel segment; height = depth below ground"},
+    {"id": "gas_pipe", "desc": "yellow-painted steel gas pipe along the facade at 2-3 m, arching over gateways and drives, red-handled valves", "where": "low-rise houses, private-house streets, courtyard gateways", "per100m": 0.6, "colors": ["#f2c200", "#c8102e"], "size": [0.08, 0.08, 20], "priority": 2},
+    {"id": "tandoor_oven", "desc": "clay tandyr oven for flat bread and samsa, a 1-1.2 m dome or barrel, often plastered white", "where": "bakeries, bazaars, courtyards", "per100m": 0.1, "colors": ["#d8c3a5", "#f4f4f0"], "size": [1.0, 1.0, 1.1], "priority": 2},
+    {"id": "tapchan", "desc": "raised wooden platform bed with low rail, carpets, kurpacha cushions and a low table, under a vine trellis", "where": "chaikhanas, courtyards, roadside cafés", "per100m": 0.1, "colors": ["#8b5a2b", "#b22222", "#1f4e9c"], "size": [2.0, 2.0, 0.5], "priority": 2},
+    {"id": "whitewashed_trunk", "desc": "tree trunks limewashed white to 1-1.5 m (renewed each spring)", "where": "street trees, courtyards, parks, villages", "per100m": 3, "colors": ["#f4f4f0"], "size": [0.3, 0.3, 1.3], "priority": 2},
+    {"id": "kerb_paint", "desc": "kerb stones painted black and white (main roads) or all white", "where": "main roads, junctions, courtyard paths", "per100m": 2, "colors": ["#ffffff", "#111111"], "size": [1.0, 0.15, 0.15], "priority": 3},
+    {"id": "dumpster", "desc": "container yard: 3-6 steel bins 0.75-1.1 m3 with lids, green/blue/grey, in a three-sided brick or sheet-metal pen", "where": "courtyards and estate roads", "per100m": 0.2, "colors": ["#3d6b3d", "#4a6fa5", "#8a8a8a"], "size": [1.3, 0.9, 1.2], "priority": 2},
+    {"id": "bench", "desc": "entrance bench (лавочка): wooden slats on concrete or steel legs, one each side of a block entrance", "where": "beside every apartment-block entrance, courtyards, stops", "per100m": 0.4, "colors": ["#7a5230", "#3c3c3c"], "size": [1.8, 0.5, 0.8], "priority": 2},
+    {"id": "market_stall", "desc": "bazaar stalls with carpets, telpek hats, melons", "where": "bazaars", "per100m": 0.4, "colors": ["#b22222", "#1f4e9c"], "size": [2, 1.5, 2.2], "priority": 2}
+  ],
+  "vehicles": {
+    "taxi": "mostly white or light cars (dark cars officially discouraged in Ashgabat)",
+    "bus": "white city buses",
+    "twoWheelers": 0.01,
+    "iconic": ["white Toyota Camry and Land Cruiser", "Lada (outside the capital)", "white buses"],
+    "plate": "white, black 'AB 12 34 CD', flag above 'TM' on the left"
+  },
+  "lively": [
+    {"id": "market_crowd", "desc": "bazaar with carpets, women in long embroidered dresses and headscarves, men in telpek hats", "where": "bazaars", "per100m": 0},
+    {"id": "street_animals", "desc": "camels and sheep at desert town edges", "where": "villages", "per100m": 0.2}
+  ],
+  "groundFloor": {
+    "shutters": 0.05,
+    "awnings": 0.02,
+    "grilles": 0.1,
+    "notes": "Ashgabat: white marble cladding and gold; elsewhere Soviet blocks and one-storey courtyard houses."
+  },
+  "palette": ["#ffffff", "#f2efe6", "#d4af37", "#00843d", "#c9c3b5", "#d8c3a5"],
+  "flag": ["#00843d", "#d22630", "#ffffff", "#ffc72c"],
+  "sources": ["https://en.wikipedia.org/wiki/Ashgabat", "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Turkmenistan", "https://en.wikipedia.org/wiki/Turkmen_alphabet"]
+}

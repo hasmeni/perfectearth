@@ -1,0 +1,518 @@
+{
+ "v": 1,
+ "iso2": "AZ",
+ "name": "Azerbaijan",
+ "languages": [
+  {
+   "code": "az",
+   "name": "Azerbaijani",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "primary"
+  },
+  {
+   "code": "ru",
+   "name": "Russian",
+   "script": "Cyrl",
+   "dir": "ltr",
+   "role": "secondary"
+  },
+  {
+   "code": "en",
+   "name": "English",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "tourist"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Nakhchivan Autonomous Republic",
+   "bbox": [
+    44.75,
+    38.85,
+    46.65,
+    39.8
+   ],
+   "languages": [
+    "az"
+   ],
+   "bilingual": "none",
+   "notes": "same rules, more rural; plate codes 75/85"
+  },
+  {
+   "name": "Baku Icherisheher (old town)",
+   "bbox": [
+    49.83,
+    40.363,
+    49.84,
+    40.37
+   ],
+   "languages": [
+    "az",
+    "en",
+    "ru"
+   ],
+   "bilingual": "stacked",
+   "notes": "honey limestone walls, carpet shops, tourist English"
+  },
+  {
+   "name": "Absheron oil fields",
+   "bbox": [
+    49.6,
+    40.3,
+    50.4,
+    40.6
+   ],
+   "languages": [
+    "az"
+   ],
+   "bilingual": "none",
+   "notes": "nodding-donkey oil pumps, pipelines, sandy plots"
+  }
+ ],
+ "bilingual": "none",
+ "numerals": "western",
+ "streetSign": {
+  "bg": "#1d4f91",
+  "fg": "#ffffff",
+  "shape": "rect",
+  "mount": "wall",
+  "pattern": "{name} {suffix}",
+  "prefixes": [],
+  "suffixes": [
+   "küçəsi",
+   "prospekti",
+   "meydanı",
+   "döngəsi",
+   "şossesi",
+   "dalanı"
+  ],
+  "notes": "Wall plates in Azerbaijani (Latin, needs ə and İ); colour not verified (blue default)"
+ },
+ "traffic": {
+  "convention": "vienna",
+  "warning": "triangle",
+  "speedUnit": "kmh",
+  "drivingSide": "right",
+  "centreLine": "white",
+  "crosswalk": "zebra",
+  "stop": "STOP",
+  "notes": "GOST 10807-78 / 23457-86 basis; Azerbaijani only on signs, town names sometimes in English; many pedestrian underpasses in Baku; many traffic police and cameras"
+ },
+ "shops": {
+  "density": 0.55,
+  "styles": [
+   "lightbox",
+   "big letters"
+  ],
+  "blade": 0.1,
+  "neon": 0.08,
+  "colors": [
+   "#0092bc",
+   "#e4002b",
+   "#00af66",
+   "#ffffff"
+  ]
+ },
+ "vocab": {
+  "pharmacy": [
+   "Aptek"
+  ],
+  "bakery": [
+   "Çörək",
+   "Təndir"
+  ],
+  "butcher": [
+   "Ət",
+   "Qəssab"
+  ],
+  "restaurant": [
+   "Restoran"
+  ],
+  "cafe": [
+   "Kafe"
+  ],
+  "bar": [
+   "Bar"
+  ],
+  "supermarket": [
+   "Supermarket"
+  ],
+  "convenience": [
+   "Market",
+   "Ərzaq mağazası"
+  ],
+  "hotel": [
+   "Otel",
+   "Mehmanxana"
+  ],
+  "bank": [
+   "Bank"
+  ],
+  "atm": [
+   "Bankomat"
+  ],
+  "post": [
+   "Poçt"
+  ],
+  "police": [
+   "Polis"
+  ],
+  "hospital": [
+   "Xəstəxana"
+  ],
+  "school": [
+   "Məktəb"
+  ],
+  "toilet": [
+   "Tualet"
+  ],
+  "exit": [
+   "Çıxış"
+  ],
+  "entrance": [
+   "Giriş"
+  ],
+  "open": [
+   "Açıqdır"
+  ],
+  "closed": [
+   "Bağlıdır"
+  ],
+  "parking": [
+   "Dayanacaq",
+   "Parkinq"
+  ],
+  "taxi": [
+   "Taksi"
+  ],
+  "bus_stop": [
+   "Avtobus dayanacağı"
+  ],
+  "metro": [
+   "Metro"
+  ],
+  "station": [
+   "Vağzal",
+   "Stansiya"
+  ],
+  "market": [
+   "Bazar"
+  ],
+  "barber": [
+   "Bərbərxana"
+  ],
+  "hairdresser": [
+   "Gözəllik salonu"
+  ],
+  "clothes": [
+   "Geyim"
+  ],
+  "shoes": [
+   "Ayaqqabı"
+  ],
+  "kiosk": [
+   "Köşk"
+  ],
+  "pub": [
+   "Pivəxana"
+  ],
+  "fast_food": [
+   "Dönər",
+   "Şaurma"
+  ],
+  "laundry": [
+   "Kimyəvi təmizləmə",
+   "Camaşırxana"
+  ],
+  "phone_shop": [
+   "Mobil telefonlar"
+  ],
+  "car_repair": [
+   "Avtoservis",
+   "Təkər təmiri"
+  ],
+  "fuel": [
+   "Yanacaqdoldurma məntəqəsi"
+  ],
+  "mosque": [
+   "Məscid"
+  ],
+  "church": [
+   "Kilsə"
+  ],
+  "temple": [
+   "Atəşgah"
+  ],
+  "town_hall": [
+   "İcra hakimiyyəti"
+  ],
+  "museum": [
+   "Muzey"
+  ],
+  "no_parking": [
+   "Dayanmaq qadağandır"
+  ],
+  "one_way": [
+   "Birtərəfli hərəkət"
+  ],
+  "sale": [
+   "Endirim"
+  ],
+  "for_rent": [
+   "Kirayə verilir"
+  ],
+  "for_sale": [
+   "Satılır"
+  ],
+  "tea_house": [
+   "Çayxana"
+  ]
+ },
+ "shopNames": [
+  "Aptek Şəfa",
+  "Çörək Evi",
+  "Təndir Çörəyi",
+  "Qəssab Elçin",
+  "Çayxana Nərgiz",
+  "Market Bərəkət",
+  "Kafe Bulvar",
+  "Restoran Qala",
+  "Dönər Ustası",
+  "Bərbərxana Rəşad",
+  "Avtoservis Əli",
+  "Təkər təmiri",
+  "Geyim Dünyası",
+  "Gözəllik salonu Leyla",
+  "Xalçalar",
+  "Nar Evi"
+ ],
+ "streetNames": [
+  "Nizami küçəsi",
+  "Neftçilər prospekti",
+  "Füzuli küçəsi",
+  "Azadlıq prospekti",
+  "Rəşid Behbudov küçəsi",
+  "Üzeyir Hacıbəyov küçəsi",
+  "Bülbül prospekti",
+  "Səməd Vurğun küçəsi",
+  "İstiqlaliyyət küçəsi",
+  "Azadlıq meydanı",
+  "Heydər Əliyev prospekti",
+  "Xətai prospekti",
+  "Bakıxanov küçəsi",
+  "Zərifə Əliyeva küçəsi",
+  "Tbilisi prospekti"
+ ],
+ "brandsGeneric": [
+  "purple London-style cab",
+  "çayxana with armudu glasses",
+  "huge flag poles",
+  "Heydar Aliyev portrait billboard",
+  "yellow gas pipe"
+ ],
+ "props": [
+  {
+   "id": "gas_pipe",
+   "desc": "yellow-painted steel gas pipe (50-100 mm) on wall brackets at 2-3 m, arching over gateways and crossing streets on posts",
+   "where": "facades, courtyard gates, over lanes",
+   "per100m": 5,
+   "colors": [
+    "#e8b400"
+   ],
+   "size": [
+    0.08,
+    10,
+    2.5
+   ],
+   "priority": 1
+  },
+  {
+   "id": "flag_pole",
+   "desc": "blue-red-green flags with crescent and star everywhere; huge flag poles",
+   "where": "public buildings, roundabouts, lamp posts",
+   "per100m": 0.6,
+   "colors": [
+    "#0092bc",
+    "#e4002b",
+    "#00af66"
+   ],
+   "size": [
+    0.15,
+    0.15,
+    8
+   ],
+   "priority": 2
+  },
+  {
+   "id": "portrait_billboard",
+   "desc": "portraits of Heydar Aliyev and the President on billboards and buildings",
+   "where": "squares, main roads",
+   "per100m": 0.15,
+   "colors": [
+    "#ffffff",
+    "#0092bc"
+   ],
+   "size": [
+    6,
+    0.2,
+    9
+   ],
+   "priority": 1
+  },
+  {
+   "id": "fountain",
+   "desc": "park fountains with flower beds (Baku Fountains Square, Boulevard)",
+   "where": "squares, parks",
+   "per100m": 0.05,
+   "colors": [
+    "#d9c49c",
+    "#5a9bd5"
+   ],
+   "size": [
+    6,
+    6,
+    2
+   ],
+   "priority": 2
+  },
+  {
+   "id": "kiosk",
+   "desc": "metal kiosks near stops",
+   "where": "stops",
+   "per100m": 0.3,
+   "colors": [
+    "#d9d9d6"
+   ],
+   "size": [
+    2,
+    2,
+    2.5
+   ],
+   "priority": 3
+  },
+  {
+   "id": "utility_pole",
+   "desc": "concrete poles with sagging wires and pole transformers",
+   "where": "roadsides",
+   "per100m": 2,
+   "colors": [
+    "#a8a49c"
+   ],
+   "size": [
+    0.3,
+    0.3,
+    9
+   ],
+   "priority": 2
+  },
+  {
+   "id": "whitewashed_trunk",
+   "desc": "street tree or palm trunks painted white up to 1-1.5 m",
+   "where": "avenues, medians",
+   "per100m": 2,
+   "colors": [
+    "#f4f4f0"
+   ],
+   "size": [
+    0.4,
+    0.4,
+    1.3
+   ],
+   "priority": 3
+  }
+ ],
+ "vehicles": {
+  "taxi": "#4b2a5e purple ('aubergine') London-style cabs (LTI TX4 since 2011, newer LEVC TX) with an orange 'TAXI' sign; also white ones",
+  "bus": "red-white and blue Baku buses; Baku metro",
+  "twoWheelers": 0.02,
+  "iconic": [
+   "purple London cab",
+   "Lada 2107",
+   "Mercedes",
+   "Hyundai",
+   "Toyota Prius"
+  ],
+  "plate": "520 x 110 mm white, black '10-AB-123', flag and 'AZ' on the left; Baku 10/77/88/90, Nakhchivan 75/85; public transport blue"
+ },
+ "lively": [
+  {
+   "id": "benches_babushka",
+   "desc": "benches by block entrances with older residents",
+   "where": "Soviet blocks",
+   "per100m": 1
+  },
+  {
+   "id": "garages_row",
+   "desc": "rows of metal lock-up garages",
+   "where": "courtyards of microdistricts",
+   "per100m": 0.5
+  },
+  {
+   "id": "glazed_balconies",
+   "desc": "balconies closed in with mismatched glazing and extensions",
+   "where": "Soviet blocks",
+   "per100m": 4
+  },
+  {
+   "id": "laundry_line",
+   "desc": "washing on balcony railings, roof terraces and lines across alleys",
+   "where": "balconies, roofs",
+   "per100m": 3
+  },
+  {
+   "id": "vine_pergola",
+   "desc": "grape vines on metal frames over courtyards and lanes",
+   "where": "old towns, villages",
+   "per100m": 1
+  },
+  {
+   "id": "cafe_tables",
+   "desc": "çayxana tea houses with pear-shaped armudu glasses and backgammon",
+   "where": "corners, parks",
+   "per100m": 1
+  },
+  {
+   "id": "hanging_carpets",
+   "desc": "carpets hung out at carpet shops",
+   "where": "old town",
+   "per100m": 2
+  },
+  {
+   "id": "street_animals",
+   "desc": "street cats on steps, bins and car bonnets",
+   "where": "everywhere",
+   "per100m": 1
+  }
+ ],
+ "groundFloor": {
+  "shutters": 0.2,
+  "awnings": 0.2,
+  "grilles": 0.3,
+  "notes": "Baku old town in honey Absheron limestone; oil-boom Art Nouveau facades with stone balconies; Soviet blocks re-clad in limestone panels; glass towers; villages of stone with metal roofs."
+ },
+ "palette": [
+  "#d9c49c",
+  "#cdb48a",
+  "#b2ada4",
+  "#e8b400",
+  "#0092bc",
+  "#e4002b",
+  "#00af66",
+  "#4b2a5e"
+ ],
+ "flag": [
+  "#0092bc",
+  "#e4002b",
+  "#00af66"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Road_signs_in_Azerbaijan",
+  "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Azerbaijan",
+  "https://www.ukexportnews.co.uk/news/1563/London-Taxi-Service-In-Baku",
+  "https://www.azernews.az/nation/55617.html",
+  "https://www.welcomepickups.com/baku/taxi/",
+  "https://en.wikipedia.org/wiki/Azerbaijani_alphabet"
+ ]
+}

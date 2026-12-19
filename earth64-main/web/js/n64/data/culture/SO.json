@@ -1,0 +1,36 @@
+{
+  "v": 1, "iso2": "SO", "name": "Somalia",
+  "languages": [
+    { "code": "so", "name": "Somali", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "ar", "name": "Arabic", "script": "Arab", "dir": "rtl", "role": "co-official" },
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "secondary" }
+  ],
+  "scripts": ["Latn", "Arab"],
+  "textFeatures": ["rtl", "arabic-joining", "bidi-mixed"],
+  "regions": [ { "name": "Somaliland (Hargeisa)", "bbox": [43.9, 9.5, 44.2, 9.65], "languages": ["so", "ar", "en"], "bilingual": "side", "notes": "money changers with piles of banknotes on tables" } ],
+  "bilingual": "side",
+  "numerals": "western",
+  "streetSign": { "bg": "#4189dd", "fg": "#ffffff", "border": "#ffffff", "shape": "rect", "mount": "rare", "pattern": "{prefix} {name}", "prefixes": ["Wadada", "Jidka"], "suffixes": [], "notes": "street signs rare; colours not verified" },
+  "traffic": { "convention": "mixed", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh", "drivingSide": "right", "centreLine": "none", "crosswalk": "none", "notes": "few signs; checkpoints and concrete blast walls" },
+  "shops": { "density": 0.7, "styles": ["painted pictures of goods on walls", "hand-lettered names", "steel shutters"], "blade": 0.05, "neon": 0.01, "colors": ["#e53935", "#43a047", "#1e88e5", "#fdd835", "#ffffff"] },
+  "vocab": {
+    "pharmacy": ["Farmashiye", "صيدلية", "Pharmacy"], "butcher": ["Hilib"], "restaurant": ["Makhaayad", "Maqaayad", "Restaurant"], "hotel": ["Hotel", "Huteel"], "bank": ["Baanka", "Bank"],
+    "police": ["Saldhigga Booliska"], "hospital": ["Isbitaalka", "مستشفى", "Hospital"], "school": ["Dugsiga", "مدرسة"], "market": ["Suuqa"], "mosque": ["Masjidka", "مسجد"],
+    "money_transfer": ["Xawilaad"], "welcome": ["Ku soo dhowow"]
+  },
+  "shopNames": ["Makhaayad Barwaaqo", "Farmashiye Nabad", "Hilib Ari Fresh", "Xawilaad Hodan", "Dukaanka Hooyo", "Hotel Shamo", "Suuqa Bakaaraha"],
+  "streetNames": ["Wadada Maka Al-Mukarama", "Wadada Wadnaha", "Jidka Afgooye", "KM4", "Wadada Sodonka", "Jidka Warshadaha"],
+  "brandsGeneric": ["shop wall painted with pictures of the goods"],
+  "props": [
+    { "id": "painted_wall", "desc": "naive paintings of goods (fruit, shoes, phones, cows, goats) on white shop walls with Somali lettering", "where": "every shop", "per100m": 4, "colors": ["#ffffff", "#e53935", "#43a047", "#1e88e5", "#fdd835"], "size": [5, 0.05, 3], "priority": 1 },
+    { "id": "blast_wall", "desc": "concrete T-walls and sandbags around compounds", "where": "Mogadishu government/NGO areas", "per100m": 2, "colors": ["#9e9e9e", "#c2a878"], "size": [1.5, 1.0, 3.5], "priority": 2 },
+    { "id": "money_changer_table", "desc": "table piled with stacks of banknotes", "where": "Hargeisa markets", "per100m": 1, "colors": ["#8bc34a", "#795548"], "size": [1.0, 0.6, 0.8], "priority": 2 },
+    { "id": "donkey_cart", "desc": "donkey cart with blue water barrels", "where": "suburbs", "per100m": 0.5, "colors": ["#1e88e5", "#8d6e63"], "size": [1.5, 3, 1.5], "priority": 2 }
+  ],
+  "vehicles": { "taxi": "bajaj tuk-tuks", "bus": "white Toyota minibuses", "twoWheelers": 0.1, "iconic": ["bajaj tuk-tuk", "Land Cruiser", "donkey water cart"], "plate": "not verified" },
+  "lively": [ { "id": "goats", "desc": "goats and camels", "where": "everywhere", "per100m": 1 }, { "id": "crowd", "desc": "market crowds", "where": "Bakaara", "per100m": 6 } ],
+  "groundFloor": { "shutters": 0.7, "awnings": 0.3, "grilles": 0.4, "notes": "steel shutters, painted walls" },
+  "palette": ["#ffffff", "#e8dcc2", "#4189dd", "#40c4c4", "#e53935", "#43a047"],
+  "flag": ["#4189dd", "#ffffff"],
+  "sources": ["https://en.wikipedia.org/wiki/Somali_language", "https://en.wikipedia.org/wiki/Mogadishu", "https://en.wikipedia.org/wiki/Hawala", "https://en.wikipedia.org/wiki/Hargeisa"]
+}

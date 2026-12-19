@@ -1,0 +1,94 @@
+{
+  "v": 1, "iso2": "SG", "name": "Singapore",
+  "languages": [
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "zh-Hans", "name": "Chinese (simplified)", "script": "Hans", "dir": "ltr", "role": "co-official" },
+    { "code": "ms", "name": "Malay", "script": "Latn", "dir": "ltr", "role": "co-official" },
+    { "code": "ta", "name": "Tamil", "script": "Taml", "dir": "ltr", "role": "co-official" }
+  ],
+  "scripts": ["Latn", "Hans", "Taml"],
+  "textFeatures": ["stacked-trilingual", "stacked-quadrilingual", "indic-shaping"],
+  "fontFeel": { "Latn": "Rotis-like bold spaced capitals on street signs; Transport-like on road signs", "Hans": "heavy gothic", "Taml": "bold Tamil sans" },
+  "regions": [
+    { "name": "Little India", "bbox": [103.848, 1.302, 103.858, 1.312], "languages": ["en", "ta"], "bilingual": "stacked", "notes": "Tamil on shop signs and street signs' supplementary plates; garlands, bright facades, Deepavali arches." },
+    { "name": "Chinatown", "bbox": [103.840, 1.278, 103.848, 1.287], "languages": ["en", "zh-Hans"], "bilingual": "stacked", "notes": "Chinese on shops (some traditional), red lanterns, shophouses, temples." },
+    { "name": "Kampong Glam and Geylang Serai", "bbox": [103.856, 1.298, 103.902, 1.320], "languages": ["en", "ms"], "bilingual": "stacked", "notes": "Malay and some Jawi on heritage signs; mosque domes; Hari Raya lights." }
+  ],
+  "bilingual": "stacked",
+  "numerals": "western",
+  "streetSign": {
+    "bg": "#2f8a56", "fg": "#ffffff", "border": "#ffffff", "shape": "rect", "mount": "post at corners",
+    "pattern": "{name} {suffix}", "prefixes": ["Jalan", "Lorong", "Bukit", "Lengkok", "Lengkong", "Tanjong"], "suffixes": ["Road", "Street", "Avenue", "Drive", "Crescent", "Close", "Walk", "Rise", "View", "Link", "Way"],
+    "notes": "Green with white spaced bold lettering (Rotis); English/Malay names only; HDB towns use numbered streets (Tampines Street 81, Ang Mo Kio Avenue 3).",
+    "houseNumber": { "bg": "#ffffff", "fg": "#111111", "shape": "rect" }
+  },
+  "traffic": {
+    "convention": "uk-derived", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh", "drivingSide": "left",
+    "centreLine": "white", "crosswalk": "zebra",
+    "notes": "Warning triangles inside a white square plate. Yellow kerb lines, zigzags before crossings, yellow box junctions, red bus lanes; zebra crossings with amber Belisha beacons; ERP gantries."
+  },
+  "shops": {
+    "density": 0.5, "styles": ["shophouse fascia", "HDB void-deck lightbox", "hawker stall numbered board with photos"],
+    "blade": 0.1, "neon": 0.02,
+    "colors": ["#e2231a", "#ffffff", "#1f63b3", "#2f8a56", "#ffd200", "#111111"]
+  },
+  "vocab": {
+    "pharmacy": ["Pharmacy"], "bakery": ["Bakery", "面包"], "restaurant": ["Restaurant", "餐馆"], "cafe": ["Kopitiam", "Coffee Shop", "咖啡店"],
+    "bar": ["Bar"], "supermarket": ["Supermarket"], "convenience": ["Minimart", "Provision Shop"], "hotel": ["Hotel"], "bank": ["Bank"], "atm": ["ATM"],
+    "post": ["Post Office"], "police": ["Neighbourhood Police Centre", "Police"], "hospital": ["Hospital", "Medical Clinic"], "school": ["Primary School"],
+    "toilet": ["Toilet"], "exit": ["Exit", "出口"], "entrance": ["Entrance", "入口"], "open": ["Open"], "closed": ["Closed"], "parking": ["Car Park", "P"],
+    "taxi": ["Taxi Stand"], "bus_stop": ["Bus Stop"], "metro": ["MRT"], "station": ["Station"], "market": ["Market & Food Centre", "Wet Market"],
+    "barber": ["Barber"], "hairdresser": ["Hair Salon"], "clothes": ["Boutique"], "shoes": ["Shoes"], "kiosk": ["Mama Shop", "Provision Shop"],
+    "pub": ["Pub"], "fast_food": ["Hawker Centre", "Chicken Rice", "Nasi Lemak", "Prata"], "laundry": ["Laundry"], "phone_shop": ["Mobile"],
+    "car_repair": ["Workshop"], "fuel": ["Petrol Station"], "mosque": ["Masjid"], "church": ["Church"], "temple": ["Temple", "庙"],
+    "town_hall": ["Town Council", "Community Centre"], "museum": ["Museum"], "no_parking": ["No Parking"], "one_way": ["One Way"], "sale": ["Sale"],
+    "for_rent": ["For Rent"], "danger": ["DANGER", "危险", "BAHAYA", "அபாயம்"], "no_smoking": ["No Smoking"], "money_changer": ["Money Changer"], "tcm": ["TCM", "中医"]
+  },
+  "shopNames": [
+    "Ah Hock Provision Shop", "Heng Heng Kopitiam", "Lucky Chicken Rice 幸运鸡饭", "Sri Lakshmi Mama Shop", "Tiong Bahru Medical Clinic", "Eng Seng Hair Salon",
+    "Joo Chiat Laundry", "Kim Huat TCM 金发中医", "Raffles Money Changer", "Bukit Minimart", "Sri Ganesh Vegetarian", "Hjh Maimunah Nasi Padang",
+    "Ming Kee Prawn Mee", "Soon Lee Hardware", "Fortune Optical", "Seng Kee Bak Kut Teh"
+  ],
+  "streetNames": [
+    "Tiong Bahru Road", "Seng Poh Road", "Yong Siak Street", "Jalan Besar", "Lorong 23 Geylang", "Serangoon Road", "Telok Ayer Street", "Joo Chiat Road",
+    "Ang Mo Kio Avenue 3", "Tampines Street 81", "Bedok North Road", "Jalan Bukit Merah", "Upper Thomson Road", "Bukit Timah Road", "Toa Payoh Lorong 4", "Holland Avenue"
+  ],
+  "brandsGeneric": ["hawker stall board with number #01-23 and dish photos", "HDB void-deck provision shop", "red post box", "blue taxi"],
+  "props": [
+    { "id": "covered_linkway", "desc": "green or grey steel roof on slim posts connecting blocks, bus stops and MRT", "where": "HDB estates, along roads", "per100m": 50, "colors": ["#3d6b4a", "#9aa0a3"], "size": [3.0, 3.0, 3.0], "priority": 1 },
+    { "id": "hdb_block_number", "desc": "large painted block number (BLK 123) near the top of HDB end walls", "where": "every HDB block", "per100m": 1, "colors": ["#1f1f1f", "#ffffff"], "size": [2.0, 0.05, 2.5], "priority": 1 },
+    { "id": "void_deck_furniture", "desc": "stone/concrete tables with round stools and letterbox walls in the open ground floor", "where": "HDB void decks", "per100m": 3, "colors": ["#9a9890", "#d8cbb5"], "size": [1.0, 1.0, 0.75], "priority": 1 },
+    { "id": "post_box", "desc": "SingPost red rectangular box with white logo", "where": "void decks, MRT, streets", "per100m": 0.15, "colors": ["#e2231a", "#ffffff"], "size": [0.6, 0.5, 1.25], "priority": 2 },
+    { "id": "bus_shelter", "desc": "modern shelter with roof, seats, route boards, LED arrival display, 5-digit stop code", "where": "every 300-500 m", "per100m": 0.3, "colors": ["#9aa0a3", "#1f1f1f"], "size": [8.0, 2.0, 3.0], "priority": 2 },
+    { "id": "bin", "desc": "green litter bin and blue recycling bin", "where": "HDB blocks, pavements", "per100m": 1, "colors": ["#2f8a56", "#1f63b3"], "size": [0.6, 0.6, 1.0], "priority": 2 },
+    { "id": "laundry_line", "desc": "laundry on bamboo/aluminium poles sticking out of HDB windows", "where": "HDB facades", "per100m": 10, "colors": ["#ffffff", "#5a7fbf", "#e2231a"], "size": [2.0, 0.1, 1.0], "priority": 1 },
+    { "id": "joss_paper_burner", "desc": "red/orange steel burning bin with a lid", "where": "near HDB blocks (Hungry Ghost month)", "per100m": 0.2, "colors": ["#e2231a"], "size": [0.6, 0.6, 0.9], "priority": 3 },
+    { "id": "belisha_beacon", "desc": "black-and-white pole with flashing amber globe at zebra crossings", "where": "zebra crossings", "per100m": 0.2, "colors": ["#111111", "#ffffff", "#ffb000"], "size": [0.15, 0.15, 3.0], "priority": 2 },
+    { "id": "bike_rack", "desc": "steel bicycle racks", "where": "HDB blocks, MRT", "per100m": 1, "colors": ["#9aa0a3"], "size": [4.0, 1.8, 1.0], "priority": 3 },
+    { "id": "four_language_sign", "desc": "danger/warning plate stacked in English, Chinese, Malay, Tamil", "where": "construction sites, canals, substations", "per100m": 0.3, "colors": ["#e2231a", "#ffffff", "#111111"], "size": [0.6, 0.02, 0.8], "priority": 2 }
+  ],
+  "vehicles": {
+    "taxi": "#1f63b3 blue (largest fleet), yellow-top black, silver, white, red",
+    "bus": "green double-deckers and single-deck buses (unified green livery)", "twoWheelers": 0.05,
+    "iconic": ["blue taxi", "double-decker bus", "lorry with workers on the back"],
+    "plate": "black with white/silver characters, SBA 1234 A (or white front/yellow rear)"
+  },
+  "lively": [
+    { "id": "hawker_crowd", "desc": "people eating at hawker centre tables", "where": "hawker centres, kopitiams", "per100m": 10 },
+    { "id": "potted_plants", "desc": "pots along HDB corridors and shophouse five-foot ways", "where": "residential", "per100m": 5 },
+    { "id": "cat", "desc": "community cats in HDB estates", "where": "void decks", "per100m": 0.3 },
+    { "id": "mynah", "desc": "mynah birds on lawns and wires", "where": "everywhere", "per100m": 1 }
+  ],
+  "groundFloor": { "shutters": 0.3, "awnings": 0.2, "grilles": 0.2, "notes": "HDB void decks (open), shophouses with five-foot ways and louvred timber shutters, kopitiam with open sides." },
+  "palette": ["#ecebe6", "#9cc7d6", "#f0c98a", "#c9a3c9", "#e8d48a", "#f2b8b5", "#b45a37", "#2f8a56", "#1f63b3", "#ef3340"],
+  "flag": ["#ef3340", "#ffffff"],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Road_signs_in_Singapore",
+    "https://remembersingapore.org/old-bus-stops-street-name-signs/",
+    "https://ifonlysingaporeans.blogspot.com/2015/05/the-evolution-of-singapores-road-signs.html",
+    "https://en.wikipedia.org/wiki/Stop_sign",
+    "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Singapore",
+    "https://en.wikipedia.org/wiki/Languages_of_Singapore",
+    "https://en.wikipedia.org/wiki/Void_deck"
+  ]
+}

@@ -1,0 +1,198 @@
+{
+ "v": 1,
+ "iso2": "TV",
+ "name": "Tuvalu",
+ "languages": [
+  {
+   "code": "tvl",
+   "name": "Tuvaluan",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "primary"
+  },
+  {
+   "code": "en",
+   "name": "English",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "co-official"
+  }
+ ],
+ "scripts": [
+  "Latn"
+ ],
+ "bilingual": "none",
+ "numerals": "western",
+ "streetSign": {
+  "shape": "rect",
+  "mount": "pole",
+  "pattern": "{name}",
+  "prefixes": [],
+  "suffixes": [],
+  "notes": "No street signs on Funafuti."
+ },
+ "traffic": {
+  "convention": "uk-derived",
+  "stop": "STOP",
+  "warning": "triangle",
+  "speedUnit": "kmh",
+  "drivingSide": "left",
+  "centreLine": "none",
+  "crosswalk": "none",
+  "notes": "Motorbikes; the airstrip doubles as a public space when no flights."
+ },
+ "shops": {
+  "density": 0.15,
+  "styles": [
+   "painted board"
+  ],
+  "blade": 0.0,
+  "neon": 0.0,
+  "colors": [
+   "#009fca",
+   "#fcd116"
+  ]
+ },
+ "vocab": {
+  "welcome": [
+   "Talofa"
+  ],
+  "meeting_house": [
+   "Falekaupule"
+  ]
+ },
+ "shopNames": [
+  "Funafuti Store",
+  "Fusi Co-op",
+  "Vaiaku Shop"
+ ],
+ "streetNames": [
+  "Vaiaku Road"
+ ],
+ "props": [
+  {
+   "id": "falekaupule",
+   "desc": "open meeting hall with iron roof",
+   "where": "island centres",
+   "per100m": 0.2,
+   "colors": [
+    "#c0c0c0",
+    "#ffffff"
+   ],
+   "size": [
+    15,
+    10,
+    6
+   ],
+   "priority": 1
+  },
+  {
+   "id": "rain_tank",
+   "desc": "poly or concrete water tank beside houses",
+   "where": "houses",
+   "per100m": 2,
+   "colors": [
+    "#2f5e3a",
+    "#1f2a44",
+    "#c0c0c0"
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "priority": 2
+  },
+  {
+   "id": "outrigger_canoe",
+   "desc": "outrigger canoe pulled up on the beach",
+   "where": "beaches",
+   "per100m": 1,
+   "colors": [
+    "#8b5a2b",
+    "#ffffff"
+   ],
+   "size": [
+    6,
+    1.5,
+    0.8
+   ],
+   "priority": 2
+  },
+  {
+   "id": "parked_motorbikes",
+   "desc": "scooters parked at houses",
+   "where": "everywhere",
+   "per100m": 8,
+   "colors": [
+    "#111111",
+    "#ffffff"
+   ],
+   "size": [
+    1.8,
+    0.7,
+    1.1
+   ],
+   "priority": 1
+  }
+ ],
+ "vehicles": {
+  "taxi": "none",
+  "bus": "none",
+  "twoWheelers": 0.8,
+  "iconic": [
+   "motor scooter"
+  ],
+  "plate": "unverified"
+ },
+ "lively": [
+  {
+   "id": "chicken",
+   "desc": "free-range chickens",
+   "where": "village roads",
+   "per100m": 3
+  },
+  {
+   "id": "street_dog",
+   "desc": "village dogs",
+   "where": "everywhere",
+   "per100m": 1.5
+  },
+  {
+   "id": "palm_tree",
+   "desc": "coconut palms",
+   "where": "everywhere",
+   "per100m": 6
+  },
+  {
+   "id": "airstrip_play",
+   "desc": "people playing sport and riding on the airstrip in the evening",
+   "where": "Funafuti runway",
+   "per100m": 3
+  }
+ ],
+ "groundFloor": {
+  "shutters": 0.1,
+  "awnings": 0.2,
+  "grilles": 0.0,
+  "notes": "Low concrete houses with iron roofs on a narrow atoll."
+ },
+ "palette": [
+  "#009fca",
+  "#fcd116",
+  "#2ec4d6",
+  "#f4f1e8"
+ ],
+ "flag": [
+  "#009fca",
+  "#012169",
+  "#fcd116",
+  "#c8102e",
+  "#ffffff"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Funafuti",
+  "https://en.wikipedia.org/wiki/Tuvaluan_language",
+  "https://en.wikipedia.org/wiki/Funafuti_International_Airport"
+ ]
+}

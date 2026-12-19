@@ -1,0 +1,103 @@
+{
+  "v": 1, "iso2": "MY", "name": "Malaysia",
+  "languages": [
+    { "code": "ms", "name": "Malay", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "secondary" },
+    { "code": "zh-Hans", "name": "Chinese", "script": "Hans", "dir": "ltr", "role": "secondary" },
+    { "code": "ta", "name": "Tamil", "script": "Taml", "dir": "ltr", "role": "secondary" },
+    { "code": "ms-Arab", "name": "Malay in Jawi", "script": "Arab", "dir": "rtl", "role": "secondary" }
+  ],
+  "scripts": ["Latn", "Hans", "Hant", "Taml", "Arab"],
+  "textFeatures": ["stacked-bilingual", "stacked-trilingual", "rtl", "arabic-joining", "indic-shaping", "bidi-mixed"],
+  "fontFeel": { "Latn": "bold sans capitals on shop boards; Transport-like on road signs", "Hans": "heavy gothic or calligraphy on Chinese shops", "Taml": "bold Tamil display on Indian shops", "Arab": "naskh Jawi above Rumi" },
+  "regions": [
+    { "name": "Kelantan", "bbox": [101.3, 4.5, 102.7, 6.3], "admin1": ["Kelantan"], "languages": ["ms-Arab", "ms"], "bilingual": "stacked", "scripts": ["Arab", "Latn"],
+      "notes": "Jawi required on all signboards, usually above Rumi; Malay wooden houses, mosques, Islamic architecture on government buildings.",
+      "vocab": { "pharmacy": ["فرماسي", "FARMASI"], "restaurant": ["رستوران", "RESTORAN"], "mosque": ["مسجد", "MASJID"], "school": ["سکوله", "SEKOLAH"] } },
+    { "name": "Terengganu", "bbox": [102.4, 3.9, 103.6, 5.9], "admin1": ["Terengganu"], "languages": ["ms-Arab", "ms"], "bilingual": "stacked", "scripts": ["Arab", "Latn"],
+      "notes": "Jawi on signboards with Rumi; fishing villages, wooden boats.",
+      "vocab": { "mosque": ["مسجد", "MASJID"] } },
+    { "name": "George Town heritage zone (Penang)", "bbox": [100.325, 5.405, 100.345, 5.425], "languages": ["ms", "en", "zh-Hans", "ta", "ms-Arab"], "bilingual": "stacked",
+      "notes": "Multilingual street signs since 2008 (Malay plus English/Chinese/Tamil/Jawi); old blue painted plates on corner shophouses; pre-war pastel shophouses, clan jetties, trishaws." },
+    { "name": "Sarawak", "bbox": [109.6, 0.8, 115.7, 5.1], "admin1": ["Sarawak"], "languages": ["ms", "en", "zh-Hans"], "bilingual": "stacked", "notes": "Many Chinese shop signs; longhouses inland; English widely on official signs." },
+    { "name": "Sabah", "bbox": [115.1, 4.0, 119.3, 7.4], "admin1": ["Sabah"], "languages": ["ms", "en", "zh-Hans"], "bilingual": "stacked", "notes": "Chinese and Malay signs; water villages on stilts; Kadazan-Dusun names." }
+  ],
+  "bilingual": "stacked",
+  "numerals": "western",
+  "streetSign": {
+    "bg": "#1f4fa0", "fg": "#ffffff", "border": "#ffffff", "shape": "rect", "mount": "post at corners, council logo",
+    "pattern": "{generic} {name}", "prefixes": ["Jalan", "Jln.", "Lorong", "Lrg.", "Lebuh", "Persiaran", "Lingkaran", "Taman", "Kampung", "Simpang", "Lebuhraya"], "suffixes": [],
+    "notes": "Colour varies by council (blue/white common in KL city centre; green or white elsewhere). Housing estate numbering: Jalan SS 2/24, Jalan Mawar 3.",
+    "houseNumber": { "bg": "#ffffff", "fg": "#111111", "shape": "rect" }
+  },
+  "traffic": {
+    "convention": "mixed", "stop": "BERHENTI", "warning": "diamond", "speedUnit": "kmh", "drivingSide": "left",
+    "centreLine": "white", "crosswalk": "zebra",
+    "notes": "Yellow diamond warnings (AWAS plates), round European regulatory signs, hexagonal route numbers. Yellow edge lines for no parking; black-white painted kerbs at junctions and bus stops; deep monsoon drains beside roads."
+  },
+  "shops": {
+    "density": 0.85, "styles": ["shophouse fascia board", "acrylic letters", "lightbox", "festival banner", "painted plate"],
+    "blade": 0.15, "neon": 0.03,
+    "colors": ["#e2231a", "#ffd200", "#1f4fa0", "#2e7d4f", "#ffffff", "#d4a017"]
+  },
+  "vocab": {
+    "pharmacy": ["FARMASI"], "bakery": ["KEDAI ROTI", "BAKERI"], "butcher": ["DAGING"], "restaurant": ["RESTORAN", "KEDAI MAKAN"],
+    "cafe": ["KEDAI KOPI", "KOPITIAM", "KAFE"], "bar": ["BAR"], "supermarket": ["PASAR RAYA"], "convenience": ["KEDAI SERBANEKA", "KEDAI RUNCIT"],
+    "hotel": ["HOTEL", "RUMAH TUMPANGAN"], "bank": ["BANK"], "atm": ["ATM"], "post": ["PEJABAT POS"], "police": ["BALAI POLIS", "POLIS"],
+    "hospital": ["HOSPITAL", "KLINIK"], "school": ["SEKOLAH KEBANGSAAN", "SEKOLAH"], "toilet": ["TANDAS"], "exit": ["KELUAR"], "entrance": ["MASUK"],
+    "open": ["BUKA"], "closed": ["TUTUP"], "parking": ["LETAK KERETA", "P"], "taxi": ["TEKSI"], "bus_stop": ["PERHENTIAN BAS"], "metro": ["LRT", "MRT"],
+    "station": ["STESEN"], "market": ["PASAR", "PASAR MALAM"], "barber": ["KEDAI GUNTING RAMBUT"], "hairdresser": ["SALUN"], "clothes": ["PAKAIAN", "BUTIK"],
+    "shoes": ["KASUT"], "kiosk": ["KEDAI RUNCIT", "GERAI"], "pub": ["BAR"], "fast_food": ["NASI LEMAK", "ROTI CANAI", "NASI KANDAR", "MEE"],
+    "laundry": ["DOBI"], "phone_shop": ["TELEFON BIMBIT"], "car_repair": ["BENGKEL KERETA"], "fuel": ["STESEN MINYAK"], "mosque": ["MASJID", "SURAU"],
+    "church": ["GEREJA"], "temple": ["KUIL", "TOKONG"], "town_hall": ["MAJLIS PERBANDARAN", "DEWAN BANDARAYA"], "museum": ["MUZIUM"],
+    "no_parking": ["DILARANG MELETAK KENDERAAN"], "one_way": ["SEHALA"], "sale": ["JUALAN MURAH", "DISKAUN"], "for_rent": ["UNTUK DISEWA"],
+    "gold_shop": ["KEDAI EMAS"], "warning": ["AWAS"]
+  },
+  "shopNames": [
+    "RESTORAN NASI KANDAR BISMILLAH", "KEDAI KOPI HENG HUAT 兴发茶室", "KEDAI RUNCIT AH SENG", "FARMASI SEJAHTERA", "RESTORAN SRI MURUGAN ஸ்ரீ முருகன்",
+    "KEDAI GUNTING RAMBUT RAJU", "DOBI LAJU", "KEDAI EMAS KIM HOCK 金福金铺", "BENGKEL KERETA AZMAN", "KEDAI MAKAN MAK SITI", "NASI LEMAK PAK LONG",
+    "SALUN CANTIK", "KEDAI TELEFON BIMBIT ALI", "KEDAI BASIKAL SOON LEE", "BUTIK MAWAR", "KEDAI ROTI YAN KEE", "HOTEL SRI MALAYSIA", "PASAR MINI RAHMAT"
+  ],
+  "streetNames": [
+    "Jalan Besar", "Jalan Pasar", "Jalan Stesen", "Jalan Masjid", "Jalan Sultan", "Jalan Tun Razak", "Jalan Bunga Raya", "Jalan Mawar 3", "Jalan Merdeka",
+    "Lorong Melati", "Lebuh Chulia", "Lebuh Pantai", "Jalan Sekolah", "Persiaran Tasik", "Jalan SS 2/24", "Jalan Kampung Baru", "Jalan Dato Onn", "Jalan Kuala Kangsar"
+  ],
+  "brandsGeneric": ["24-hour mamak restaurant with plastic chairs", "kopitiam with marble tables", "convenience store with orange/green stripes", "gold shop in red and gold"],
+  "props": [
+    { "id": "shophouse_five_foot_way", "desc": "covered walkway 1.5-2 m deep under the shophouse upper floor, tiled floor stepping between shops, pillars", "where": "every shophouse row", "per100m": 50, "colors": ["#e5dcc3", "#b45a37", "#9fd3c7"], "size": [4.5, 1.8, 3.2], "priority": 1 },
+    { "id": "monsoon_drain", "desc": "deep open concrete drain along the road with slab crossings", "where": "road edges", "per100m": 100, "colors": ["#9a9890", "#3f5a3a"], "size": [1.0, 1.0, 0.9], "priority": 1 },
+    { "id": "painted_kerb", "desc": "kerb painted black-and-white stripes", "where": "junctions, bus stops", "per100m": 20, "colors": ["#111111", "#ffffff"], "size": [1.0, 0.15, 0.2], "priority": 2 },
+    { "id": "post_box", "desc": "Pos Malaysia red box with POS logo (older red pillar boxes too)", "where": "post offices, main streets", "per100m": 0.1, "colors": ["#e2231a", "#ffffff"], "size": [0.5, 0.45, 1.3], "priority": 2 },
+    { "id": "plastic_chairs", "desc": "plastic chairs and steel tables of mamak and kopitiam on the five-foot way", "where": "eateries", "per100m": 8, "colors": ["#e2231a", "#1f4fa0", "#2e7d4f", "#ffffff"], "size": [0.45, 0.45, 0.8], "priority": 1 },
+    { "id": "shrine", "desc": "red roadside Datuk Kong / Tua Pek Kong shrine or Hindu shrine under a banyan tree", "where": "roadsides, tree bases, shop fronts", "per100m": 0.4, "colors": ["#c8102e", "#ffd200"], "size": [1.0, 0.8, 1.5], "priority": 2 },
+    { "id": "mosque", "desc": "domed mosque with minaret and loudspeakers; small surau halls", "where": "every kampung and neighbourhood", "per100m": 0.05, "colors": ["#ffffff", "#2e7d4f", "#1f4fa0", "#d4a017"], "size": [20.0, 20.0, 15.0], "priority": 2 },
+    { "id": "flag_pole", "desc": "Jalur Gemilang flags on poles, buntings and party flags", "where": "main roads (Aug-Sep), elections", "per100m": 3, "colors": ["#cc0001", "#ffffff", "#010066", "#ffcc00"], "size": [0.9, 0.05, 4.0], "priority": 2 },
+    { "id": "bus_shelter", "desc": "steel shelter with curved roof and bench", "where": "main roads", "per100m": 0.3, "colors": ["#9aa0a3", "#2e7d4f"], "size": [5.0, 1.8, 2.8], "priority": 3 },
+    { "id": "market_tarp", "desc": "pasar malam stalls under tarp canopies with bulbs and generators", "where": "car parks and streets on market nights", "per100m": 10, "colors": ["#1f4fa0", "#e2231a", "#ffffff", "#ffd200"], "size": [3.0, 3.0, 2.5], "priority": 2 },
+    { "id": "utility_pole", "desc": "concrete pole with moderate cabling", "where": "towns", "per100m": 2.5, "colors": ["#a8a69f"], "size": [0.3, 0.3, 10.0], "priority": 3 }
+  ],
+  "vehicles": {
+    "taxi": "#e2231a/#ffffff red-white budget, #1f4fa0 blue executive (KL); taxi plates begin with H",
+    "bus": "red/white/blue city buses; yellow school buses with a black band", "twoWheelers": 0.35,
+    "iconic": ["kapcai underbone motorbike", "yellow school bus", "red-white taxi", "Penang trishaw"],
+    "plate": "black with white characters, state prefix (W, P, J...), e.g. WXY 1234"
+  },
+  "lively": [
+    { "id": "cat", "desc": "cats in shophouse doorways", "where": "old towns", "per100m": 0.5 },
+    { "id": "festival_decor", "desc": "red lanterns (Chinese New Year), pelita oil lamps (Hari Raya), kolam floor patterns (Deepavali)", "where": "by community", "per100m": 3 },
+    { "id": "potted_plants", "desc": "pots and bougainvillea along the five-foot way", "where": "shophouses, terraces", "per100m": 4 },
+    { "id": "monitor_lizard", "desc": "monitor lizards by drains and canals", "where": "drains, parks", "per100m": 0.05 }
+  ],
+  "groundFloor": { "shutters": 0.6, "awnings": 0.3, "grilles": 0.5, "notes": "Shophouses behind five-foot ways with roller shutters or folding grilles; terrace houses with porches, gates and window grilles; kampung houses on stilts." },
+  "palette": ["#e8d48a", "#9fd3c7", "#f2b8b5", "#8db4d9", "#f2f0ea", "#b45a37", "#9a9ea1", "#2e7d4f", "#1f4fa0", "#cc0001"],
+  "flag": ["#cc0001", "#ffffff", "#010066", "#ffcc00"],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Road_signs_in_Malaysia",
+    "https://en.wikipedia.org/wiki/Stop_sign",
+    "https://en.wikipedia.org/wiki/Jawi_script",
+    "https://www.thestar.com.my/news/nation/2008/11/22/multilingual-road-signs-put-up-to-boost-penangs-tourism",
+    "https://en.wikipedia.org/wiki/List_of_streets_in_George_Town,_Penang",
+    "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Malaysia",
+    "https://en.wikipedia.org/wiki/Five-foot_way"
+  ]
+}

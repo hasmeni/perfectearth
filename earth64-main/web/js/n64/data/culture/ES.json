@@ -1,0 +1,107 @@
+{
+  "v": 1, "iso2": "ES", "name": "Spain",
+  "languages": [
+    { "code": "es", "name": "Spanish", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "ca", "name": "Catalan / Valencian", "script": "Latn", "dir": "ltr", "role": "co-official" },
+    { "code": "eu", "name": "Basque", "script": "Latn", "dir": "ltr", "role": "co-official" },
+    { "code": "gl", "name": "Galician", "script": "Latn", "dir": "ltr", "role": "co-official" },
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "tourist" }
+  ],
+  "regions": [
+    { "name": "Catalonia", "bbox": [0.16, 40.52, 3.33, 42.86], "languages": ["ca", "es"], "bilingual": "none", "notes": "street plates in Catalan only ('Carrer de Mallorca', 'Plaça de Catalunya', 'Avinguda', 'Passeig', 'Rambla'); road signs mostly Catalan; shop signs Catalan or Spanish. Barcelona: hexagonal panot paving, chamfered Eixample corners, yellow-black taxis",
+      "vocab": { "pharmacy": ["Farmàcia"], "bakery": ["Forn de pa", "Fleca"], "butcher": ["Carnisseria"], "restaurant": ["Restaurant"], "open": ["Obert"], "closed": ["Tancat"], "exit": ["Sortida"], "entrance": ["Entrada"], "toilet": ["Lavabos"], "street": ["Carrer"], "town_hall": ["Ajuntament"], "market": ["Mercat"], "for_rent": ["Es lloga"], "sale": ["Rebaixes"] },
+      "streetSign": { "prefixes": ["Carrer de", "Carrer del", "Plaça de", "Avinguda de", "Passeig de", "Rambla de", "Travessera de", "Passatge de", "Ronda de"] } },
+    { "name": "Valencian Community", "bbox": [-1.53, 37.84, 0.69, 40.79], "languages": ["ca", "es"], "bilingual": "stacked", "notes": "Valencian ('Carrer', 'Avinguda', 'Plaça') in Valencian-speaking towns, Spanish inland; many plates bilingual or Valencian only" },
+    { "name": "Balearic Islands", "bbox": [1.15, 38.6, 4.35, 40.1], "languages": ["ca", "es"], "bilingual": "none", "notes": "Catalan street names ('Carrer'), tourist English and German on the coasts" },
+    { "name": "Basque Country and northern Navarre", "bbox": [-3.45, 42.45, -1.0, 43.45], "languages": ["eu", "es"], "bilingual": "stacked", "notes": "bilingual Basque/Spanish street plates and road signs, Basque often first: 'Kale Nagusia / Calle Mayor'; Basque street word comes after the name ('Gernikako Arbola kalea'); x, tx, tz, k spellings; ikurriña red-green-white",
+      "vocab": { "pharmacy": ["Farmazia"], "bakery": ["Okindegia"], "butcher": ["Harategia"], "restaurant": ["Jatetxea"], "bar": ["Taberna"], "open": ["Irekita"], "closed": ["Itxita"], "exit": ["Irteera"], "entrance": ["Sarrera"], "toilet": ["Komunak"], "town_hall": ["Udaletxea"], "school": ["Ikastola"], "street": ["Kalea"], "square": ["Plaza"] },
+      "streetSign": { "suffixes": ["kalea", "kalea / Calle", "etorbidea", "plaza", "pasealekua", "bidea"] } },
+    { "name": "Galicia", "bbox": [-9.3, 41.8, -6.73, 43.8], "languages": ["gl", "es"], "bilingual": "none", "notes": "Galician on street plates and road signs ('Rúa', 'Praza', 'Avenida', 'Camiño', 'Estrada'); granite towns, horreos (raised granaries) in villages",
+      "vocab": { "bakery": ["Panadaría"], "butcher": ["Carnizaría"], "open": ["Aberto"], "closed": ["Pechado"], "exit": ["Saída"], "town_hall": ["Concello"], "street": ["Rúa"], "square": ["Praza"] } },
+    { "name": "Val d'Aran (Aranese Occitan)", "bbox": [0.6, 42.6, 1.0, 42.86], "languages": ["oc", "ca", "es"], "bilingual": "stacked", "notes": "Aranese first on official signs" },
+    { "name": "Madrid", "bbox": [-3.78, 40.35, -3.6, 40.5], "languages": ["es"], "bilingual": "none", "notes": " historic-centre street plates are painted ceramic tiles with a small picture of what the street was named after; white taxis with a red diagonal stripe" },
+    { "name": "Andalusia", "bbox": [-7.53, 36.0, -1.63, 38.73], "languages": ["es"], "bilingual": "none", "notes": "whitewashed villages, rejas on every window, azulejo street plates in Seville, patios with flower pots, orange trees in streets" }
+  ],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": {
+    "bg": "#ffffff", "fg": "#1b3f8b", "border": "#1b3f8b", "shape": "rect", "mount": "wall",
+    "pattern": "{type} {name}",
+    "prefixes": ["Calle", "C/", "Avenida", "Avda.", "Plaza", "Pza.", "Paseo", "Ronda", "Camino", "Travesía", "Carretera", "Glorieta", "Callejón", "Costanilla", "Cuesta", "Rambla"],
+    "suffixes": [],
+    "size": [0.6, 0.3],
+    "font": "plain sans or serif capitals",
+    "notes": " No national design. Common: ceramic or enamel plate on the corner wall at about 3 m, white with dark blue letters and border, often with the city crest; Madrid centre: painted azulejo tiles with a small picture; Seville: azulejo tiles; Barcelona: white plate with black letters and the district number; newer suburbs: plates on posts. Abbreviation 'C/' for Calle is very common in addresses and on shop signs.",
+    "houseNumber": { "bg": "#ffffff", "fg": "#1b3f8b", "shape": "rect", "notes": " ceramic tile or enamel plate beside the door; 'nº' prefix often; flats as '3º 2ª' or '3º izq.'" }
+  },
+  "traffic": {
+    "convention": "vienna", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh",
+    "drivingSide": "right", "centreLine": "white", "crosswalk": "zebra",
+    "notes": "Carretera Convencional (CCRIGE) typeface. Motorway signs blue, other roads white with black or blue, brown for sights; Basque Country and Catalonia signs in the co-official language first or only. Roundabouts (glorietas) everywhere. Zebra crossings ('paso de peatones') are very common, often on raised humps. Kerbs painted yellow where parking is banned. Traffic lights hang on tall poles plus short repeater poles."
+  },
+  "shops": {
+    "density": 0.7,
+    "styles": ["lightbox fascia", "individual letters", "painted ceramic shop sign (old shops)", "projecting LED blade", "canvas awning (toldo)"],
+    "blade": 0.3, "neon": 0.08,
+    "colors": ["#00a651", "#7a1f2b", "#ffd200", "#ffffff", "#1b3f8b", "#e2001a"],
+    "notes": "Pharmacies have large green LED crosses, often animated, showing time and temperature; estanco tobacconists a maroon sign with yellow 'Tabacos'; green ONCE lottery kiosks; 'Bar' and 'Cervecería' fascias with tapas photos; Chinese-run bazaars ('Bazar', 'Multiprecio'); call shops ('Locutorio'). Ground floors are continuous shopfronts in towns."
+  },
+  "vocab": {
+    "pharmacy": ["Farmacia"], "bakery": ["Panadería", "Horno"], "butcher": ["Carnicería"],
+    "restaurant": ["Restaurante", "Mesón", "Asador"], "cafe": ["Cafetería"], "bar": ["Bar", "Cervecería", "Taberna"],
+    "supermarket": ["Supermercado"], "convenience": ["Alimentación", "Ultramarinos", "Autoservicio"], "hotel": ["Hotel", "Hostal", "Pensión"],
+    "bank": ["Banco", "Caja"], "atm": ["Cajero automático"], "post": ["Correos"], "police": ["Policía", "Policía Local", "Guardia Civil"],
+    "hospital": ["Hospital", "Urgencias", "Centro de Salud"], "school": ["Colegio", "Instituto", "Escuela"], "toilet": ["Aseos", "Servicios"],
+    "exit": ["Salida"], "entrance": ["Entrada"], "open": ["Abierto"], "closed": ["Cerrado"], "parking": ["Aparcamiento", "Parking"],
+    "taxi": ["Taxi"], "bus_stop": ["Parada"], "metro": ["Metro"], "station": ["Estación"], "market": ["Mercado"],
+    "barber": ["Barbería"], "hairdresser": ["Peluquería"], "clothes": ["Moda", "Ropa"], "shoes": ["Zapatería", "Calzados"],
+    "kiosk": ["Quiosco", "Prensa"], "pub": ["Pub", "Bar de copas"], "fast_food": ["Kebab", "Bocadillos", "Churrería"],
+    "laundry": ["Lavandería", "Tintorería"], "phone_shop": ["Telefonía", "Locutorio"], "car_repair": ["Taller", "Neumáticos"], "fuel": ["Gasolinera"],
+    "mosque": ["Mezquita"], "church": ["Iglesia", "Parroquia"], "temple": ["Templo"], "town_hall": ["Ayuntamiento"], "museum": ["Museo"],
+    "no_parking": ["Prohibido aparcar", "Vado permanente"], "one_way": ["Sentido único"], "sale": ["Rebajas"], "for_rent": ["Se alquila"],
+    "tobacco": ["Tabacos", "Estanco"], "lottery": ["Lotería"], "for_sale": ["Se vende"], "hardware": ["Ferretería"], "greengrocer": ["Frutería"], "bazaar": ["Bazar", "Multiprecio"]
+  },
+  "shopNames": ["Bar Manolo", "Bar El Rincón", "Cafetería La Plaza", "Cervecería La Esquina", "Farmacia Ldo. García", "Farmacia Central", "Panadería Hermanos López", "Horno San Juan", "Carnicería Martínez", "Frutería La Huerta", "Peluquería Carmen", "Ferretería Sánchez", "Mesón El Castellano", "Restaurante Casa Pepe", "Taberna La Bodeguilla", "Churrería El Buen Gusto", "Estanco nº 3", "Bazar Oriente", "Alimentación Rosa", "Hostal Miramar", "Zapatería Ruiz", "Tintorería La Paloma", "Locutorio Latino", "Taller Hermanos Gómez", "Administración de Lotería nº 5"],
+  "streetNames": ["Calle Mayor", "Calle Real", "Plaza Mayor", "Calle de la Iglesia", "Avenida de la Constitución", "Calle Nueva", "Calle del Sol", "Calle Ancha", "Paseo del Prado", "Calle San Juan", "Calle de Cervantes", "Avenida de Andalucía", "Calle de la Fuente", "Plaza de España", "Calle del Carmen", "Calle Alcalá", "Calle de la Paz", "Calle Santa María", "Ronda de Toledo", "Calle Antonio Machado", "Calle del Pozo", "Camino Viejo", "Calle Larga", "Plaza del Ayuntamiento", "Calle de Goya"],
+  "brandsGeneric": ["big animated green LED pharmacy cross", "maroon and yellow Tabacos sign", "yellow post box with a crown and horn", "green ONCE lottery kiosk", "red diamond M (Madrid Metro)", "blue P parking sign"],
+  "props": [
+    { "id": "pharmacy_sign", "desc": "large green LED cross, often animated, with time and temperature, on a bracket", "where": "one per pharmacy, very common", "per100m": 0.4, "colors": ["#00a651"], "size": [0.9, 0.15, 0.9], "priority": 1 },
+    { "id": "post_box", "desc": "yellow Correos box: a cylinder or rounded box on a pedestal, crown-and-horn emblem in blue", "where": "corners, post offices", "per100m": 0.15, "colors": ["#ffd200", "#1b3f8b"], "size": [0.5, 0.5, 1.2], "priority": 1 },
+    { "id": "recycling_container", "desc": "row of big street containers at the kerb: green igloo (glass), yellow (plastic and cans), blue (paper), grey or green (rest), brown (organic)", "where": "every 50-100 m in every street, parked in the lane", "per100m": 2, "colors": ["#2f7d32", "#ffd200", "#1f4e9c", "#6d6d6d", "#7b4a2a"], "size": [1.8, 1.2, 1.5], "priority": 1 },
+    { "id": "tabac_sign", "desc": "estanco sign: maroon/brown plate with yellow 'Tabacos' letters", "where": "tobacconists", "per100m": 0.15, "colors": ["#7a1f2b", "#ffd200"], "size": [0.6, 0.1, 0.4], "priority": 2 },
+    { "id": "kiosk", "desc": "ONCE lottery kiosk: small green-and-white booth; or a newspaper quiosco covered in magazines", "where": "pavements, squares", "per100m": 0.1, "colors": ["#00915a", "#ffffff"], "size": [1.6, 1.4, 2.4], "priority": 2 },
+    { "id": "bollard", "desc": "black or dark grey cast-iron bollards, some with a ball top or the city crest", "where": "pavement edges in centres", "per100m": 8, "colors": ["#2b2b2b"], "size": [0.15, 0.15, 0.9], "priority": 2 },
+    { "id": "bench", "desc": "wooden slat or steel bench; stone benches on plazas", "where": "plazas, paseos", "per100m": 0.8, "colors": ["#6b4a2b", "#cfc6b2"], "size": [1.8, 0.6, 0.8], "priority": 3 },
+    { "id": "street_lamp", "desc": "black wall-bracket lanterns in old towns; Fernandino-style cast-iron lamp posts in Madrid; grey poles elsewhere", "where": "every 20-30 m", "per100m": 3.5, "colors": ["#1e1e1e"], "size": [0.4, 0.6, 4], "priority": 1 },
+    { "id": "fountain", "desc": "stone fountain or trough on the plaza; drinking fountains (fuentes) in parks", "where": "plazas, villages", "per100m": 0.05, "colors": ["#d8cdb4"], "size": [3, 3, 2], "priority": 2 },
+    { "id": "planter", "desc": "pots and orange trees on the pavement; potted geraniums on patio walls in Andalusia", "where": "streets, patios", "per100m": 2, "colors": ["#b5523b", "#2f7d32"], "size": [0.5, 0.5, 0.6], "priority": 3 },
+    { "id": "flag_pole", "desc": "Spanish, regional and EU flags from balconies of the Ayuntamiento", "where": "town halls", "per100m": 0.02, "colors": ["#aa151b", "#f1bf00"], "size": [0.05, 1.5, 1.2], "priority": 3 }
+  ],
+  "vehicles": {
+    "taxi": "city-specific: Madrid white with a red diagonal door stripe; Barcelona black with yellow doors and boot; Seville white with a yellow diagonal stripe; Bilbao white with a red horizontal stripe; green 'LIBRE' roof light",
+    "bus": "Madrid EMT blue-white; Barcelona TMB red; other cities vary",
+    "twoWheelers": 0.2,
+    "iconic": ["SEAT Ibiza / León", "Madrid and Barcelona taxis", "scooters and Bicing bikes in Barcelona", "Guardia Civil green-white cars"],
+    "plate": "white EU plate with an E band, format 1234 BCD (four digits, three consonants)"
+  },
+  "lively": [
+    { "id": "cafe_tables", "desc": "bar terraces with aluminium tables and parasols, full in the evening", "where": "every plaza and bar", "per100m": 4 },
+    { "id": "laundry_line", "desc": "washing on balconies and in courtyards", "where": "old quarters, working-class districts", "per100m": 2 },
+    { "id": "potted_plants", "desc": "flower pots on wrought-iron balconies and patio walls", "where": "Andalusia, old towns", "per100m": 4 },
+    { "id": "window_bars", "desc": "rejas on ground-floor windows", "where": "everywhere, dense in the south", "per100m": 6 },
+    { "id": "parked_scooters", "desc": "scooters at the kerb", "where": "Barcelona, Madrid, Valencia", "per100m": 4 },
+    { "id": "flag_bunting", "desc": "festival flags and paper streamers over lanes during fiestas", "where": "villages, summer", "per100m": 1 }
+  ],
+  "groundFloor": { "shutters": 0.6, "awnings": 0.4, "grilles": 0.35, "notes": " Grey or white plastic roller blinds with a box over the window on flats; wooden shutters in old towns; metal shop shutters; rejas on ground-floor windows; striped or green canvas awnings (toldos); whitewash in Andalusia, render and brick in Madrid, sandstone in Salamanca, granite in Galicia." },
+  "palette": ["#f2ede2", "#e0c9a0", "#c97b4a", "#b5523b", "#6b4a2b", "#2f5d3a", "#ffffff"],
+  "flag": ["#aa151b", "#f1bf00"],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Road_signs_in_Spain",
+    "https://en.wikipedia.org/wiki/Comparison_of_European_road_signs",
+    "https://en.wikipedia.org/wiki/Taxicabs_by_country",
+    "https://en.wikipedia.org/wiki/Post_box",
+    "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Spain",
+    "https://en.wikipedia.org/wiki/Languages_of_Spain",
+    "https://es.wikipedia.org/wiki/Placa_de_calle"
+  ]
+}

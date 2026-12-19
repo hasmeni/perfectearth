@@ -1,0 +1,41 @@
+{
+  "v": 1, "iso2": "EC", "name": "Ecuador",
+  "languages": [
+    { "code": "es", "name": "Spanish", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "qu", "name": "Kichwa", "script": "Latn", "dir": "ltr", "role": "secondary" }
+  ],
+  "scripts": ["Latn"],
+  "regions": [
+    { "name": "Kichwa highlands (Imbabura, Chimborazo, Cotopaxi)", "admin1": ["Imbabura", "Chimborazo", "Cotopaxi", "Bolívar"], "languages": ["es", "qu"], "bilingual": "stacked", "notes": "some public and school signs in Kichwa; Otavalo textile market", "vocab": { "school": ["Unidad Educativa", "Yachana Wasi"] } },
+    { "name": "Galápagos", "bbox": [-92.1, -1.5, -89.2, 0.7], "languages": ["es", "en"], "bilingual": "side", "notes": "tourist signs bilingual" }
+  ],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": { "bg": "#1f4e9c", "fg": "#ffffff", "border": "#ffffff", "shape": "rect", "mount": "wall corner",
+    "pattern": "{type} {name}", "prefixes": ["Av.", "Calle", "Pasaje"], "suffixes": [], "notes": "Quito addresses 'Av. Amazonas N34-56 y Juan Pablo Sanz' (sector letter + number, 'y' crossing street); colours not verified" },
+  "traffic": { "convention": "latam", "stop": "PARE", "warning": "diamond", "speedUnit": "kmh", "drivingSide": "right", "centreLine": "yellow", "crosswalk": "continental", "notes": "speed humps 'rompevelocidades'" },
+  "shops": { "density": 0.7, "styles": ["painted fascia", "printed banner", "lightbox"], "blade": 0.15, "neon": 0.02, "colors": ["#ffdd00", "#034ea2", "#ed1c24", "#ffffff"] },
+  "vocab": {
+    "pharmacy": ["Farmacia"], "bakery": ["Panadería"], "butcher": ["Tercena", "Carnicería"], "restaurant": ["Restaurante", "Picantería", "Asadero"], "cafe": ["Cafetería"], "bar": ["Bar"],
+    "supermarket": ["Supermercado"], "convenience": ["Tienda", "Víveres"], "hotel": ["Hotel", "Hostal"], "bank": ["Banco"], "police": ["Policía", "UPC"], "hospital": ["Hospital", "Centro de Salud"],
+    "school": ["Unidad Educativa", "Escuela"], "toilet": ["Baños"], "exit": ["Salida"], "entrance": ["Entrada"], "open": ["Abierto"], "closed": ["Cerrado"], "parking": ["Parqueadero"], "taxi": ["Taxi"],
+    "bus_stop": ["Parada"], "market": ["Mercado"], "barber": ["Peluquería"], "car_repair": ["Mecánica", "Vulcanizadora"], "fuel": ["Gasolinera"], "church": ["Iglesia"], "town_hall": ["Municipio"],
+    "museum": ["Museo"], "no_parking": ["No Estacionar"], "for_rent": ["Se Arrienda"]
+  },
+  "shopNames": ["Tienda Doña Carmita", "Víveres El Ahorro", "Hornados Doña Rosa", "Picantería El Manabita", "Panadería La Unión", "Farmacia Santa Ana", "Ferretería El Constructor",
+    "Bazar y Papelería Mi Escuelita", "Asadero El Pollo Rico", "Cevichería El Pescador", "Vulcanizadora Los Andes", "Hostal El Quinde", "Licorería La Esquina"],
+  "streetNames": ["Av. Amazonas", "Av. 10 de Agosto", "Calle García Moreno", "Av. 6 de Diciembre", "Calle Venezuela", "Av. 9 de Octubre", "Calle Bolívar", "Av. de los Shyris", "Calle Sucre", "Calle Rocafuerte", "Av. Colón"],
+  "brandsGeneric": ["yellow taxi", "hornado whole roast pig on a shop counter"],
+  "props": [
+    { "id": "market_tarp", "desc": "textile stall with blue tarp and hanging ponchos", "where": "Otavalo and highland markets", "per100m": 10, "colors": ["#1e5fae", "#c62828", "#fdd835"], "size": [2, 2, 2.2], "priority": 1 },
+    { "id": "rooftop_water_tank", "desc": "water tank on flat roofs, rebar", "where": "roofs", "per100m": 5, "colors": ["#1e5fae", "#1b1b1b"], "size": [1.1, 1.1, 1.2], "priority": 2 },
+    { "id": "food_stall", "desc": "street food cart (choclos, empanadas, encebollado)", "where": "corners", "per100m": 0.6, "colors": ["#ffffff", "#ed1c24"], "size": [1.5, 0.8, 1.8], "priority": 2 },
+    { "id": "utility_pole", "desc": "concrete pole with cables", "where": "streets", "per100m": 3, "colors": ["#9e9e9e"], "size": [0.3, 0.3, 10], "priority": 2 }
+  ],
+  "vehicles": { "taxi": "#ffdd00 yellow (Quito, Guayaquil)", "bus": "city buses various; rural camionetas", "twoWheelers": 0.15, "iconic": ["yellow taxi", "camioneta pickup taxi", "ranchera open bus (coast)"], "plate": "white with 'ECUADOR'; band colour by use (orange commercial)" },
+  "lively": [ { "id": "market_women", "desc": "Kichwa women in white blouses with gold bead necklaces", "where": "highland markets", "per100m": 3 }, { "id": "street_dog", "desc": "dogs", "where": "everywhere", "per100m": 0.7 } ],
+  "groundFloor": { "shutters": 0.8, "awnings": 0.2, "grilles": 0.6, "notes": "roll-up shutters, colonial balconies in Quito/Cuenca" },
+  "palette": ["#f5f5f5", "#d9b382", "#b5523b", "#2e7d32", "#ffdd00", "#034ea2"],
+  "flag": ["#ffdd00", "#034ea2", "#ed1c24"],
+  "sources": ["https://en.wikipedia.org/wiki/Kichwa_language", "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Ecuador", "https://en.wikipedia.org/wiki/Stop_sign", "https://en.wikipedia.org/wiki/Otavalo"]
+}

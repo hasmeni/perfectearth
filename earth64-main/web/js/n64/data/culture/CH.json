@@ -1,0 +1,115 @@
+{
+  "v": 1, "iso2": "CH", "name": "Switzerland",
+  "languages": [
+    { "code": "de", "name": "German (Swiss Standard, no ß)", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "fr", "name": "French", "script": "Latn", "dir": "ltr", "role": "co-official" },
+    { "code": "it", "name": "Italian", "script": "Latn", "dir": "ltr", "role": "co-official" },
+    { "code": "rm", "name": "Romansh", "script": "Latn", "dir": "ltr", "role": "co-official" },
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "tourist" }
+  ],
+  "regions": [
+    { "name": "German-speaking Switzerland", "bbox": [7.2, 46.5, 10.5, 47.81], "admin1": ["Zürich", "Bern", "Luzern", "Uri", "Schwyz", "Obwalden", "Nidwalden", "Glarus", "Zug", "Solothurn", "Basel-Stadt", "Basel-Landschaft", "Schaffhausen", "Appenzell Ausserrhoden", "Appenzell Innerrhoden", "St. Gallen", "Aargau", "Thurgau"], "languages": ["de"], "bilingual": "none",
+      "notes": "default; Standard German with ss instead of ß: Bahnhofstrasse, Dorfstrasse, Kirchgasse. Street plates white on dark blue" },
+    { "name": "Romandy (French)", "bbox": [5.95, 46.12, 7.25, 47.5], "admin1": ["Genève", "Vaud", "Neuchâtel", "Jura"], "languages": ["fr"], "bilingual": "none",
+      "notes": "French only: Rue du Marché, Avenue de la Gare, Chemin des Vignes, Place de la Riponne. Pharmacie, Boulangerie, Boucherie, Tabac. Also west Valais, most of Fribourg and the Bernese Jura" },
+    { "name": "Lower Valais (French)", "bbox": [6.75, 45.85, 7.55, 46.4], "admin1": ["Valais"], "languages": ["fr"], "bilingual": "none", "notes": "Sion, Martigny, Monthey; Sierre/Siders is the language border" },
+    { "name": "Upper Valais (German)", "bbox": [7.6, 46.0, 8.45, 46.65], "admin1": ["Wallis"], "languages": ["de"], "bilingual": "none", "notes": "Visp, Brig, Zermatt, Saas-Fee; timber granaries on stone feet" },
+    { "name": "Ticino (Italian)", "bbox": [8.38, 45.82, 9.16, 46.63], "admin1": ["Ticino"], "languages": ["it"], "bilingual": "none",
+      "notes": "Italian only: Via Cantonale, Piazza Grande, Vicolo; Farmacia, Panetteria, Macelleria, Grotto, Posteggio. Ochre/pink render, stone roofs in valleys" },
+    { "name": "Italian Grisons (Mesolcina, Calanca)", "bbox": [9.05, 46.15, 9.3, 46.5], "languages": ["it"], "bilingual": "none" },
+    { "name": "Italian Grisons (Bregaglia)", "bbox": [9.45, 46.3, 9.72, 46.42], "languages": ["it"], "bilingual": "none" },
+    { "name": "Italian Grisons (Poschiavo)", "bbox": [10.0, 46.2, 10.15, 46.45], "languages": ["it"], "bilingual": "none" },
+    { "name": "Romansh Engadin and Val Müstair", "bbox": [9.75, 46.4, 10.5, 46.98], "languages": ["rm", "de"], "bilingual": "none",
+      "notes": "Romansh (Ladin) names and signs: Via, Plazza, Staziun, Scola, Ustaria, Baselgia, Bainvegni; German widely as second language on tourist signs. Sgraffito stone houses. St. Moritz is German-majority" },
+    { "name": "Romansh Surselva", "bbox": [8.65, 46.55, 9.35, 46.85], "languages": ["rm", "de"], "bilingual": "none", "notes": "Disentis/Mustér, Trun, Ilanz/Glion" },
+    { "name": "Biel/Bienne", "bbox": [7.2, 47.11, 7.3, 47.17], "languages": ["de", "fr"], "bilingual": "stacked",
+      "notes": "almost every street plate bilingual, German always on top (or first side by side), French below; the Ring is 'le Ring' in French" },
+    { "name": "Fribourg/Freiburg", "bbox": [7.12, 46.78, 7.19, 46.82], "languages": ["fr", "de"], "bilingual": "stacked", "notes": "French-majority; bilingual plates in the old town, French first" },
+    { "name": "Bern Old Town", "bbox": [7.43, 46.944, 7.46, 46.955], "languages": ["de"], "bilingual": "none",
+      "notes": "street plates in five district colours (black, white, green, yellow, red) since 1798, not blue; Bundesplatz red and four-lingual since 2020; arcades (Lauben)" }
+  ],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": {
+    "bg": "#1d3d8f", "fg": "#ffffff", "border": "#ffffff", "shape": "rect", "mount": "wall",
+    "pattern": "{name}", "prefixes": ["Rue", "Avenue", "Chemin", "Route", "Place", "Via", "Viale", "Piazza", "Vicolo", "Plazza"],
+    "suffixes": ["strasse", "gasse", "weg", "platz", "rain", "halde", "matte", "acker", "weid", "quai", "ring"],
+    "font": "humanist sans; road signs ASTRA-Frutiger",
+    "notes": "Most towns light letters on dark blue (exact blue not specified), often raised letters, enamel or printed. Never ß: Strasse. Bern Old Town uses five colours; a few villages green. Prefix form for French, Italian and Romansh areas, suffix form in German areas.",
+    "houseNumber": { "bg": "#1d3d8f", "fg": "#ffffff", "shape": "rect", "notes": "small blue enamel plates with white digits common in German Switzerland" }
+  },
+  "traffic": {
+    "convention": "vienna", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh",
+    "drivingSide": "right", "centreLine": "white", "crosswalk": "zebra", "crosswalkColor": "#ffd200",
+    "font": "ASTRA-Frutiger (since 2003)",
+    "notes": "Pedestrian crossings are YELLOW bars (white only on cobbles), with a yellow no-stopping line >=10 m before them. Yellow also for bus lanes, no-stopping (solid), no-parking (dashed with X), reserved bays. Parking bays white (paid) or blue (Blue Zone). Direction signs: motorway green, main roads blue, secondary white. Place-name signs blue on main roads, white on secondary; '50 generell' sign with them. Mountain postal road sign: yellow post horn on blue. Detours trilingual: Umleitung / Déviation / Deviazione."
+  },
+  "shops": {
+    "density": 0.5,
+    "styles": ["individual letters on fascia", "lightbox", "wrought-iron sign (old towns)", "painted fascia"],
+    "blade": 0.2, "neon": 0.03,
+    "colors": ["#ffffff", "#da291c", "#1d3d8f", "#00843d", "#ff6600", "#2b2b2b"],
+    "notes": "Tidy and restrained. Pharmacy green cross (often lit). Drogerie as its own shop type; Coiffeur; watch, chocolate and cheese shops; station kiosks. Language of signs follows the region."
+  },
+  "vocab": {
+    "pharmacy": ["Apotheke", "Pharmacie", "Farmacia"], "bakery": ["Bäckerei", "Boulangerie", "Panetteria"], "butcher": ["Metzgerei", "Boucherie", "Macelleria"],
+    "restaurant": ["Restaurant", "Ristorante", "Grotto"], "cafe": ["Café", "Tea-Room", "Bar"], "bar": ["Bar", "Beiz"],
+    "supermarket": ["Supermarkt", "Supermarché", "Supermercato"], "convenience": ["Kiosk", "Dorfladen"], "hotel": ["Hotel", "Hôtel", "Albergo", "Gasthof"],
+    "bank": ["Bank", "Banque", "Banca"], "atm": ["Bancomat"], "post": ["Post", "La Poste", "La Posta"], "police": ["Polizei", "Police", "Polizia"],
+    "hospital": ["Spital", "Hôpital", "Ospedale"], "school": ["Schulhaus", "École", "Scuola", "Scola"], "toilet": ["WC"],
+    "exit": ["Ausgang", "Sortie", "Uscita"], "entrance": ["Eingang", "Entrée", "Entrata"], "open": ["Offen", "Ouvert", "Aperto"], "closed": ["Geschlossen", "Fermé", "Chiuso"],
+    "parking": ["Parkplatz", "Parking", "Posteggio"], "taxi": ["Taxi"], "bus_stop": ["Haltestelle", "Arrêt", "Fermata"], "metro": ["S-Bahn"],
+    "station": ["Bahnhof", "Gare", "Stazione", "Staziun"], "market": ["Markt", "Marché", "Mercato"], "barber": ["Herrencoiffeur", "Barbier", "Barbiere"],
+    "hairdresser": ["Coiffeur", "Coiffure", "Parrucchiere"], "clothes": ["Mode", "Vêtements", "Abbigliamento"], "shoes": ["Schuhe", "Chaussures", "Scarpe"], "kiosk": ["Kiosk", "Kiosque", "Chiosco"],
+    "pub": ["Beiz", "Bistrot", "Osteria"], "fast_food": ["Take-away", "Imbiss", "Kebab"], "laundry": ["Wäscherei", "Blanchisserie", "Lavanderia"],
+    "phone_shop": ["Handyshop"], "car_repair": ["Garage", "Carrosserie"], "fuel": ["Tankstelle", "Station-service", "Benzina"],
+    "mosque": ["Moschee", "Mosquée"], "church": ["Kirche", "Église", "Chiesa", "Baselgia"], "temple": ["Temple"], "town_hall": ["Gemeindehaus", "Stadthaus", "Hôtel de Ville", "Municipio"], "museum": ["Museum", "Musée", "Museo"],
+    "no_parking": ["Parkieren verboten", "Stationnement interdit", "Divieto di parcheggio"], "one_way": ["Einbahnstrasse", "Sens unique", "Senso unico"], "sale": ["Ausverkauf", "Aktion", "Soldes", "Saldi"],
+    "for_rent": ["Zu vermieten", "À louer", "Affittasi"]
+  },
+  "shopNames": ["Bäckerei-Konditorei Meier", "Metzgerei Keller", "Apotheke am Bahnhof", "Drogerie Brunner", "Coiffeur Salon Elegance", "Restaurant Sternen", "Gasthof Ochsen", "Hotel Krone", "Beiz zum Rössli", "Café Schober", "Käserei Zürcher", "Uhren und Schmuck Weber", "Velo Gerber", "Optiker Huber", "Boulangerie du Marché", "Boucherie Favre", "Pharmacie de la Gare", "Café du Commerce", "Hôtel de la Couronne", "Tabac-Journaux", "Farmacia Centrale", "Panetteria Bernasconi", "Grotto del Ticino", "Ristorante Al Lago", "Ustaria Alpina"],
+  "streetNames": ["Bahnhofstrasse", "Dorfstrasse", "Hauptstrasse", "Kirchgasse", "Schulhausstrasse", "Seestrasse", "Poststrasse", "Mühlegasse", "Rainstrasse", "Sonnenhalde", "Mattenweg", "Lindenplatz", "Rue du Marché", "Avenue de la Gare", "Chemin des Vignes", "Rue du Lac", "Place de l'Église", "Grand-Rue", "Via Cantonale", "Via San Gottardo", "Piazza Grande", "Vicolo della Chiesa", "Via da la Staziun", "Plazza", "Stradun"],
+  "brandsGeneric": ["green cross pharmacy", "yellow post box", "yellow PostAuto coach", "red-white SBB train", "Swiss railway clock with red second hand", "Swiss flag square red with white cross", "yellow hiking signpost", "yellow pedestrian crossing"],
+  "props": [
+    { "id": "post_box", "desc": "yellow Swiss Post letter box on a wall or post", "where": "post offices, corners, village centres", "per100m": 0.3, "colors": ["#ffcc00", "#000000"], "size": [0.4, 0.3, 0.5], "priority": 1 },
+    { "id": "fountain", "desc": "stone or cast-iron fountain with a trough, a column and running drinking water (observed: on most squares and many corners)", "where": "squares, street corners, villages", "per100m": 0.2, "colors": ["#8a8a84", "#3e4a3e"], "size": [2.5, 1, 1.8], "priority": 1 },
+    { "id": "pharmacy_sign", "desc": "lit green cross projecting from the facade", "where": "pharmacies", "per100m": 0.1, "colors": ["#00a651", "#ffffff"], "size": [0.6, 0.1, 0.6], "priority": 2 },
+    { "id": "flag_pole", "desc": "Swiss flag (square, red with a white cross) and canton flags on poles, balconies and windows", "where": "houses, squares, hotels", "per100m": 0.5, "colors": ["#da291c", "#ffffff"], "size": [0.1, 0.1, 6], "priority": 1 },
+    { "id": "bus_stop_pole", "desc": "stop sign on a pole with timetable; yellow marking on the road", "where": "bus routes, PostAuto stops in villages", "per100m": 0.2, "colors": ["#ffcc00", "#9a9a9a"], "size": [0.5, 0.1, 2.6], "priority": 2 },
+    { "id": "bin", "desc": "green dog-waste bag dispenser with a small bin on a post (Robidog type, observed), plus grey litter bins", "where": "residential streets, park edges", "per100m": 1, "colors": ["#2e7d32", "#6d6d6d"], "size": [0.3, 0.3, 1.4], "priority": 2 },
+    { "id": "recycling_container", "desc": "collection point with metal containers for glass by colour, aluminium and tins", "where": "near supermarkets, village edges", "per100m": 0.1, "colors": ["#2f7d32", "#7b4a2a", "#ffffff"], "size": [1.5, 1.5, 1.7], "priority": 3 },
+    { "id": "tram_pole", "desc": "tram catenary masts in Zurich, Basel, Bern, Geneva", "where": "tram streets", "per100m": 3, "colors": ["#5e6266"], "size": [0.3, 0.3, 8], "priority": 2 },
+    { "id": "hiking_signpost", "desc": "yellow pointed blades with black text and walking times, white location plate with name and altitude; Bergwanderweg tips white-red-white", "where": "village edges, stations, path junctions", "per100m": 0.05, "colors": ["#f9d300", "#000000", "#ffffff", "#da291c"], "size": [0.6, 0.15, 2.5], "priority": 1 },
+    { "id": "trail_marker", "desc": "yellow rhombus marks; white-red-white and white-blue-white stripes on mountain trails", "where": "paths", "per100m": 2, "colors": ["#f9d300", "#ffffff", "#da291c", "#1f5fa8"], "size": [0.15, 0.01, 0.1], "priority": 3 },
+    { "id": "shrine", "desc": "wayside crosses and small chapels in Catholic areas (central Switzerland, Valais, Ticino)", "where": "villages, passes", "per100m": 0.03, "colors": ["#6b4a2b", "#f2efe8"], "size": [0.8, 0.4, 2.8], "priority": 3 },
+    { "id": "bench", "desc": "wooden bench at viewpoints and lakesides", "where": "lakes, viewpoints", "per100m": 0.3, "colors": ["#6b4428"], "size": [1.8, 0.5, 0.8], "priority": 3 }
+  ],
+  "vehicles": {
+    "taxi": "no national colour; any car with a 'TAXI' roof sign",
+    "bus": "yellow PostAuto coaches (three-tone horn on mountain routes); city buses and trams in city colours (Zurich blue-white, Basel green, Bern red: observed)",
+    "twoWheelers": 0.1,
+    "iconic": ["yellow PostAuto", "red SBB trains", "rack railways and cable cars", "Zurich blue tram", "small Alpine transporters and tractors"],
+    "plate": "white with black characters, no EU band: canton code + up to 6 digits 'ZH 123456'; front 300x80 mm without shields; rear 500x110 or 300x160 mm with Swiss shield and canton shield"
+  },
+  "lively": [
+    { "id": "flower_boxes", "desc": "geranium window boxes on chalets and town houses", "where": "villages, old towns", "per100m": 4 },
+    { "id": "cafe_tables", "desc": "terraces on squares and lakesides; grotto tables under chestnuts in Ticino", "where": "squares, lakes", "per100m": 1.5 },
+    { "id": "parked_bikes", "desc": "bikes and e-bikes at stations and schools", "where": "stations, towns on the plateau", "per100m": 2 },
+    { "id": "bunting", "desc": "Swiss and canton flags hung out, many on 1 August", "where": "houses, squares", "per100m": 1 }
+  ],
+  "groundFloor": { "shutters": 0.5, "awnings": 0.2, "grilles": 0.0, "notes": "Wooden shutters (green, grey, red-white in places) on most homes; arcades (Lauben) in Bern, Thun; tidy plastered facades; Ticino ochre/pink render and stone; Engadin sgraffito." },
+  "palette": ["#da291c", "#ffffff", "#1d3d8f", "#f9d300", "#ffd200", "#efe8d8", "#3b6b3a", "#5b5f63"],
+  "flag": ["#da291c", "#ffffff"],
+  "sources": [
+    "https://de.wikipedia.org/wiki/Stra%C3%9Fennamensschild",
+    "https://de.wikipedia.org/wiki/Ortstafel",
+    "https://de.wikipedia.org/wiki/Biel/Bienne",
+    "https://en.wikipedia.org/wiki/Road_signs_in_Switzerland",
+    "https://en.wikipedia.org/wiki/Comparison_of_European_road_signs",
+    "https://www.astra.admin.ch/dam/astra/de/dokumente/abteilung_strassenverkehrallgemein/verkehrsregeln/vzv_vku_vrv_ssv_2025/signalisationsverordnung_ssv.pdf.download.pdf/Signalisationsverordnung_SSV.pdf",
+    "https://de.wikipedia.org/wiki/Fussg%C3%A4ngerstreifen",
+    "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Switzerland",
+    "https://en.wikipedia.org/wiki/PostBus_Switzerland",
+    "https://www.schweizer-wanderwege.ch/de/wissen/signalisation/der-wegweiser-erklaert"
+  ]
+}

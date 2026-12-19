@@ -1,0 +1,740 @@
+{
+ "v": 1,
+ "iso2": "DZ",
+ "name": "Algeria",
+ "languages": [
+  {
+   "code": "ar",
+   "name": "Arabic",
+   "script": "Arab",
+   "dir": "rtl",
+   "role": "primary"
+  },
+  {
+   "code": "ber",
+   "name": "Tamazight (Kabyle and others)",
+   "script": "Tfng",
+   "dir": "ltr",
+   "role": "co-official"
+  },
+  {
+   "code": "fr",
+   "name": "French",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "secondary"
+  },
+  {
+   "code": "kab",
+   "name": "Kabyle (Latin)",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "secondary"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Kabylie (Tizi Ouzou, Béjaïa, Bouira)",
+   "bbox": [
+    3.4,
+    36.2,
+    5.4,
+    36.95
+   ],
+   "languages": [
+    "ar",
+    "ber",
+    "kab",
+    "fr"
+   ],
+   "bilingual": "stacked",
+   "notes": "town halls, university and road signs trilingual: Arabic, Tifinagh, French; Latin-script Kabyle ('Tasdawit', 'Taɣiwant'); yellow Amazigh flags (blue-green-yellow with red ⵣ)"
+  },
+  {
+   "name": "Aurès (Batna, Khenchela)",
+   "bbox": [
+    5.8,
+    34.8,
+    7.2,
+    35.7
+   ],
+   "languages": [
+    "ar",
+    "ber",
+    "fr"
+   ],
+   "bilingual": "stacked",
+   "notes": "Chaoui Berber; Tifinagh on some public signs"
+  },
+  {
+   "name": "M'zab valley (Ghardaïa)",
+   "bbox": [
+    3.5,
+    32.3,
+    3.9,
+    32.6
+   ],
+   "languages": [
+    "ar",
+    "ber",
+    "fr"
+   ],
+   "bilingual": "stacked",
+   "notes": "cubic houses in ochre, blue and pink; Mozabite white-robed men"
+  },
+  {
+   "name": "Algiers centre",
+   "bbox": [
+    3,
+    36.72,
+    3.1,
+    36.8
+   ],
+   "languages": [
+    "ar",
+    "fr"
+   ],
+   "bilingual": "stacked",
+   "notes": "white Haussmann blocks with blue shutters; taxis in ordinary colours with roof lightbox and door circle"
+  }
+ ],
+ "bilingual": "stacked",
+ "numerals": "western",
+ "streetSign": {
+  "bg": "#1f4e9c",
+  "fg": "#ffffff",
+  "border": "#ffffff",
+  "shape": "rect",
+  "mount": "wall",
+  "pattern": "{prefix} {name}",
+  "prefixes": [
+   "شارع",
+   "ساحة",
+   "حي",
+   "طريق",
+   "Rue",
+   "Boulevard",
+   "Avenue",
+   "Place",
+   "Cité",
+   "Route"
+  ],
+  "suffixes": [],
+  "size": [
+   0.6,
+   0.3
+  ],
+  "notes": "Wall plates, often blue with white text (French model), Arabic on top, French below. Martyr names: 'شارع الشهيد ... / Rue du Martyr ...'. Housing estates named by flat count ('Cité 1000 Logements'). No national standard found.",
+  "houseNumber": {
+   "bg": "#1f4e9c",
+   "fg": "#ffffff",
+   "shape": "rect"
+  }
+ },
+ "traffic": {
+  "convention": "vienna",
+  "warning": "triangle",
+  "speedUnit": "kmh",
+  "drivingSide": "right",
+  "centreLine": "white",
+  "crosswalk": "zebra",
+  "stop": "قف",
+  "stopSecond": "STOP",
+  "notes": "Red octagon 'قف' + 'STOP'. Arabic over French on direction signs, Tifinagh added in Kabylie. Many speed bumps (dos d'âne) and police/gendarmerie checkpoints."
+ },
+ "shops": {
+  "density": 0.6,
+  "styles": [
+   "lightbox",
+   "painted board",
+   "roll-down shutter shop"
+  ],
+  "blade": 0.15,
+  "neon": 0.1,
+  "colors": [
+   "#006633",
+   "#d21034",
+   "#ffffff",
+   "#1f4e9c",
+   "#f2c300"
+  ]
+ },
+ "vocab": {
+  "pharmacy": [
+   "صيدلية",
+   "Pharmacie"
+  ],
+  "bakery": [
+   "مخبزة",
+   "Boulangerie"
+  ],
+  "butcher": [
+   "قصابة",
+   "جزار",
+   "Boucherie"
+  ],
+  "restaurant": [
+   "مطعم",
+   "Restaurant"
+  ],
+  "cafe": [
+   "مقهى",
+   "كافيه",
+   "Café"
+  ],
+  "bar": [],
+  "supermarket": [
+   "سوبر ماركت",
+   "Supermarché"
+  ],
+  "convenience": [
+   "مواد غذائية",
+   "Alimentation Générale"
+  ],
+  "hotel": [
+   "فندق",
+   "Hôtel"
+  ],
+  "bank": [
+   "بنك",
+   "مصرف",
+   "Banque"
+  ],
+  "atm": [
+   "صراف آلي",
+   "Guichet automatique"
+  ],
+  "post": [
+   "بريد",
+   "Poste"
+  ],
+  "police": [
+   "الأمن الوطني",
+   "شرطة",
+   "Sûreté Nationale"
+  ],
+  "hospital": [
+   "مستشفى",
+   "Hôpital"
+  ],
+  "school": [
+   "مدرسة",
+   "École"
+  ],
+  "toilet": [
+   "مراحيض",
+   "Toilettes"
+  ],
+  "exit": [
+   "خروج",
+   "مخرج",
+   "Sortie"
+  ],
+  "entrance": [
+   "دخول",
+   "مدخل",
+   "Entrée"
+  ],
+  "open": [
+   "مفتوح",
+   "Ouvert"
+  ],
+  "closed": [
+   "مغلق",
+   "Fermé"
+  ],
+  "parking": [
+   "موقف سيارات",
+   "Parking"
+  ],
+  "taxi": [
+   "طاكسي",
+   "Taxi"
+  ],
+  "bus_stop": [
+   "موقف الحافلات",
+   "Arrêt de bus"
+  ],
+  "metro": [
+   "مترو",
+   "Métro",
+   "Tramway"
+  ],
+  "station": [
+   "محطة",
+   "Gare"
+  ],
+  "market": [
+   "سوق",
+   "Marché"
+  ],
+  "barber": [
+   "حلاق",
+   "صالون حلاقة",
+   "Coiffeur"
+  ],
+  "hairdresser": [
+   "صالون تجميل",
+   "كوافير",
+   "Coiffure Dames"
+  ],
+  "clothes": [
+   "ملابس",
+   "ألبسة",
+   "Prêt-à-porter"
+  ],
+  "shoes": [
+   "أحذية",
+   "Chaussures"
+  ],
+  "kiosk": [
+   "كشك",
+   "Kiosque"
+  ],
+  "pub": [],
+  "fast_food": [
+   "فاست فود",
+   "بيتزيريا",
+   "Snack",
+   "Fast Food"
+  ],
+  "laundry": [
+   "مغسلة",
+   "دراي كلين",
+   "Pressing"
+  ],
+  "phone_shop": [
+   "موبايلات",
+   "هواتف",
+   "Téléphonie"
+  ],
+  "car_repair": [
+   "ميكانيك",
+   "فولكانيزاسيون",
+   "Mécanique",
+   "Vulcanisation"
+  ],
+  "fuel": [
+   "محطة وقود",
+   "Station-service"
+  ],
+  "mosque": [
+   "مسجد",
+   "جامع",
+   "Mosquée"
+  ],
+  "church": [
+   "كنيسة",
+   "Église"
+  ],
+  "temple": [
+   "معبد"
+  ],
+  "town_hall": [
+   "البلدية",
+   "المجلس الشعبي البلدي",
+   "APC",
+   "Mairie"
+  ],
+  "museum": [
+   "متحف",
+   "Musée"
+  ],
+  "no_parking": [
+   "ممنوع الوقوف",
+   "Stationnement interdit"
+  ],
+  "one_way": [
+   "اتجاه واحد",
+   "Sens interdit"
+  ],
+  "sale": [
+   "تخفيضات",
+   "عروض",
+   "Soldes"
+  ],
+  "for_rent": [
+   "للكراء",
+   "À louer"
+  ]
+ },
+ "vocabBerberLatin": {
+  "town_hall": [
+   "Taɣiwant"
+  ],
+  "university": [
+   "Tasdawit"
+  ],
+  "school": [
+   "Aɣerbaz"
+  ],
+  "welcome": [
+   "Ansuf yiswen"
+  ]
+ },
+ "translit": {
+  "pharmacy": [
+   "saydaliyya"
+  ],
+  "bakery": [
+   "makhbaza"
+  ],
+  "butcher": [
+   "qassaba"
+  ],
+  "restaurant": [
+   "mat'am"
+  ],
+  "cafe": [
+   "maqha",
+   "kafeh"
+  ],
+  "supermarket": [
+   "super market"
+  ],
+  "convenience": [
+   "mawad ghidha'iya"
+  ],
+  "hotel": [
+   "funduq"
+  ],
+  "bank": [
+   "bank",
+   "masraf"
+  ],
+  "atm": [
+   "sarraf ali"
+  ],
+  "post": [
+   "barid"
+  ],
+  "police": [
+   "al-amn al-watani"
+  ],
+  "hospital": [
+   "mustashfa"
+  ],
+  "school": [
+   "madrasa"
+  ],
+  "toilet": [
+   "dawrat miyah",
+   "hammamat"
+  ],
+  "exit": [
+   "khuruj",
+   "makhraj"
+  ],
+  "entrance": [
+   "dukhul",
+   "madkhal"
+  ],
+  "open": [
+   "maftuh"
+  ],
+  "closed": [
+   "mughlaq"
+  ],
+  "parking": [
+   "mawqif sayyarat"
+  ],
+  "taxi": [
+   "taksi"
+  ],
+  "bus_stop": [
+   "mawqif hafilat"
+  ],
+  "market": [
+   "suq"
+  ],
+  "barber": [
+   "hallaq",
+   "salun hilaqa"
+  ],
+  "kiosk": [
+   "kushk"
+  ],
+  "mosque": [
+   "masjid",
+   "jami'"
+  ],
+  "town_hall": [
+   "al-baladiyya"
+  ],
+  "museum": [
+   "mathaf"
+  ],
+  "no_parking": [
+   "mamnu' al-wuquf"
+  ],
+  "one_way": [
+   "ittijah wahid"
+  ],
+  "sale": [
+   "takhfidat",
+   "'urud"
+  ],
+  "for_rent": [
+   "lil-kira'"
+  ]
+ },
+ "shopNames": [
+  "صيدلية الشفاء",
+  "مخبزة الهناء",
+  "قصابة الإخوة",
+  "مواد غذائية النور",
+  "مقهى الأمير",
+  "بيتزيريا السلام",
+  "Pharmacie Echifa",
+  "Boulangerie El Hana",
+  "Alimentation Générale Ennour",
+  "Café El Emir",
+  "Pizzeria Essalam",
+  "Taxiphone El Djazair",
+  "Cosmétique Lina",
+  "Quincaillerie du Centre",
+  "Vulcanisation Karim",
+  "Lavage Auto Bab Ezzouar"
+ ],
+ "streetNames": [
+  "شارع ديدوش مراد",
+  "شارع العربي بن مهيدي",
+  "شارع حسيبة بن بوعلي",
+  "شارع العقيد عميروش",
+  "شارع أول نوفمبر",
+  "شارع 5 جويلية",
+  "شارع الأمير عبد القادر",
+  "شارع الشهداء",
+  "ساحة الشهداء",
+  "شارع الاستقلال",
+  "Rue Didouche Mourad",
+  "Rue Larbi Ben M'hidi",
+  "Boulevard Colonel Amirouche",
+  "Boulevard du 1er Novembre",
+  "Place des Martyrs",
+  "Cité 1000 Logements"
+ ],
+ "brandsGeneric": [
+  "green cross pharmacy neon",
+  "Algerian flags on every public building",
+  "orange-red butane bottles",
+  "martyrs' stele in the town square"
+ ],
+ "props": [
+  {
+   "id": "flag_pole",
+   "desc": "green-white Algerian flags with red crescent on every public building; bunting on 5 July and 1 November",
+   "where": "public buildings, roundabouts, lamp posts",
+   "per100m": 0.5,
+   "colors": [
+    "#006633",
+    "#ffffff",
+    "#d21034"
+   ],
+   "size": [
+    0.15,
+    0.15,
+    8
+   ],
+   "priority": 2
+  },
+  {
+   "id": "gas_cylinders",
+   "desc": "orange-red butane bottles stacked outside shops",
+   "where": "outside groceries, on balconies, on delivery carts",
+   "per100m": 0.8,
+   "colors": [
+    "#e0592a",
+    "#9a9a9a"
+   ],
+   "size": [
+    0.3,
+    0.3,
+    0.6
+   ],
+   "priority": 2
+  },
+  {
+   "id": "post_box",
+   "desc": "yellow boxes of the national post (photo-based)",
+   "where": "post offices",
+   "per100m": 0.1,
+   "colors": [
+    "#f7c600",
+    "#1f4e9c"
+   ],
+   "size": [
+    0.4,
+    0.3,
+    0.5
+   ],
+   "priority": 3
+  },
+  {
+   "id": "satellite_dish",
+   "desc": "white or grey dishes 0.6-1.2 m on roofs, balconies and facades, many per building",
+   "where": "roofs, balconies",
+   "per100m": 6,
+   "colors": [
+    "#e8e8e4",
+    "#9a9a96"
+   ],
+   "size": [
+    0.9,
+    0.4,
+    0.9
+   ],
+   "priority": 1
+  },
+  {
+   "id": "whitewashed_trunk",
+   "desc": "street tree or palm trunks painted white up to 1-1.5 m",
+   "where": "avenues, medians",
+   "per100m": 2,
+   "colors": [
+    "#f4f4f0"
+   ],
+   "size": [
+    0.4,
+    0.4,
+    1.3
+   ],
+   "priority": 3
+  },
+  {
+   "id": "speed_bump",
+   "desc": "asphalt hump, often painted yellow and black",
+   "where": "residential streets, near schools and mosques",
+   "per100m": 0.8,
+   "colors": [
+    "#f2c300",
+    "#111111"
+   ],
+   "size": [
+    4,
+    1.2,
+    0.12
+   ],
+   "priority": 3
+  },
+  {
+   "id": "memorial",
+   "desc": "martyrs' stele or monument with the names of the dead of the war of independence",
+   "where": "town squares",
+   "per100m": 0.05,
+   "colors": [
+    "#e8e4da",
+    "#006633"
+   ],
+   "size": [
+    2,
+    2,
+    4
+   ],
+   "priority": 2
+  },
+  {
+   "id": "pharmacy_sign",
+   "desc": "green cross neon, 'صيدلية / PHARMACIE'",
+   "where": "pharmacy fronts",
+   "per100m": 0.4,
+   "colors": [
+    "#00a651",
+    "#ffffff"
+   ],
+   "size": [
+    0.7,
+    0.15,
+    0.7
+   ],
+   "priority": 1
+  },
+  {
+   "id": "minaret_speaker",
+   "desc": "four-way horn loudspeakers on the minaret balcony or a pole by the mosque",
+   "where": "mosques",
+   "per100m": 0.2,
+   "colors": [
+    "#d8d8d0"
+   ],
+   "size": [
+    0.6,
+    0.6,
+    0.5
+   ],
+   "priority": 3
+  }
+ ],
+ "vehicles": {
+  "taxi": "#f5c400 yellow in many towns (yellow-green in some); Algiers: ordinary car colours with roof lightbox and a door circle with licence number and wilaya (older source)",
+  "bus": "ETUSA blue-white city buses (Algiers); trams in Algiers, Oran, Constantine",
+  "twoWheelers": 0.08,
+  "iconic": [
+   "Renault Symbol",
+   "Hyundai Accent",
+   "Peugeot 208/301",
+   "Chinese pickups",
+   "Algiers cable cars"
+  ],
+  "plate": "520 x 110 mm, front white and rear yellow, black characters, '02639-126-16' (serial - class+year - wilaya)"
+ },
+ "lively": [
+  {
+   "id": "cafe_tables",
+   "desc": "café chairs on pavements, men standing at walls",
+   "where": "centres",
+   "per100m": 2
+  },
+  {
+   "id": "street_animals",
+   "desc": "street cats on steps, bins and car bonnets",
+   "where": "everywhere",
+   "per100m": 1
+  },
+  {
+   "id": "graffiti",
+   "desc": "football club graffiti and painted slogans",
+   "where": "walls",
+   "per100m": 1
+  },
+  {
+   "id": "laundry_line",
+   "desc": "washing on balcony railings, roof terraces and lines across alleys",
+   "where": "balconies, roofs",
+   "per100m": 2
+  },
+  {
+   "id": "window_bars",
+   "desc": "iron grilles on lower windows, balconies closed in as cages",
+   "where": "residential blocks",
+   "per100m": 4
+  }
+ ],
+ "groundFloor": {
+  "shutters": 0.7,
+  "awnings": 0.2,
+  "grilles": 0.7,
+  "notes": "Algiers white Haussmann blocks with white/blue shutters and iron balconies; Casbah white cubes; new towns: big estates of ochre or salmon concrete blocks, unfinished houses with rebar, garage shops."
+ },
+ "palette": [
+  "#f3f2ee",
+  "#3a66a0",
+  "#d9a184",
+  "#d6be92",
+  "#006633",
+  "#d21034"
+ ],
+ "flag": [
+  "#006633",
+  "#ffffff",
+  "#d21034"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Algeria",
+  "https://en.wikipedia.org/wiki/Kabyle_language",
+  "https://en.wikipedia.org/wiki/Standard_Algerian_Berber",
+  "https://commons.wikimedia.org/wiki/File:Tizi_Ouzou_Tasdawit.jpg",
+  "https://www.tripadvisor.com/ShowTopic-g293718-i10125-k7014891-Taxis_in_Algiers-Algiers_Algiers_Province.html",
+  "https://en.wikipedia.org/wiki/Stop_sign"
+ ]
+}

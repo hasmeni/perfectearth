@@ -1,0 +1,472 @@
+{
+ "v": 1,
+ "iso2": "HN",
+ "name": "Honduras",
+ "languages": [
+  {
+   "code": "es",
+   "name": "Spanish",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "primary"
+  },
+  {
+   "code": "en",
+   "name": "English (Bay Islands)",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "secondary"
+  }
+ ],
+ "scripts": [
+  "Latn"
+ ],
+ "regions": [
+  {
+   "name": "Bay Islands",
+   "bbox": [
+    -86.65,
+    16.25,
+    -85.8,
+    16.55
+   ],
+   "languages": [
+    "en",
+    "es"
+   ],
+   "bilingual": "none",
+   "notes": "English-speaking Caribbean island look: wooden houses on stilts, docks, golf carts; see regions/caribbean.md."
+  },
+  {
+   "name": "Garífuna coast",
+   "bbox": [
+    -88.0,
+    15.7,
+    -84.5,
+    16.0
+   ],
+   "languages": [
+    "es",
+    "cab"
+   ],
+   "bilingual": "none",
+   "notes": "Garífuna villages with thatched and zinc houses on the beach."
+  }
+ ],
+ "bilingual": "none",
+ "numerals": "western",
+ "streetSign": {
+  "bg": "#ffffff",
+  "fg": "#1c1c1c",
+  "shape": "rect",
+  "mount": "plates on building corners at 2.5-3 m, often missing",
+  "pattern": "{prefix} {name}",
+  "prefixes": [
+   "Calle",
+   "Avenida",
+   "Av.",
+   "Bulevar",
+   "Pasaje"
+  ],
+  "suffixes": [],
+  "houseNumber": {
+   "bg": "#ffffff",
+   "fg": "#1c1c1c",
+   "shape": "rect",
+   "notes": "hand-painted on walls or small tiles; many houses unnumbered"
+  },
+  "notes": "Tegucigalpa and San Pedro Sula: few signs; San Pedro Sula numbered grid (Calle/Avenida + NO, SO, NE, SE quadrants)."
+ },
+ "traffic": {
+  "convention": "latam",
+  "stop": "ALTO",
+  "warning": "diamond",
+  "speedUnit": "kmh",
+  "drivingSide": "right",
+  "centreLine": "yellow",
+  "crosswalk": "zebra",
+  "notes": ""
+ },
+ "shops": {
+  "density": 0.6,
+  "styles": [
+   "hand-painted lettering on the wall",
+   "soft-drink/beer sponsored painted fascia",
+   "vinyl banner",
+   "lightbox in capitals"
+  ],
+  "blade": 0.1,
+  "neon": 0.03,
+  "colors": [
+   "#e4002b",
+   "#ffd100",
+   "#0055a5",
+   "#00843d",
+   "#ffffff"
+  ]
+ },
+ "vocab": {
+  "pharmacy": [
+   "Farmacia"
+  ],
+  "bakery": [
+   "Panadería"
+  ],
+  "butcher": [
+   "Carnicería"
+  ],
+  "restaurant": [
+   "Comedor",
+   "Restaurante"
+  ],
+  "cafe": [
+   "Café",
+   "Cafetería"
+  ],
+  "bar": [
+   "Bar",
+   "Cantina"
+  ],
+  "supermarket": [
+   "Supermercado"
+  ],
+  "convenience": [
+   "Pulpería"
+  ],
+  "hotel": [
+   "Hotel",
+   "Hospedaje"
+  ],
+  "bank": [
+   "Banco"
+  ],
+  "atm": [
+   "Cajero Automático",
+   "Cajero"
+  ],
+  "post": [
+   "Correos"
+  ],
+  "police": [
+   "Policía"
+  ],
+  "hospital": [
+   "Hospital",
+   "Urgencias"
+  ],
+  "school": [
+   "Escuela"
+  ],
+  "toilet": [
+   "Sanitarios",
+   "Baños"
+  ],
+  "exit": [
+   "Salida"
+  ],
+  "entrance": [
+   "Entrada"
+  ],
+  "open": [
+   "Abierto"
+  ],
+  "closed": [
+   "Cerrado"
+  ],
+  "parking": [
+   "Parqueo"
+  ],
+  "taxi": [
+   "Taxi"
+  ],
+  "bus_stop": [
+   "Parada"
+  ],
+  "station": [
+   "Estación",
+   "Terminal"
+  ],
+  "market": [
+   "Mercado"
+  ],
+  "barber": [
+   "Barbería"
+  ],
+  "hairdresser": [
+   "Salón de Belleza",
+   "Estética"
+  ],
+  "clothes": [
+   "Ropa",
+   "Boutique"
+  ],
+  "shoes": [
+   "Zapatería",
+   "Calzado"
+  ],
+  "kiosk": [
+   "Kiosco"
+  ],
+  "fast_food": [
+   "Baleadas",
+   "Pollo Frito"
+  ],
+  "laundry": [
+   "Lavandería"
+  ],
+  "phone_shop": [
+   "Celulares",
+   "Recargas"
+  ],
+  "car_repair": [
+   "Taller Mecánico",
+   "Llantera"
+  ],
+  "fuel": [
+   "Gasolinera"
+  ],
+  "church": [
+   "Iglesia",
+   "Parroquia"
+  ],
+  "temple": [
+   "Templo"
+  ],
+  "town_hall": [
+   "Alcaldía Municipal"
+  ],
+  "museum": [
+   "Museo"
+  ],
+  "no_parking": [
+   "NO ESTACIONARSE",
+   "PROHIBIDO ESTACIONARSE"
+  ],
+  "sale": [
+   "OFERTA",
+   "REBAJAS"
+  ],
+  "for_rent": [
+   "SE ALQUILA"
+  ]
+ },
+ "shopNames": [
+  "Pulpería La Bendición de Dios",
+  "Baleadas Doña Marta",
+  "Comedor Típico El Catracho",
+  "Farmacia San Jorge",
+  "Ferretería El Constructor",
+  "Barbería Estilo",
+  "Llantera El Gordo",
+  "Tienda La Económica",
+  "Panadería El Trigal",
+  "Cyber La Red"
+ ],
+ "streetNames": [
+  "Calle Real",
+  "Avenida Cervantes",
+  "Bulevar Morazán",
+  "Calle Principal",
+  "3a Avenida",
+  "8 Calle SO",
+  "Calle La Merced",
+  "Avenida La Paz"
+ ],
+ "brandsGeneric": [
+  "pulpería with barred counter and soft-drink sign",
+  "party-coloured poles (red-white Liberal, blue-white Nacional, red-black Libre)"
+ ],
+ "props": [
+  {
+   "id": "utility_pole",
+   "desc": "concrete utility pole with sagging cables, often painted in political-party colours at the base",
+   "where": "every 30-40 m",
+   "per100m": 3,
+   "colors": [
+    "#a8a59c",
+    "#1c1c1c"
+   ],
+   "size": [
+    0.3,
+    0.3,
+    10
+   ],
+   "priority": 1
+  },
+  {
+   "id": "rooftop_water_tank",
+   "desc": "black or blue polyethylene water tank on the roof",
+   "where": "roofs",
+   "per100m": 6,
+   "colors": [
+    "#1c1c1c",
+    "#1f5aa6"
+   ],
+   "size": [
+    1.1,
+    1.1,
+    1.2
+   ],
+   "priority": 2
+  },
+  {
+   "id": "church",
+   "desc": "whitewashed or pastel colonial church with bell towers on the parque central",
+   "where": "main plaza",
+   "per100m": 0,
+   "colors": [
+    "#f5efe0",
+    "#e8c36a"
+   ],
+   "size": [
+    18,
+    40,
+    22
+   ],
+   "priority": 1
+  },
+  {
+   "id": "bandstand",
+   "desc": "kiosko/glorieta in the parque central",
+   "where": "main plaza",
+   "per100m": 0,
+   "colors": [
+    "#ffffff",
+    "#2e6b3f"
+   ],
+   "size": [
+    7,
+    7,
+    6
+   ],
+   "priority": 2
+  },
+  {
+   "id": "speed_bump",
+   "desc": "concrete speed bump painted yellow-black",
+   "where": "town streets, village entrances",
+   "per100m": 0.8,
+   "colors": [
+    "#ffd100",
+    "#1c1c1c"
+   ],
+   "size": [
+    7,
+    1.2,
+    0.12
+   ],
+   "priority": 1
+  },
+  {
+   "id": "street_vendor_cart",
+   "desc": "fruit/ice-cream push cart with an umbrella; tricycle vendors",
+   "where": "parque central, corners",
+   "per100m": 1,
+   "colors": [
+    "#ffd100",
+    "#e4002b",
+    "#c0c0c0"
+   ],
+   "size": [
+    1.5,
+    0.8,
+    2.2
+   ],
+   "priority": 2
+  },
+  {
+   "id": "gate_grille",
+   "desc": "iron grilles on every window and steel gates on doorways",
+   "where": "house fronts",
+   "per100m": 8,
+   "colors": [
+    "#1c1c1c",
+    "#2e6b3f"
+   ],
+   "size": [
+    1.2,
+    0.05,
+    1.4
+   ],
+   "priority": 1
+  },
+  {
+   "id": "mototaxi",
+   "desc": "three-wheel mototaxi in red or white with a canopy",
+   "where": "towns",
+   "per100m": 1,
+   "colors": [
+    "#c8102e",
+    "#ffffff"
+   ],
+   "size": [
+    1.3,
+    2.7,
+    1.8
+   ],
+   "priority": 2
+  }
+ ],
+ "vehicles": {
+  "taxi": "white or coloured sedans with \"TAXI\" and number painted on the door (unverified detail)",
+  "bus": "repainted ex-US school buses and microbuses (\"rapiditos\")",
+  "twoWheelers": 0.2,
+  "iconic": [
+   "chicken bus",
+   "mototaxi",
+   "pickup"
+  ],
+  "plate": "unverified"
+ },
+ "lively": [
+  {
+   "id": "plastic_chairs",
+   "desc": "plastic chairs outside corner shops",
+   "where": "sidewalks",
+   "per100m": 2
+  },
+  {
+   "id": "street_dog",
+   "desc": "street dogs",
+   "where": "everywhere",
+   "per100m": 1
+  },
+  {
+   "id": "laundry_line",
+   "desc": "laundry on lines in yards and on roofs",
+   "where": "residential",
+   "per100m": 3
+  },
+  {
+   "id": "murals",
+   "desc": "political paint on walls and kerbs, religious murals",
+   "where": "walls",
+   "per100m": 0.5
+  }
+ ],
+ "groundFloor": {
+  "shutters": 0.6,
+  "awnings": 0.1,
+  "grilles": 0.8,
+  "notes": "Block houses with grilled porches, tile or zinc roofs; colonial cores in Comayagua and Gracias with white walls and red tiles."
+ },
+ "palette": [
+  "#00bce4",
+  "#ffffff",
+  "#e8c36a",
+  "#b0503a",
+  "#7a7a7a"
+ ],
+ "flag": [
+  "#00bce4",
+  "#ffffff"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Stop_sign",
+  "https://hablarydecir.com/alto-pare-o-stop/",
+  "https://www.sieca.int/",
+  "https://en.wikipedia.org/wiki/Pulper%C3%ADa",
+  "https://en.wikipedia.org/wiki/Baleada",
+  "https://en.wikipedia.org/wiki/Bay_Islands_Department"
+ ]
+}

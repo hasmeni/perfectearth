@@ -1,0 +1,752 @@
+{
+ "v": 1,
+ "iso2": "NG",
+ "name": "Nigeria",
+ "languages": [
+  {
+   "code": "en",
+   "name": "English",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "primary"
+  },
+  {
+   "code": "pcm",
+   "name": "Nigerian Pidgin",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "secondary",
+   "notes": "hand-painted slogans and vehicle mottos"
+  },
+  {
+   "code": "yo",
+   "name": "Yoruba",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "secondary",
+   "notes": "south-west names and phrases; ẹ ọ ṣ, tone marks often dropped"
+  },
+  {
+   "code": "ig",
+   "name": "Igbo",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "secondary",
+   "notes": "south-east names; ị ọ ụ ṅ"
+  },
+  {
+   "code": "ha",
+   "name": "Hausa",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "secondary",
+   "notes": "north: many shop boards; ɓ ɗ ƙ ƴ"
+  },
+  {
+   "code": "ar",
+   "name": "Arabic",
+   "script": "Arab",
+   "dir": "rtl",
+   "role": "secondary",
+   "notes": "north only: mosques, Islamiyya schools; Hausa Ajami on emirs' houses, city gates, some old-Kano house plates"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Lagos and the Yoruba south-west",
+   "bbox": [
+    2.7,
+    6.3,
+    5.5,
+    9.0
+   ],
+   "languages": [
+    "en",
+    "yo",
+    "pcm"
+   ],
+   "bilingual": "none",
+   "notes": "Lagos: all commercial vehicles yellow with black stripes (danfo, taxis, keke); BRT blue; pedestrian bridges over expressways; Yoruba names on shops (Iya ..., Oluwa ...)",
+   "shopNames": [
+    "Iya Basira Buka",
+    "Oluwaseun Ventures",
+    "Ayo Barbing Salon",
+    "Ire Oluwa Provision Store",
+    "Mama Bisi Kitchen"
+   ]
+  },
+  {
+   "name": "Igbo south-east (Enugu, Onitsha, Aba, Owerri)",
+   "bbox": [
+    6.6,
+    4.8,
+    8.2,
+    7.1
+   ],
+   "languages": [
+    "en",
+    "ig"
+   ],
+   "bilingual": "none",
+   "notes": "huge spare-parts, textile and electronics markets; '& Sons' and 'Brothers' shop names",
+   "shopNames": [
+    "Chukwudi & Sons Spare Parts",
+    "Chinonso Electronics",
+    "Ifeanyi Brothers Enterprises",
+    "Mama Nkechi Kitchen",
+    "Obinna Motors"
+   ]
+  },
+  {
+   "name": "Hausa north (Kano, Kaduna, Katsina, Sokoto, Zaria)",
+   "bbox": [
+    3.5,
+    10.0,
+    10.0,
+    13.9
+   ],
+   "languages": [
+    "en",
+    "ha",
+    "ar"
+   ],
+   "bilingual": "none",
+   "notes": "Hausa in Latin script on many shop boards; Arabic on mosques; Ajami only on emirs' houses, gates and some old-Kano plates (district name in Ajami and Latin). Keke 'Adaidaita Sau' tricycles mostly yellow, some green; Sahel fabric (see sahel_markets.md); red mud walls in old Kano and Zaria",
+   "vocab": {
+    "pharmacy": [
+     "Kantin Magani",
+     "Chemist"
+    ],
+    "restaurant": [
+     "Gidan Abinci"
+    ],
+    "mosque": [
+     "Masallaci",
+     "مسجد"
+    ],
+    "school": [
+     "Makaranta",
+     "Islamiyya"
+    ],
+    "market": [
+     "Kasuwa"
+    ],
+    "hospital": [
+     "Asibiti"
+    ],
+    "tea": [
+     "Mai Shayi"
+    ]
+   },
+   "shopNames": [
+    "Kantin Magani Alhaji Musa",
+    "Mai Shayi Bashir",
+    "Gidan Abinci Mallam Sani",
+    "Bismillah Provision Store",
+    "Alhamdulillah Ventures",
+    "Masha Allah Textiles"
+   ]
+  },
+  {
+   "name": "Abuja (FCT)",
+   "bbox": [
+    7.0,
+    8.8,
+    7.6,
+    9.3
+   ],
+   "languages": [
+    "en"
+   ],
+   "bilingual": "none",
+   "notes": "planned city: wide avenues, green-and-white taxis (roof colour shows the operator), green or white tricycles, fewer hawkers in the centre"
+  },
+  {
+   "name": "Borno (Maiduguri)",
+   "bbox": [
+    11.5,
+    10.5,
+    14.7,
+    13.7
+   ],
+   "languages": [
+    "en",
+    "ha",
+    "ar"
+   ],
+   "bilingual": "none",
+   "notes": "Kanuri country, military checkpoints, Sahel fabric"
+  }
+ ],
+ "bilingual": "none",
+ "numerals": "western",
+ "streetSign": {
+  "shape": "rect",
+  "mount": "pole",
+  "pattern": "{name} {suffix}",
+  "prefixes": [],
+  "suffixes": [
+   "Street",
+   "Road",
+   "Avenue",
+   "Close",
+   "Crescent",
+   "Way",
+   "Lane",
+   "Drive"
+  ],
+  "notes": "Plates exist in Lagos (LASAA uniform signs), Abuja and estates, on one post at the corner; colours not documented, so left out. Most streets have no plate; navigation by bus stops and landmarks.",
+  "houseNumber": {
+   "shape": "painted",
+   "notes": "'No. 12' painted on gate or wall; walls also carry 'THIS HOUSE IS NOT FOR SALE' and 'POST NO BILL'"
+  }
+ },
+ "traffic": {
+  "convention": "vienna",
+  "stop": "STOP",
+  "warning": "triangle",
+  "speedUnit": "kmh",
+  "drivingSide": "right",
+  "centreLine": "mixed",
+  "crosswalk": "zebra",
+  "notes": "Right-hand traffic since 1972. Prohibitory discs red ring on white or yellow field (FRSC). Centre lines: white dashed and yellow both described in guides. Kerbs at medians often black-yellow or black-white. Traffic wardens at junctions, pedestrian bridges on Lagos expressways, speed bumps everywhere."
+ },
+ "shops": {
+  "density": 0.8,
+  "styles": [
+   "vinyl flex banner",
+   "painted fascia board",
+   "painted wall",
+   "container shop",
+   "umbrella table"
+  ],
+  "blade": 0.05,
+  "neon": 0.02,
+  "colors": [
+   "#ffffff",
+   "#f7c600",
+   "#008751",
+   "#e40000",
+   "#1f4e9c",
+   "#111111"
+  ],
+  "notes": "Full-colour printed vinyl banners with photos are the most common modern sign; hand-painted boards for small trades; names = religious phrase + trade + Ventures/Enterprises/Nig. Ltd."
+ },
+ "vocab": {
+  "pharmacy": [
+   "Chemist",
+   "Pharmacy",
+   "Patent Medicine Store"
+  ],
+  "bakery": [
+   "Bakery"
+  ],
+  "butcher": [
+   "Meat Shop"
+  ],
+  "restaurant": [
+   "Restaurant",
+   "Buka",
+   "Mama Put",
+   "Eatery"
+  ],
+  "cafe": [
+   "Eatery"
+  ],
+  "bar": [
+   "Beer Parlour",
+   "Bar",
+   "Lounge"
+  ],
+  "supermarket": [
+   "Supermarket"
+  ],
+  "convenience": [
+   "Provision Store",
+   "Mini Mart"
+  ],
+  "hotel": [
+   "Hotel",
+   "Guest House"
+  ],
+  "bank": [
+   "Bank"
+  ],
+  "atm": [
+   "ATM",
+   "POS"
+  ],
+  "post": [
+   "NIPOST",
+   "Post Office"
+  ],
+  "police": [
+   "Police",
+   "Police Station"
+  ],
+  "hospital": [
+   "Hospital",
+   "Clinic",
+   "Medical Centre"
+  ],
+  "school": [
+   "Nursery & Primary School",
+   "Secondary School",
+   "College"
+  ],
+  "toilet": [
+   "Toilet",
+   "Public Toilet"
+  ],
+  "exit": [
+   "Exit"
+  ],
+  "entrance": [
+   "Entrance"
+  ],
+  "open": [
+   "Open"
+  ],
+  "closed": [
+   "Closed"
+  ],
+  "parking": [
+   "Car Park",
+   "Parking"
+  ],
+  "taxi": [
+   "Taxi"
+  ],
+  "bus_stop": [
+   "Bus Stop"
+  ],
+  "metro": [
+   "Rail"
+  ],
+  "station": [
+   "Station",
+   "Motor Park"
+  ],
+  "market": [
+   "Market"
+  ],
+  "barber": [
+   "Barbing Salon"
+  ],
+  "hairdresser": [
+   "Hair Salon",
+   "Unisex Salon"
+  ],
+  "clothes": [
+   "Fashion Designer",
+   "Boutique"
+  ],
+  "shoes": [
+   "Shoes & Bags"
+  ],
+  "kiosk": [
+   "Kiosk"
+  ],
+  "pub": [
+   "Beer Parlour"
+  ],
+  "fast_food": [
+   "Eatery",
+   "Suya Spot"
+  ],
+  "laundry": [
+   "Dry Cleaner",
+   "Laundry"
+  ],
+  "phone_shop": [
+   "Phone Accessories",
+   "Recharge Card Sold Here"
+  ],
+  "car_repair": [
+   "Mechanic Workshop",
+   "Vulcanizer",
+   "Spare Parts"
+  ],
+  "fuel": [
+   "Filling Station"
+  ],
+  "mosque": [
+   "Mosque",
+   "Central Mosque"
+  ],
+  "church": [
+   "Church",
+   "Ministry",
+   "Chapel"
+  ],
+  "temple": [],
+  "town_hall": [
+   "Local Government Secretariat"
+  ],
+  "museum": [
+   "Museum"
+  ],
+  "no_parking": [
+   "No Parking"
+  ],
+  "one_way": [
+   "One Way"
+  ],
+  "sale": [
+   "Sale",
+   "For Sale"
+  ],
+  "for_rent": [
+   "To Let"
+  ]
+ },
+ "shopNames": [
+  "God's Grace Ventures",
+  "Divine Favour Enterprises",
+  "Blessed Assurance Nig. Ltd",
+  "Jesus Is Lord Provision Store",
+  "Mama Nkechi Kitchen",
+  "Iya Basira Buka",
+  "Mercy Barbing Salon",
+  "Grace Patent Medicine Store",
+  "Emmanuel Business Centre",
+  "No Weapon Fashion Designer",
+  "Chukwudi & Sons Spare Parts",
+  "Alhamdulillah Ventures",
+  "Bismillah Provision Store",
+  "Peace Vulcanizer",
+  "Favour Phone Accessories",
+  "Success Suya Spot",
+  "God Is Good Beer Parlour",
+  "Faith Pure Water",
+  "Victory Supermarket",
+  "Royal Guest House"
+ ],
+ "streetNames": [
+  "Allen Avenue",
+  "Awolowo Road",
+  "Adeola Odeku Street",
+  "Herbert Macaulay Way",
+  "Ikorodu Road",
+  "Broad Street",
+  "Church Street",
+  "Market Road",
+  "Station Road",
+  "Hospital Road",
+  "School Road",
+  "Old Airport Road",
+  "Ahmadu Bello Way",
+  "Aminu Kano Crescent",
+  "Okpara Avenue",
+  "Zik Avenue",
+  "Murtala Muhammed Way",
+  "Olusegun Close",
+  "Nnamdi Azikiwe Street",
+  "Unity Close",
+  "1st Avenue",
+  "Palace Road",
+  "Mosque Road",
+  "Ojuelegba Road"
+ ],
+ "brandsGeneric": [
+  "yellow danfo with black stripes",
+  "yellow keke tricycle",
+  "POS umbrella table",
+  "operator-coloured umbrella (yellow, green, red)",
+  "green cross chemist board",
+  "full-colour church crusade banner",
+  "'THIS HOUSE IS NOT FOR SALE' wall paint",
+  "state slogan licence plate"
+ ],
+ "props": [
+  {
+   "id": "generator",
+   "desc": "small petrol generator (red, yellow or green frame) at nearly every shop door, cables trailing; big caged diesel sets at banks and hotels",
+   "where": "shop fronts, behind fences",
+   "per100m": 4,
+   "colors": [
+    "#c8102e",
+    "#f2c200",
+    "#2f8a3a",
+    "#333333"
+   ],
+   "size": [
+    0.6,
+    0.45,
+    0.5
+   ],
+   "priority": 1
+  },
+  {
+   "id": "water_tank",
+   "desc": "black or blue plastic water tank on a steel or concrete stand above the gate or on the roof",
+   "where": "houses and compounds",
+   "per100m": 3,
+   "colors": [
+    "#1a1a1a",
+    "#1f5aa6"
+   ],
+   "size": [
+    1.2,
+    1.2,
+    1.5
+   ],
+   "priority": 1
+  },
+  {
+   "id": "umbrella_stall",
+   "desc": "POS / recharge-card table with a plastic chair under a big umbrella in operator colours",
+   "where": "junctions, bus stops, market edges",
+   "per100m": 3,
+   "colors": [
+    "#ffcc00",
+    "#2f8a3a",
+    "#e40000"
+   ],
+   "size": [
+    2.0,
+    2.0,
+    2.2
+   ],
+   "priority": 1
+  },
+  {
+   "id": "wire_tangle",
+   "desc": "concrete poles with sagging cable bundles and pole-top transformers",
+   "where": "all streets",
+   "per100m": 3,
+   "colors": [
+    "#8f8f8a",
+    "#1a1a1a"
+   ],
+   "size": [
+    0.3,
+    0.3,
+    9
+   ],
+   "priority": 1
+  },
+  {
+   "id": "kerb_paint",
+   "desc": "black and yellow (or black and white) painted kerbs on medians and roundabouts",
+   "where": "main roads",
+   "per100m": 1,
+   "colors": [
+    "#111111",
+    "#f7c600",
+    "#ffffff"
+   ],
+   "size": [
+    1.0,
+    0.2,
+    0.25
+   ],
+   "priority": 2
+  },
+  {
+   "id": "street_vendor_cart",
+   "desc": "wooden suya grill table with a glass case and kerosene lamp, or a wheelbarrow of oranges and plantain",
+   "where": "street corners, at night",
+   "per100m": 1,
+   "colors": [
+    "#6b4a2b",
+    "#c0c0c0"
+   ],
+   "size": [
+    1.2,
+    0.7,
+    1.2
+   ],
+   "priority": 2
+  },
+  {
+   "id": "water_sachet_seller",
+   "desc": "hawker with a basin of 'pure water' sachets on the head, or a cool box",
+   "where": "traffic, bus stops",
+   "per100m": 2,
+   "colors": [
+    "#1f5aa6",
+    "#ffffff"
+   ],
+   "size": [
+    0.6,
+    0.6,
+    0.3
+   ],
+   "priority": 2
+  },
+  {
+   "id": "container_shop",
+   "desc": "20 ft container painted in an operator's or a drinks brand's colours, used as shop or office",
+   "where": "roadsides, estates",
+   "per100m": 0.5,
+   "colors": [
+    "#ffcc00",
+    "#2f8a3a",
+    "#e40000"
+   ],
+   "size": [
+    6,
+    2.4,
+    2.6
+   ],
+   "priority": 2
+  },
+  {
+   "id": "billboard",
+   "desc": "large steel roadside billboard, church crusades, politicians, telecoms, many faded",
+   "where": "expressways, junctions",
+   "per100m": 0.4,
+   "colors": [
+    "#ffffff",
+    "#e40000"
+   ],
+   "size": [
+    12,
+    0.5,
+    8
+   ],
+   "priority": 2
+  },
+  {
+   "id": "speed_bump",
+   "desc": "unpainted asphalt hump, sometimes yellow-black",
+   "where": "side streets, schools, estates",
+   "per100m": 0.5,
+   "colors": [
+    "#333333",
+    "#f7c600"
+   ],
+   "size": [
+    6,
+    1.5,
+    0.15
+   ],
+   "priority": 3
+  },
+  {
+   "id": "security_booth",
+   "desc": "small concrete or metal gatehouse at estate gates with a barrier pole",
+   "where": "residential estates",
+   "per100m": 0.2,
+   "colors": [
+    "#e9e4da",
+    "#c8102e"
+   ],
+   "size": [
+    1.5,
+    1.5,
+    2.5
+   ],
+   "priority": 3
+  },
+  {
+   "id": "minaret_speaker",
+   "desc": "loudspeakers on the minaret of a green-and-white painted mosque",
+   "where": "north, every neighbourhood; mixed areas in the south",
+   "per100m": 0.1,
+   "colors": [
+    "#2f8a3a",
+    "#ffffff"
+   ],
+   "size": [
+    3,
+    3,
+    12
+   ],
+   "priority": 3
+  }
+ ],
+ "vehicles": {
+  "taxi": "Lagos #f7c600 yellow with black stripes (law 2018, also danfo and keke); Abuja green with white stripes, roof colour by operator; other states own colours",
+  "bus": "Lagos danfo minibuses yellow with black stripes; two-door mass-transit buses red; BRT blue",
+  "twoWheelers": 0.35,
+  "iconic": [
+   "yellow danfo (Toyota Hiace, older VW T3)",
+   "keke tricycle (yellow in Lagos and Kano, green in Abuja)",
+   "okada motorbike taxis",
+   "BRT blue buses",
+   "Peugeot 504/505 and Toyota Corolla",
+   "trucks with painted mottos"
+  ],
+  "plate": "US size 300 x 152 mm, white with outline map, state name and slogan on top ('LAGOS - CENTRE OF EXCELLENCE'), 'FEDERAL REPUBLIC OF NIGERIA' below, 'ABC-123DE'; private blue letters, commercial red, government green"
+ },
+ "lively": [
+  {
+   "id": "hand_painted_signs",
+   "desc": "painted boards for barbers (hairstyle grids), vulcanizers, chemists; walls with 'THIS HOUSE IS NOT FOR SALE'",
+   "where": "every street",
+   "per100m": 4
+  },
+  {
+   "id": "head_porters",
+   "desc": "hawkers with basins of water sachets, bread, fruit, walking between cars",
+   "where": "main roads, bus stops",
+   "per100m": 4
+  },
+  {
+   "id": "plastic_chairs",
+   "desc": "white or red plastic chairs and beer crates outside beer parlours and bukas",
+   "where": "side streets, evenings",
+   "per100m": 3
+  },
+  {
+   "id": "posters",
+   "desc": "election posters, church crusade posters and banners, 'POST NO BILL' painted under them",
+   "where": "walls, poles",
+   "per100m": 3
+  },
+  {
+   "id": "parked_scooters",
+   "desc": "okada motorbikes and kekes waiting at a junction rank",
+   "where": "junctions, market gates",
+   "per100m": 3
+  },
+  {
+   "id": "market_crowd",
+   "desc": "dense stalls under umbrellas and tarps spilling onto the road (Balogun, Onitsha, Kurmi)",
+   "where": "markets",
+   "per100m": 10
+  },
+  {
+   "id": "street_animals",
+   "desc": "goats in residential streets; in the north goats, sheep, donkeys, some horses",
+   "where": "residential streets",
+   "per100m": 1
+  }
+ ],
+ "groundFloor": {
+  "shutters": 0.5,
+  "awnings": 0.3,
+  "grilles": 0.6,
+  "notes": "Lock-up shops with blue, green or red roll shutters or steel doors over a drain slab; burglar bars on every window; compound walls with razor wire and painted steel gates; balconies with balustrades above. North: rendered mud/cement, flat roofs, ochre and white."
+ },
+ "palette": [
+  "#f7c600",
+  "#111111",
+  "#b5562b",
+  "#9a9a92",
+  "#7d4a2a",
+  "#1e8a3c",
+  "#008751",
+  "#b5794a"
+ ],
+ "flag": [
+  "#008751",
+  "#ffffff",
+  "#008751"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Nigeria",
+  "https://en.wikipedia.org/wiki/Danfo",
+  "https://www.vanguardngr.com/2022/11/transport-reform-law-2018-lagos-begins-impounding-of-unpainted-commercial-vehicles-today/",
+  "https://www.rethinklagos.com/the-lagos-danfo-experience/",
+  "https://www.firstbanknigeria.com/danfos-vs-brt-buses/",
+  "https://guardian.ng/life/the-many-coat-of-colours-of-the-nigerian-local-taxis/",
+  "https://campusreporter.africa/tricycles-in-kano-a-blessing-or-a-curse/",
+  "https://frsc.gov.ng/wp-content/uploads/2023/09/DRC-COMPENDIUM-2023.pdf",
+  "https://www.fmw.gov.ng/themes/front_end_themes_01/images/uploads_images/1569354651.pdf",
+  "https://sites.bu.edu/ria/hausa/hausa-unit-5/",
+  "https://en.wikipedia.org/wiki/Hausa_Ajami"
+ ]
+}

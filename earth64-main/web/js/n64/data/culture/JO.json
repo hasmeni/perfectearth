@@ -1,0 +1,693 @@
+{
+ "v": 1,
+ "iso2": "JO",
+ "name": "Jordan",
+ "languages": [
+  {
+   "code": "ar",
+   "name": "Arabic",
+   "script": "Arab",
+   "dir": "rtl",
+   "role": "primary"
+  },
+  {
+   "code": "en",
+   "name": "English",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "secondary"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Aqaba",
+   "bbox": [
+    34.95,
+    29.45,
+    35.1,
+    29.6
+   ],
+   "languages": [
+    "ar",
+    "en"
+   ],
+   "bilingual": "stacked",
+   "notes": "taxis green instead of yellow; resort signs"
+  },
+  {
+   "name": "Downtown Amman (Balad)",
+   "bbox": [
+    35.925,
+    31.945,
+    35.94,
+    31.96
+   ],
+   "languages": [
+    "ar",
+    "en"
+   ],
+   "bilingual": "stacked",
+   "notes": "souqs, stairs streets, dense shops"
+  }
+ ],
+ "bilingual": "stacked",
+ "numerals": "mixed",
+ "streetSign": {
+  "bg": "#1d4f91",
+  "fg": "#ffffff",
+  "shape": "rect",
+  "mount": "pole",
+  "pattern": "شارع {name}",
+  "prefixes": [
+   "شارع",
+   "دوار",
+   "جبل",
+   "طلوع",
+   "درج"
+  ],
+  "suffixes": [],
+  "notes": "Amman named-street signs, Arabic above English; colour not verified (blue default). Main roundabouts numbered First to Eighth Circle ('الدوار الأول').",
+  "houseNumber": {
+   "bg": "#1d4f91",
+   "fg": "#ffffff",
+   "shape": "rect"
+  }
+ },
+ "traffic": {
+  "convention": "vienna",
+  "warning": "triangle",
+  "speedUnit": "kmh",
+  "drivingSide": "right",
+  "centreLine": "white",
+  "crosswalk": "zebra",
+  "stop": "قف",
+  "stopSecond": "STOP",
+  "notes": "black-yellow or black-white kerbs; many speed bumps; brown tourist signs (Petra, Jerash); steep hill roads"
+ },
+ "shops": {
+  "density": 0.7,
+  "styles": [
+   "lightbox",
+   "flex banner",
+   "painted shutter"
+  ],
+  "blade": 0.15,
+  "neon": 0.1,
+  "colors": [
+   "#007a3d",
+   "#ce1126",
+   "#000000",
+   "#ffffff",
+   "#f2c300"
+  ]
+ },
+ "vocab": {
+  "pharmacy": [
+   "صيدلية",
+   "Pharmacy"
+  ],
+  "bakery": [
+   "فرن",
+   "مخبز",
+   "Bakery"
+  ],
+  "butcher": [
+   "ملحمة"
+  ],
+  "restaurant": [
+   "مطعم",
+   "Restaurant"
+  ],
+  "cafe": [
+   "قهوة",
+   "مقهى",
+   "كافيه",
+   "Cafe"
+  ],
+  "bar": [],
+  "supermarket": [
+   "سوبر ماركت",
+   "Supermarket"
+  ],
+  "convenience": [
+   "بقالة",
+   "ميني ماركت"
+  ],
+  "hotel": [
+   "فندق",
+   "Hotel"
+  ],
+  "bank": [
+   "بنك",
+   "مصرف",
+   "Bank"
+  ],
+  "atm": [
+   "صراف آلي",
+   "ATM"
+  ],
+  "post": [
+   "بريد"
+  ],
+  "police": [
+   "شرطة",
+   "Police"
+  ],
+  "hospital": [
+   "مستشفى",
+   "Hospital"
+  ],
+  "school": [
+   "مدرسة",
+   "School"
+  ],
+  "toilet": [
+   "دورة مياه",
+   "حمامات",
+   "Toilets"
+  ],
+  "exit": [
+   "خروج",
+   "مخرج",
+   "Exit"
+  ],
+  "entrance": [
+   "دخول",
+   "مدخل",
+   "Entrance"
+  ],
+  "open": [
+   "مفتوح",
+   "Open"
+  ],
+  "closed": [
+   "مغلق",
+   "Closed"
+  ],
+  "parking": [
+   "موقف سيارات",
+   "Parking"
+  ],
+  "taxi": [
+   "تاكسي",
+   "أجرة",
+   "Taxi"
+  ],
+  "bus_stop": [
+   "موقف حافلات",
+   "Bus Stop"
+  ],
+  "metro": [
+   "مترو",
+   "Metro"
+  ],
+  "station": [
+   "محطة"
+  ],
+  "market": [
+   "سوق",
+   "Market"
+  ],
+  "barber": [
+   "حلاق",
+   "صالون حلاقة"
+  ],
+  "hairdresser": [
+   "صالون تجميل",
+   "كوافير"
+  ],
+  "clothes": [
+   "ملابس",
+   "ألبسة"
+  ],
+  "shoes": [
+   "أحذية"
+  ],
+  "kiosk": [
+   "كشك"
+  ],
+  "pub": [],
+  "fast_food": [
+   "فلافل",
+   "حمص",
+   "شاورما"
+  ],
+  "laundry": [
+   "دراي كلين",
+   "مصبغة",
+   "Laundry"
+  ],
+  "phone_shop": [
+   "موبايلات",
+   "خلوي",
+   "Mobile Phones"
+  ],
+  "car_repair": [
+   "ورشة",
+   "ميكانيك"
+  ],
+  "fuel": [
+   "محطة وقود",
+   "Petrol"
+  ],
+  "mosque": [
+   "مسجد",
+   "جامع"
+  ],
+  "church": [
+   "كنيسة"
+  ],
+  "temple": [
+   "معبد"
+  ],
+  "town_hall": [
+   "البلدية"
+  ],
+  "museum": [
+   "متحف",
+   "Museum"
+  ],
+  "no_parking": [
+   "ممنوع الوقوف"
+  ],
+  "one_way": [
+   "اتجاه واحد"
+  ],
+  "sale": [
+   "تنزيلات",
+   "عروض",
+   "Sale"
+  ],
+  "for_rent": [
+   "للإيجار",
+   "For Rent"
+  ]
+ },
+ "translit": {
+  "pharmacy": [
+   "saydaliyya"
+  ],
+  "bakery": [
+   "furn",
+   "makhbaz"
+  ],
+  "butcher": [
+   "malhama"
+  ],
+  "restaurant": [
+   "mat'am"
+  ],
+  "cafe": [
+   "maqha",
+   "kafeh"
+  ],
+  "supermarket": [
+   "super market"
+  ],
+  "convenience": [
+   "baqala"
+  ],
+  "hotel": [
+   "funduq"
+  ],
+  "bank": [
+   "bank",
+   "masraf"
+  ],
+  "atm": [
+   "sarraf ali"
+  ],
+  "post": [
+   "barid"
+  ],
+  "police": [
+   "shurta"
+  ],
+  "hospital": [
+   "mustashfa"
+  ],
+  "school": [
+   "madrasa"
+  ],
+  "toilet": [
+   "dawrat miyah",
+   "hammamat"
+  ],
+  "exit": [
+   "khuruj",
+   "makhraj"
+  ],
+  "entrance": [
+   "dukhul",
+   "madkhal"
+  ],
+  "open": [
+   "maftuh"
+  ],
+  "closed": [
+   "mughlaq"
+  ],
+  "parking": [
+   "mawqif sayyarat"
+  ],
+  "taxi": [
+   "taksi",
+   "ujra"
+  ],
+  "bus_stop": [
+   "mawqif hafilat"
+  ],
+  "market": [
+   "suq"
+  ],
+  "barber": [
+   "hallaq",
+   "salun hilaqa"
+  ],
+  "kiosk": [
+   "kushk"
+  ],
+  "mosque": [
+   "masjid",
+   "jami'"
+  ],
+  "town_hall": [
+   "al-baladiyya"
+  ],
+  "museum": [
+   "mathaf"
+  ],
+  "no_parking": [
+   "mamnu' al-wuquf"
+  ],
+  "one_way": [
+   "ittijah wahid"
+  ],
+  "sale": [
+   "takhfidat",
+   "'urud"
+  ],
+  "for_rent": [
+   "lil-ijar"
+  ],
+  "fast_food": [
+   "falafel",
+   "hummus",
+   "shawarma"
+  ]
+ },
+ "shopNames": [
+  "فلافل الأردن",
+  "حمص وفول أبو جبارة",
+  "كنافة السلطان",
+  "مخبز الطابون",
+  "محمص الأمير",
+  "قهوة الهيل",
+  "صيدلية الشفاء",
+  "صالون حلاقة النشامى",
+  "سوبر ماركت السنابل",
+  "مكتب سفريات البتراء",
+  "مشاوي جبل عمان",
+  "حلويات حبيبة الحسين"
+ ],
+ "shopNamesTranslit": [
+  "Falafel al-Urdun",
+  "Hummus wa Ful Abu Jbara",
+  "Knafeh as-Sultan",
+  "Makhbaz at-Taboun",
+  "Mahmas al-Amir",
+  "Qahwat al-Hail",
+  "Saydaliyyat ash-Shifa'",
+  "Salun Hilaqat an-Nashama",
+  "Super Market as-Sanabel",
+  "Maktab Safariyyat al-Batra",
+  "Mashawi Jabal Amman",
+  "Halawiyyat Habibat al-Husayn"
+ ],
+ "streetNames": [
+  "شارع الملكة رانيا",
+  "شارع الملك حسين",
+  "شارع الأمير محمد",
+  "شارع وصفي التل",
+  "شارع الرينبو",
+  "شارع زهران",
+  "شارع المدينة المنورة",
+  "شارع مكة",
+  "شارع الجاردنز",
+  "الدوار الأول",
+  "الدوار الثالث",
+  "شارع الملك فيصل",
+  "شارع طلال",
+  "جبل اللويبدة",
+  "شارع الأردن"
+ ],
+ "brandsGeneric": [
+  "yellow metered taxi",
+  "white service taxi",
+  "white limestone facades",
+  "Raghadan flag"
+ ],
+ "props": [
+  {
+   "id": "water_tank",
+   "desc": "black or white plastic tanks on every roof",
+   "where": "flat roofs",
+   "per100m": 3,
+   "colors": [
+    "#222222",
+    "#e8e4da"
+   ],
+   "size": [
+    1.1,
+    1.1,
+    1.4
+   ],
+   "priority": 1
+  },
+  {
+   "id": "solar_heater",
+   "desc": "tilted flat solar collector with a white horizontal tank on a steel frame",
+   "where": "flat roofs",
+   "per100m": 2,
+   "colors": [
+    "#2a3440",
+    "#f0efe9"
+   ],
+   "size": [
+    2,
+    1.2,
+    1.5
+   ],
+   "priority": 2
+  },
+  {
+   "id": "gas_cylinders",
+   "desc": "grey-blue cylinders; gas trucks play a tune",
+   "where": "outside groceries, on balconies, on delivery carts",
+   "per100m": 0.8,
+   "colors": [
+    "#6b7f99"
+   ],
+   "size": [
+    0.3,
+    0.3,
+    0.6
+   ],
+   "priority": 2
+  },
+  {
+   "id": "kerb_paint",
+   "desc": "black-yellow and black-white kerbs",
+   "where": "kerbs, medians, junction corners",
+   "per100m": 6,
+   "colors": [
+    "#111111",
+    "#f2c300",
+    "#ffffff"
+   ],
+   "size": [
+    1,
+    0.15,
+    0.2
+   ],
+   "priority": 1
+  },
+  {
+   "id": "flag_pole",
+   "desc": "Jordanian flags (black-white-green, red triangle, white star)",
+   "where": "public buildings, roundabouts, lamp posts",
+   "per100m": 0.4,
+   "colors": [
+    "#000000",
+    "#ffffff",
+    "#007a3d",
+    "#ce1126"
+   ],
+   "size": [
+    0.15,
+    0.15,
+    8
+   ],
+   "priority": 2
+  },
+  {
+   "id": "portrait_billboard",
+   "desc": "portraits of the King and Crown Prince in shops and on buildings",
+   "where": "building walls, roundabouts, billboards",
+   "per100m": 0.1,
+   "colors": [
+    "#ffffff",
+    "#c8b89a"
+   ],
+   "size": [
+    6,
+    0.2,
+    9
+   ],
+   "priority": 2
+  },
+  {
+   "id": "street_vendor_cart",
+   "desc": "ka'ak carts with sesame bread, eggs and za'atar; coffee carts with a brass dallah; corn",
+   "where": "Downtown, corners",
+   "per100m": 0.4,
+   "colors": [
+    "#c0a060",
+    "#b87333"
+   ],
+   "size": [
+    1.4,
+    0.7,
+    1.2
+   ],
+   "priority": 2
+  },
+  {
+   "id": "dumpster",
+   "desc": "green municipal steel skips on corners",
+   "where": "street corners, residential lanes",
+   "per100m": 0.4,
+   "colors": [
+    "#2f6b3a",
+    "#808080"
+   ],
+   "size": [
+    1.4,
+    1,
+    1.3
+   ],
+   "priority": 2
+  },
+  {
+   "id": "satellite_dish",
+   "desc": "white or grey dishes 0.6-1.2 m on roofs, balconies and facades, many per building",
+   "where": "roofs, balconies",
+   "per100m": 3,
+   "colors": [
+    "#e8e8e4",
+    "#9a9a96"
+   ],
+   "size": [
+    0.9,
+    0.4,
+    0.9
+   ],
+   "priority": 1
+  },
+  {
+   "id": "speed_bump",
+   "desc": "asphalt hump, often painted yellow and black",
+   "where": "residential streets, near schools and mosques",
+   "per100m": 0.8,
+   "colors": [
+    "#f2c300",
+    "#111111"
+   ],
+   "size": [
+    4,
+    1.2,
+    0.12
+   ],
+   "priority": 3
+  },
+  {
+   "id": "minaret_speaker",
+   "desc": "four-way horn loudspeakers on the minaret balcony or a pole by the mosque",
+   "where": "mosques",
+   "per100m": 0.25,
+   "colors": [
+    "#d8d8d0"
+   ],
+   "size": [
+    0.6,
+    0.6,
+    0.5
+   ],
+   "priority": 3
+  }
+ ],
+ "vehicles": {
+  "taxi": "#f2c300 yellow metered taxis (Hyundai Elantra, Kia), newer silver ones; white service taxis on fixed routes; green in Aqaba",
+  "bus": "white/blue coaster minibuses; Amman Bus and BRT",
+  "twoWheelers": 0.03,
+  "iconic": [
+   "yellow Hyundai taxi",
+   "white service taxi",
+   "Toyota Hilux",
+   "Mitsubishi pickup"
+  ],
+  "plate": "520 x 110 mm white, black '10-12345', 'الأردن JORDAN'; taxis green with white"
+ },
+ "lively": [
+  {
+   "id": "shisha_corner",
+   "desc": "low stools, plastic chairs and water pipes outside a coffee house; backgammon boards",
+   "where": "cafés, corners",
+   "per100m": 1
+  },
+  {
+   "id": "shop_display",
+   "desc": "fruit, sweets trays, nuts",
+   "where": "shopping streets, markets",
+   "per100m": 2
+  },
+  {
+   "id": "street_animals",
+   "desc": "street cats on steps, bins and car bonnets",
+   "where": "everywhere",
+   "per100m": 1.5
+  },
+  {
+   "id": "street_animals",
+   "desc": "goats and sheep at city edges",
+   "where": "outskirts",
+   "per100m": 0.3
+  }
+ ],
+ "groundFloor": {
+  "shutters": 0.85,
+  "awnings": 0.2,
+  "grilles": 0.4,
+  "notes": "Amman white limestone cube houses and blocks (stone cladding rule), roll-down shutters, rebar on roofs, stairs between streets; Salt yellow sandstone"
+ },
+ "palette": [
+  "#e8e0cf",
+  "#ddd0b4",
+  "#c49a6c",
+  "#c0705a",
+  "#6b7a3a",
+  "#f2c300"
+ ],
+ "flag": [
+  "#000000",
+  "#ffffff",
+  "#007a3d",
+  "#ce1126"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Jordan",
+  "https://www.reachtheworld.org/hannahs-journey-jordan/transportation/getting-around-amman",
+  "https://misti.mit.edu/mit-jordan-preparation-and-training/mit-jordan-logistics/jordan-local-transportation",
+  "https://en.wikipedia.org/wiki/Amman"
+ ]
+}

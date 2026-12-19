@@ -1,0 +1,50 @@
+{
+  "v": 1, "iso2": "MO", "name": "Macau",
+  "languages": [
+    { "code": "zh-Hant", "name": "Chinese (traditional, Cantonese)", "script": "Hant", "dir": "ltr", "role": "primary" },
+    { "code": "pt", "name": "Portuguese", "script": "Latn", "dir": "ltr", "role": "co-official" },
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "tourist" }
+  ],
+  "scripts": ["Hant", "Latn"],
+  "textFeatures": ["vertical-cjk", "stacked-bilingual"],
+  "fontFeel": { "Hant": "brush-like painted characters on azulejo plates; 黑體 on modern signs", "Latn": "painted serif-less capitals on azulejos" },
+  "bilingual": "stacked",
+  "numerals": "western",
+  "streetSign": {
+    "bg": "#f4f4f0", "fg": "#1f4f9c", "border": "#1f4f9c", "shape": "rect", "mount": "azulejo tile panel set into the corner wall at 2.5-3 m",
+    "pattern": "{chinese} / {generic} {name}", "prefixes": ["Rua de", "Rua do", "Avenida de", "Travessa de", "Beco de", "Largo de", "Calçada de", "Estrada de", "Pátio de", "Escada de", "Praça de"],
+    "suffixes": ["街", "大馬路", "巷", "圍", "前地", "斜巷", "馬路", "里", "梯"],
+    "notes": "White glazed tiles, blue border and lettering; Chinese above Portuguese.",
+    "houseNumber": { "bg": "#f4f4f0", "fg": "#1f4f9c", "shape": "rect" }
+  },
+  "traffic": { "convention": "vienna", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh", "drivingSide": "left", "centreLine": "white", "crosswalk": "zebra",
+    "notes": "European/Portuguese-style signs with Chinese and Portuguese plates; exact current STOP wording not verified." },
+  "shops": { "density": 0.85, "styles": ["red-gold fascia", "LED lightbox", "casino LED facade", "painted wooden sign"], "blade": 0.4, "neon": 0.1,
+    "colors": ["#d0021b", "#d4a017", "#ffffff", "#1f4f9c"] },
+  "vocab": {
+    "pharmacy": ["藥房", "Farmácia"], "bakery": ["餅家", "Pastelaria"], "restaurant": ["餐廳", "Restaurante"], "cafe": ["咖啡", "Café"],
+    "supermarket": ["超級市場", "Supermercado"], "hotel": ["酒店", "Hotel"], "bank": ["銀行", "Banco"], "post": ["郵政局", "Correios"],
+    "police": ["警察局", "Polícia"], "hospital": ["醫院", "Hospital"], "school": ["學校", "Escola"], "toilet": ["公廁", "Sanitários"],
+    "exit": ["出口", "Saída"], "entrance": ["入口", "Entrada"], "parking": ["停車場", "Parque de Estacionamento"], "taxi": ["的士", "Táxi"],
+    "bus_stop": ["巴士站", "Paragem"], "market": ["街市", "Mercado"], "church": ["教堂", "Igreja"], "temple": ["廟"], "museum": ["博物館", "Museu"],
+    "pawn": ["押"], "casino": ["娛樂場", "Casino"]
+  },
+  "shopNames": ["鴻記餅家", "葡記咖啡", "新華大押", "永利找換", "福隆餐廳", "華記豬扒包", "Pastelaria Lisboa", "Restaurante Lusitano", "金龍酒店", "安記雜貨"],
+  "streetNames": ["大三巴街 / Rua de S. Paulo", "福隆新街 / Rua da Felicidade", "新馬路 / Avenida de Almeida Ribeiro", "營地大街 / Rua dos Mercadores", "議事亭前地 / Largo do Senado", "爐石塘巷 / Travessa do Bazar", "板樟堂街 / Rua de S. Domingos", "白馬行 / Rua do Hospital", "風順堂街 / Rua Central", "媽閣斜巷 / Calçada da Barra"],
+  "brandsGeneric": ["almond-cookie pastry shop in red and gold", "bat-and-coin pawn sign", "casino with LED lotus/tower facade"],
+  "props": [
+    { "id": "street_name_post", "desc": "azulejo tile street-name plate, blue on white, Chinese above Portuguese", "where": "every corner, set into walls", "per100m": 3, "colors": ["#f4f4f0", "#1f4f9c"], "size": [0.75, 0.03, 0.35], "priority": 1 },
+    { "id": "calcada_pavement", "desc": "black-and-white wave-pattern stone mosaic pavement", "where": "historic centre squares and pavements", "per100m": 100, "colors": ["#2a2a2a", "#efeee8"], "size": [1.0, 1.0, 0.02], "priority": 1 },
+    { "id": "post_box", "desc": "red Macau Post pillar box with Correios and 郵政", "where": "squares, main streets", "per100m": 0.15, "colors": ["#c8102e", "#ffffff"], "size": [0.5, 0.5, 1.3], "priority": 2 },
+    { "id": "street_lamp", "desc": "black cast-iron colonial lamp post", "where": "historic centre", "per100m": 3, "colors": ["#1f1f1f"], "size": [0.4, 0.4, 4.0], "priority": 2 },
+    { "id": "shrine", "desc": "red earth-god altar at doors; spiral incense coils in temples", "where": "doorways, temples", "per100m": 1.5, "colors": ["#d0021b", "#d4a017"], "size": [0.3, 0.2, 0.4], "priority": 2 },
+    { "id": "parked_motorbikes", "desc": "rows of scooters in painted bays", "where": "kerbs and pavements", "per100m": 10, "colors": ["#ffffff", "#1a1a1a", "#c8102e"], "size": [0.7, 1.8, 1.1], "priority": 2 },
+    { "id": "aircon_unit", "desc": "window aircon boxes", "where": "residential facades", "per100m": 15, "colors": ["#ecebe7"], "size": [0.6, 0.6, 0.45], "priority": 2 }
+  ],
+  "vehicles": { "taxi": "#1a1a1a black with #f0e6c8 cream roof; some yellow call taxis", "bus": "white/colour operator liveries, casino shuttles", "twoWheelers": 0.35, "iconic": ["black-and-cream taxi", "scooter"], "plate": "black with white characters (details not verified)" },
+  "lively": [ { "id": "laundry_line", "desc": "laundry on poles out of windows", "where": "old residential blocks", "per100m": 4 }, { "id": "potted_plants", "desc": "pots in alleys by doors", "where": "old-town lanes", "per100m": 4 } ],
+  "groundFloor": { "shutters": 0.6, "awnings": 0.2, "grilles": 0.3, "notes": "Pastel colonial facades with green shutters and white mouldings in the centre; HK-like tenements elsewhere." },
+  "palette": ["#f4f4f0", "#1f4f9c", "#e8c14a", "#e8a7a0", "#b9d8c2", "#2f6b4f", "#2a2a2a", "#d4a017"],
+  "flag": ["#00785e", "#ffffff", "#ffde00"],
+  "sources": ["https://en.wikipedia.org/wiki/Macau", "https://en.wikipedia.org/wiki/Portuguese_pavement", "https://en.wikipedia.org/wiki/Azulejo", "https://en.wikipedia.org/wiki/Historic_Centre_of_Macau", "https://en.wikipedia.org/wiki/Stop_sign"]
+}

@@ -1,0 +1,113 @@
+{
+  "v": 1, "iso2": "BE", "name": "Belgium",
+  "languages": [
+    { "code": "nl", "name": "Dutch", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "fr", "name": "French", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "de", "name": "German", "script": "Latn", "dir": "ltr", "role": "co-official" },
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "tourist" }
+  ],
+  "regions": [
+    { "name": "Brussels-Capital Region", "bbox": [4.24, 50.76, 4.48, 50.92], "admin1": ["Brussels-Capital Region"], "languages": ["fr", "nl"], "bilingual": "stacked",
+      "streetSign": { "bg": "#1b2f6b", "fg": "#ffffff", "border": "#ffffff", "pattern": "{name_fr}\n{name_nl}" },
+      "notes": "every street plate and road sign bilingual: navy enamel, white letters, thin white frame, two lines. French first is usual (order alternates on some signs): 'Rue Neuve / Nieuwstraat', 'Rue de la Loi / Wetstraat', 'Chaussée de Waterloo / Waterloosesteenweg', 'Avenue Louise / Louizalaan'. Around Grand-Place ~30 streets add comic names (Rue Schtroumpf / Smurfstraat). Traffic-light poles grey or dark blue and yellow. Metro: white M on blue" },
+    { "name": "Flanders", "bbox": [2.54, 50.68, 5.92, 51.51], "admin1": ["Flemish Region"], "languages": ["nl"], "bilingual": "none",
+      "notes": "Dutch only: -straat, -laan, -steenweg, -dreef, -lei (Antwerp), Grote Markt. Traffic-light poles black-yellow bands. Bpost red boxes, frituur, beenhouwerij, nachtwinkel, solden" },
+    { "name": "Wallonia", "bbox": [2.84, 49.49, 6.41, 50.82], "admin1": ["Walloon Region"], "languages": ["fr"], "bilingual": "none",
+      "notes": "French only: Rue, Avenue, Chaussée de, Place, Drève, Grand-Place. Traffic-light poles red-white bands. Grey stone, slate roofs, friterie, librairie, maison communale" },
+    { "name": "German-speaking Community (north: Eupen)", "bbox": [5.95, 50.55, 6.25, 50.76], "languages": ["de", "fr"], "bilingual": "none",
+      "notes": "German signs: Eupen, Kelmis, Lontzen, Raeren; -straße, Apotheke, Bäckerei; French facilities" },
+    { "name": "German-speaking Community (south: Sankt Vith)", "bbox": [6.0, 50.13, 6.41, 50.5], "languages": ["de", "fr"], "bilingual": "none",
+      "notes": "Bütgenbach, Büllingen, Amel, Sankt Vith, Burg-Reuland; Malmedy and Waimes nearby are French-speaking with German facilities" },
+    { "name": "Brussels periphery facility municipalities", "bbox": [4.28, 50.69, 4.53, 50.92], "languages": ["nl", "fr"], "bilingual": "none",
+      "notes": "Drogenbos, Kraainem, Linkebeek, Sint-Genesius-Rode, Wemmel, Wezembeek-Oppem: Flemish with French facilities; street-sign practice not confirmed, default Dutch. Bbox overlaps Brussels: Brussels wins inside its own boundary" },
+    { "name": "Voeren / Fourons", "bbox": [5.7, 50.7, 5.86, 50.78], "languages": ["nl", "fr"], "bilingual": "none", "notes": "Flemish exclave with French facilities" },
+    { "name": "Comines-Warneton / Komen-Waasten", "bbox": [2.85, 50.7, 3.05, 50.8], "languages": ["fr", "nl"], "bilingual": "none", "notes": "Walloon enclave with Dutch facilities; also Mouscron/Moeskroen, Enghien/Edingen, Flobecq/Vloesberg" },
+    { "name": "Belgian coast", "bbox": [2.54, 51.08, 3.37, 51.38], "languages": ["nl", "fr", "en", "de"], "bilingual": "none",
+      "notes": "coastal tram, apartment towers on the dike, tourist menus in four languages" }
+  ],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": {
+    "bg": "#1b2f6b", "fg": "#ffffff", "border": "#ffffff", "shape": "rect", "mount": "wall",
+    "pattern": "{name}", "prefixes": ["Rue", "Avenue", "Chaussée de", "Place", "Boulevard", "Quai", "Drève", "Square"],
+    "suffixes": ["straat", "laan", "steenweg", "plein", "dreef", "lei", "kaai", "vest", "wegel", "markt"],
+    "size": [0.45, 0.25],
+    "font": "classic sans on enamel; road signs SNV",
+    "notes": "Brussels: navy enamel, white letters, thin white frame, both names on two lines (size from replicas, 45x25 cm). Elsewhere each municipality chooses; blue with white is the common default. Dutch areas suffix form, French areas prefix form; 'steenweg' / 'chaussée' is the classic main road.",
+    "houseNumber": { "bg": "#1b2f6b", "fg": "#ffffff", "shape": "rect", "notes": "small blue enamel numbers in Brussels; elsewhere digits on the door or small plates; 'bis', '/1' for flats" }
+  },
+  "traffic": {
+    "convention": "vienna", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh",
+    "drivingSide": "right", "centreLine": "white", "crosswalk": "zebra",
+    "font": "SNV; Helvetica Medium Italic for tourist and institution destinations",
+    "notes": "Priority to the right at unsigned junctions (B17). Place-name sign white with black name, exit with red stripe; municipal border sign yellow with red border. Motorway signs white on blue; signs leading to motorways white on green. Traffic-light poles: Flanders black-yellow, Wallonia red-white, Brussels grey or blue-yellow. Brussels road signs bilingual double lines, equal weight. Detour: Wegomlegging / Déviation / Umleitung. Zone 30, cycle streets (F111), low-emission zones (F117). Concrete-slab roads and cobbles."
+  },
+  "shops": {
+    "density": 0.6,
+    "styles": ["individual letters on fascia", "lightbox", "projecting sign", "beer-brand lightbox over café doors", "painted lettering"],
+    "blade": 0.35, "neon": 0.05,
+    "colors": ["#ffffff", "#e2001a", "#1b2f6b", "#00843d", "#fdda24", "#2b2b2b"],
+    "notes": "Green cross pharmacy (often animated LED). Frituur/friterie and free-standing frietkot huts. Chocolaterie, dagbladhandel/librairie, nachtwinkel/night shop, brasserie, taverne. Every café has a beer-brand lightbox (draw generic)."
+  },
+  "vocab": {
+    "pharmacy": ["Apotheek", "Pharmacie"], "bakery": ["Bakkerij", "Boulangerie"], "butcher": ["Beenhouwerij", "Slagerij", "Boucherie"],
+    "restaurant": ["Restaurant", "Brasserie"], "cafe": ["Café", "Taverne"], "bar": ["Bar", "Café"],
+    "supermarket": ["Supermarkt", "Supermarché"], "convenience": ["Nachtwinkel", "Night shop"], "hotel": ["Hotel", "Hôtel"],
+    "bank": ["Bank", "Banque"], "atm": ["Geldautomaat", "Distributeur"], "post": ["Post", "Poste", "Postpunt", "Point Poste"], "police": ["Politie", "Police"],
+    "hospital": ["Ziekenhuis", "Hôpital"], "school": ["School", "École"], "toilet": ["Toiletten", "Toilettes", "WC"],
+    "exit": ["Uitgang", "Sortie"], "entrance": ["Ingang", "Entrée"], "open": ["Open", "Ouvert"], "closed": ["Gesloten", "Fermé"],
+    "parking": ["Parking"], "taxi": ["Taxi"], "bus_stop": ["Bushalte", "Halte", "Arrêt"], "metro": ["Metro", "Métro"],
+    "station": ["Station", "Gare"], "market": ["Markt", "Marché"], "barber": ["Kapper", "Barbier"],
+    "hairdresser": ["Kapsalon", "Coiffeur"], "clothes": ["Kleding", "Vêtements"], "shoes": ["Schoenen", "Chaussures"], "kiosk": ["Dagbladhandel", "Librairie"],
+    "pub": ["Café", "Kroeg", "Estaminet"], "fast_food": ["Frituur", "Friterie", "Snack"], "laundry": ["Wassalon", "Lavoir"],
+    "phone_shop": ["GSM"], "car_repair": ["Garage"], "fuel": ["Tankstation", "Station-service"],
+    "mosque": ["Moskee", "Mosquée"], "church": ["Kerk", "Église"], "temple": ["Tempel", "Temple"], "town_hall": ["Gemeentehuis", "Stadhuis", "Maison communale", "Hôtel de ville"], "museum": ["Museum", "Musée"],
+    "no_parking": ["Parkeerverbod", "Stationnement interdit"], "one_way": ["Eenrichtingsverkeer", "Sens unique"], "sale": ["Solden", "Soldes"],
+    "for_rent": ["Te huur", "À louer"],
+    "chocolate": ["Chocolaterie"], "fries": ["Frieten", "Frites"]
+  },
+  "shopNames": ["Frituur 't Pleintje", "Frituur De Gouden Frit", "Friterie Chez Martine", "Bakkerij Peeters", "Boulangerie Dupont", "Beenhouwerij Janssens", "Boucherie Lambert", "Apotheek De Markt", "Pharmacie Centrale", "Café De Kroon", "Café Le Coq", "Brasserie de la Gare", "Taverne Le Relais", "Chocolaterie Maes", "Dagbladhandel Claes", "Librairie du Coin", "Nachtwinkel Express", "Kapsalon Elise", "Coiffure Sophie", "Eethuis 't Hoekske", "Hotel Ter Duinen", "Fietsen Wouters", "Garage Dubois", "Kebab Antalya", "Snack Le Midi"],
+  "streetNames": ["Kerkstraat", "Stationsstraat", "Nieuwstraat", "Dorpsstraat", "Molenstraat", "Grote Markt", "Kortrijksesteenweg", "Brusselsesteenweg", "Schoolstraat", "Kapelstraat", "Leopoldlaan", "Koning Albertlaan", "Meir", "Rue de l'Église", "Rue de la Station", "Rue Haute", "Grand-Place", "Chaussée de Bruxelles", "Rue du Moulin", "Avenue Albert Ier", "Place communale", "Rue Neuve / Nieuwstraat", "Rue de la Loi / Wetstraat", "Kirchstraße", "Bahnhofstraße"],
+  "brandsGeneric": ["green cross pharmacy (animated LED)", "red post box", "white plate with dark-red characters", "black-yellow traffic-light pole (Flanders)", "red-white traffic-light pole (Wallonia)", "beer-brand lightbox over café door", "chip hut (frietkot)", "white M on blue (Brussels metro)", "navy enamel bilingual street plate (Brussels)"],
+  "props": [
+    { "id": "post_box", "desc": "red bpost letter box on a grey post or wall", "where": "corners, post points, village squares", "per100m": 0.2, "colors": ["#e2001a", "#ffffff"], "size": [0.45, 0.35, 1.2], "priority": 1 },
+    { "id": "traffic_light", "desc": "black heads on poles banded black-yellow (Flanders) or red-white (Wallonia); grey or dark blue-yellow (Brussels)", "where": "town junctions", "per100m": 0.5, "colors": ["#1a1a1a", "#fdda24", "#e2001a", "#ffffff"], "size": [0.3, 0.3, 3.5], "priority": 1 },
+    { "id": "kiosk", "desc": "frietkot: small chip hut or caravan with a serving hatch, menu boards and high tables", "where": "market squares, village edges, station squares", "per100m": 0.1, "colors": ["#f2efe6", "#e2001a", "#fdda24"], "size": [4, 2.5, 2.8], "priority": 1 },
+    { "id": "pharmacy_sign", "desc": "green cross, often a lit animated LED cross", "where": "pharmacies", "per100m": 0.1, "colors": ["#00a651"], "size": [0.7, 0.1, 0.7], "priority": 2 },
+    { "id": "shrine", "desc": "kapelletje: small brick wayside chapel, or a Madonna niche on a house corner", "where": "villages, crossroads, field edges", "per100m": 0.05, "colors": ["#8a3b2a", "#ffffff", "#1f4e9c"], "size": [1.5, 1.5, 3], "priority": 2 },
+    { "id": "bollard", "desc": "grey or black steel bollards", "where": "pavement edges, squares", "per100m": 3, "colors": ["#3a3d40"], "size": [0.12, 0.12, 0.9], "priority": 3 },
+    { "id": "bike_rack", "desc": "galvanised hoops; covered bike sheds at stations", "where": "Flemish towns, stations", "per100m": 1, "colors": ["#a0a0a0"], "size": [0.8, 0.05, 0.8], "priority": 2 },
+    { "id": "tram_pole", "desc": "tram masts (Brussels, Antwerp, Ghent, coast tram)", "where": "tram streets", "per100m": 3, "colors": ["#5e6266"], "size": [0.3, 0.3, 8], "priority": 2 },
+    { "id": "street_lamp", "desc": "grey poles; heritage lanterns on old squares", "where": "both sides every 30 m", "per100m": 3, "colors": ["#5e6266", "#1e1e1e"], "size": [0.3, 0.3, 7], "priority": 2 },
+    { "id": "flag_pole", "desc": "Belgian, Flemish lion (yellow with black lion) or Walloon cockerel (yellow with red cockerel) flags on houses and town halls", "where": "town halls, houses", "per100m": 0.2, "colors": ["#000000", "#fdda24", "#ef3340"], "size": [0.1, 0.1, 6], "priority": 3 }
+  ],
+  "vehicles": {
+    "taxi": "colour not confirmed; roof sign; plates start with T / TX",
+    "bus": "De Lijn (Flanders) white with yellow, STIB/MIVB (Brussels) grey-silver, TEC (Wallonia)",
+    "twoWheelers": 0.25,
+    "iconic": ["coastal tram", "Brussels metro", "Ghent and Antwerp trams", "cargo bikes in Flemish cities", "old 123-ABC plates"],
+    "plate": "white with ruby-red RAL 3003 characters, EU band 'B', 520x110 mm, '1-ABC-234' (2-... since 2021)"
+  },
+  "lively": [
+    { "id": "cafe_tables", "desc": "café terraces with beer-brand parasols on every market square", "where": "Grote Markt / Grand-Place, squares", "per100m": 2.5 },
+    { "id": "parked_bikes", "desc": "bikes against brick walls and racks", "where": "Flemish towns, dense in Ghent and Leuven", "per100m": 5 },
+    { "id": "graffiti", "desc": "comic-strip murals on gable walls (Brussels, ~60) and tags", "where": "Brussels centre", "per100m": 0.5 },
+    { "id": "shop_display", "desc": "fruit crates, newspaper boards, chip-shop menu boards", "where": "shopping streets", "per100m": 1 },
+    { "id": "bunting", "desc": "kermis / ducasse fair bunting and flags", "where": "village squares in season", "per100m": 0.3 }
+  ],
+  "groundFloor": { "shutters": 0.3, "awnings": 0.25, "grilles": 0.03, "notes": "Flemish brick terraces with a garage door beside the front door along main roads; step gables in old towns; Brussels maisons de maître with bow-windows and Art Nouveau; Wallonia grey stone and slate. Roll shutters on homes." },
+  "palette": ["#8a3b2a", "#5a2a22", "#9a958c", "#4a4d52", "#1b2f6b", "#e2001a", "#9b111e", "#fdda24"],
+  "flag": ["#000000", "#fdda24", "#ef3340"],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Road_signs_in_Belgium",
+    "https://en.wikipedia.org/wiki/Comparison_of_European_road_signs",
+    "https://nl.wikipedia.org/wiki/Plaatsnaambord",
+    "https://www.brusselstimes.com/1443022/hidden-belgium-multilingual-street-signs",
+    "https://wiki.openstreetmap.org/wiki/ES:Multilingual_names",
+    "https://www.rtbf.be/article/la-plaque-de-rue-emaillee-une-production-unique-en-belgique-9758601?id=9758601",
+    "https://www.panneausignalisation.be/p/10804/plaque-de-rue/plaque-de-rue/plaque-de-rue/",
+    "https://www.ikhebeenvraag.be/mvc/vraag/5262/Bij-het-autorijden-zien-we-bij-de-kruispunten-dat-de-palen-van-de-verkeerslichten-bevestigd-zijn-een-specifieke-kleur-hebben-in-Vlaanderen-geel-zwart.-In-wallonie-en-Brussel-rood-wit.-Waarom-is-dat",
+    "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Belgium",
+    "https://en.wikipedia.org/wiki/Post_box"
+  ]
+}

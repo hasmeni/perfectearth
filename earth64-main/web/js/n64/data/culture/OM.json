@@ -1,0 +1,574 @@
+{
+ "v": 1,
+ "iso2": "OM",
+ "name": "Oman",
+ "languages": [
+  {
+   "code": "ar",
+   "name": "Arabic",
+   "script": "Arab",
+   "dir": "rtl",
+   "role": "primary"
+  },
+  {
+   "code": "en",
+   "name": "English",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "secondary"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Dhofar (Salalah)",
+   "bbox": [
+    53.6,
+    16.8,
+    54.5,
+    17.3
+   ],
+   "languages": [
+    "ar",
+    "en"
+   ],
+   "bilingual": "stacked",
+   "notes": "coconut palms and banana stalls, green in the khareef monsoon"
+  },
+  {
+   "name": "Mutrah (Muscat)",
+   "bbox": [
+    58.55,
+    23.61,
+    58.58,
+    23.63
+   ],
+   "languages": [
+    "ar",
+    "en"
+   ],
+   "bilingual": "stacked",
+   "notes": "souq with frankincense and silver; corniche"
+  }
+ ],
+ "bilingual": "stacked",
+ "numerals": "mixed",
+ "streetSign": {
+  "bg": "#1d4f91",
+  "fg": "#ffffff",
+  "shape": "rect",
+  "mount": "pole",
+  "pattern": "{prefix} {name}",
+  "prefixes": [
+   "سكة",
+   "شارع"
+  ],
+  "suffixes": [
+   "Way",
+   "St"
+  ],
+  "notes": "Muscat way numbers ('Way 3017 / سكة ٣٠١٧') on small blue-and-white plates (photo-based)"
+ },
+ "traffic": {
+  "convention": "vienna",
+  "warning": "triangle",
+  "speedUnit": "kmh",
+  "drivingSide": "right",
+  "centreLine": "white",
+  "crosswalk": "zebra",
+  "stop": "قف",
+  "stopSecond": "STOP",
+  "notes": "clean roads, flowered roundabouts with sculptures (coffee pot, incense burner)"
+ },
+ "shops": {
+  "density": 0.45,
+  "styles": [
+   "regulated uniform lightbox"
+  ],
+  "blade": 0.02,
+  "neon": 0.05,
+  "colors": [
+   "#ffffff",
+   "#008000",
+   "#db161b"
+  ],
+  "notes": "uniform regulated signboards, often white with green or red text"
+ },
+ "vocab": {
+  "pharmacy": [
+   "صيدلية",
+   "Pharmacy"
+  ],
+  "bakery": [
+   "مخبز",
+   "Bakery"
+  ],
+  "butcher": [
+   "ملحمة"
+  ],
+  "restaurant": [
+   "مطعم",
+   "Restaurant"
+  ],
+  "cafe": [
+   "كافيه",
+   "مقهى",
+   "Cafe",
+   "Cafeteria"
+  ],
+  "bar": [],
+  "supermarket": [
+   "سوبر ماركت",
+   "Supermarket"
+  ],
+  "convenience": [
+   "بقالة",
+   "Grocery"
+  ],
+  "hotel": [
+   "فندق",
+   "Hotel"
+  ],
+  "bank": [
+   "بنك",
+   "مصرف",
+   "Bank"
+  ],
+  "atm": [
+   "صراف آلي",
+   "ATM"
+  ],
+  "post": [
+   "بريد"
+  ],
+  "police": [
+   "شرطة",
+   "Police"
+  ],
+  "hospital": [
+   "مستشفى",
+   "Hospital"
+  ],
+  "school": [
+   "مدرسة",
+   "School"
+  ],
+  "toilet": [
+   "دورات مياه",
+   "Toilets"
+  ],
+  "exit": [
+   "خروج",
+   "مخرج",
+   "Exit"
+  ],
+  "entrance": [
+   "دخول",
+   "مدخل",
+   "Entrance"
+  ],
+  "open": [
+   "مفتوح",
+   "Open"
+  ],
+  "closed": [
+   "مغلق",
+   "Closed"
+  ],
+  "parking": [
+   "موقف سيارات",
+   "Parking"
+  ],
+  "taxi": [
+   "تاكسي",
+   "أجرة",
+   "Taxi"
+  ],
+  "bus_stop": [
+   "موقف حافلات",
+   "Bus Stop"
+  ],
+  "metro": [
+   "مترو",
+   "Metro"
+  ],
+  "station": [
+   "محطة"
+  ],
+  "market": [
+   "سوق",
+   "Market"
+  ],
+  "barber": [
+   "صالون حلاقة رجالي",
+   "Gents Salon"
+  ],
+  "hairdresser": [
+   "صالون تجميل",
+   "كوافير"
+  ],
+  "clothes": [
+   "خياط",
+   "ملابس",
+   "Tailoring"
+  ],
+  "shoes": [
+   "أحذية"
+  ],
+  "kiosk": [
+   "كشك"
+  ],
+  "pub": [],
+  "fast_food": [
+   "وجبات سريعة",
+   "شاورما",
+   "فلافل"
+  ],
+  "laundry": [
+   "مغسلة ملابس",
+   "Laundry"
+  ],
+  "phone_shop": [
+   "جوالات",
+   "هواتف",
+   "Mobile Phones"
+  ],
+  "car_repair": [
+   "ورشة",
+   "قطع غيار",
+   "Auto Spare Parts",
+   "Garage"
+  ],
+  "fuel": [
+   "محطة وقود",
+   "Petrol Station"
+  ],
+  "mosque": [
+   "مسجد",
+   "جامع"
+  ],
+  "church": [
+   "كنيسة"
+  ],
+  "temple": [
+   "معبد"
+  ],
+  "town_hall": [
+   "البلدية"
+  ],
+  "museum": [
+   "متحف",
+   "Museum"
+  ],
+  "no_parking": [
+   "ممنوع الوقوف"
+  ],
+  "one_way": [
+   "اتجاه واحد"
+  ],
+  "sale": [
+   "تخفيضات",
+   "عروض",
+   "Sale"
+  ],
+  "for_rent": [
+   "للإيجار",
+   "For Rent"
+  ]
+ },
+ "translit": {
+  "pharmacy": [
+   "saydaliyya"
+  ],
+  "bakery": [
+   "makhbaz"
+  ],
+  "butcher": [
+   "malhama"
+  ],
+  "restaurant": [
+   "mat'am"
+  ],
+  "cafe": [
+   "maqha",
+   "kafeh"
+  ],
+  "supermarket": [
+   "super market"
+  ],
+  "convenience": [
+   "baqala"
+  ],
+  "hotel": [
+   "funduq"
+  ],
+  "bank": [
+   "bank",
+   "masraf"
+  ],
+  "atm": [
+   "sarraf ali"
+  ],
+  "post": [
+   "barid"
+  ],
+  "police": [
+   "shurta"
+  ],
+  "hospital": [
+   "mustashfa"
+  ],
+  "school": [
+   "madrasa"
+  ],
+  "toilet": [
+   "dawrat miyah",
+   "hammamat"
+  ],
+  "exit": [
+   "khuruj",
+   "makhraj"
+  ],
+  "entrance": [
+   "dukhul",
+   "madkhal"
+  ],
+  "open": [
+   "maftuh"
+  ],
+  "closed": [
+   "mughlaq"
+  ],
+  "parking": [
+   "mawqif sayyarat"
+  ],
+  "taxi": [
+   "taksi",
+   "ujra"
+  ],
+  "bus_stop": [
+   "mawqif hafilat"
+  ],
+  "market": [
+   "suq"
+  ],
+  "barber": [
+   "hallaq",
+   "salun hilaqa"
+  ],
+  "kiosk": [
+   "kushk"
+  ],
+  "mosque": [
+   "masjid",
+   "jami'"
+  ],
+  "town_hall": [
+   "al-baladiyya"
+  ],
+  "museum": [
+   "mathaf"
+  ],
+  "no_parking": [
+   "mamnu' al-wuquf"
+  ],
+  "one_way": [
+   "ittijah wahid"
+  ],
+  "sale": [
+   "takhfidat",
+   "'urud"
+  ],
+  "for_rent": [
+   "lil-ijar"
+  ]
+ },
+ "shopNames": [
+  "بقالة مطرح",
+  "مطعم الشواء العماني",
+  "حلوى عمانية الأصيلة",
+  "مخبز صحار",
+  "خياط الخوض",
+  "Mutrah Grocery",
+  "Omani Halwa House",
+  "Sohar Bakery"
+ ],
+ "streetNames": [
+  "شارع السلطان قابوس",
+  "شارع الكورنيش",
+  "شارع ١٨ نوفمبر",
+  "سكة ٣٠١٧",
+  "شارع الخوير",
+  "شارع الوزارات",
+  "شارع روي",
+  "شارع نزوى"
+ ],
+ "brandsGeneric": [
+  "white taxi with orange panels",
+  "yellow private plates",
+  "white crenellated houses"
+ ],
+ "props": [
+  {
+   "id": "drinking_fountain",
+   "desc": "water cooler: stainless or white box with two push taps, often under a small roof, donated as charity (سقيا)",
+   "where": "outside mosques, villas and shops",
+   "per100m": 0.3,
+   "colors": [
+    "#d9d9d6",
+    "#ffffff"
+   ],
+   "size": [
+    0.6,
+    0.5,
+    1.3
+   ],
+   "priority": 1
+  },
+  {
+   "id": "shade_sail",
+   "desc": "fabric car-park shade: tensioned HDPE sail in white, beige or green on steel masts over each bay",
+   "where": "shop fronts, mosques, villas, car parks",
+   "per100m": 0.8,
+   "colors": [
+    "#e6dcc6",
+    "#2f7d4a",
+    "#ffffff"
+   ],
+   "size": [
+    5,
+    5,
+    2.6
+   ],
+   "priority": 1
+  },
+  {
+   "id": "minaret_speaker",
+   "desc": "four-way horn loudspeakers on the minaret balcony or a pole by the mosque",
+   "where": "mosques",
+   "per100m": 0.2,
+   "colors": [
+    "#d8d8d0"
+   ],
+   "size": [
+    0.6,
+    0.6,
+    0.5
+   ],
+   "priority": 3
+  },
+  {
+   "id": "flag_pole",
+   "desc": "white-red-green flags with the khanjar; National Day (20 Nov) bunting",
+   "where": "public buildings, roundabouts, lamp posts",
+   "per100m": 0.4,
+   "colors": [
+    "#db161b",
+    "#ffffff",
+    "#008000"
+   ],
+   "size": [
+    0.15,
+    0.15,
+    8
+   ],
+   "priority": 2
+  },
+  {
+   "id": "portrait_billboard",
+   "desc": "portraits of the Sultan",
+   "where": "building walls, roundabouts, billboards",
+   "per100m": 0.1,
+   "colors": [
+    "#ffffff",
+    "#c8b89a"
+   ],
+   "size": [
+    6,
+    0.2,
+    9
+   ],
+   "priority": 2
+  },
+  {
+   "id": "kerb_paint",
+   "desc": "black-yellow and black-white kerbs",
+   "where": "kerbs, medians, junction corners",
+   "per100m": 6,
+   "colors": [
+    "#111111",
+    "#f2c300",
+    "#ffffff"
+   ],
+   "size": [
+    1,
+    0.15,
+    0.2
+   ],
+   "priority": 1
+  },
+  {
+   "id": "memorial",
+   "desc": "roadside watchtower or fort; roundabout sculptures of a coffee pot or incense burner",
+   "where": "roundabouts, hilltops",
+   "per100m": 0.05,
+   "colors": [
+    "#d8c39a"
+   ],
+   "size": [
+    3,
+    3,
+    6
+   ],
+   "priority": 3
+  }
+ ],
+ "vehicles": {
+  "taxi": "white with orange panels (Toyota, Nissan); taxi plates red-coded",
+  "bus": "Mwasalat buses",
+  "twoWheelers": 0.02,
+  "iconic": [
+   "Toyota Land Cruiser",
+   "Toyota Hilux",
+   "white-orange taxi"
+  ],
+  "plate": "yellow with black characters (private), digits + 1-2 letters, 'عمان'"
+ },
+ "lively": [
+  {
+   "id": "street_animals",
+   "desc": "goats in villages and on roads",
+   "where": "villages",
+   "per100m": 0.5
+  },
+  {
+   "id": "bunting",
+   "desc": "National Day flags and lights",
+   "where": "main roads",
+   "per100m": 1
+  }
+ ],
+ "groundFloor": {
+  "shutters": 0.2,
+  "awnings": 0.2,
+  "grilles": 0.2,
+  "notes": "white and cream cubic houses (light colours required), arched windows, carved doors, crenellated parapets, white-domed mosques"
+ },
+ "palette": [
+  "#f7f5ef",
+  "#ece2cc",
+  "#8a6e55",
+  "#4f6b3a",
+  "#db161b",
+  "#008000"
+ ],
+ "flag": [
+  "#db161b",
+  "#ffffff",
+  "#008000"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Oman",
+  "https://en.wikipedia.org/wiki/Taxis_by_country",
+  "https://en.wikipedia.org/wiki/Falaj"
+ ]
+}

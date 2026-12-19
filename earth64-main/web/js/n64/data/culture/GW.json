@@ -1,0 +1,65 @@
+{
+  "v": 1, "iso2": "GW", "name": "Guinea-Bissau",
+  "languages": [
+    { "code": "pt", "name": "Portuguese", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "pov", "name": "Kriol", "script": "Latn", "dir": "ltr", "role": "secondary", "notes": "spoken everywhere; on signs only as nicknames/slogans" }
+  ],
+  "regions": [
+    { "name": "Bijagós islands", "bbox": [-16.6, 10.8, -15.4, 11.7], "languages": ["pt"], "bilingual": "none", "notes": "villages of round thatched huts, sand paths, palms; almost no signs" },
+    { "name": "East (Bafatá, Gabú)", "bbox": [-15.0, 11.6, -13.6, 12.7], "languages": ["pt", "ar"], "bilingual": "none", "notes": "Fula and Mandinka Muslim areas; more mosques, Sahel-like markets" }
+  ],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": {
+    "shape": "rect", "mount": "wall",
+    "pattern": "{prefix} {name}", "prefixes": ["Avenida", "Rua", "Praça", "Estrada de"], "suffixes": [],
+    "notes": "Colours not documented; place few."
+  },
+  "traffic": {
+    "convention": "vienna", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh", "drivingSide": "right",
+    "notes": "Very few signs or lights; potholed or unpaved roads."
+  },
+  "shops": {
+    "density": 0.5,
+    "styles": ["painted wall lettering", "painted metal board", "operator-coloured shop"],
+    "blade": 0.03, "neon": 0.01,
+    "colors": ["#ffffff", "#ce1126", "#fcd116", "#009e49", "#ff7900"]
+  },
+  "vocab": {
+    "pharmacy": ["Farmácia"], "bakery": ["Padaria"], "butcher": ["Talho"], "restaurant": ["Restaurante"], "bar": ["Bar"],
+    "supermarket": ["Supermercado"], "convenience": ["Loja", "Boutique"], "hotel": ["Hotel", "Pensão"], "bank": ["Banco"],
+    "post": ["Correios"], "police": ["Polícia"], "hospital": ["Hospital", "Centro de Saúde"], "school": ["Escola"],
+    "market": ["Mercado"], "barber": ["Barbearia"], "hairdresser": ["Cabeleireiro"], "clothes": ["Alfaiate"],
+    "car_repair": ["Oficina"], "fuel": ["Bomba de Gasolina"], "mosque": ["Mesquita"], "church": ["Igreja"], "taxi": ["Táxi"],
+    "town_hall": ["Câmara Municipal"]
+  },
+  "shopNames": ["Farmácia Central", "Padaria Bissau", "Restaurante Djumbai", "Bar Pidjiguiti", "Loja Bandim", "Alfaiate Mamadu", "Barbearia Nova", "Oficina Amílcar", "Supermercado Bissau Velho", "Pensão Central"],
+  "streetNames": ["Avenida Amílcar Cabral", "Estrada do Aeroporto", "Avenida Francisco Mendes", "Rua Justino Lopes", "Praça dos Heróis Nacionais", "Estrada de Bor", "Rua Eduardo Mondlane"],
+  "brandsGeneric": ["operator-coloured shop wall"],
+  "props": [
+    { "id": "umbrella_stall", "desc": "umbrella table with credit or snacks", "where": "corners", "per100m": 1.5, "colors": ["#ff7900", "#fcd116"], "size": [1.2, 0.8, 2.2], "priority": 1 },
+    { "id": "market_stall", "desc": "wooden stalls and tarps of Bandim market", "where": "markets, airport road", "per100m": 3, "colors": ["#7a5a3a", "#2a5fa8"], "size": [1.5, 1.0, 2.0], "priority": 1 },
+    { "id": "wire_tangle", "desc": "cables on poles", "where": "towns", "per100m": 3, "colors": ["#222222"], "size": [0.3, 0.3, 8], "priority": 2 },
+    { "id": "generator", "desc": "generator by shops", "where": "shop fronts", "per100m": 0.6, "colors": ["#c8102e"], "size": [0.7, 0.5, 0.5], "priority": 2 }
+  ],
+  "vehicles": {
+    "taxi": "blue #2a5fa8 and white, old Mercedes, shared",
+    "bus": "toca-toca: blue and yellow minibuses, 18-21 seats",
+    "twoWheelers": 0.15,
+    "iconic": ["blue-white Mercedes taxis", "blue-yellow toca-toca"]
+  },
+  "lively": [
+    { "id": "market_crowd", "desc": "Bandim market tarps and crowds", "where": "markets", "per100m": 1 },
+    { "id": "street_animals", "desc": "pigs, goats and chickens in lanes", "where": "residential", "per100m": 2 },
+    { "id": "plastic_chairs", "desc": "bar chairs on the pavement", "where": "streets", "per100m": 2 }
+  ],
+  "groundFloor": { "shutters": 0.5, "awnings": 0.2, "grilles": 0.3, "notes": "Colonial arcades and verandas, faded pastels in the centre; cement houses with zinc roofs elsewhere." },
+  "palette": ["#c9a066", "#d9a5a0", "#ece6da", "#ad5634", "#2a5fa8", "#f2c200", "#3c7a38"],
+  "flag": ["#ce1126", "#fcd116", "#009e49", "#000000"],
+  "sources": [
+    "https://www.bantumen.com/en/artigo/taxis-de-bissau/",
+    "https://www.aramcoworld.com/articles/2026/ja26/spotlight-on-photography-navigating-guinea-bissaus-rainy-season",
+    "https://en.wikipedia.org/wiki/Avenida_Am%C3%ADlcar_Cabral",
+    "https://hpip.org/en/Contents/Place/223"
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "v": 1, "iso2": "DK", "name": "Denmark",
+  "languages": [
+    { "code": "da", "name": "Danish", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "tourist" },
+    { "code": "de", "name": "German", "script": "Latn", "dir": "ltr", "role": "secondary" }
+  ],
+  "regions": [
+    { "name": "Copenhagen", "bbox": [12.45, 55.6, 12.7, 55.75], "languages": ["da", "en"], "bilingual": "none", "notes": "street signs white on dark blue enamel; dense bikes and cargo bikes, Metro, ochre and red plastered blocks" },
+    { "name": "South Jutland (German minority)", "bbox": [8.4, 54.8, 10.0, 55.6], "languages": ["da", "de"], "bilingual": "none", "notes": "place signs Danish only; some German schools and shop signs" }
+  ],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": {
+    "bg": "#ffffff", "fg": "#000000", "border": "#000000", "shape": "rect", "mount": "wall",
+    "pattern": "{name}", "prefixes": ["Gammel", "Ny", "Store", "Lille", "Nørre", "Søndre", "Vester", "Øster"],
+    "suffixes": ["gade", "vej", "stræde", "allé", "torv", "plads", "boulevard", "vænget", "have", "bakken", "stien", "parken"],
+    "font": "Copenhagen: serif painted lettering (revival 'CPH Signs')",
+    "notes": "Copenhagen's traditional signs are white lettering on dark blue enamel, on building corners; other towns often white with black (not confirmed by a source).",
+    "variants": [ { "name": "Copenhagen traditional", "bg": "#1c2f5c", "fg": "#ffffff" } ],
+    "houseNumber": { "notes": "number on a plate or door; floor and side on bells ('st.', '1. tv.', '2. th.')" }
+  },
+  "traffic": {
+    "convention": "vienna", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh",
+    "drivingSide": "right", "centreLine": "white", "crosswalk": "zebra",
+    "notes": "White-field warning triangles. Local direction signs white with red text; main and motorway blue. Town-zone sign black on white with a town-silhouette pictogram. Shark's-teeth give-way markings. Raised cycle tracks on most town streets with blue-painted crossings and bike signals. Edge posts yellow on the front only."
+  },
+  "shops": {
+    "density": 0.45,
+    "styles": ["individual letters on fascia", "enamel-style sign", "golden pretzel bakery sign", "hot-dog wagon"],
+    "blade": 0.2, "neon": 0.02,
+    "colors": ["#ffffff", "#c8102e", "#1c2f5c", "#2b2b2b", "#d9a441"],
+    "notes": "Golden kringle (pretzel) over bakeries; pølsevogn hot-dog wagons on squares; 'Tilbud' and 'Udsalg' in windows."
+  },
+  "vocab": {
+    "pharmacy": ["Apotek"], "bakery": ["Bager", "Bageri"], "butcher": ["Slagter"],
+    "restaurant": ["Restaurant", "Kro"], "cafe": ["Café"], "bar": ["Bar", "Værtshus"],
+    "supermarket": ["Supermarked"], "convenience": ["Kiosk", "Købmand"], "hotel": ["Hotel", "Kro"],
+    "bank": ["Bank"], "atm": ["Pengeautomat", "Hæveautomat"], "post": ["Pakkeshop"], "police": ["Politi"],
+    "hospital": ["Hospital", "Sygehus"], "school": ["Skole"], "toilet": ["Toilet"],
+    "exit": ["Udgang"], "entrance": ["Indgang"], "open": ["Åben"], "closed": ["Lukket"],
+    "parking": ["Parkering"], "taxi": ["Taxa"], "bus_stop": ["Stoppested", "Busstoppested"], "metro": ["Metro", "S-tog"],
+    "station": ["Station", "Banegård"], "market": ["Torv", "Marked"], "barber": ["Herrefrisør", "Barber"],
+    "hairdresser": ["Frisør"], "clothes": ["Tøj"], "shoes": ["Sko"], "kiosk": ["Kiosk"],
+    "pub": ["Værtshus", "Bodega", "Pub"], "fast_food": ["Grillbar", "Pølsevogn", "Pizzeria"], "laundry": ["Vaskeri", "Renseri"],
+    "phone_shop": ["Mobilreparation"], "car_repair": ["Autoværksted"], "fuel": ["Tankstation"],
+    "mosque": ["Moské"], "church": ["Kirke"], "temple": ["Tempel"], "town_hall": ["Rådhus"], "museum": ["Museum"],
+    "no_parking": ["Parkering forbudt"], "one_way": ["Ensrettet"], "sale": ["Udsalg", "Tilbud"],
+    "for_rent": ["Til leje"]
+  },
+  "shopNames": ["Bageriet", "Torvets Bager", "Café Hygge", "Pølsevognen", "Grillbaren", "Slagter Jensen", "Købmand Hansen", "Frisør Saksen", "Blomsterbutikken", "Skomager Nielsen", "Værtshuset Ankeret", "Bodega Hjørnet", "Kroen", "Pizzeria Napoli", "Cykelhandler Pedersen", "Byens Apotek", "Boghandel Larsen", "Autoværksted Madsen", "Restaurant Havnen", "Kiosken"],
+  "streetNames": ["Algade", "Østergade", "Vestergade", "Nørregade", "Søndergade", "Storegade", "Torvet", "Kirkevej", "Skolevej", "Stationsvej", "Bredgade", "Strandvejen", "Havnegade", "Nygade", "Gammel Kongevej", "Kongensgade", "Bøgevej", "Egevej", "Birkevej", "Engvej", "Møllevej", "Industrivej"],
+  "brandsGeneric": ["golden pretzel bakery sign", "hot-dog wagon", "white-with-red local direction signs", "town-zone sign with silhouette", "TAXA roof sign", "cargo bikes"],
+  "props": [
+    { "id": "bike_rack", "desc": "long rows of steel racks, often double-decker at stations, full of bikes and cargo bikes", "where": "everywhere, dense at stations", "per100m": 3, "colors": ["#a0a0a0", "#1a1a1a"], "size": [5, 1.8, 0.8], "priority": 1 },
+    { "id": "street_vendor_cart", "desc": "pølsevogn: white hot-dog wagon with a hatch and menu boards", "where": "town squares, stations", "per100m": 0.05, "colors": ["#ffffff", "#c8102e"], "size": [3, 2, 2.5], "priority": 2 },
+    { "id": "flag_pole", "desc": "white pole with the Dannebrog or long red pennant", "where": "gardens, allotments, harbours", "per100m": 0.8, "colors": ["#ffffff", "#c8102e"], "size": [0.1, 0.1, 8], "priority": 1 },
+    { "id": "street_lamp", "desc": "lamps hung on wires across streets in centres; grey poles elsewhere", "where": "every 25-30 m", "per100m": 3, "colors": ["#6d6d6d"], "size": [0.2, 0.2, 6], "priority": 1 },
+    { "id": "bollard", "desc": "edge posts yellow on the front", "where": "rural road edges", "per100m": 2, "colors": ["#ffd200", "#ffffff"], "size": [0.12, 0.12, 0.9], "priority": 3 },
+    { "id": "bench", "desc": "wooden bench on squares and harbours", "where": "squares, quays", "per100m": 0.4, "colors": ["#7a5a3a"], "size": [1.8, 0.6, 0.8], "priority": 3 }
+  ],
+  "vehicles": {
+    "taxi": "any colour, roof sign 'TAXA'",
+    "bus": "city buses in operator colours (Copenhagen historically yellow); Copenhagen Metro and red S-tog trains",
+    "twoWheelers": 0.03,
+    "iconic": ["cargo box bikes", "masses of city bikes", "Copenhagen Metro", "harbour buses"],
+    "plate": "white with a red border line, black 'AB 12 345', optional EU band 'DK'; commercial vans yellow"
+  },
+  "lively": [
+    { "id": "parked_bikes", "desc": "bikes and cargo bikes everywhere", "where": "everywhere", "per100m": 10 },
+    { "id": "cafe_tables", "desc": "café tables with blankets and candles", "where": "squares, canals, April-October", "per100m": 2 },
+    { "id": "bunting", "desc": "Dannebrog paper flags and bunting on birthdays and holidays", "where": "houses, shops", "per100m": 0.5 },
+    { "id": "potted_plants", "desc": "pots and hollyhocks against house walls", "where": "old towns, villages", "per100m": 2 }
+  ],
+  "groundFloor": { "shutters": 0.0, "awnings": 0.15, "grilles": 0.0, "notes": "Plastered blocks in ochre, yellow, red, cream; colourful gabled harbour houses; yellow or red brick single-storey houses with black or thatched roofs; whitewashed churches. Big shop windows, no shutters." },
+  "palette": ["#a0442f", "#d9a441", "#e8c35a", "#ede3cd", "#262626", "#a88d5a", "#c8102e", "#ffffff"],
+  "flag": ["#c8102e", "#ffffff"],
+  "sources": [
+    "https://a2-type.co.uk/cph-signs",
+    "https://geometas.com/metas/countries/denmark/",
+    "https://en.wikipedia.org/wiki/Road_signs_in_Denmark",
+    "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Denmark",
+    "https://www.postnord.dk/en/postnord-will-deliver-its-final-letter-at-the-end-of-2025/",
+    "https://atlantbib.org/da/nordens-postkasser"
+  ]
+}

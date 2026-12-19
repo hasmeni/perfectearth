@@ -1,0 +1,72 @@
+{
+  "v": 1, "iso2": "AD", "name": "Andorra",
+  "languages": [
+    { "code": "ca", "name": "Catalan", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "es", "name": "Spanish", "script": "Latn", "dir": "ltr", "role": "secondary" },
+    { "code": "fr", "name": "French", "script": "Latn", "dir": "ltr", "role": "secondary" },
+    { "code": "pt", "name": "Portuguese", "script": "Latn", "dir": "ltr", "role": "secondary" }
+  ],
+  "regions": [
+    { "name": "Andorra la Vella and Escaldes-Engordany", "bbox": [1.5, 42.5, 1.56, 42.52], "languages": ["ca", "es", "fr"], "bilingual": "none", "notes": "dense duty-free shopping streets (Avinguda Meritxell, Avinguda Carlemany), observed" },
+    { "name": "Pas de la Casa", "bbox": [1.72, 42.53, 1.74, 42.55], "languages": ["ca", "fr", "es"], "bilingual": "none", "notes": "ski resort at the French border, many French-language shop signs" }
+  ],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": {
+    "shape": "rect", "mount": "wall",
+    "pattern": "{name}", "prefixes": ["Avinguda", "Carrer", "Plaça", "Carretera", "Baixada", "Pujada", "Camí"],
+    "suffixes": [],
+    "notes": "Colours not found in sources. Catalan needs à è é í ï ò ó ú ü ç and the l·l middle dot."
+  },
+  "traffic": {
+    "convention": "vienna", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh",
+    "drivingSide": "right", "centreLine": "white", "crosswalk": "zebra",
+    "font": "Swiss 721 Black Condensed (Helvetica-like); some Caractères and Carretera Convencional",
+    "notes": "Destinations in capitals. Mountain hairpins, avalanche galleries, roundabouts."
+  },
+  "shops": {
+    "density": 0.7,
+    "styles": ["lightbox", "backlit letters", "large department-store fascia"],
+    "blade": 0.2, "neon": 0.08,
+    "colors": ["#ffffff", "#10069f", "#d50032", "#fedf00", "#2b2b2b"],
+    "notes": "duty-free perfume, electronics, tobacco, alcohol, sports and ski shops"
+  },
+  "vocab": {
+    "pharmacy": ["Farmàcia"], "bakery": ["Forn", "Fleca"], "butcher": ["Carnisseria"], "restaurant": ["Restaurant"], "cafe": ["Cafeteria"], "bar": ["Bar"],
+    "supermarket": ["Supermercat"], "hotel": ["Hotel"], "bank": ["Banc"], "atm": ["Caixer automàtic"], "post": ["Correus", "La Poste"], "police": ["Policia"],
+    "hospital": ["Hospital"], "school": ["Escola", "Col·legi"], "toilet": ["Lavabos", "WC"], "exit": ["Sortida"], "entrance": ["Entrada"],
+    "open": ["Obert"], "closed": ["Tancat"], "parking": ["Aparcament", "Pàrquing"], "taxi": ["Taxi"], "bus_stop": ["Parada d'autobús"],
+    "market": ["Mercat"], "barber": ["Barberia"], "hairdresser": ["Perruqueria"], "clothes": ["Roba"], "shoes": ["Sabateria"], "kiosk": ["Quiosc"],
+    "fuel": ["Benzinera"], "church": ["Església"], "town_hall": ["Comú"], "museum": ["Museu"],
+    "no_parking": ["Prohibit aparcar"], "one_way": ["Direcció única"], "sale": ["Rebaixes"], "for_rent": ["Es lloga"],
+    "tobacco": ["Tabacs"], "perfume": ["Perfumeria"]
+  },
+  "shopNames": ["Perfumeria Meritxell", "Tabacs Carlemany", "Farmàcia Central", "Forn de la Vall", "Restaurant Can Pere", "Cafeteria La Plaça", "Esports Pirineu", "Hotel Valira", "Electrònica Andorra", "Supermercat del Poble"],
+  "streetNames": ["Avinguda Meritxell", "Avinguda Carlemany", "Plaça del Poble", "Carrer de la Vall", "Avinguda del Consell General", "Carrer Major", "Carretera General", "Plaça de l'Església", "Carrer del Riu", "Baixada del Molí"],
+  "brandsGeneric": ["duty-free perfume store", "tobacco shop 'Tabacs'", "green cross pharmacy", "blue-yellow-red flag"],
+  "props": [
+    { "id": "post_box", "desc": "two separate networks: La Poste (French) and Correus (Spanish) boxes side by side; colours not confirmed", "where": "post offices, main streets", "per100m": 0.15, "priority": 2 },
+    { "id": "flag_pole", "desc": "blue-yellow-red flag with the coat of arms", "where": "Comú buildings, roundabouts", "per100m": 0.1, "colors": ["#10069f", "#fedf00", "#d50032"], "size": [0.1, 0.1, 8], "priority": 3 },
+    { "id": "ski_lift", "desc": "chairlifts and gondolas above resort villages", "where": "Pas de la Casa, Soldeu, Arinsal", "per100m": 0.02, "colors": ["#9a9a9a"], "size": [1, 1, 12], "priority": 3 }
+  ],
+  "vehicles": {
+    "taxi": "not confirmed",
+    "bus": "not confirmed",
+    "twoWheelers": 0.05,
+    "iconic": ["Spanish and French cars", "SUVs", "tour coaches"],
+    "plate": "black characters on white, 'A1234', coat of arms with 'AND', 'Principat d'Andorra' in blue under the serial; 340x120 mm"
+  },
+  "lively": [
+    { "id": "cafe_tables", "desc": "terraces on shopping streets", "where": "Andorra la Vella, Escaldes", "per100m": 1 },
+    { "id": "shop_display", "desc": "big lit shop windows and stacked duty-free goods", "where": "Avinguda Meritxell", "per100m": 3 }
+  ],
+  "groundFloor": { "shutters": 0.3, "awnings": 0.1, "grilles": 0.02, "notes": "granite and slate houses with wooden balconies; stone-clad modern blocks" },
+  "palette": ["#10069f", "#fedf00", "#d50032", "#8b8984", "#4a4d52", "#5a3b24", "#2f5a3a"],
+  "flag": ["#10069f", "#fedf00", "#d50032"],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Comparison_of_European_road_signs",
+    "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Andorra",
+    "https://en.wikipedia.org/wiki/Postal_services_in_Andorra",
+    "https://www.expatfocus.com/andorra/guide/andorra-postal-service"
+  ]
+}

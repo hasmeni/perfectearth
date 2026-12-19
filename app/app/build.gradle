@@ -1,0 +1,90 @@
+plugins { id 'com.android.application' }
+
+// The maps pd-earth-v0.5 built, one mod folder each. Override with -PmapsDir=...
+def mapsDir = file(project.findProperty('mapsDir') ?: "$rootDir/../maps")
+// -PnoMaps: the public build for GitHub, with no maps in it (players make their own with the map maker)
+def noMaps = project.hasProperty('noMaps')
+def abis = (project.findProperty('abis') ?: 'arm64-v8a,x86_64').split(',')
+// The release key's settings: signing/keystore.properties, kept out of backups (it holds the password)
+def keyProps = new Properties()
+def keyFile = file("$rootDir/../signing/keystore.properties")
+if (keyFile.isFile()) keyFile.withInputStream { keyProps.load(it) }
+def python = project.findProperty('python') ?: "${System.getenv('LOCALAPPDATA')}/Programs/Python/Python313/python.exe"
+
+android {
+    namespace 'com.pdearth.game'
+    compileSdk 35
+    ndkVersion '27.0.12077973'
+
+    defaultConfig {
+        applicationId 'com.perfectearth.game' // Perfect Earth, the release for friends: its own app beside PD Earth LAN
+        minSdk 26
+        targetSdk 35
+        versionCode noMaps ? 7 : 6
+        versionName noMaps ? '0.5.1-public' : '0.5.1'
+        ndk { abiFilters(*abis) }
+        externalNativeBuild {
+            cmake {
+                arguments "-DPD_SDL2_DIR=${file("$rootDir/../SDL2").path.replace('\\', '/')}",
+                          "-DPython3_EXECUTABLE=${python.replace('\\', '/')}",
+                          '-DANDROID_STL=c++_static',
+                          // an NDK-only -Werror, which the desktop builds do not have
+                          '-DANDROID_DISABLE_FORMAT_STRING_CHECKS=ON',
+                          '-DUPDATE_CHANNEL=stable',
+                          // v3.15.1: what the PC release calls itself, so the two can play together
+                          '-DPD_VERSION_HASH=a8c2ab2',
+                          "-DCMAKE_PROJECT_INCLUDE=${file("$rootDir/release-flags.cmake").path.replace('\\', '/')}"
+                targets 'pd', 'SDL2'
+            }
+        }
+    }
+
+    signingConfigs {
+        release {
+            if (keyProps.storeFile) {
+                storeFile file("$rootDir/app/" + keyProps.storeFile)
+                storePassword keyProps.storePassword
+                keyAlias keyProps.keyAlias
+                keyPassword keyProps.keyPassword
+            }
+        }
+    }
+
+    buildTypes {
+        // Optimised either way (CMake's RelWithDebInfo): a -O0 engine is no test of one
+        debug { externalNativeBuild { cmake { arguments '-DCMAKE_BUILD_TYPE=RelWithDebInfo' } } }
+        release {
+            minifyEnabled false
+            // without the key (anyone building from GitHub) the release APK comes out unsigned
+            if (keyProps.storeFile) signingConfig signingConfigs.release
+            externalNativeBuild { cmake { arguments '-DCMAKE_BUILD_TYPE=RelWithDebInfo' } }
+        }
+    }
+
+    externalNativeBuild { cmake { path file("$rootDir/../engine/CMakeLists.txt"); version '3.22.1' } }
+    // a short path: Windows' limit, with the engine's deep source tree under it
+    externalNativeBuild.cmake.buildStagingDirectory file("$rootDir/../cxx")
+
+    // already a zip: compressing it again saves little and slows the unpack
+    androidResources { noCompress 'zip' }
+    buildFeatures { buildConfig true }
+    packagingOptions { jniLibs { useLegacyPackaging true } }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+    lint { checkReleaseBuilds false; abortOnError false }
+    if (!noMaps) sourceSets.main.assets.srcDir layout.buildDirectory.dir('generated/maps')
+}
+
+// One zip, which unpacks far faster than an asset per file. Only maps go in:
+// nothing here may ever pick up a ROM.
+def packMaps = tasks.register('packMaps', Zip) {
+    from(mapsDir) {
+        include 'pdearth5_*/modconfig.txt', 'pdearth5_*/files/**', 'pdearth5_*/textures/**'
+        exclude '**/*.z64', '**/*.n64', '**/*.v64'
+    }
+    archiveFileName = 'maps.zip'
+    destinationDirectory = layout.buildDirectory.dir('generated/maps')
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+    doFirst { if (!mapsDir.isDirectory()) throw new GradleException("No maps folder at $mapsDir") }
+}
+if (!noMaps) preBuild.dependsOn packMaps

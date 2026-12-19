@@ -1,0 +1,250 @@
+{
+ "v": 1,
+ "iso2": "VU",
+ "name": "Vanuatu",
+ "languages": [
+  {
+   "code": "bi",
+   "name": "Bislama",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "primary"
+  },
+  {
+   "code": "en",
+   "name": "English",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "co-official"
+  },
+  {
+   "code": "fr",
+   "name": "French",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "co-official"
+  }
+ ],
+ "scripts": [
+  "Latn"
+ ],
+ "bilingual": "side",
+ "numerals": "western",
+ "streetSign": {
+  "shape": "rect",
+  "mount": "pole",
+  "pattern": "{name}",
+  "prefixes": [
+   "Rue"
+  ],
+  "suffixes": [
+   "Street",
+   "Road"
+  ],
+  "notes": "Port Vila mixes French 'Rue …' and English names."
+ },
+ "traffic": {
+  "convention": "mixed",
+  "stop": "STOP",
+  "warning": "triangle",
+  "speedUnit": "kmh",
+  "drivingSide": "right",
+  "centreLine": "white",
+  "crosswalk": "zebra",
+  "notes": "Right-hand traffic (condominium legacy); sparse signs."
+ },
+ "shops": {
+  "density": 0.4,
+  "styles": [
+   "painted board",
+   "painted wall"
+  ],
+  "blade": 0.0,
+  "neon": 0.0,
+  "colors": [
+   "#d21034",
+   "#009543",
+   "#fdce12",
+   "#000000"
+  ]
+ },
+ "vocab": {
+  "convenience": [
+   "Stoa",
+   "Store",
+   "Magasin"
+  ],
+  "market": [
+   "Maket",
+   "Market",
+   "Marché"
+  ],
+  "kava_bar": [
+   "Nakamal"
+  ],
+  "no_entry": [
+   "Tabu"
+  ],
+  "hospital": [
+   "Hospital",
+   "Hôpital"
+  ],
+  "church": [
+   "Church",
+   "Église"
+  ]
+ },
+ "shopNames": [
+  "Nakamal Blong Mi",
+  "Vila Central Store",
+  "Au Bon Marché",
+  "Tanna Coffee",
+  "Santo Trading",
+  "Lagon Hardware"
+ ],
+ "streetNames": [
+  "Rue Higginson",
+  "Kumul Highway",
+  "Lini Highway",
+  "Rue de Paris",
+  "Rue Carnot",
+  "Main Street"
+ ],
+ "props": [
+  {
+   "id": "nakamal_light",
+   "desc": "kava bar (nakamal) marked by a single coloured light bulb when kava is ready",
+   "where": "roadsides at dusk",
+   "per100m": 0.5,
+   "colors": [
+    "#d21034",
+    "#009543"
+   ],
+   "size": [
+    0.2,
+    0.2,
+    2.5
+   ],
+   "priority": 1
+  },
+  {
+   "id": "food_stall",
+   "desc": "roadside produce stall: timber table under an iron or thatch roof with coconuts, taro, bananas",
+   "where": "roadsides",
+   "per100m": 0.8,
+   "colors": [
+    "#8b5a2b",
+    "#2e7d32",
+    "#f2c14e"
+   ],
+   "size": [
+    2,
+    1.2,
+    2.2
+   ],
+   "priority": 1
+  },
+  {
+   "id": "rain_tank",
+   "desc": "poly or concrete water tank beside houses",
+   "where": "houses",
+   "per100m": 2,
+   "colors": [
+    "#2f5e3a",
+    "#1f2a44",
+    "#c0c0c0"
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "priority": 2
+  },
+  {
+   "id": "church",
+   "desc": "large church with a bell tower, white or pastel",
+   "where": "every village",
+   "per100m": 0.2,
+   "colors": [
+    "#ffffff",
+    "#009543"
+   ],
+   "size": [
+    12,
+    25,
+    15
+   ],
+   "priority": 1
+  },
+  {
+   "id": "leaf_house",
+   "desc": "thatched house",
+   "where": "villages",
+   "per100m": 1,
+   "colors": [
+    "#b08d57"
+   ],
+   "size": [
+    6,
+    5,
+    4
+   ],
+   "priority": 2
+  }
+ ],
+ "vehicles": {
+  "taxi": "sedans with 'T' plates",
+  "bus": "Hiace minibuses with 'B' plates, flagged anywhere",
+  "twoWheelers": 0.03,
+  "iconic": [
+   "B-plate minibus"
+  ],
+  "plate": "letter prefix shows use (B bus, T taxi); colours unverified"
+ },
+ "lively": [
+  {
+   "id": "chicken",
+   "desc": "free-range chickens",
+   "where": "village roads",
+   "per100m": 3
+  },
+  {
+   "id": "street_dog",
+   "desc": "village dogs",
+   "where": "everywhere",
+   "per100m": 1.5
+  },
+  {
+   "id": "palm_tree",
+   "desc": "coconut palms",
+   "where": "everywhere",
+   "per100m": 6
+  }
+ ],
+ "groundFloor": {
+  "shutters": 0.3,
+  "awnings": 0.4,
+  "grilles": 0.3,
+  "notes": "Concrete and timber shops with verandahs."
+ },
+ "palette": [
+  "#d21034",
+  "#009543",
+  "#fdce12",
+  "#000000",
+  "#2e7d32"
+ ],
+ "flag": [
+  "#d21034",
+  "#009543",
+  "#000000",
+  "#fdce12"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Bislama",
+  "https://en.wikipedia.org/wiki/Nakamal",
+  "https://en.wikipedia.org/wiki/Port_Vila",
+  "https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic"
+ ]
+}

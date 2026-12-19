@@ -1,0 +1,45 @@
+{
+  "v": 1, "iso2": "MV", "name": "Maldives",
+  "languages": [
+    { "code": "dv", "name": "Dhivehi", "script": "Thaa", "dir": "rtl", "role": "primary" },
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "secondary" }
+  ],
+  "scripts": ["Thaa", "Latn"],
+  "textFeatures": ["thaana", "rtl", "stacked-bilingual", "bidi-mixed"],
+  "fontFeel": { "Thaa": "Faruma-like Thaana with vowel diacritics (fili) on every consonant" },
+  "bilingual": "stacked",
+  "numerals": "western",
+  "streetSign": { "shape": "rect", "mount": "wall or pole", "pattern": "{name} {suffix}", "prefixes": [], "suffixes": ["Magu", "Hingun", "Goalhi", "މަގު", "ހިނގުން", "ގޯޅި"],
+                  "notes": "Houses are known by name boards (ward letter + house name, e.g. 'H. Sunny Villa'). Street sign colours not verified.",
+                  "houseNumber": { "shape": "small house-name board at door" } },
+  "traffic": { "convention": "uk-derived", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh", "drivingSide": "left", "centreLine": "white", "crosswalk": "zebra", "notes": "Few signs; narrow lanes packed with scooters." },
+  "shops": { "density": 0.8, "styles": ["lightbox", "acrylic letters", "printed panel"], "blade": 0.1, "neon": 0.02, "colors": ["#d21034", "#007e3a", "#0ea5e9", "#ffffff"] },
+  "vocab": {
+    "convenience": ["ފިހާރަ", "Shop"], "cafe": ["ހޮޓާ", "Cafe"], "pharmacy": ["ބޭސް ފިހާރަ", "Pharmacy"], "mosque": ["މިސްކިތް", "Mosque"],
+    "police": ["ފުލުހުން", "Police"], "hospital": ["ހޮސްޕިޓަލް", "Hospital"], "school": ["ސްކޫލް", "School"], "bank": ["ބޭންކް", "Bank"], "market": ["ބާޒާރު", "Market"]
+  },
+  "translit": { "convenience": "fihaara", "cafe": "hotaa", "pharmacy": "beys fihaara", "mosque": "miskiy", "police": "fulhun", "market": "baazaaru" },
+  "shopNames": ["Sunny Side Hotaa", "Island Mart", "Blue Lagoon Cafe", "Maafannu Pharmacy", "Coral Hardware", "Ocean Breeze Store", "Henveiru Fihaara", "Dhoni Fresh Fish"],
+  "streetNames": ["Majeedhee Magu", "Chaandhanee Magu", "Boduthakurufaanu Magu", "Sosun Magu", "Orchid Magu", "Ameenee Magu", "Fareedhee Magu", "Lonuziyaaraiy Magu", "މަޖީދީ މަގު"],
+  "brandsGeneric": ["house-name board at doors"],
+  "props": [
+    { "id": "joali", "desc": "rope or net swing seat hung in a wooden or steel frame", "where": "streets, beaches, harbourfront", "per100m": 1, "colors": ["#8b5a2b", "#e6d3a3"], "size": [1.0, 1.0, 1.6], "priority": 1 },
+    { "id": "parked_motorbikes", "desc": "solid rows of scooters along both walls", "where": "every street in Malé", "per100m": 40, "colors": ["#111111", "#ffffff", "#c1121f"], "size": [1.8, 0.7, 1.1], "priority": 1 },
+    { "id": "tetrapod_breakwater", "desc": "concrete tetrapods along the seafront", "where": "coast", "per100m": 10, "colors": ["#b8b8b0"], "size": [2, 2, 2], "priority": 2 },
+    { "id": "dhoni", "desc": "wooden or fibreglass dhoni boat with a high curved prow", "where": "harbours", "per100m": 2, "colors": ["#ffffff", "#2563eb", "#8b5a2b"], "size": [12, 3, 3], "priority": 2 },
+    { "id": "palm_tree", "desc": "coconut palms", "where": "islands, parks", "per100m": 3, "colors": ["#2e7d32", "#8b6a43"], "size": [4, 4, 10], "priority": 2 }
+  ],
+  "vehicles": { "taxi": "small sedans", "bus": "few", "twoWheelers": 0.9, "iconic": ["scooter", "dhoni"], "plate": "white characters on black; first letter shows type (P, C, T, G)" },
+  "lively": [
+    { "id": "crow", "desc": "house crows", "where": "everywhere", "per100m": 2 },
+    { "id": "joali_people", "desc": "people resting in joali swings", "where": "harbourfront", "per100m": 1 }
+  ],
+  "groundFloor": { "shutters": 0.3, "awnings": 0.2, "grilles": 0.3, "notes": "Narrow tall pastel concrete towers; coral-stone walls on islands; sandy streets on islands." },
+  "palette": ["#2ec4d6", "#f4f1e8", "#f6c6a8", "#a7d8c9", "#d21034", "#007e3a", "#ffffff"],
+  "flag": ["#d21034", "#007e3a", "#ffffff"],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Thaana",
+    "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_Maldives",
+    "https://en.wikipedia.org/wiki/Mal%C3%A9"
+  ]
+}

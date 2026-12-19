@@ -1,0 +1,429 @@
+{
+ "v": 1,
+ "iso2": "HT",
+ "name": "Haiti",
+ "languages": [
+  {
+   "code": "fr",
+   "name": "French",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "primary"
+  },
+  {
+   "code": "ht",
+   "name": "Haitian Creole (Kreyòl)",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "co-official"
+  }
+ ],
+ "scripts": [
+  "Latn"
+ ],
+ "bilingual": "side",
+ "numerals": "western",
+ "streetSign": {
+  "bg": "#ffffff",
+  "fg": "#1c1c1c",
+  "shape": "rect",
+  "mount": "rare painted plates on walls",
+  "pattern": "{prefix} {name}",
+  "prefixes": [
+   "Rue",
+   "Avenue",
+   "Boulevard",
+   "Ruelle",
+   "Impasse",
+   "Route"
+  ],
+  "suffixes": [],
+  "houseNumber": {
+   "bg": "#ffffff",
+   "fg": "#1c1c1c",
+   "shape": "rect",
+   "notes": "rare, painted"
+  },
+  "notes": "Very few street signs."
+ },
+ "traffic": {
+  "convention": "mixed",
+  "stop": "STOP",
+  "warning": "triangle",
+  "speedUnit": "kmh",
+  "drivingSide": "right",
+  "centreLine": "none",
+  "crosswalk": "none",
+  "notes": "Few signs and lights; STOP wording follows French practice (inferred, not verified on a Haitian manual)."
+ },
+ "shops": {
+  "density": 0.7,
+  "styles": [
+   "hand-painted signs with religious names",
+   "painted walls advertising mobile top-up and beverages",
+   "borlette lottery booths"
+  ],
+  "blade": 0.05,
+  "neon": 0.0,
+  "colors": [
+   "#00209f",
+   "#d21034",
+   "#ffd100",
+   "#00843d",
+   "#ffffff"
+  ]
+ },
+ "vocab": {
+  "pharmacy": [
+   "Pharmacie",
+   "Famasi"
+  ],
+  "bakery": [
+   "Boulangerie",
+   "Boulangerie-Pâtisserie"
+  ],
+  "butcher": [
+   "Boucherie"
+  ],
+  "restaurant": [
+   "Restaurant",
+   "Restoran"
+  ],
+  "cafe": [
+   "Café",
+   "Snack"
+  ],
+  "bar": [
+   "Bar"
+  ],
+  "supermarket": [
+   "Supermarché"
+  ],
+  "convenience": [
+   "Boutik",
+   "Dépôt",
+   "Alimentation"
+  ],
+  "hotel": [
+   "Hôtel"
+  ],
+  "bank": [
+   "Banque"
+  ],
+  "police": [
+   "Police",
+   "Gendarmerie"
+  ],
+  "hospital": [
+   "Hôpital",
+   "Urgences"
+  ],
+  "school": [
+   "École",
+   "Lekòl"
+  ],
+  "toilet": [
+   "Toilettes",
+   "WC"
+  ],
+  "exit": [
+   "Sortie"
+  ],
+  "entrance": [
+   "Entrée"
+  ],
+  "open": [
+   "Ouvert"
+  ],
+  "closed": [
+   "Fermé"
+  ],
+  "parking": [
+   "Parking"
+  ],
+  "taxi": [
+   "Taxi"
+  ],
+  "bus_stop": [
+   "Arrêt de bus"
+  ],
+  "station": [
+   "Gare routière"
+  ],
+  "market": [
+   "Marché",
+   "Mache"
+  ],
+  "barber": [
+   "Coiffeur",
+   "Barbier"
+  ],
+  "hairdresser": [
+   "Coiffure",
+   "Salon de coiffure"
+  ],
+  "clothes": [
+   "Prêt-à-porter",
+   "Vêtements"
+  ],
+  "shoes": [
+   "Chaussures"
+  ],
+  "kiosk": [
+   "Kiosque"
+  ],
+  "fast_food": [
+   "Snack",
+   "Pizzeria"
+  ],
+  "laundry": [
+   "Laverie",
+   "Pressing"
+  ],
+  "phone_shop": [
+   "Téléphonie"
+  ],
+  "car_repair": [
+   "Garage",
+   "Pneus"
+  ],
+  "fuel": [
+   "Station-service"
+  ],
+  "church": [
+   "Église",
+   "Legliz"
+  ],
+  "town_hall": [
+   "Mairie",
+   "Hôtel de Ville"
+  ],
+  "museum": [
+   "Musée"
+  ],
+  "no_parking": [
+   "Stationnement interdit"
+  ],
+  "one_way": [
+   "Sens unique"
+  ],
+  "sale": [
+   "Soldes",
+   "Promo"
+  ],
+  "for_rent": [
+   "À louer"
+  ]
+ },
+ "translit": {},
+ "shopNames": [
+  "Dieu Premier Boutique",
+  "Grâce Divine Marchandise Générale",
+  "Merci Jésus Pharmacie",
+  "Borlette La Chance",
+  "Bon Berger Dépôt",
+  "Restaurant Chez Mimi",
+  "Boulangerie La Providence",
+  "Salon Beauté Divine",
+  "Pèlerin Quincaillerie",
+  "Lavage Auto Jéhovah"
+ ],
+ "streetNames": [
+  "Rue Capois",
+  "Avenue John Brown",
+  "Rue Pavée",
+  "Rue des Miracles",
+  "Grand Rue",
+  "Rue Bonne Foi",
+  "Route de Delmas",
+  "Rue Lamarre",
+  "Avenue Christophe"
+ ],
+ "brandsGeneric": [
+  "shop names starting with a religious phrase (Dieu..., Grâce..., Merci Jésus...)",
+  "borlette lottery booth painted bright with names and numbers",
+  "mobile-network red/blue painted walls"
+ ],
+ "props": [
+  {
+   "id": "gingerbread_house",
+   "desc": "gingerbread house: tall wooden or brick house with steep roof, turrets, fretwork balconies and lacy eaves, pastel",
+   "where": "Port-au-Prince Pacot, Bois Verna, Jacmel",
+   "per100m": 0.5,
+   "colors": [
+    "#f2d16b",
+    "#8ac5c9",
+    "#ffffff",
+    "#c8102e"
+   ],
+   "size": [
+    10,
+    12,
+    12
+   ],
+   "priority": 1
+  },
+  {
+   "id": "borlette_booth",
+   "desc": "small painted kiosk or table selling lottery (borlette) with hand lettering",
+   "where": "every street",
+   "per100m": 1,
+   "colors": [
+    "#ffd100",
+    "#00843d",
+    "#d21034"
+   ],
+   "size": [
+    1.8,
+    1.5,
+    2.3
+   ],
+   "priority": 1
+  },
+  {
+   "id": "market_tarp",
+   "desc": "street market: women vendors under umbrellas and tarps with produce piles, charcoal sacks",
+   "where": "roadsides, markets",
+   "per100m": 3,
+   "colors": [
+    "#1f5aa6",
+    "#d21034",
+    "#7a4a2a"
+   ],
+   "size": [
+    2.5,
+    2.5,
+    2
+   ],
+   "priority": 1
+  },
+  {
+   "id": "concrete_house",
+   "desc": "unpainted or bright-painted concrete-block house, flat roof with rebar, iron gate",
+   "where": "everywhere",
+   "per100m": 6,
+   "colors": [
+    "#a8a59c",
+    "#8ac5c9",
+    "#e6007e"
+   ],
+   "size": [
+    8,
+    8,
+    3.5
+   ],
+   "priority": 2
+  },
+  {
+   "id": "rooftop_water_tank",
+   "desc": "black polyethylene water tank on the roof or a stand",
+   "where": "roofs",
+   "per100m": 4,
+   "colors": [
+    "#1c1c1c"
+   ],
+   "size": [
+    1.2,
+    1.2,
+    1.4
+   ],
+   "priority": 2
+  },
+  {
+   "id": "utility_pole",
+   "desc": "wooden or concrete utility pole with sagging lines, street light arm",
+   "where": "roadside every 40 m",
+   "per100m": 2.5,
+   "colors": [
+    "#5a4632",
+    "#a8a59c"
+   ],
+   "size": [
+    0.3,
+    0.3,
+    9
+   ],
+   "priority": 2
+  },
+  {
+   "id": "palm_tree",
+   "desc": "coconut palms, leaning",
+   "where": "beaches, yards",
+   "per100m": 2,
+   "colors": [
+    "#6b5a45",
+    "#3d6b2f"
+   ],
+   "size": [
+    4,
+    4,
+    12
+   ],
+   "priority": 2
+  }
+ ],
+ "vehicles": {
+  "taxi": "moto-taxis everywhere",
+  "bus": "tap-taps: pickups and buses painted with vivid art, religious slogans and names (\"Merci Jésus\", \"Dieu Qui Décide\"), with fretwork cab and roof racks",
+  "twoWheelers": 0.4,
+  "iconic": [
+   "tap-tap",
+   "moto-taxi",
+   "UN-white SUV"
+  ],
+  "plate": "unverified"
+ },
+ "lively": [
+  {
+   "id": "vendors",
+   "desc": "market women with baskets on their heads",
+   "where": "streets",
+   "per100m": 4
+  },
+  {
+   "id": "murals",
+   "desc": "painted murals and political slogans",
+   "where": "walls",
+   "per100m": 1
+  },
+  {
+   "id": "street_dog",
+   "desc": "dogs, goats, pigs",
+   "where": "everywhere",
+   "per100m": 1
+  },
+  {
+   "id": "kids_school_uniform",
+   "desc": "schoolchildren in bright uniforms",
+   "where": "mornings",
+   "per100m": 2
+  }
+ ],
+ "groundFloor": {
+  "shutters": 0.6,
+  "awnings": 0.1,
+  "grilles": 0.6,
+  "notes": "Steel doors and folding grilles on shops, painted signs on walls, wooden balconies on old houses (Jacmel, Cap-Haïtien)."
+ },
+ "palette": [
+  "#00209f",
+  "#d21034",
+  "#f2d16b",
+  "#8ac5c9",
+  "#a8a59c",
+  "#e6007e"
+ ],
+ "flag": [
+  "#00209f",
+  "#d21034",
+  "#ffffff"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic",
+  "https://en.wikipedia.org/wiki/Stop_sign",
+  "https://en.wikipedia.org/wiki/Tap_tap",
+  "https://en.wikipedia.org/wiki/Architecture_of_Haiti",
+  "https://en.wikipedia.org/wiki/Haitian_Creole",
+  "https://en.wikipedia.org/wiki/Transport_in_Haiti"
+ ]
+}

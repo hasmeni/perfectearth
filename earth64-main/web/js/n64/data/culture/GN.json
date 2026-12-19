@@ -1,0 +1,72 @@
+{
+  "v": 1, "iso2": "GN", "name": "Guinea",
+  "languages": [
+    { "code": "fr", "name": "French", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "man", "name": "Maninka (N'Ko)", "script": "Nkoo", "dir": "rtl", "role": "secondary", "notes": "N'Ko schools, bookshops, some hand-painted boards, mainly Upper Guinea" },
+    { "code": "ff", "name": "Pular", "script": "Latn", "dir": "ltr", "role": "secondary" },
+    { "code": "sus", "name": "Susu", "script": "Latn", "dir": "ltr", "role": "secondary" }
+  ],
+  "regions": [
+    { "name": "Upper Guinea (Kankan, Siguiri)", "bbox": [-11.5, 8.5, -7.6, 12.7], "languages": ["fr", "man"], "bilingual": "stacked", "notes": "N'Ko heartland: a few school/bookshop/association boards and hand-painted shop boards with N'Ko below or beside the French; savanna, banco and round huts" },
+    { "name": "Fouta Djallon (Labé, Mamou)", "bbox": [-13.5, 10.2, -11.0, 12.5], "languages": ["fr", "ff"], "bilingual": "none", "notes": "hills, round thatched huts, cooler, Pular" },
+    { "name": "Forest Guinea (Nzérékoré)", "bbox": [-10.5, 7.2, -7.6, 9.5], "languages": ["fr"], "bilingual": "none", "notes": "rainforest, red laterite, rusty sheet roofs, more churches" }
+  ],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": {
+    "shape": "rect", "mount": "wall",
+    "pattern": "{prefix} {name}", "prefixes": ["Route", "Avenue", "Rue", "Autoroute", "Corniche"], "suffixes": [],
+    "notes": "Conakry streets often carry commune codes (Kaloum: 'Rue KA 022', 'Rue KA 011'; other communes their own prefix); colours not documented."
+  },
+  "traffic": {
+    "convention": "vienna", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh", "drivingSide": "right",
+    "notes": "Heavy jams on Conakry peninsula roads; police at junctions; deep open drains."
+  },
+  "shops": {
+    "density": 0.6,
+    "styles": ["painted metal board", "painted wall lettering", "operator-coloured shop", "vinyl banner"],
+    "blade": 0.05, "neon": 0.01,
+    "colors": ["#ffffff", "#ce1126", "#fcd116", "#009460", "#ff7900", "#1f4e9c"]
+  },
+  "vocab": {
+    "pharmacy": ["Pharmacie"], "bakery": ["Boulangerie"], "butcher": ["Boucherie"], "restaurant": ["Restaurant", "Maquis"],
+    "bar": ["Bar", "Buvette"], "convenience": ["Alimentation", "Boutique"], "hotel": ["Hôtel"], "bank": ["Banque"],
+    "post": ["Poste"], "police": ["Police", "Commissariat"], "hospital": ["Hôpital", "Centre de Santé"], "school": ["École"],
+    "market": ["Marché"], "hairdresser": ["Salon de Coiffure"], "clothes": ["Couture"], "car_repair": ["Garage"],
+    "fuel": ["Station"], "mosque": ["Mosquée"], "church": ["Église"], "town_hall": ["Mairie"], "taxi": ["Taxi"],
+    "phone_shop": ["Télécentre"], "sale": ["Vente"]
+  },
+  "shopNames": ["Alimentation Générale Kaloum", "Pharmacie Niger", "Boutique Fouta", "Quincaillerie Madina", "Vente de riz", "Transfert d'argent", "Couture Mariama", "Salon de Coiffure Belle Dame", "Garage Mamadou", "Restaurant Le Konkouré", "Boulangerie de la Paix", "Maquis Chez Fanta"],
+  "streetNames": ["Route du Niger", "Autoroute Fidel Castro", "Avenue de la République", "Corniche Nord", "Corniche Sud", "Route de Donka", "Rue KA 022", "Rue KA 005", "Rue KA 011"],
+  "brandsGeneric": ["green cross pharmacy", "operator-coloured shop wall", "money transfer signs"],
+  "props": [
+    { "id": "umbrella_stall", "desc": "table under a big umbrella selling credit or food", "where": "corners", "per100m": 2, "colors": ["#ff7900", "#fcd116"], "size": [1.2, 0.8, 2.2], "priority": 1 },
+    { "id": "wire_tangle", "desc": "sagging cable bundles between concrete and wooden poles", "where": "everywhere in towns", "per100m": 4, "colors": ["#222222"], "size": [0.3, 0.3, 8], "priority": 1 },
+    { "id": "generator", "desc": "small petrol generator in front of shops (power cuts)", "where": "shop fronts", "per100m": 0.8, "colors": ["#c8102e", "#f2c200"], "size": [0.7, 0.5, 0.5], "priority": 2 },
+    { "id": "container_shop", "desc": "shipping container shop with painted name", "where": "main roads", "per100m": 0.5, "colors": ["#1f4e9c", "#b04a2a"], "size": [6, 2.4, 2.6], "priority": 2 },
+    { "id": "fuel_bottle_stand", "desc": "petrol in bottles on a rack", "where": "interior towns", "per100m": 0.6, "colors": ["#d89c2a"], "size": [1.0, 0.4, 1.0], "priority": 3 }
+  ],
+  "vehicles": {
+    "taxi": "yellow #f2c200 shared taxis (Conakry)",
+    "bus": "magbana minibuses",
+    "twoWheelers": 0.4,
+    "iconic": ["yellow shared taxis", "magbana minibuses", "moto-taxis", "overloaded bush taxis"],
+    "plate": "since 2021 blue on white, flag-map, QR and RG on the left, 'AB-123 [02]'; old ones white on red (cars), white on black (taxis/trucks)"
+  },
+  "lively": [
+    { "id": "market_crowd", "desc": "dense stalls and tarps (Madina market)", "where": "markets", "per100m": 1 },
+    { "id": "head_porters", "desc": "women with head pans of goods", "where": "markets and roads", "per100m": 3 },
+    { "id": "plastic_chairs", "desc": "plastic chairs in front of shops", "where": "streets", "per100m": 2 },
+    { "id": "laundry_line", "desc": "washing on compound walls and lines", "where": "residential", "per100m": 2 }
+  ],
+  "groundFloor": { "shutters": 0.6, "awnings": 0.3, "grilles": 0.4, "notes": "Cement-block houses, rusted sheet roofs, steel gates and window grilles, laterite stains." },
+  "palette": ["#b04a2a", "#8a4b2e", "#3f7a35", "#f2c200", "#e6dcc8", "#1f4e9c"],
+  "flag": ["#ce1126", "#fcd116", "#009460"],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Guinea",
+    "https://lims.mondoblog.org/vivre-a-conakry-mode-d%E2%80%99emploi-premiere-partie/",
+    "https://fr.wikipedia.org/wiki/Taxi_collectif",
+    "https://en.wikipedia.org/wiki/N%27Ko_script",
+    "https://www.nan.xyz/txt/designing-afrikan-fonts/"
+  ]
+}

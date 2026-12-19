@@ -1,0 +1,41 @@
+{
+  "v": 1, "iso2": "PY", "name": "Paraguay",
+  "languages": [
+    { "code": "es", "name": "Spanish", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "gn", "name": "Guaraní", "script": "Latn", "dir": "ltr", "role": "co-official" }
+  ],
+  "scripts": ["Latn"],
+  "textFeatures": ["stacked-bilingual"],
+  "fontFeel": { "Latn": "needs combining tilde on g and y (g̃, ỹ) and nasal vowels for Guaraní" },
+  "regions": [
+    { "name": "Mennonite Chaco colonies", "bbox": [-60.3, -22.6, -59.6, -22.2], "languages": ["es", "de"], "bilingual": "side", "notes": "German signs, tidy brick houses, cooperatives" },
+    { "name": "Brazilian border towns", "bbox": [-54.7, -25.6, -54.5, -25.4], "languages": ["es", "pt"], "bilingual": "side", "notes": "Ciudad del Este: dense electronics shops, casas de cambio" }
+  ],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": { "bg": "#1f4e9c", "fg": "#ffffff", "border": "#ffffff", "shape": "rect", "mount": "wall corner", "pattern": "{name}", "prefixes": ["Avda.", "Calle"], "suffixes": [], "notes": "colours not verified; corners written 'Palma c/ Alberdi'" },
+  "traffic": { "convention": "latam", "stop": "PARE", "warning": "diamond", "speedUnit": "kmh", "drivingSide": "right", "centreLine": "yellow", "crosswalk": "continental", "notes": "" },
+  "shops": { "density": 0.6, "styles": ["painted fascia", "printed banner", "hand-painted wall"], "blade": 0.1, "neon": 0.02, "colors": ["#d52b1e", "#0038a8", "#ffffff", "#f5a623"] },
+  "vocab": {
+    "pharmacy": ["Farmacia"], "bakery": ["Panadería", "Chipería"], "butcher": ["Carnicería"], "restaurant": ["Restaurante", "Copetín", "Lomitería"], "bar": ["Bar"], "supermarket": ["Supermercado"],
+    "convenience": ["Despensa", "Almacén"], "hotel": ["Hotel", "Posada"], "bank": ["Banco"], "police": ["Policía Nacional", "Comisaría"], "hospital": ["Hospital"], "school": ["Escuela", "Colegio"],
+    "toilet": ["Baños"], "exit": ["Salida"], "entrance": ["Entrada"], "open": ["Abierto"], "closed": ["Cerrado"], "parking": ["Estacionamiento"], "taxi": ["Taxi"], "bus_stop": ["Parada"],
+    "market": ["Mercado"], "barber": ["Peluquería"], "car_repair": ["Taller", "Gomería"], "fuel": ["Estación de Servicio"], "church": ["Iglesia"], "town_hall": ["Municipalidad"], "museum": ["Museo"],
+    "welcome": ["Bienvenidos", "Tereg̃uahẽ porãite"], "for_rent": ["Se Alquila"]
+  },
+  "shopNames": ["Despensa Don Ramón", "Chipería Barrero", "Copetín El Paraguayito", "Lomitería La Esquina", "Farmacia San Blas", "Ferretería El Tornillo", "Almacén La Paraguaya", "Comercial Ñandutí", "Gomería El Gaucho", "Casa de Cambios Mercosur"],
+  "streetNames": ["Mariscal López", "Eusebio Ayala", "25 de Mayo", "Palma", "Estrella", "Oliva", "Avda. España", "Avda. Artigas", "Chile", "Iturbe", "Alberdi", "Avda. Mariscal Estigarribia"],
+  "brandsGeneric": ["Mercosur blue-band plate 'PARAGUAY'", "tereré thermos with cup holder"],
+  "props": [
+    { "id": "street_vendor_cart", "desc": "yuyo (herb) stall with mortar for tereré herbs", "where": "markets, corners", "per100m": 0.4, "colors": ["#4caf50", "#795548"], "size": [1.2, 0.8, 1.6], "priority": 1 },
+    { "id": "food_stall", "desc": "chipa seller with basket on head or a small cart", "where": "bus stops", "per100m": 0.5, "colors": ["#f5deb3", "#ffffff"], "size": [0.6, 0.6, 1.7], "priority": 2 },
+    { "id": "tree_lapacho", "desc": "lapacho trees with pink or yellow blossom", "where": "streets, plazas", "per100m": 2, "colors": ["#e91e63", "#fdd835"], "size": [6, 6, 10], "priority": 2 },
+    { "id": "arcade_veranda", "desc": "colonial one-storey house with columned veranda (corredor)", "where": "towns", "per100m": 2, "colors": ["#f5f5f5", "#b5523b"], "size": [10, 2.5, 3.5], "priority": 2 }
+  ],
+  "vehicles": { "taxi": "various, roof TAXI sign", "bus": "colourful old colectivos with painted line numbers", "twoWheelers": 0.4, "iconic": ["motorbike", "ox cart", "old Asunción bus"], "plate": "Mercosur: white, blue band 'PARAGUAY'" },
+  "lively": [ { "id": "terere_circle", "desc": "people sitting in front of houses passing tereré", "where": "residential streets", "per100m": 1 }, { "id": "street_dog", "desc": "dogs", "where": "everywhere", "per100m": 0.7 } ],
+  "groundFloor": { "shutters": 0.6, "awnings": 0.3, "grilles": 0.6, "notes": "arcaded verandas, iron grilles, red earth streets" },
+  "palette": ["#b5522b", "#f5f5f5", "#e91e63", "#4caf50", "#d52b1e", "#0038a8"],
+  "flag": ["#d52b1e", "#ffffff", "#0038a8"],
+  "sources": ["https://en.wikipedia.org/wiki/Guarani_language", "https://en.wikipedia.org/wiki/Terer%C3%A9", "https://en.wikipedia.org/wiki/Mercosur_vehicle_registration_plate", "https://en.wikipedia.org/wiki/Stop_sign"]
+}

@@ -1,0 +1,555 @@
+{
+ "v": 1,
+ "iso2": "EH",
+ "name": "Western Sahara",
+ "followsCountry": "MA",
+ "notes": "In the Moroccan-administered part (west of the berm) everything follows MA.json: Moroccan signs (Arabic + French, Tifinagh on public buildings), Moroccan plates and petit taxis, Moroccan flags. The Polisario-held zone east of the berm is nearly empty desert with no reliable sign data.",
+ "languages": [
+  {
+   "code": "ar",
+   "name": "Arabic",
+   "script": "Arab",
+   "dir": "rtl",
+   "role": "primary"
+  },
+  {
+   "code": "zgh",
+   "name": "Standard Moroccan Tamazight",
+   "script": "Tfng",
+   "dir": "ltr",
+   "role": "co-official"
+  },
+  {
+   "code": "fr",
+   "name": "French",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "secondary"
+  },
+  {
+   "code": "es",
+   "name": "Spanish",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "secondary"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Moroccan-administered (Laayoune, Dakhla, Smara, Boujdour)",
+   "bbox": [
+    -17.2,
+    20.7,
+    -8.6,
+    27.7
+   ],
+   "languages": [
+    "ar",
+    "fr",
+    "es"
+   ],
+   "bilingual": "stacked",
+   "notes": "follow MA.json"
+  },
+  {
+   "name": "East of the berm (Polisario-held)",
+   "bbox": [
+    -13.5,
+    21.3,
+    -8.6,
+    27.7
+   ],
+   "languages": [
+    "ar"
+   ],
+   "bilingual": "none",
+   "notes": "desert, no towns to generate; no sign data"
+  }
+ ],
+ "bilingual": "stacked",
+ "numerals": "western",
+ "streetSign": {
+  "bg": "#1c4f9c",
+  "fg": "#ffffff",
+  "border": "#ffffff",
+  "shape": "rect",
+  "mount": "wall",
+  "pattern": "{prefix} {name}",
+  "prefixes": [
+   "شارع",
+   "زنقة",
+   "ساحة",
+   "Avenue",
+   "Boulevard",
+   "Rue",
+   "Place"
+  ],
+  "suffixes": [],
+  "notes": "Moroccan pattern (see MA.json)"
+ },
+ "traffic": {
+  "convention": "vienna",
+  "warning": "triangle",
+  "speedUnit": "kmh",
+  "drivingSide": "right",
+  "centreLine": "white",
+  "crosswalk": "zebra",
+  "stop": "قف",
+  "notes": "Moroccan signs; long desert roads with sand-drift and camel warnings; gendarmerie and army checkpoints"
+ },
+ "shops": {
+  "density": 0.4,
+  "styles": [
+   "painted board",
+   "lightbox",
+   "arcade shop rows"
+  ],
+  "blade": 0.1,
+  "neon": 0.05,
+  "colors": [
+   "#c1272d",
+   "#006233",
+   "#ffffff",
+   "#d9b98a"
+  ]
+ },
+ "vocab": {
+  "pharmacy": [
+   "صيدلية",
+   "Pharmacie"
+  ],
+  "bakery": [
+   "مخبزة",
+   "Boulangerie"
+  ],
+  "butcher": [
+   "مجزرة",
+   "Boucherie"
+  ],
+  "restaurant": [
+   "مطعم",
+   "Restaurant"
+  ],
+  "cafe": [
+   "مقهى",
+   "كافيه",
+   "Café"
+  ],
+  "bar": [],
+  "supermarket": [
+   "سوبر ماركت",
+   "Supermarché"
+  ],
+  "convenience": [
+   "مواد غذائية عامة",
+   "Alimentation Générale"
+  ],
+  "hotel": [
+   "فندق",
+   "Hôtel"
+  ],
+  "bank": [
+   "بنك",
+   "مصرف",
+   "Banque"
+  ],
+  "atm": [
+   "صراف آلي",
+   "Guichet automatique"
+  ],
+  "post": [
+   "بريد",
+   "Poste"
+  ],
+  "police": [
+   "الأمن الوطني",
+   "Police"
+  ],
+  "hospital": [
+   "مستشفى",
+   "Hôpital"
+  ],
+  "school": [
+   "مدرسة",
+   "École"
+  ],
+  "toilet": [
+   "دورة مياه",
+   "حمامات",
+   "Toilettes"
+  ],
+  "exit": [
+   "خروج",
+   "مخرج",
+   "Sortie"
+  ],
+  "entrance": [
+   "دخول",
+   "مدخل",
+   "Entrée"
+  ],
+  "open": [
+   "مفتوح",
+   "Ouvert"
+  ],
+  "closed": [
+   "مغلق",
+   "Fermé"
+  ],
+  "parking": [
+   "موقف سيارات",
+   "Parking"
+  ],
+  "taxi": [
+   "طاكسي",
+   "Taxi"
+  ],
+  "bus_stop": [
+   "موقف حافلات",
+   "Arrêt de bus"
+  ],
+  "metro": [
+   "مترو",
+   "Tramway"
+  ],
+  "station": [
+   "محطة",
+   "Gare"
+  ],
+  "market": [
+   "سوق",
+   "Marché"
+  ],
+  "barber": [
+   "حلاق",
+   "صالون حلاقة",
+   "Coiffeur"
+  ],
+  "hairdresser": [
+   "صالون تجميل",
+   "كوافير",
+   "Coiffure Dames"
+  ],
+  "clothes": [
+   "ملابس",
+   "ألبسة",
+   "Prêt-à-porter"
+  ],
+  "shoes": [
+   "أحذية",
+   "Chaussures"
+  ],
+  "kiosk": [
+   "كشك",
+   "Kiosque"
+  ],
+  "pub": [],
+  "fast_food": [
+   "وجبات سريعة",
+   "شاورما",
+   "فلافل",
+   "Snack",
+   "Fast Food"
+  ],
+  "laundry": [
+   "مغسلة",
+   "دراي كلين",
+   "Pressing"
+  ],
+  "phone_shop": [
+   "موبايلات",
+   "هواتف",
+   "Téléphonie"
+  ],
+  "car_repair": [
+   "ورشة",
+   "ميكانيك",
+   "Garage",
+   "Mécanique"
+  ],
+  "fuel": [
+   "محطة وقود",
+   "Station-service"
+  ],
+  "mosque": [
+   "مسجد",
+   "جامع",
+   "Mosquée"
+  ],
+  "church": [
+   "كنيسة",
+   "Église"
+  ],
+  "temple": [
+   "معبد"
+  ],
+  "town_hall": [
+   "الجماعة",
+   "Commune"
+  ],
+  "museum": [
+   "متحف",
+   "Musée"
+  ],
+  "no_parking": [
+   "ممنوع الوقوف",
+   "Stationnement interdit"
+  ],
+  "one_way": [
+   "اتجاه واحد",
+   "Sens interdit"
+  ],
+  "sale": [
+   "تخفيضات",
+   "عروض",
+   "Soldes"
+  ],
+  "for_rent": [
+   "للكراء",
+   "À louer"
+  ]
+ },
+ "translit": {
+  "pharmacy": [
+   "saydaliyya"
+  ],
+  "bakery": [
+   "makhbaza"
+  ],
+  "butcher": [
+   "majzara"
+  ],
+  "restaurant": [
+   "mat'am"
+  ],
+  "cafe": [
+   "maqha",
+   "kafeh"
+  ],
+  "supermarket": [
+   "super market"
+  ],
+  "convenience": [
+   "mawad ghidha'iya 'amma"
+  ],
+  "hotel": [
+   "funduq"
+  ],
+  "bank": [
+   "bank",
+   "masraf"
+  ],
+  "atm": [
+   "sarraf ali"
+  ],
+  "post": [
+   "barid"
+  ],
+  "police": [
+   "shurta"
+  ],
+  "hospital": [
+   "mustashfa"
+  ],
+  "school": [
+   "madrasa"
+  ],
+  "toilet": [
+   "dawrat miyah",
+   "hammamat"
+  ],
+  "exit": [
+   "khuruj",
+   "makhraj"
+  ],
+  "entrance": [
+   "dukhul",
+   "madkhal"
+  ],
+  "open": [
+   "maftuh"
+  ],
+  "closed": [
+   "mughlaq"
+  ],
+  "parking": [
+   "mawqif sayyarat"
+  ],
+  "taxi": [
+   "taksi"
+  ],
+  "bus_stop": [
+   "mawqif hafilat"
+  ],
+  "market": [
+   "suq"
+  ],
+  "barber": [
+   "hallaq",
+   "salun hilaqa"
+  ],
+  "kiosk": [
+   "kushk"
+  ],
+  "mosque": [
+   "masjid",
+   "jami'"
+  ],
+  "town_hall": [
+   "al-baladiyya"
+  ],
+  "museum": [
+   "mathaf"
+  ],
+  "no_parking": [
+   "mamnu' al-wuquf"
+  ],
+  "one_way": [
+   "ittijah wahid"
+  ],
+  "sale": [
+   "takhfidat",
+   "'urud"
+  ],
+  "for_rent": [
+   "lil-kira'"
+  ]
+ },
+ "shopNames": [
+  "مقهى الصحراء",
+  "مواد غذائية عامة النخيل",
+  "صيدلية الساقية الحمراء",
+  "مخبزة الواحة",
+  "Café Sahara",
+  "Alimentation Générale Nakhil",
+  "Pharmacie Saguia El Hamra",
+  "Hôtel Dakhla Mer"
+ ],
+ "streetNames": [
+  "شارع محمد الخامس",
+  "شارع الحسن الثاني",
+  "شارع المسيرة الخضراء",
+  "شارع محمد السادس",
+  "ساحة المشور",
+  "Avenue de la Marche Verte",
+  "Boulevard Mohammed V"
+ ],
+ "brandsGeneric": [
+  "Moroccan petit taxi",
+  "Moroccan flags on lamp posts",
+  "white UN vehicles"
+ ],
+ "props": [
+  {
+   "id": "flag_pole",
+   "desc": "Moroccan flags on every lamp post of main avenues; portraits of the King",
+   "where": "public buildings, roundabouts, lamp posts",
+   "per100m": 2,
+   "colors": [
+    "#c1272d",
+    "#006233"
+   ],
+   "size": [
+    0.15,
+    0.15,
+    8
+   ],
+   "priority": 2
+  },
+  {
+   "id": "water_tank",
+   "desc": "white and black plastic tanks on flat roofs",
+   "where": "flat roofs",
+   "per100m": 2,
+   "colors": [
+    "#222222",
+    "#e8e4da"
+   ],
+   "size": [
+    1.1,
+    1.1,
+    1.4
+   ],
+   "priority": 1
+  },
+  {
+   "id": "satellite_dish",
+   "desc": "white or grey dishes 0.6-1.2 m on roofs, balconies and facades, many per building",
+   "where": "roofs, balconies",
+   "per100m": 3,
+   "colors": [
+    "#e8e8e4",
+    "#9a9a96"
+   ],
+   "size": [
+    0.9,
+    0.4,
+    0.9
+   ],
+   "priority": 1
+  },
+  {
+   "id": "security_booth",
+   "desc": "gendarmerie and army checkpoint booths at town entries",
+   "where": "town entries, main roads",
+   "per100m": 0.05,
+   "colors": [
+    "#e8e2d0",
+    "#c1272d"
+   ],
+   "size": [
+    2,
+    2,
+    2.5
+   ],
+   "priority": 2
+  }
+ ],
+ "vehicles": {
+  "taxi": "Moroccan petit taxis (Laayoune and Dakhla have their own city colours; not verified)",
+  "twoWheelers": 0.1,
+  "iconic": [
+   "Toyota Land Cruiser",
+   "white pickups",
+   "white UN (MINURSO) vehicles"
+  ],
+  "plate": "Moroccan plates"
+ },
+ "lively": [
+  {
+   "id": "street_animals",
+   "desc": "camels and goats at town edges",
+   "where": "outskirts",
+   "per100m": 0.3
+  },
+  {
+   "id": "cafe_tables",
+   "desc": "café chairs facing the street",
+   "where": "centres",
+   "per100m": 1
+  }
+ ],
+ "groundFloor": {
+  "shutters": 0.6,
+  "awnings": 0.2,
+  "grilles": 0.3,
+  "notes": "low cubic houses, whitewash, ochre and pink-sand render, domed roofs in Smara, arcaded shop rows"
+ },
+ "palette": [
+  "#d9b98a",
+  "#f2efe8",
+  "#c1272d",
+  "#8fb8db",
+  "#c79a6a"
+ ],
+ "flag": [
+  "#c1272d",
+  "#006233"
+ ],
+ "flagNotes": "flag seen on the street in the Moroccan-administered area; the Sahrawi (SADR) flag is not displayed there",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Western_Sahara",
+  "https://en.wikipedia.org/wiki/Moroccan_Western_Sahara_Wall",
+  "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Morocco"
+ ]
+}

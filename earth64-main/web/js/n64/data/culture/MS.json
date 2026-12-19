@@ -1,0 +1,437 @@
+{
+ "v": 1,
+ "iso2": "MS",
+ "name": "Montserrat",
+ "languages": [
+  {
+   "code": "en",
+   "name": "English",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "primary"
+  }
+ ],
+ "scripts": [
+  "Latn"
+ ],
+ "bilingual": "none",
+ "numerals": "western",
+ "streetSign": {
+  "bg": "#ffffff",
+  "fg": "#1c1c1c",
+  "shape": "rect",
+  "mount": "small metal plates on poles or walls, often absent",
+  "pattern": "{name} {suffix}",
+  "prefixes": [],
+  "suffixes": [
+   "Street",
+   "Road",
+   "Lane",
+   "Avenue",
+   "Drive",
+   "Hill",
+   "Alley"
+  ],
+  "houseNumber": {
+   "bg": "#ffffff",
+   "fg": "#1c1c1c",
+   "shape": "rect",
+   "notes": "rare; addresses by district or house name"
+  },
+  "notes": "Small plates; many roads unsigned."
+ },
+ "traffic": {
+  "convention": "mixed",
+  "stop": "STOP",
+  "warning": "triangle",
+  "drivingSide": "left",
+  "centreLine": "white",
+  "crosswalk": "zebra",
+  "notes": "Left-hand traffic; capital Plymouth abandoned after the Soufrière Hills eruptions.",
+  "speedUnit": "mph"
+ },
+ "shops": {
+  "density": 0.45,
+  "styles": [
+   "hand-painted wooden boards",
+   "painted walls in beverage brand colours",
+   "vinyl banners",
+   "lightbox in towns"
+  ],
+  "blade": 0.05,
+  "neon": 0.02,
+  "colors": [
+   "#c8102e",
+   "#ffd100",
+   "#00843d",
+   "#1f5aa6",
+   "#ffffff"
+  ]
+ },
+ "vocab": {
+  "pharmacy": [
+   "Pharmacy",
+   "Chemist",
+   "Drug Store"
+  ],
+  "bakery": [
+   "Bakery"
+  ],
+  "butcher": [
+   "Meat Market",
+   "Butcher"
+  ],
+  "restaurant": [
+   "Restaurant"
+  ],
+  "cafe": [
+   "Cafe",
+   "Coffee"
+  ],
+  "bar": [
+   "Bar",
+   "Tavern",
+   "Lounge"
+  ],
+  "supermarket": [
+   "Supermarket"
+  ],
+  "convenience": [
+   "Mini Mart",
+   "Shop"
+  ],
+  "hotel": [
+   "Hotel",
+   "Motel",
+   "Inn"
+  ],
+  "bank": [
+   "Bank"
+  ],
+  "atm": [
+   "ATM"
+  ],
+  "post": [
+   "Post Office",
+   "G.P.O."
+  ],
+  "police": [
+   "Police Station"
+  ],
+  "hospital": [
+   "Hospital",
+   "Emergency"
+  ],
+  "school": [
+   "School",
+   "Elementary School"
+  ],
+  "toilet": [
+   "Toilets",
+   "Restrooms"
+  ],
+  "exit": [
+   "Exit"
+  ],
+  "entrance": [
+   "Entrance"
+  ],
+  "open": [
+   "Open"
+  ],
+  "closed": [
+   "Closed"
+  ],
+  "parking": [
+   "Parking"
+  ],
+  "taxi": [
+   "Taxi"
+  ],
+  "bus_stop": [
+   "Bus Stop"
+  ],
+  "station": [
+   "Station"
+  ],
+  "market": [
+   "Market",
+   "Farmers' Market"
+  ],
+  "barber": [
+   "Barber Shop"
+  ],
+  "hairdresser": [
+   "Hair Salon",
+   "Beauty Salon"
+  ],
+  "clothes": [
+   "Clothing",
+   "Boutique"
+  ],
+  "shoes": [
+   "Shoes"
+  ],
+  "kiosk": [
+   "Kiosk"
+  ],
+  "pub": [
+   "Rum Shop",
+   "Bar"
+  ],
+  "fast_food": [
+   "Fried Chicken",
+   "Take Out"
+  ],
+  "laundry": [
+   "Laundry",
+   "Laundromat"
+  ],
+  "phone_shop": [
+   "Wireless",
+   "Cell Phones"
+  ],
+  "car_repair": [
+   "Auto Repairs",
+   "Garage",
+   "Tyre Shop"
+  ],
+  "fuel": [
+   "Gas Station",
+   "Service Station"
+  ],
+  "mosque": [
+   "Masjid",
+   "Islamic Center"
+  ],
+  "church": [
+   "Church",
+   "Anglican Church",
+   "Methodist Church"
+  ],
+  "temple": [
+   "Temple"
+  ],
+  "town_hall": [
+   "Town Hall"
+  ],
+  "museum": [
+   "Museum"
+  ],
+  "no_parking": [
+   "NO PARKING"
+  ],
+  "one_way": [
+   "ONE WAY"
+  ],
+  "sale": [
+   "SALE"
+  ],
+  "for_rent": [
+   "FOR RENT",
+   "TO LET"
+  ]
+ },
+ "shopNames": [
+  "Little Bay Grocery",
+  "Rum Shop",
+  "Brades Bakery"
+ ],
+ "streetNames": [
+  "Brades Main Road",
+  "Salem Road",
+  "Fogarty Road"
+ ],
+ "props": [
+  {
+   "id": "caribbean_house",
+   "desc": "single-storey concrete-block or wooden house in a strong pastel, galvanised zinc roof, louvred jalousie windows, curly iron burglar bars, small verandah",
+   "where": "residential streets",
+   "per100m": 6,
+   "colors": [
+    "#8ac5c9",
+    "#f2a6a0",
+    "#f2d16b",
+    "#a8d5a2",
+    "#b0b0b0"
+   ],
+   "size": [
+    9,
+    8,
+    4.5
+   ],
+   "priority": 1
+  },
+  {
+   "id": "rooftop_water_tank",
+   "desc": "black polyethylene water tank on the roof or a stand",
+   "where": "roofs",
+   "per100m": 4,
+   "colors": [
+    "#1c1c1c"
+   ],
+   "size": [
+    1.2,
+    1.2,
+    1.4
+   ],
+   "priority": 2
+  },
+  {
+   "id": "utility_pole",
+   "desc": "wooden or concrete utility pole with sagging lines, street light arm",
+   "where": "roadside every 40 m",
+   "per100m": 2.5,
+   "colors": [
+    "#5a4632",
+    "#a8a59c"
+   ],
+   "size": [
+    0.3,
+    0.3,
+    9
+   ],
+   "priority": 2
+  },
+  {
+   "id": "rum_shop",
+   "desc": "small wooden or block rum shop / bar painted entirely in a beer or rum brand colour scheme with hand-lettered name, bench and domino table outside",
+   "where": "roadsides, every village",
+   "per100m": 0.5,
+   "colors": [
+    "#c8102e",
+    "#ffd100",
+    "#00843d"
+   ],
+   "size": [
+    4,
+    4,
+    3
+   ],
+   "priority": 1
+  },
+  {
+   "id": "food_stall",
+   "desc": "roadside fruit/coconut stand: wooden table or truck bed with green coconuts, machete, umbrella",
+   "where": "roadsides, beaches",
+   "per100m": 0.5,
+   "colors": [
+    "#5a8f2a",
+    "#7a4a2a",
+    "#ffd100"
+   ],
+   "size": [
+    2,
+    1,
+    2.2
+   ],
+   "priority": 2
+  },
+  {
+   "id": "palm_tree",
+   "desc": "coconut palms, leaning",
+   "where": "beaches, yards",
+   "per100m": 2,
+   "colors": [
+    "#6b5a45",
+    "#3d6b2f"
+   ],
+   "size": [
+    4,
+    4,
+    12
+   ],
+   "priority": 2
+  },
+  {
+   "id": "open_drain",
+   "desc": "deep open concrete gutter along the road edge with slab crossings to each house",
+   "where": "both road edges",
+   "per100m": 10,
+   "colors": [
+    "#9a9a90"
+   ],
+   "size": [
+    1,
+    0.6,
+    0.6
+   ],
+   "priority": 2
+  },
+  {
+   "id": "ash_cover",
+   "desc": "grey volcanic ash on roofs and the abandoned Plymouth exclusion zone (south)",
+   "where": "south of the island",
+   "per100m": 0,
+   "colors": [
+    "#8a8a8a"
+   ],
+   "size": [
+    10,
+    10,
+    1
+   ],
+   "priority": 3
+  }
+ ],
+ "vehicles": {
+  "taxi": "minivans with TAXI signs",
+  "bus": "minibuses",
+  "twoWheelers": 0.03,
+  "iconic": [
+   "minibus"
+  ],
+  "plate": "unverified"
+ },
+ "lively": [
+  {
+   "id": "dominoes",
+   "desc": "men slamming dominoes on a table outside a shop",
+   "where": "rum shops, corners",
+   "per100m": 0.5
+  },
+  {
+   "id": "street_dog",
+   "desc": "street dogs",
+   "where": "everywhere",
+   "per100m": 1
+  },
+  {
+   "id": "chicken",
+   "desc": "free-range chickens and goats on verges",
+   "where": "villages",
+   "per100m": 2
+  },
+  {
+   "id": "music",
+   "desc": "speaker stacks and music from shops and minibuses",
+   "where": "everywhere",
+   "per100m": 0.5
+  }
+ ],
+ "groundFloor": {
+  "shutters": 0.4,
+  "awnings": 0.3,
+  "grilles": 0.5,
+  "notes": "Verandahs and overhanging upper storeys on main streets; hurricane shutters; burglar bars."
+ },
+ "palette": [
+  "#8ac5c9",
+  "#f2a6a0",
+  "#f2d16b",
+  "#a8d5a2",
+  "#ffffff",
+  "#b0b0b0"
+ ],
+ "flag": [
+  "#012169",
+  "#ffffff",
+  "#c8102e"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic",
+  "https://en.wikipedia.org/wiki/Stop_sign",
+  "https://en.wikipedia.org/wiki/Caribbean",
+  "https://en.wikipedia.org/wiki/Montserrat"
+ ]
+}

@@ -1,0 +1,198 @@
+{
+ "v": 1,
+ "iso2": "GU",
+ "name": "Guam",
+ "languages": [
+  {
+   "code": "en",
+   "name": "English",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "primary"
+  },
+  {
+   "code": "ch",
+   "name": "Chamorro",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "co-official"
+  }
+ ],
+ "scripts": [
+  "Latn"
+ ],
+ "bilingual": "none",
+ "numerals": "western",
+ "streetSign": {
+  "bg": "#006b3f",
+  "fg": "#ffffff",
+  "shape": "rect",
+  "mount": "pole",
+  "pattern": "{name} {suffix}",
+  "prefixes": [
+   "Route"
+  ],
+  "suffixes": [
+   "Street",
+   "Avenue",
+   "Drive",
+   "Road"
+  ],
+  "notes": "US-style green blades; numbered 'Route 1' (Marine Corps Drive). Colour as US default, unverified."
+ },
+ "traffic": {
+  "convention": "mutcd",
+  "stop": "STOP",
+  "warning": "diamond",
+  "speedUnit": "mph",
+  "drivingSide": "right",
+  "centreLine": "yellow",
+  "crosswalk": "continental",
+  "notes": "US MUTCD; mph."
+ },
+ "shops": {
+  "density": 0.4,
+  "styles": [
+   "US strip-mall plastic sign",
+   "pylon sign"
+  ],
+  "blade": 0.05,
+  "neon": 0.03,
+  "colors": [
+   "#00297b",
+   "#c62139",
+   "#ffffff"
+  ]
+ },
+ "vocab": {
+  "welcome": [
+   "Håfa Adai"
+  ],
+  "church": [
+   "Church",
+   "Guma' Yu'os"
+  ],
+  "post": [
+   "Post Office"
+  ],
+  "convenience": [
+   "Mart",
+   "Store"
+  ]
+ },
+ "shopNames": [
+  "Håfa Adai Mart",
+  "Tamuning Plaza",
+  "Latte Stone Café",
+  "Chamorro Village Grill",
+  "Island Tire & Auto",
+  "Dededo Flea Market"
+ ],
+ "streetNames": [
+  "Marine Corps Drive",
+  "Route 1",
+  "Route 8",
+  "Pale San Vitores Road",
+  "Chalan San Antonio",
+  "Hernan Cortez Avenue"
+ ],
+ "props": [
+  {
+   "id": "latte_stone",
+   "desc": "latte stone pillar with hemispherical capstone, real or as decorative motif on walls and signs",
+   "where": "parks, house fronts",
+   "per100m": 0.3,
+   "colors": [
+    "#bdb6a8"
+   ],
+   "size": [
+    0.8,
+    0.8,
+    2.0
+   ],
+   "priority": 1
+  },
+  {
+   "id": "post_box",
+   "desc": "blue USPS collection box",
+   "where": "post offices, malls",
+   "per100m": 0.1,
+   "colors": [
+    "#1f4e9c"
+   ],
+   "size": [
+    0.5,
+    0.5,
+    1.2
+   ],
+   "priority": 2
+  },
+  {
+   "id": "utility_pole",
+   "desc": "concrete typhoon-resistant power pole",
+   "where": "roadsides",
+   "per100m": 2,
+   "colors": [
+    "#a8a29a"
+   ],
+   "size": [
+    0.35,
+    0.35,
+    11
+   ],
+   "priority": 2
+  }
+ ],
+ "vehicles": {
+  "taxi": "sedans and vans for tourists",
+  "bus": "tourist trolleys",
+  "twoWheelers": 0.03,
+  "iconic": [
+   "pickup",
+   "US cars"
+  ],
+  "plate": "Guam plates ('Where America's day begins'); unverified current design"
+ },
+ "lively": [
+  {
+   "id": "chicken",
+   "desc": "free-range chickens",
+   "where": "village roads",
+   "per100m": 3
+  },
+  {
+   "id": "street_dog",
+   "desc": "village dogs",
+   "where": "everywhere",
+   "per100m": 1.5
+  },
+  {
+   "id": "palm_tree",
+   "desc": "coconut palms",
+   "where": "everywhere",
+   "per100m": 6
+  }
+ ],
+ "groundFloor": {
+  "shutters": 0.3,
+  "awnings": 0.3,
+  "grilles": 0.3,
+  "notes": "Concrete typhoon-proof flat-roofed houses; strip malls."
+ },
+ "palette": [
+  "#00297b",
+  "#c62139",
+  "#bdb6a8",
+  "#2ec4d6",
+  "#f4f1e8"
+ ],
+ "flag": [
+  "#00297b",
+  "#c62139"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Latte_stone",
+  "https://en.wikipedia.org/wiki/Chamorro_language",
+  "https://en.wikipedia.org/wiki/Guam"
+ ]
+}

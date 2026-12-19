@@ -1,0 +1,212 @@
+{
+ "v": 1,
+ "iso2": "MH",
+ "name": "Marshall Islands",
+ "languages": [
+  {
+   "code": "en",
+   "name": "English",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "primary"
+  },
+  {
+   "code": "mh",
+   "name": "Marshallese",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "co-official"
+  }
+ ],
+ "scripts": [
+  "Latn"
+ ],
+ "bilingual": "none",
+ "numerals": "western",
+ "streetSign": {
+  "shape": "rect",
+  "mount": "pole",
+  "pattern": "{name}",
+  "prefixes": [],
+  "suffixes": [
+   "Road",
+   "Street",
+   "Highway"
+  ],
+  "notes": "Few street signs; US style when present."
+ },
+ "traffic": {
+  "convention": "mutcd",
+  "stop": "STOP",
+  "warning": "diamond",
+  "speedUnit": "mph",
+  "drivingSide": "right",
+  "centreLine": "yellow",
+  "crosswalk": "continental",
+  "notes": "US-style signs; speed in mph (unverified for every state). Majuro is a long thin atoll strip with one road; 'Iakwe' greetings."
+ },
+ "shops": {
+  "density": 0.25,
+  "styles": [
+   "painted board",
+   "US-style plastic sign"
+  ],
+  "blade": 0.0,
+  "neon": 0.02,
+  "colors": [
+   "#003893",
+   "#dd7500",
+   "#ffffff"
+  ]
+ },
+ "vocab": {
+  "convenience": [
+   "Store",
+   "Mart"
+  ],
+  "post": [
+   "Post Office"
+  ],
+  "hospital": [
+   "Hospital"
+  ],
+  "church": [
+   "Church"
+  ],
+  "restaurant": [
+   "Restaurant"
+  ]
+ },
+ "shopNames": [
+  "Island Mart",
+  "Ocean View Store",
+  "Lagoon Trading",
+  "Coconut Grove Restaurant",
+  "Reef Hardware"
+ ],
+ "streetNames": [
+  "Main Road",
+  "Airport Road",
+  "Coral Street",
+  "Harbor Road"
+ ],
+ "props": [
+  {
+   "id": "rain_tank",
+   "desc": "poly or concrete water tank beside houses",
+   "where": "houses",
+   "per100m": 2,
+   "colors": [
+    "#2f5e3a",
+    "#1f2a44",
+    "#c0c0c0"
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "priority": 2
+  },
+  {
+   "id": "food_stall",
+   "desc": "roadside produce stall: timber table under an iron or thatch roof with coconuts, taro, bananas",
+   "where": "roadsides",
+   "per100m": 0.8,
+   "colors": [
+    "#8b5a2b",
+    "#2e7d32",
+    "#f2c14e"
+   ],
+   "size": [
+    2,
+    1.2,
+    2.2
+   ],
+   "priority": 1
+  },
+  {
+   "id": "church",
+   "desc": "large church with a bell tower, white or pastel",
+   "where": "every village",
+   "per100m": 0.2,
+   "colors": [
+    "#ffffff"
+   ],
+   "size": [
+    12,
+    25,
+    15
+   ],
+   "priority": 1
+  },
+  {
+   "id": "post_box",
+   "desc": "blue USPS-style collection box (US Compact postal service)",
+   "where": "post office",
+   "per100m": 0.05,
+   "colors": [
+    "#1f4e9c"
+   ],
+   "size": [
+    0.5,
+    0.5,
+    1.2
+   ],
+   "priority": 3
+  }
+ ],
+ "vehicles": {
+  "taxi": "sedans",
+  "bus": "few",
+  "twoWheelers": 0.05,
+  "iconic": [
+   "used Japanese car",
+   "pickup"
+  ],
+  "plate": "unverified"
+ },
+ "lively": [
+  {
+   "id": "chicken",
+   "desc": "free-range chickens",
+   "where": "village roads",
+   "per100m": 3
+  },
+  {
+   "id": "street_dog",
+   "desc": "village dogs",
+   "where": "everywhere",
+   "per100m": 1.5
+  },
+  {
+   "id": "palm_tree",
+   "desc": "coconut palms",
+   "where": "everywhere",
+   "per100m": 6
+  }
+ ],
+ "groundFloor": {
+  "shutters": 0.1,
+  "awnings": 0.3,
+  "grilles": 0.2,
+  "notes": "Concrete block houses with iron roofs."
+ },
+ "palette": [
+  "#003893",
+  "#dd7500",
+  "#ffffff",
+  "#2ec4d6",
+  "#2e7d32"
+ ],
+ "flag": [
+  "#003893",
+  "#dd7500",
+  "#ffffff"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Majuro",
+  "https://en.wikipedia.org/wiki/Marshallese_language",
+  "https://en.wikipedia.org/wiki/Compact_of_Free_Association"
+ ]
+}

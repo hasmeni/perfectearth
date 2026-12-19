@@ -1,0 +1,77 @@
+{
+  "v": 1, "iso2": "MR", "name": "Mauritania",
+  "languages": [
+    { "code": "ar", "name": "Arabic", "script": "Arab", "dir": "rtl", "role": "primary" },
+    { "code": "fr", "name": "French", "script": "Latn", "dir": "ltr", "role": "co-official", "notes": "not official, but on most shop and office signs next to Arabic" }
+  ],
+  "regions": [
+    { "name": "Senegal River valley", "bbox": [-16.6, 14.7, -11.4, 16.7], "languages": ["fr", "ar", "ff", "wo"], "bilingual": "side", "notes": "Pulaar, Soninke and Wolof speakers; towns (Rosso, Kaédi, Sélibaby) look like northern Senegal: more French, more trees, mango shade" }
+  ],
+  "bilingual": "side",
+  "numerals": "western",
+  "streetSign": {
+    "shape": "rect", "mount": "wall",
+    "pattern": "{prefix} {name}", "prefixes": ["Avenue", "Rue", "Boulevard", "شارع"], "suffixes": [],
+    "notes": "Nouakchott streets are mostly numbered (e.g. 'rue 43 094'); name plates are rare, old green calligraphy plates survive in Ksar and Capitale. Place few street signs; colours of current plates not documented."
+  },
+  "traffic": {
+    "convention": "vienna", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh", "drivingSide": "right",
+    "notes": "Arabic wording on the STOP sign not verified. Few signs and markings; many side streets are sand. Police checkpoints at town exits."
+  },
+  "shops": {
+    "density": 0.5,
+    "styles": ["painted metal board", "vinyl banner", "hand-painted wall adverts", "operator-coloured boutique"],
+    "blade": 0.05, "neon": 0.02,
+    "colors": ["#ffffff", "#2e7d4f", "#1f4e9c", "#ffc400", "#c8102e"],
+    "notes": "Signs bilingual Arabic and French on one board. Every block has a 'boutique' grocery. Pharmacies with green cross."
+  },
+  "vocab": {
+    "pharmacy": ["صيدلية", "Pharmacie"], "bakery": ["مخبزة", "Boulangerie"], "butcher": ["جزارة", "Boucherie"],
+    "restaurant": ["مطعم", "Restaurant"], "cafe": ["مقهى", "Café"], "supermarket": ["Supermarché", "سوبرماركت"],
+    "convenience": ["Boutique", "بوتيك"], "hotel": ["فندق", "Hôtel"], "bank": ["بنك", "Banque"],
+    "post": ["البريد", "Poste"], "police": ["الشرطة", "Police"], "hospital": ["مستشفى", "Hôpital"],
+    "school": ["مدرسة", "École"], "market": ["سوق", "Marché"], "mosque": ["مسجد", "Mosquée"],
+    "taxi": ["Taxi", "تاكسي"], "fuel": ["Station"], "phone_shop": ["Télécentre"],
+    "hairdresser": ["Coiffure"], "clothes": ["Prêt-à-porter"], "car_repair": ["Garage"],
+    "town_hall": ["البلدية", "Mairie"]
+  },
+  "translit": {
+    "pharmacy": ["saydaliyya"], "bakery": ["makhbaza"], "butcher": ["jizara"], "restaurant": ["mat'am"], "cafe": ["maqha"],
+    "hotel": ["funduq"], "bank": ["bank"], "post": ["al-barid"], "police": ["ash-shurta"], "hospital": ["mustashfa"],
+    "school": ["madrasa"], "market": ["suq"], "mosque": ["masjid"], "town_hall": ["al-baladiyya"]
+  },
+  "shopNames": ["Pharmacie Paris صيدلية باريس", "Pharmacie Al-Wafa صيدلية الوفاء", "Boutique El Barka", "Boulangerie Nouakchott", "Quincaillerie El Amane", "Restaurant El Bourrak", "Boucherie Chinguetti", "Télécentre Ksar", "Alimentation Générale", "Tailleur El Hadj"],
+  "streetNames": ["Avenue Gamal Abdel Nasser", "Avenue Charles de Gaulle", "Avenue Kennedy", "Rue Patrice Lumumba", "Rue Gandhi", "Rue 43 094", "Rue 51 066", "Avenue du Roi Fayçal"],
+  "brandsGeneric": ["green cross pharmacy", "mobile-operator painted boutique", "Arabic-French bilingual board"],
+  "props": [
+    { "id": "street_vendor_cart", "desc": "donkey cart with a steel water barrel (water seller) or flat goods cart", "where": "sand side streets, markets", "per100m": 0.8, "colors": ["#6e6e6e", "#7a5a3a"], "size": [1.5, 3.0, 1.4], "priority": 1 },
+    { "id": "container_shop", "desc": "boutique: small block or container shop with steel double doors, painted adverts", "where": "every block corner", "per100m": 2, "colors": ["#2e7d4f", "#1f4e9c", "#ffffff"], "size": [3, 3, 2.8], "priority": 1 },
+    { "id": "tea_stall", "desc": "attaya tea brazier, small teapot and glasses on a tray, mat in front of the shop", "where": "shop doorways", "per100m": 1, "colors": ["#c0c0c0", "#b3261e"], "size": [0.6, 0.6, 0.4], "priority": 2 },
+    { "id": "gas_cylinders", "desc": "stacks of LPG bottles outside boutiques", "where": "shop fronts", "per100m": 0.6, "colors": ["#2b5d9b", "#c8102e"], "size": [0.3, 0.3, 0.6], "priority": 2 },
+    { "id": "minaret_speaker", "desc": "loudspeakers on small mosque minarets", "where": "every few blocks", "per100m": 0.3, "colors": ["#d9d9d9"], "size": [0.5, 0.5, 0.6], "priority": 2 },
+    { "id": "utility_pole", "desc": "concrete pole with a few lines, less dense than the coastal south", "where": "paved avenues", "per100m": 3, "colors": ["#a9a39a"], "size": [0.25, 0.25, 9], "priority": 2 },
+    { "id": "pharmacy_sign", "desc": "green cross lightbox on a bilingual Pharmacie / صيدلية board", "where": "main avenues", "per100m": 0.3, "colors": ["#0a8f3c", "#ffffff"], "size": [0.8, 0.15, 0.8], "priority": 2 }
+  ],
+  "vehicles": {
+    "taxi": "green and yellow (travel guides; old Mercedes saloons), shared 'tout-droit' on the avenues; airport page says yellow",
+    "twoWheelers": 0.05,
+    "iconic": ["old Mercedes 190/240 taxis", "Peugeot 504 bush taxis", "Toyota Hilux and Land Cruiser", "donkey water carts", "camels on the edge of town"],
+    "plate": "white plate with blue characters, four digits, two letters, two digits, with a two-digit area code (00 Nouakchott, 01 Hodh Ech Chargui); newer with a blue band on the right with country outline and RIM; optional Arabic letters since 2017, laid out right to left"
+  },
+  "lively": [
+    { "id": "street_animals", "desc": "goats eating refuse, donkeys, camels at the town edge", "where": "everywhere outside the centre", "per100m": 3 },
+    { "id": "hand_painted_signs", "desc": "painted pictures of goods and operator logos on boutique walls", "where": "shop walls", "per100m": 2 },
+    { "id": "plastic_chairs", "desc": "mats and plastic chairs for tea in front of shops", "where": "shop fronts", "per100m": 2 }
+  ],
+  "groundFloor": { "shutters": 0.5, "awnings": 0.1, "grilles": 0.3, "notes": "One- or two-storey flat-roofed cement houses, rendered sand, ochre, white; high compound walls with steel gates painted green or blue; shops with steel shutter doors." },
+  "palette": ["#e1c69a", "#c9a26b", "#f2eee4", "#2e7d4f", "#2b5d9b", "#9a9286"],
+  "flag": ["#006233", "#ffc400", "#d01c1f"],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Mauritania",
+    "https://en.wikipedia.org/wiki/Languages_of_Mauritania",
+    "https://mapcarta.com/N6553802144",
+    "https://www.kupi.com/en/explore/mauritania/nouakchott",
+    "https://lecalame.info/?q=node%2F3838",
+    "https://cridem.org/imprimable.php?article=642007"
+  ]
+}

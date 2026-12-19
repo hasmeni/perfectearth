@@ -1,0 +1,621 @@
+{
+ "v": 1,
+ "iso2": "SY",
+ "name": "Syria",
+ "languages": [
+  {
+   "code": "ar",
+   "name": "Arabic",
+   "script": "Arab",
+   "dir": "rtl",
+   "role": "primary"
+  },
+  {
+   "code": "en",
+   "name": "English",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "tourist"
+  },
+  {
+   "code": "ku",
+   "name": "Kurdish (Kurmanji, Latin)",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "secondary"
+  },
+  {
+   "code": "syr",
+   "name": "Syriac",
+   "script": "Syrc",
+   "dir": "rtl",
+   "role": "secondary"
+  }
+ ],
+ "regions": [
+  {
+   "name": "North-east (AANES / Rojava)",
+   "bbox": [
+    38,
+    35,
+    42.4,
+    37.4
+   ],
+   "languages": [
+    "ar",
+    "ku",
+    "syr"
+   ],
+   "bilingual": "stacked",
+   "notes": "trilingual Arabic / Kurdish (Latin) / Syriac signs; own plates (white with blue text)"
+  },
+  {
+   "name": "Old Damascus",
+   "bbox": [
+    36.3,
+    33.505,
+    36.32,
+    33.515
+   ],
+   "languages": [
+    "ar",
+    "en"
+   ],
+   "bilingual": "stacked",
+   "notes": "ablaq stripes, covered souqs (Hamidiyeh), wooden overhangs"
+  },
+  {
+   "name": "Aleppo Armenian quarter (Azizieh, Jdeideh)",
+   "bbox": [
+    37.14,
+    36.2,
+    37.16,
+    36.215
+   ],
+   "languages": [
+    "ar",
+    "hy"
+   ],
+   "bilingual": "stacked",
+   "notes": "Armenian shop signs and churches"
+  }
+ ],
+ "bilingual": "stacked",
+ "numerals": "eastern-arabic",
+ "streetSign": {
+  "bg": "#1d4f91",
+  "fg": "#ffffff",
+  "shape": "rect",
+  "mount": "wall",
+  "pattern": "شارع {name}",
+  "prefixes": [
+   "شارع",
+   "ساحة",
+   "حارة",
+   "سوق"
+  ],
+  "suffixes": [],
+  "notes": "Arabic with English, blue or white wall plates (photo-based); no standard found"
+ },
+ "traffic": {
+  "convention": "vienna",
+  "warning": "triangle",
+  "speedUnit": "kmh",
+  "drivingSide": "right",
+  "centreLine": "white",
+  "crosswalk": "zebra",
+  "stop": "قف",
+  "notes": "checkpoints with barrels and flags"
+ },
+ "shops": {
+  "density": 0.75,
+  "styles": [
+   "lightbox",
+   "painted shutter",
+   "covered souq stall"
+  ],
+  "blade": 0.1,
+  "neon": 0.1,
+  "colors": [
+   "#007a3d",
+   "#ce1126",
+   "#ffffff",
+   "#f2c300"
+  ]
+ },
+ "vocab": {
+  "pharmacy": [
+   "صيدلية"
+  ],
+  "bakery": [
+   "فرن",
+   "مخبز"
+  ],
+  "butcher": [
+   "ملحمة"
+  ],
+  "restaurant": [
+   "مطعم"
+  ],
+  "cafe": [
+   "مقهى",
+   "قهوة"
+  ],
+  "bar": [],
+  "supermarket": [
+   "سوبر ماركت"
+  ],
+  "convenience": [
+   "بقالة",
+   "ميني ماركت"
+  ],
+  "hotel": [
+   "فندق"
+  ],
+  "bank": [
+   "بنك",
+   "مصرف"
+  ],
+  "atm": [
+   "صراف آلي"
+  ],
+  "post": [
+   "بريد"
+  ],
+  "police": [
+   "شرطة"
+  ],
+  "hospital": [
+   "مستشفى"
+  ],
+  "school": [
+   "مدرسة"
+  ],
+  "toilet": [
+   "دورة مياه",
+   "حمامات"
+  ],
+  "exit": [
+   "خروج",
+   "مخرج"
+  ],
+  "entrance": [
+   "دخول",
+   "مدخل"
+  ],
+  "open": [
+   "مفتوح"
+  ],
+  "closed": [
+   "مغلق"
+  ],
+  "parking": [
+   "موقف سيارات"
+  ],
+  "taxi": [
+   "تاكسي",
+   "أجرة"
+  ],
+  "bus_stop": [
+   "موقف حافلات"
+  ],
+  "metro": [
+   "مترو"
+  ],
+  "station": [
+   "محطة"
+  ],
+  "market": [
+   "سوق"
+  ],
+  "barber": [
+   "حلاق",
+   "صالون حلاقة"
+  ],
+  "hairdresser": [
+   "صالون تجميل",
+   "كوافير"
+  ],
+  "clothes": [
+   "ملابس",
+   "ألبسة"
+  ],
+  "shoes": [
+   "أحذية"
+  ],
+  "kiosk": [
+   "كشك"
+  ],
+  "pub": [],
+  "fast_food": [
+   "فلافل",
+   "شاورما"
+  ],
+  "laundry": [
+   "دراي كلين",
+   "مصبغة"
+  ],
+  "phone_shop": [
+   "موبايلات",
+   "خلوي"
+  ],
+  "car_repair": [
+   "ورشة",
+   "ميكانيك"
+  ],
+  "fuel": [
+   "محطة وقود"
+  ],
+  "mosque": [
+   "مسجد",
+   "جامع"
+  ],
+  "church": [
+   "كنيسة"
+  ],
+  "temple": [
+   "معبد"
+  ],
+  "town_hall": [
+   "البلدية"
+  ],
+  "museum": [
+   "متحف"
+  ],
+  "no_parking": [
+   "ممنوع الوقوف"
+  ],
+  "one_way": [
+   "اتجاه واحد"
+  ],
+  "sale": [
+   "تنزيلات",
+   "عروض"
+  ],
+  "for_rent": [
+   "للإيجار"
+  ]
+ },
+ "translit": {
+  "pharmacy": [
+   "saydaliyya"
+  ],
+  "bakery": [
+   "furn",
+   "makhbaz"
+  ],
+  "butcher": [
+   "malhama"
+  ],
+  "restaurant": [
+   "mat'am"
+  ],
+  "cafe": [
+   "maqha",
+   "kafeh"
+  ],
+  "supermarket": [
+   "super market"
+  ],
+  "convenience": [
+   "baqala"
+  ],
+  "hotel": [
+   "funduq"
+  ],
+  "bank": [
+   "bank",
+   "masraf"
+  ],
+  "atm": [
+   "sarraf ali"
+  ],
+  "post": [
+   "barid"
+  ],
+  "police": [
+   "shurta"
+  ],
+  "hospital": [
+   "mustashfa"
+  ],
+  "school": [
+   "madrasa"
+  ],
+  "toilet": [
+   "dawrat miyah",
+   "hammamat"
+  ],
+  "exit": [
+   "khuruj",
+   "makhraj"
+  ],
+  "entrance": [
+   "dukhul",
+   "madkhal"
+  ],
+  "open": [
+   "maftuh"
+  ],
+  "closed": [
+   "mughlaq"
+  ],
+  "parking": [
+   "mawqif sayyarat"
+  ],
+  "taxi": [
+   "taksi",
+   "ujra"
+  ],
+  "bus_stop": [
+   "mawqif hafilat"
+  ],
+  "market": [
+   "suq"
+  ],
+  "barber": [
+   "hallaq",
+   "salun hilaqa"
+  ],
+  "kiosk": [
+   "kushk"
+  ],
+  "mosque": [
+   "masjid",
+   "jami'"
+  ],
+  "town_hall": [
+   "al-baladiyya"
+  ],
+  "museum": [
+   "mathaf"
+  ],
+  "no_parking": [
+   "mamnu' al-wuquf"
+  ],
+  "one_way": [
+   "ittijah wahid"
+  ],
+  "sale": [
+   "takhfidat",
+   "'urud"
+  ],
+  "for_rent": [
+   "lil-ijar"
+  ],
+  "fast_food": [
+   "falafel",
+   "shawarma"
+  ]
+ },
+ "shopNames": [
+  "حلويات الشام",
+  "بوظة الحميدية",
+  "فلافل أبو العز",
+  "شاورما الأمين",
+  "عطارة البزورية",
+  "صيدلية الياسمين",
+  "صرافة النور",
+  "فرن الشعب",
+  "مطعم دمشق القديمة",
+  "مقهى النوفرة"
+ ],
+ "streetNames": [
+  "شارع الثورة",
+  "شارع بغداد",
+  "شارع الحمراء",
+  "شارع النصر",
+  "ساحة الأمويين",
+  "ساحة المرجة",
+  "سوق الحميدية",
+  "شارع العابد",
+  "شارع بارون",
+  "شارع القوتلي",
+  "حارة اليهود",
+  "الشارع المستقيم"
+ ],
+ "brandsGeneric": [
+  "yellow taxi",
+  "juice seller with brass ewer",
+  "new green-white-black flag"
+ ],
+ "props": [
+  {
+   "id": "generator",
+   "desc": "neighbourhood and shop generators",
+   "where": "fenced corners, shop doors",
+   "per100m": 0.5,
+   "colors": [
+    "#2f5d3a",
+    "#c8c2b4",
+    "#222222"
+   ],
+   "size": [
+    3,
+    1.5,
+    2
+   ],
+   "priority": 1
+  },
+  {
+   "id": "wire_tangle",
+   "desc": "sagging bundles of black cables slung between buildings and poles at 4-6 m",
+   "where": "across streets and alleys",
+   "per100m": 3,
+   "colors": [
+    "#1b1b1b"
+   ],
+   "size": [
+    0.1,
+    12,
+    0.6
+   ],
+   "priority": 1
+  },
+  {
+   "id": "water_tank",
+   "desc": "black plastic tanks",
+   "where": "flat roofs",
+   "per100m": 3,
+   "colors": [
+    "#222222",
+    "#e8e4da"
+   ],
+   "size": [
+    1.1,
+    1.1,
+    1.4
+   ],
+   "priority": 1
+  },
+  {
+   "id": "satellite_dish",
+   "desc": "white or grey dishes 0.6-1.2 m on roofs, balconies and facades, many per building",
+   "where": "roofs, balconies",
+   "per100m": 4,
+   "colors": [
+    "#e8e8e4",
+    "#9a9a96"
+   ],
+   "size": [
+    0.9,
+    0.4,
+    0.9
+   ],
+   "priority": 1
+  },
+  {
+   "id": "flag_pole",
+   "desc": "new green-white-black flag with three red stars (since Dec 2024); bunting",
+   "where": "public buildings, roundabouts, lamp posts",
+   "per100m": 0.5,
+   "colors": [
+    "#007a3d",
+    "#ffffff",
+    "#000000",
+    "#ce1126"
+   ],
+   "size": [
+    0.15,
+    0.15,
+    8
+   ],
+   "priority": 2
+  },
+  {
+   "id": "street_vendor_cart",
+   "desc": "juice seller with a brass ewer on his back (tamarind, licorice), corn and ka'ak carts",
+   "where": "souqs, squares",
+   "per100m": 0.4,
+   "colors": [
+    "#b87333",
+    "#7a4b2a"
+   ],
+   "size": [
+    1.2,
+    0.7,
+    1.2
+   ],
+   "priority": 2
+  },
+  {
+   "id": "gas_cylinders",
+   "desc": "grey LPG bottles; kerosene sellers",
+   "where": "outside groceries, on balconies, on delivery carts",
+   "per100m": 0.8,
+   "colors": [
+    "#8a8a86"
+   ],
+   "size": [
+    0.3,
+    0.3,
+    0.6
+   ],
+   "priority": 2
+  },
+  {
+   "id": "minaret_speaker",
+   "desc": "four-way horn loudspeakers on the minaret balcony or a pole by the mosque",
+   "where": "mosques",
+   "per100m": 0.3,
+   "colors": [
+    "#d8d8d0"
+   ],
+   "size": [
+    0.6,
+    0.6,
+    0.5
+   ],
+   "priority": 3
+  }
+ ],
+ "vehicles": {
+  "taxi": "#f2c300 yellow (Iranian Saba/Pride, Kia, Hyundai); blue electric taxis in Damascus",
+  "twoWheelers": 0.1,
+  "iconic": [
+   "yellow Saba taxi",
+   "old Mercedes service car",
+   "Suzuki and Kia pickups",
+   "minibus 'سرفيس'"
+  ],
+  "plate": "2025 design with flag, 'SYR' and western digits; older plates with governorate name"
+ },
+ "lively": [
+  {
+   "id": "shisha_corner",
+   "desc": "low stools, plastic chairs and water pipes outside a coffee house; backgammon boards",
+   "where": "cafés, corners",
+   "per100m": 2
+  },
+  {
+   "id": "street_animals",
+   "desc": "street cats on steps, bins and car bonnets",
+   "where": "everywhere",
+   "per100m": 2
+  },
+  {
+   "id": "market_crowd",
+   "desc": "covered souq crowds",
+   "where": "souqs",
+   "per100m": 4
+  },
+  {
+   "id": "laundry_line",
+   "desc": "washing on balcony railings, roof terraces and lines across alleys",
+   "where": "balconies, roofs",
+   "per100m": 2
+  },
+  {
+   "id": "potted_plants",
+   "desc": "jasmine and plants in courtyards and on balconies",
+   "where": "old city",
+   "per100m": 2
+  }
+ ],
+ "groundFloor": {
+  "shutters": 0.85,
+  "awnings": 0.3,
+  "grilles": 0.4,
+  "notes": "Damascus ablaq stripes (black basalt and white limestone), wooden upper storeys, courtyards; new districts grey concrete; Aleppo cream limestone; war damage"
+ },
+ "palette": [
+  "#ddd1b8",
+  "#3f3d3b",
+  "#a7a39b",
+  "#007a3d",
+  "#ce1126"
+ ],
+ "flag": [
+  "#007a3d",
+  "#ffffff",
+  "#000000",
+  "#ce1126"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Syria",
+  "https://www.inyourpocket.com/syria/damascus/articles/local-drivers-and-guides",
+  "https://visitdamascussyria.com/tips/getting-around-syria/",
+  "https://en.wikivoyage.org/wiki/Damascus",
+  "https://en.wikipedia.org/wiki/Flag_of_Syria"
+ ]
+}

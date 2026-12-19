@@ -1,0 +1,104 @@
+{
+  "v": 1, "iso2": "SD", "name": "Sudan",
+  "languages": [
+    { "code": "ar", "name": "Arabic", "script": "Arab", "dir": "rtl", "role": "primary" },
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "co-official" }
+  ],
+  "regions": [
+    { "name": "Khartoum, Omdurman, Bahri", "bbox": [32.3, 15.3, 32.8, 15.8], "languages": ["ar", "en"], "bilingual": "stacked", "notes": "navy street plates Arabic over English; numbered streets in Amarat/Riyadh; arcaded souqs; yellow Corolla taxis, amjad, raksha" },
+    { "name": "Red Sea coast (Port Sudan, Suakin)", "bbox": [36.8, 18.5, 38.6, 22.0], "languages": ["ar", "bej"], "bilingual": "stacked", "notes": "port city; coral-stone ruins at Suakin; Beja men with swords and wild hair; camels" },
+    { "name": "Northern Nile valley (Nubia)", "bbox": [29.5, 17.5, 33.5, 22.0], "languages": ["ar"], "bilingual": "none", "notes": "mud-brick villages with decorated gateways along the Nile, palm groves, pyramids at Meroe further south" },
+    { "name": "Darfur and Kordofan", "bbox": [22.0, 9.5, 30.0, 16.5], "languages": ["ar"], "bilingual": "none", "notes": "Sahel towns: mud walls, thatched round huts at the edges, donkey carts, camel markets; see sahel_markets.md" }
+  ],
+  "bilingual": "stacked",
+  "numerals": "eastern-arabic",
+  "streetSign": {
+    "bg": "#1d2f6f", "fg": "#ffffff", "border": "#ffffff", "shape": "rect", "mount": "wall",
+    "pattern": "شارع {name}",
+    "prefixes": ["شارع", "طريق", "ميدان"],
+    "suffixes": ["STREET", "ROAD", "SQUARE"],
+    "size": [0.5, 0.25],
+    "font": "Arabic naskh display lettering on top, Latin bold grotesque capitals below",
+    "notes": "Arabic line on top, Latin transliteration + STREET below, white on dark navy with a thin white inset border. Planned districts use numbers: شارع ١٥ / Street 15 (Amarat odd numbers 1-61).",
+    "houseNumber": { "fg": "#1a1a1a", "shape": "rect", "notes": "numbers painted on gate pillars; addresses given as block (مربع) + house number" }
+  },
+  "traffic": {
+    "convention": "vienna", "stop": "قف", "warning": "triangle", "speedUnit": "kmh",
+    "drivingSide": "right", "centreLine": "white", "crosswalk": "zebra",
+    "notes": "STOP reads قف, often with STOP below. Direction signs and gantries blue with white text, Arabic over English per destination. Kerbs painted in alternating yellow and black blocks. Right-hand traffic since 1973. Rakshas banned on Nile bridges."
+  },
+  "shops": {
+    "density": 0.55,
+    "styles": ["painted board on arcade fascia", "plastic lightbox", "hand-painted wall sign", "bilingual fascia Arabic over Latin"],
+    "blade": 0.1, "neon": 0.03,
+    "colors": ["#ffffff", "#c8102e", "#2e8b57", "#1d2f6f", "#f2c41a"],
+    "notes": "Arabic first in large letters, English or transliteration below. Souq streets have deep colonnades. 'Cafeteria' (كافتيريا) juice-and-sandwich shops and ful shops are typical. Old Greek-founded shops show Greek too."
+  },
+  "vocab": {
+    "pharmacy": ["صيدلية", "Pharmacy"], "bakery": ["مخبز", "فرن"], "butcher": ["جزارة", "الجزار"],
+    "restaurant": ["مطعم", "Restaurant"], "cafe": ["كافتيريا", "مقهى"], "bar": [],
+    "supermarket": ["سوبر ماركت", "Supermarket"], "convenience": ["بقالة"], "hotel": ["فندق", "Hotel"],
+    "bank": ["بنك", "Bank"], "atm": ["صراف آلي", "ATM"], "post": ["البريد", "Post"], "police": ["شرطة", "Police"],
+    "hospital": ["مستشفى", "Hospital"], "school": ["مدرسة"], "toilet": ["دورات مياه"],
+    "exit": ["خروج"], "entrance": ["دخول"], "open": ["مفتوح"], "closed": ["مغلق"],
+    "parking": ["موقف", "Parking"], "taxi": ["تاكسي"], "bus_stop": ["موقف"], "metro": [],
+    "station": ["محطة"], "market": ["سوق"], "barber": ["حلاق", "صالون حلاقة"],
+    "hairdresser": ["كوافير"], "clothes": ["ملابس", "أزياء"], "shoes": ["أحذية"],
+    "kiosk": ["كشك"], "pub": [], "fast_food": ["فول", "وجبات سريعة", "شاورما"], "laundry": ["مغسلة", "دراي كلين"],
+    "phone_shop": ["اتصالات", "موبايلات"], "car_repair": ["ورشة", "ميكانيكي"], "fuel": ["محطة وقود", "طلمبة"],
+    "mosque": ["مسجد", "جامع"], "church": ["كنيسة"], "temple": [], "town_hall": ["المحلية"],
+    "museum": ["متحف", "Museum"], "no_parking": ["ممنوع الوقوف"], "one_way": ["اتجاه واحد"], "sale": ["تخفيضات"],
+    "for_rent": ["للإيجار"]
+  },
+  "translit": {
+    "pharmacy": ["saydaliyya"], "bakery": ["makhbaz", "furn"], "butcher": ["jizara", "al-jazzar"],
+    "restaurant": ["mat'am"], "cafe": ["kafitiriya", "maqha"], "convenience": ["baqala"], "fuel": ["mahattat waqud", "tolomba"],
+    "barber": ["hallaq"], "market": ["souq"], "phone_shop": ["ittisalat"]
+  },
+  "shopNames": ["صيدلية النيل", "صيدلية الشفاء", "بقالة البركة", "مخبز الخرطوم", "كافتيريا السلام", "مطعم الأمانة", "فول ود الحاج", "جزارة النور", "حلاق الشباب", "اتصالات الرحمة", "ملابس الهدى", "ذهب أم درمان", "خياط النجمة", "ورشة الإخلاص", "مكتبة الجامعة", "أحذية الوفاء", "سوبر ماركت المعمورة", "مغسلة البحر"],
+  "shopNamesTranslit": ["Saydaliyyat al-Nil (Nile Pharmacy)", "Saydaliyyat al-Shifa", "Baqalat al-Baraka", "Makhbaz al-Khartoum", "Kafitiriya al-Salam", "Mat'am al-Amana", "Ful Wad al-Hajj", "Jizarat al-Nur", "Hallaq al-Shabab", "Ittisalat al-Rahma", "Malabis al-Huda", "Dhahab Umm Durman", "Khayyat al-Najma", "Warshat al-Ikhlas", "Maktabat al-Jami'a", "Ahdhiyat al-Wafa", "Supermarket al-Ma'mura", "Maghsalat al-Bahr"],
+  "streetNames": ["شارع المك نمر", "شارع النيل", "شارع الجمهورية", "شارع القصر", "شارع افريقيا", "شارع الستين", "شارع عبيد ختم", "شارع المطار", "شارع الحرية", "شارع الشهيد", "شارع الموردة", "شارع الأربعين", "شارع ١٥", "شارع ٢١", "شارع ٣٧", "شارع السوق", "ميدان جاكسون", "شارع الجامعة"],
+  "brandsGeneric": ["green cross / crescent pharmacy lightbox", "blue bilingual direction gantry", "navy street plate Arabic over English", "yellow Corolla taxi with roof rack", "telecom-coloured shop lightboxes"],
+  "props": [
+    { "id": "drinking_fountain", "desc": "zir: one to four large porous clay water jars on an iron frame or brick stand outside houses and shops, tin cup on a chain, lid or wet sack; free water (sabil)", "where": "outside houses, shops and mosques, in shade", "per100m": 2, "colors": ["#a5623a", "#5a4a3a", "#7a7a72"], "size": [1.5, 0.6, 1.2], "priority": 1 },
+    { "id": "tea_stall", "desc": "tea lady (sitt al-shai): low stool, charcoal brazier with kettle, jebena coffee pot, box of tea/spice jars, ring of low metal stools wrapped in coloured plastic string", "where": "street corners, under trees, near offices and hospitals", "per100m": 1.5, "colors": ["#3a3a3a", "#d52b1e", "#2a6fd6", "#f2c41a"], "size": [2.0, 2.0, 0.9], "priority": 1 },
+    { "id": "kerb_paint", "desc": "kerbs painted in alternating yellow and black blocks", "where": "main roads, medians, roundabouts", "per100m": 4, "colors": ["#f2c200", "#1a1a1a"], "size": [1.0, 0.3, 0.25], "priority": 1 },
+    { "id": "sign_gantry", "desc": "blue direction gantry, white text, Arabic above English for each destination, arrows", "where": "major roads", "per100m": 0.1, "colors": ["#1f5fae", "#ffffff"], "size": [6, 0.3, 6.5], "priority": 2 },
+    { "id": "whitewashed_trunk", "desc": "neem and other shade trees with trunks whitewashed to 1.2 m", "where": "street edges, medians", "per100m": 3, "colors": ["#ffffff", "#5a7a3a"], "size": [0.4, 0.4, 10], "priority": 2 },
+    { "id": "minaret_speaker", "desc": "loudspeakers on minarets and poles", "where": "mosques, every few blocks", "per100m": 0.1, "colors": ["#d0d0c8"], "size": [0.6, 0.6, 15], "priority": 2 },
+    { "id": "street_lamp", "desc": "tall grey steel pole with one or two arms", "where": "main roads", "per100m": 2, "colors": ["#8a8a8a"], "size": [0.2, 0.2, 10], "priority": 2 },
+    { "id": "pharmacy_sign", "desc": "green cross or crescent lightbox with صيدلية / PHARMACY", "where": "every few blocks", "per100m": 0.3, "colors": ["#00a651", "#ffffff"], "size": [0.8, 0.2, 0.8], "priority": 2 },
+    { "id": "ac_unit", "desc": "window and split AC units on apartment blocks", "where": "newer districts", "per100m": 6, "colors": ["#e6e6e0"], "size": [0.8, 0.3, 0.5], "priority": 3 },
+    { "id": "satellite_dish", "desc": "dishes on flat roofs", "where": "roofs", "per100m": 3, "colors": ["#e6e6e0"], "size": [0.9, 0.4, 0.9], "priority": 3 }
+  ],
+  "vehicles": {
+    "taxi": "#f2c41a (yellow, classic late-1970s Toyota Corolla with roof rack; also amjad minivans)",
+    "bus": "minibuses (hafla) without destination signs; amjad six-seat Daewoo micro-vans as shared taxis",
+    "twoWheelers": 0.1,
+    "iconic": ["yellow Corolla taxi", "raksha tuk-tuk (not on bridges)", "amjad minivan", "donkey cart with water barrel", "Bedford-type lorries piled high"],
+    "plate": "320x160 mm, black on white (private), 'SUDAN السودان' on top, number in Arabic and Latin digits, state letter خ/KH for Khartoum; commercial passenger green characters, police white on blue, government black on yellow"
+  },
+  "lively": [
+    { "id": "street_animals", "desc": "goats in residential lanes, donkeys with carts", "where": "residential streets, outskirts", "per100m": 2 },
+    { "id": "plastic_chairs", "desc": "low metal and plastic stools in circles around tea ladies", "where": "corners, shade", "per100m": 3 },
+    { "id": "market_crowd", "desc": "souq crowds under arcades, men in white jalabiya and turbans", "where": "Souq Arabi, Omdurman souq", "per100m": 8 },
+    { "id": "parked_scooters", "desc": "rows of rakshas waiting at market corners", "where": "markets, junctions", "per100m": 2 }
+  ],
+  "groundFloor": { "shutters": 0.6, "awnings": 0.2, "grilles": 0.3, "notes": "High compound walls (hosh) with brightly painted metal gates (green, blue, turquoise, yellow); arcaded two-storey souq blocks with roll-up shutters; flat roofs with parapets." },
+  "palette": ["#d9c7a3", "#c49a6c", "#a65a3a", "#2e8b57", "#2a7fb8", "#f2c41a", "#1d2f6f", "#5a7a3a"],
+  "flag": ["#d21034", "#ffffff", "#000000", "#007229"],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Languages_of_Sudan",
+    "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Sudan",
+    "https://www.researchgate.net/figure/Sudanese-Vehicles-Plates-Types_tbl1_276171321",
+    "https://matriculasdelmundo.com/en/sudan.html",
+    "https://www.voaafrica.com/a/sudan-s-taxi-traditions-upended/6991749.html",
+    "https://guide.travellerspoint.com/Khartoum/",
+    "https://en.wikipedia.org/wiki/Al_Amarat,_Khartoum",
+    "https://commons.wikimedia.org/wiki/File:Al-MAK_NIMIR_STREET_Khartoum_RomanDeckert_24042018.jpg",
+    "https://commons.wikimedia.org/wiki/File:60th_Road_-Khartoum_-Sudan-1.JPG",
+    "https://cedejsudan.hypotheses.org/",
+    "https://www.insideotherplaces.com/the-tea-ladies-of-sudan/",
+    "https://www.sslh.info/en/posts/street-life"
+  ]
+}

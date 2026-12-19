@@ -1,0 +1,748 @@
+{
+ "v": 1,
+ "iso2": "IQ",
+ "name": "Iraq",
+ "languages": [
+  {
+   "code": "ar",
+   "name": "Arabic",
+   "script": "Arab",
+   "dir": "rtl",
+   "role": "primary"
+  },
+  {
+   "code": "ckb",
+   "name": "Central Kurdish (Sorani)",
+   "script": "Arab",
+   "dir": "rtl",
+   "role": "co-official"
+  },
+  {
+   "code": "en",
+   "name": "English",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "secondary"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Kurdistan Region (Erbil, Sulaymaniyah, Duhok, Halabja)",
+   "bbox": [
+    42.3,
+    34.4,
+    46.4,
+    37.4
+   ],
+   "languages": [
+    "ckb",
+    "ar",
+    "en"
+   ],
+   "bilingual": "stacked",
+   "notes": "Sorani Kurdish (Arabic-based script with ڕ ڵ ۆ ێ ە) first, then Arabic and English; Duhok Kurmanji (Badini); Kurdistan flags; 'KR' on plates; Erbil ring roads named by width (30/60/100/120 Meter St.)"
+  },
+  {
+   "name": "Nineveh Plains (Assyrian/Syriac towns)",
+   "bbox": [
+    43,
+    36.2,
+    43.6,
+    36.8
+   ],
+   "languages": [
+    "ar",
+    "syr",
+    "en"
+   ],
+   "bilingual": "stacked",
+   "notes": "Syriac script on churches and some signs; churches with crosses"
+  },
+  {
+   "name": "Kirkuk",
+   "bbox": [
+    44.25,
+    35.38,
+    44.5,
+    35.55
+   ],
+   "languages": [
+    "ar",
+    "ckb",
+    "tr"
+   ],
+   "bilingual": "stacked",
+   "notes": "Arabic, Kurdish and Turkmen (Latin Turkish) signs"
+  },
+  {
+   "name": "Karbala and Najaf (shrine cities)",
+   "bbox": [
+    43.9,
+    31.9,
+    44.4,
+    32.7
+   ],
+   "languages": [
+    "ar",
+    "fa",
+    "ur"
+   ],
+   "bilingual": "none",
+   "notes": "pilgrim crowds, religious banners, Persian and Urdu on hotel signs"
+  }
+ ],
+ "bilingual": "stacked",
+ "numerals": "eastern-arabic",
+ "numeralsNotes": "eastern digits on Arabic signs, prices and lane numbers; plates moved to western digits and Latin letters",
+ "streetSign": {
+  "bg": "#1d4f91",
+  "fg": "#ffffff",
+  "shape": "rect",
+  "mount": "wall",
+  "pattern": "شارع {name}",
+  "prefixes": [
+   "شارع",
+   "ساحة",
+   "محلة",
+   "زقاق"
+  ],
+  "suffixes": [],
+  "notes": "Few street signs; addresses by mahalla, zuqaq and house number ('محلة ٩٠٥ زقاق ١٢ دار ٣٤'), lane numbers painted on walls. Kurdistan: 'شەقام' trilingual signs. Colours not verified."
+ },
+ "traffic": {
+  "convention": "vienna",
+  "warning": "triangle",
+  "speedUnit": "kmh",
+  "drivingSide": "right",
+  "centreLine": "white",
+  "crosswalk": "zebra",
+  "stop": "قف",
+  "notes": "concrete T-walls and checkpoints with flags and booths; traffic police at roundabouts; yellow-black kerbs; faded lines"
+ },
+ "shops": {
+  "density": 0.8,
+  "styles": [
+   "flex banner",
+   "lightbox",
+   "painted shutter"
+  ],
+  "blade": 0.1,
+  "neon": 0.1,
+  "colors": [
+   "#ce1126",
+   "#007a3d",
+   "#f2c300",
+   "#1d4f91",
+   "#ffffff"
+  ]
+ },
+ "vocab": {
+  "pharmacy": [
+   "صيدلية",
+   "Pharmacy"
+  ],
+  "bakery": [
+   "مخبز"
+  ],
+  "butcher": [
+   "ملحمة"
+  ],
+  "restaurant": [
+   "مطعم",
+   "Restaurant"
+  ],
+  "cafe": [
+   "مقهى",
+   "كافيه"
+  ],
+  "bar": [],
+  "supermarket": [
+   "سوبر ماركت"
+  ],
+  "convenience": [
+   "بقالة"
+  ],
+  "hotel": [
+   "فندق",
+   "Hotel"
+  ],
+  "bank": [
+   "بنك",
+   "مصرف"
+  ],
+  "atm": [
+   "صراف آلي"
+  ],
+  "post": [
+   "بريد"
+  ],
+  "police": [
+   "شرطة"
+  ],
+  "hospital": [
+   "مستشفى"
+  ],
+  "school": [
+   "مدرسة"
+  ],
+  "toilet": [
+   "دورة مياه",
+   "حمامات"
+  ],
+  "exit": [
+   "خروج",
+   "مخرج"
+  ],
+  "entrance": [
+   "دخول",
+   "مدخل"
+  ],
+  "open": [
+   "مفتوح"
+  ],
+  "closed": [
+   "مغلق"
+  ],
+  "parking": [
+   "موقف سيارات"
+  ],
+  "taxi": [
+   "تاكسي",
+   "أجرة"
+  ],
+  "bus_stop": [
+   "موقف حافلات"
+  ],
+  "metro": [
+   "مترو"
+  ],
+  "station": [
+   "محطة"
+  ],
+  "market": [
+   "سوق"
+  ],
+  "barber": [
+   "حلاق",
+   "صالون حلاقة"
+  ],
+  "hairdresser": [
+   "صالون تجميل",
+   "كوافير"
+  ],
+  "clothes": [
+   "ملابس",
+   "ألبسة"
+  ],
+  "shoes": [
+   "أحذية"
+  ],
+  "kiosk": [
+   "كشك"
+  ],
+  "pub": [],
+  "fast_food": [
+   "كباب",
+   "تكة",
+   "فلافل"
+  ],
+  "laundry": [
+   "مكوى",
+   "غسل وكوي"
+  ],
+  "phone_shop": [
+   "موبايلات"
+  ],
+  "car_repair": [
+   "ورشة",
+   "ميكانيك"
+  ],
+  "fuel": [
+   "بنزينخانة",
+   "محطة وقود"
+  ],
+  "mosque": [
+   "مسجد",
+   "جامع"
+  ],
+  "church": [
+   "كنيسة"
+  ],
+  "temple": [
+   "معبد"
+  ],
+  "town_hall": [
+   "البلدية"
+  ],
+  "museum": [
+   "متحف"
+  ],
+  "no_parking": [
+   "ممنوع الوقوف"
+  ],
+  "one_way": [
+   "اتجاه واحد"
+  ],
+  "sale": [
+   "تخفيضات",
+   "عروض"
+  ],
+  "for_rent": [
+   "للإيجار"
+  ]
+ },
+ "vocabKurdish": {
+  "pharmacy": [
+   "دەرمانخانە"
+  ],
+  "restaurant": [
+   "چێشتخانە"
+  ],
+  "school": [
+   "قوتابخانە"
+  ],
+  "hospital": [
+   "نەخۆشخانە"
+  ],
+  "police": [
+   "پۆلیس"
+  ],
+  "market": [
+   "بازاڕ"
+  ],
+  "mosque": [
+   "مزگەوت"
+  ],
+  "hotel": [
+   "هوتێل"
+  ],
+  "street": [
+   "شەقام"
+  ],
+  "bakery": [
+   "نانەواخانە"
+  ]
+ },
+ "translit": {
+  "pharmacy": [
+   "saydaliyya"
+  ],
+  "bakery": [
+   "makhbaz"
+  ],
+  "butcher": [
+   "malhama"
+  ],
+  "restaurant": [
+   "mat'am"
+  ],
+  "cafe": [
+   "maqha",
+   "kafeh"
+  ],
+  "supermarket": [
+   "super market"
+  ],
+  "convenience": [
+   "baqala"
+  ],
+  "hotel": [
+   "funduq"
+  ],
+  "bank": [
+   "bank",
+   "masraf"
+  ],
+  "atm": [
+   "sarraf ali"
+  ],
+  "post": [
+   "barid"
+  ],
+  "police": [
+   "shurta"
+  ],
+  "hospital": [
+   "mustashfa"
+  ],
+  "school": [
+   "madrasa"
+  ],
+  "toilet": [
+   "dawrat miyah",
+   "hammamat"
+  ],
+  "exit": [
+   "khuruj",
+   "makhraj"
+  ],
+  "entrance": [
+   "dukhul",
+   "madkhal"
+  ],
+  "open": [
+   "maftuh"
+  ],
+  "closed": [
+   "mughlaq"
+  ],
+  "parking": [
+   "mawqif sayyarat"
+  ],
+  "taxi": [
+   "taksi",
+   "ujra"
+  ],
+  "bus_stop": [
+   "mawqif hafilat"
+  ],
+  "market": [
+   "suq"
+  ],
+  "barber": [
+   "hallaq",
+   "salun hilaqa"
+  ],
+  "kiosk": [
+   "kushk"
+  ],
+  "mosque": [
+   "masjid",
+   "jami'"
+  ],
+  "town_hall": [
+   "al-baladiyya"
+  ],
+  "museum": [
+   "mathaf"
+  ],
+  "no_parking": [
+   "mamnu' al-wuquf"
+  ],
+  "one_way": [
+   "ittijah wahid"
+  ],
+  "sale": [
+   "takhfidat",
+   "'urud"
+  ],
+  "for_rent": [
+   "lil-ijar"
+  ],
+  "fast_food": [
+   "kabab",
+   "tikka",
+   "falafil"
+  ],
+  "fuel": [
+   "banzinkhana"
+  ]
+ },
+ "shopNames": [
+  "كباب أبو علي",
+  "سمك مسكوف دجلة",
+  "كاهي وقيمر الحاج",
+  "عصير الرافدين",
+  "مولدة الحي",
+  "مكتبة المتنبي",
+  "صيدلية بغداد",
+  "موبايلات الكرادة",
+  "بنزينخانة الرشيد",
+  "مطعم الكرخ",
+  "دەرمانخانەی هەولێر",
+  "چێشتخانەی شار"
+ ],
+ "shopNamesTranslit": [
+  "Kabab Abu Ali",
+  "Samak Masguf Dijla",
+  "Kahi wa Gaymar al-Hajji",
+  "'Asir ar-Rafidayn",
+  "Muwallidat al-Hayy",
+  "Maktabat al-Mutanabbi",
+  "Saydaliyyat Baghdad",
+  "Mobilat al-Karrada",
+  "Banzinkhanat ar-Rashid",
+  "Mat'am al-Karkh",
+  "Dermankhaney Hewlêr",
+  "Chêshtkhaney Shar"
+ ],
+ "streetNames": [
+  "شارع الرشيد",
+  "شارع السعدون",
+  "شارع أبو نواس",
+  "شارع المتنبي",
+  "شارع فلسطين",
+  "شارع الكرادة",
+  "شارع الكفاح",
+  "شارع حيفا",
+  "شارع ١٤ رمضان",
+  "ساحة التحرير",
+  "ساحة الفردوس",
+  "شارع الربيعي",
+  "شارع المطار",
+  "شەقامی ٦٠ مەتری",
+  "شەقامی سالم"
+ ],
+ "brandsGeneric": [
+  "orange-and-white taxi",
+  "painted T-wall",
+  "generator subscription office",
+  "tea stand with istikan glasses"
+ ],
+ "props": [
+  {
+   "id": "checkpoint",
+   "desc": "concrete T-walls (blast walls) in rows, often painted with murals; checkpoint booth with flags, sandbags and barrier",
+   "where": "main roads, ministries, entrances to districts",
+   "per100m": 0.3,
+   "colors": [
+    "#9c978c",
+    "#ce1126",
+    "#007a3d"
+   ],
+   "size": [
+    1.5,
+    1,
+    3.6
+   ],
+   "priority": 1
+  },
+  {
+   "id": "generator",
+   "desc": "neighbourhood generator (مولدة) in a fenced yard with cables to every house",
+   "where": "fenced corners, shop doors",
+   "per100m": 0.5,
+   "colors": [
+    "#2f5d3a",
+    "#c8c2b4",
+    "#222222"
+   ],
+   "size": [
+    3,
+    1.5,
+    2
+   ],
+   "priority": 1
+  },
+  {
+   "id": "wire_tangle",
+   "desc": "sagging bundles of black cables slung between buildings and poles at 4-6 m",
+   "where": "across streets and alleys",
+   "per100m": 3,
+   "colors": [
+    "#1b1b1b"
+   ],
+   "size": [
+    0.1,
+    12,
+    0.6
+   ],
+   "priority": 1
+  },
+  {
+   "id": "portrait_billboard",
+   "desc": "religious leaders and PMF martyrs on poles in Shia areas; Barzani/Talabani portraits in Kurdistan",
+   "where": "lamp posts, roundabouts",
+   "per100m": 0.6,
+   "colors": [
+    "#000000",
+    "#007a3d",
+    "#ce1126"
+   ],
+   "size": [
+    1,
+    0.1,
+    1.5
+   ],
+   "priority": 1
+  },
+  {
+   "id": "flag_bunting",
+   "desc": "Iraqi flags and black, green and red Shia religious flags (Muharram, Arbaeen); Kurdistan flags in the north",
+   "where": "streets, rooftops",
+   "per100m": 2,
+   "colors": [
+    "#000000",
+    "#007a3d",
+    "#ce1126",
+    "#ffffff"
+   ],
+   "size": [
+    0.6,
+    8,
+    0.4
+   ],
+   "priority": 2
+  },
+  {
+   "id": "tea_stall",
+   "desc": "tea stand with a kettle, istikan glasses on a tray and plastic stools",
+   "where": "corners, markets",
+   "per100m": 0.5,
+   "colors": [
+    "#c0c0c0",
+    "#ce1126"
+   ],
+   "size": [
+    1.2,
+    0.6,
+    1
+   ],
+   "priority": 2
+  },
+  {
+   "id": "kerb_paint",
+   "desc": "yellow-black and black-white kerbs",
+   "where": "kerbs, medians, junction corners",
+   "per100m": 6,
+   "colors": [
+    "#f2c300",
+    "#111111",
+    "#ffffff"
+   ],
+   "size": [
+    1,
+    0.15,
+    0.2
+   ],
+   "priority": 1
+  },
+  {
+   "id": "water_tank",
+   "desc": "plastic tanks and evaporative coolers on flat roofs",
+   "where": "flat roofs",
+   "per100m": 2,
+   "colors": [
+    "#222222",
+    "#e8e4da"
+   ],
+   "size": [
+    1.1,
+    1.1,
+    1.4
+   ],
+   "priority": 1
+  },
+  {
+   "id": "satellite_dish",
+   "desc": "white or grey dishes 0.6-1.2 m on roofs, balconies and facades, many per building",
+   "where": "roofs, balconies",
+   "per100m": 4,
+   "colors": [
+    "#e8e8e4",
+    "#9a9a96"
+   ],
+   "size": [
+    0.9,
+    0.4,
+    0.9
+   ],
+   "priority": 1
+  },
+  {
+   "id": "minaret_speaker",
+   "desc": "four-way horn loudspeakers on the minaret balcony or a pole by the mosque",
+   "where": "mosques",
+   "per100m": 0.3,
+   "colors": [
+    "#d8d8d0"
+   ],
+   "size": [
+    0.6,
+    0.6,
+    0.5
+   ],
+   "priority": 3
+  },
+  {
+   "id": "ac_unit",
+   "desc": "split or window AC boxes on facades, rust streaks and drip stains below",
+   "where": "facades, every flat",
+   "per100m": 3,
+   "colors": [
+    "#e6e4de",
+    "#a8a49a"
+   ],
+   "size": [
+    0.8,
+    0.3,
+    0.6
+   ],
+   "priority": 2
+  }
+ ],
+ "vehicles": {
+  "taxi": "white with orange (#f08a24) fenders and quarter panels (traditional Iraqi taxi); shared taxis often yellow",
+  "bus": "red double-deckers in Baghdad, Kia minibuses",
+  "twoWheelers": 0.1,
+  "iconic": [
+   "orange-white taxi",
+   "tuk-tuk",
+   "Kia Bongo pickup",
+   "old Brazilian VW Passat",
+   "Chevrolet Caprice/Malibu",
+   "Toyota Land Cruiser"
+  ],
+  "plate": "EU size, 'IRQ' vertical on a left bar, 'GG X ####' (governorate code, letter, number), western digits; white private, red taxi/hire/bus, blue government, yellow trade, green agriculture; Kurdistan adds 'KR'"
+ },
+ "lively": [
+  {
+   "id": "plastic_chairs",
+   "desc": "men on plastic chairs drinking tea",
+   "where": "corners",
+   "per100m": 1
+  },
+  {
+   "id": "shop_display",
+   "desc": "fruit, dates, sweets and fish stalls",
+   "where": "shopping streets, markets",
+   "per100m": 3
+  },
+  {
+   "id": "street_animals",
+   "desc": "pigeons on roofs, cats, kites",
+   "where": "roofs",
+   "per100m": 1
+  },
+  {
+   "id": "laundry_line",
+   "desc": "washing on balcony railings, roof terraces and lines across alleys",
+   "where": "balconies, roofs",
+   "per100m": 2
+  },
+  {
+   "id": "posters",
+   "desc": "martyr and election posters",
+   "where": "walls",
+   "per100m": 2
+  }
+ ],
+ "groundFloor": {
+  "shutters": 0.9,
+  "awnings": 0.3,
+  "grilles": 0.5,
+  "notes": "Baghdad yellow brick houses with wooden shanasheel balconies in old areas; concrete blocks with flat roofs (summer sleeping); Erbil citadel, beige towers"
+ },
+ "palette": [
+  "#c9a46e",
+  "#c8b48f",
+  "#a9a296",
+  "#9c978c",
+  "#f08a24",
+  "#ce1126",
+  "#fcbf11"
+ ],
+ "flag": [
+  "#ce1126",
+  "#ffffff",
+  "#000000",
+  "#007a3d"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Iraq",
+  "https://nlt.ashbrook.org/2004/03/iraqi-taxis.php",
+  "https://www.curbsideclassic.com/blog/international/cc-global-no-magic-carpet-rides-the-curbside-classics-of-baghdad/",
+  "https://www.quitandgotravel.com/2021/06/15/iraq-independent-travel-guide/",
+  "https://en.wikipedia.org/wiki/Sorani_alphabet"
+ ]
+}

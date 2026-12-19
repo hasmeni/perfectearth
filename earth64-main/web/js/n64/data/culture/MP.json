@@ -1,0 +1,172 @@
+{
+ "v": 1,
+ "iso2": "MP",
+ "name": "Northern Mariana Islands",
+ "languages": [
+  {
+   "code": "en",
+   "name": "English",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "primary"
+  },
+  {
+   "code": "ch",
+   "name": "Chamorro",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "co-official"
+  },
+  {
+   "code": "cal",
+   "name": "Carolinian",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "co-official"
+  }
+ ],
+ "scripts": [
+  "Latn"
+ ],
+ "bilingual": "none",
+ "numerals": "western",
+ "streetSign": {
+  "shape": "rect",
+  "mount": "pole",
+  "pattern": "{name}",
+  "prefixes": [],
+  "suffixes": [
+   "Road",
+   "Avenue",
+   "Highway"
+  ],
+  "notes": "US style; Beach Road, Middle Road on Saipan."
+ },
+ "traffic": {
+  "convention": "mutcd",
+  "stop": "STOP",
+  "warning": "diamond",
+  "speedUnit": "mph",
+  "drivingSide": "right",
+  "centreLine": "yellow",
+  "crosswalk": "continental",
+  "notes": "US MUTCD; mph."
+ },
+ "shops": {
+  "density": 0.3,
+  "styles": [
+   "US plastic sign"
+  ],
+  "blade": 0.05,
+  "neon": 0.02,
+  "colors": [
+   "#0071bc",
+   "#ffffff"
+  ]
+ },
+ "vocab": {
+  "welcome": [
+   "Håfa Adai",
+   "Tirow"
+  ],
+  "post": [
+   "Post Office"
+  ],
+  "convenience": [
+   "Mart"
+  ]
+ },
+ "shopNames": [
+  "Garapan Mart",
+  "Saipan Store",
+  "Latte Café",
+  "Beach Road Grill"
+ ],
+ "streetNames": [
+  "Beach Road",
+  "Middle Road",
+  "Chalan Pale Arnold",
+  "Chalan Kanoa"
+ ],
+ "props": [
+  {
+   "id": "latte_stone",
+   "desc": "latte stone pillars",
+   "where": "parks",
+   "per100m": 0.2,
+   "colors": [
+    "#bdb6a8"
+   ],
+   "size": [
+    0.8,
+    0.8,
+    2.0
+   ],
+   "priority": 1
+  },
+  {
+   "id": "post_box",
+   "desc": "blue USPS box",
+   "where": "post offices",
+   "per100m": 0.05,
+   "colors": [
+    "#1f4e9c"
+   ],
+   "size": [
+    0.5,
+    0.5,
+    1.2
+   ],
+   "priority": 3
+  }
+ ],
+ "vehicles": {
+  "taxi": "sedans",
+  "bus": "few",
+  "twoWheelers": 0.03,
+  "iconic": [
+   "pickup"
+  ],
+  "plate": "unverified"
+ },
+ "lively": [
+  {
+   "id": "chicken",
+   "desc": "free-range chickens",
+   "where": "village roads",
+   "per100m": 3
+  },
+  {
+   "id": "street_dog",
+   "desc": "village dogs",
+   "where": "everywhere",
+   "per100m": 1.5
+  },
+  {
+   "id": "palm_tree",
+   "desc": "coconut palms",
+   "where": "everywhere",
+   "per100m": 6
+  }
+ ],
+ "groundFloor": {
+  "shutters": 0.2,
+  "awnings": 0.3,
+  "grilles": 0.3,
+  "notes": "Concrete flat roofs."
+ },
+ "palette": [
+  "#0071bc",
+  "#ffffff",
+  "#bdb6a8",
+  "#2ec4d6"
+ ],
+ "flag": [
+  "#0071bc",
+  "#ffffff"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Northern_Mariana_Islands",
+  "https://en.wikipedia.org/wiki/Latte_stone"
+ ]
+}

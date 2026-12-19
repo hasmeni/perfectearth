@@ -1,0 +1,96 @@
+{
+  "v": 1, "iso2": "CM", "name": "Cameroon",
+  "languages": [
+    { "code": "fr", "name": "French", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "co-official" },
+    { "code": "wes", "name": "Cameroonian Pidgin", "script": "Latn", "dir": "ltr", "role": "secondary" }
+  ],
+  "regions": [
+    { "name": "North-West (anglophone, Bamenda)", "bbox": [9.6, 5.6, 11.3, 7.2], "languages": ["en", "wes"], "bilingual": "none", "notes": "shop and street signs in English (Pharmacy, Provision Store, Off Licence, Motor Park); some government signs French-only" },
+    { "name": "South-West (anglophone, Buea/Limbe/Kumba)", "bbox": [8.5, 3.9, 10.1, 6.6], "languages": ["en", "wes"], "bilingual": "none", "notes": "English signs, Mount Cameroon slopes, plantations" },
+    { "name": "Far North and North (Sahel)", "bbox": [12.5, 8.5, 16.2, 13.1], "languages": ["fr", "ff", "shu"], "bilingual": "none", "notes": "signs in French; Sahel look: mud-brick, mosques, goats, fuel bottles; see sahel_markets.md" },
+    { "name": "Douala", "bbox": [9.6, 3.95, 9.85, 4.15], "languages": ["fr"], "bilingual": "none", "notes": "port city, very wet, benskin swarms, Akwa and Ndokoti commerce" }
+  ],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": {
+    "bg": "#1f4e9c", "fg": "#ffffff", "border": "#ffffff", "shape": "rect", "mount": "pole",
+    "pattern": "{prefix} {name}",
+    "prefixes": ["Rue", "Avenue", "Boulevard", "Carrefour", "Rond-point", "Montée", "Descente"],
+    "suffixes": ["Street", "Road", "Avenue", "Junction"],
+    "size": [0.6, 0.2],
+    "notes": "Most streets are unsigned. New addressing plates (Yaoundé since 2015) are small blue rectangles with white text on one grey post; unnamed streets get numbers. English suffixes only in the anglophone regions.",
+    "houseNumber": { "bg": "#1f4e9c", "fg": "#ffffff", "shape": "rect", "notes": "rare; only in new addressing zones, often just painted on the gate" }
+  },
+  "traffic": {
+    "convention": "vienna", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh",
+    "drivingSide": "right", "centreLine": "white", "crosswalk": "zebra",
+    "notes": "French-style white direction signs with black text and roundabout diagrams; French supplementary plates ('SAUF BUS ET TAXIS'). Red-white chevron concrete barriers and red-white kerbs at roundabouts. Toll gates 'Halte Péage'. Checkpoints with spike strips."
+  },
+  "shops": {
+    "density": 0.7,
+    "styles": ["painted fascia", "hand-painted wall advert", "operator-colour painted shop", "lightbox (pharmacy, bank)", "umbrella call box"],
+    "blade": 0.05, "neon": 0.02,
+    "colors": ["#ffcc00", "#ff6600", "#1f4e9c", "#00843d", "#d52b1e", "#ffffff"],
+    "notes": "Call boxes (phone credit sellers) under yellow, orange or blue operator umbrellas everywhere; tourne-dos roadside eateries; names with Ets, Chez, and religious phrases."
+  },
+  "vocab": {
+    "pharmacy": ["Pharmacie", "Pharmacy"], "bakery": ["Boulangerie", "Bakery"], "butcher": ["Boucherie"],
+    "restaurant": ["Restaurant", "Tourne-dos"], "cafe": ["Café"], "bar": ["Bar", "Snack-bar", "Cabaret", "Off Licence"],
+    "supermarket": ["Supermarché"], "convenience": ["Alimentation", "Provision Store"], "hotel": ["Hôtel", "Auberge"],
+    "bank": ["Banque"], "atm": ["GAB", "Guichet automatique"], "post": ["Campost", "Poste"], "police": ["Police", "Gendarmerie"],
+    "hospital": ["Hôpital", "Hospital"], "school": ["École", "Lycée", "College"], "toilet": ["Toilettes", "WC"],
+    "exit": ["Sortie"], "entrance": ["Entrée"], "open": ["Ouvert"], "closed": ["Fermé"],
+    "parking": ["Parking"], "taxi": ["Taxi"], "bus_stop": ["Arrêt", "Motor Park"], "metro": [],
+    "station": ["Gare", "Agence de voyage"], "market": ["Marché", "Market"], "barber": ["Coiffure Hommes", "Barber"],
+    "hairdresser": ["Salon de coiffure", "Hair Salon"], "clothes": ["Prêt-à-porter", "Boutique"], "shoes": ["Chaussures"],
+    "kiosk": ["Call box"], "pub": ["Bar"], "fast_food": ["Snack", "Fast-food"], "laundry": ["Pressing"],
+    "phone_shop": ["Call box", "Téléphonie", "Mobile Money"], "car_repair": ["Garage", "Mécanique"], "fuel": ["Station-service"],
+    "mosque": ["Mosquée"], "church": ["Église", "Church", "Paroisse"], "temple": ["Temple"], "town_hall": ["Mairie", "Hôtel de ville", "Council"],
+    "museum": ["Musée"], "no_parking": ["Stationnement interdit"], "one_way": ["Sens unique"], "sale": ["Promo", "Soldes"],
+    "for_rent": ["À louer", "To let"]
+  },
+  "shopNames": ["Pharmacie du Carrefour", "Pharmacie de la Grâce", "Boulangerie Saker", "Alimentation La Bonne Mère", "Ets Ngono et Fils", "Chez Mama Ndolè", "Snack-Bar Le Rond-Point", "Cabaret La Joie", "Auberge Le Repos", "Quincaillerie Moderne", "Salon de coiffure Belle Dame", "Pressing Express", "Call Box Akwa", "Garage du Peuple", "Grâce de Dieu Boutique", "Agence Voyage Express", "Tourne-dos Chez Tantine", "Jesus Is Lord Provision Store", "God's Time Is The Best Hair Salon", "Bamenda Motor Park", "Off Licence Unity", "Ets Fotso Commerce", "Restaurant Le Ndolè"],
+  "streetNames": ["Carrefour Ndokoti", "Rond-point Deïdo", "Boulevard de la Liberté", "Avenue Kennedy", "Rue Joss", "Rue Ivy", "Carrefour Bonamoussadi", "Montée Jouvence", "Carrefour Warda", "Avenue Ahmadou Ahidjo", "Rue de l'Hôpital", "Carrefour Mvog-Mbi", "Descente Elf", "Rue du Marché", "Boulevard du 20 Mai", "Commercial Avenue", "Hospital Road", "Station Hill", "Carrefour Total", "Rue 1.234"],
+  "brandsGeneric": ["operator-yellow call-box umbrella", "operator-orange call-box umbrella", "green cross pharmacy lightbox", "beer billboards (lager brands)", "intercity coach agency signs", "Mobile Money painted booth"],
+  "props": [
+    { "id": "umbrella_stall", "desc": "call box: small painted wooden box or table under an operator umbrella (yellow, orange or blue), plastic chair", "where": "every junction, market edges, bus stops", "per100m": 3, "colors": ["#ffcc00", "#ff6600", "#1f4e9c"], "size": [2.0, 2.0, 2.2], "priority": 1 },
+    { "id": "kerb_paint", "desc": "red and white painted kerbs and concrete chevron barriers on medians and roundabouts", "where": "main roads, roundabouts", "per100m": 2, "colors": ["#c8102e", "#ffffff"], "size": [1.0, 0.3, 0.25], "priority": 1 },
+    { "id": "wire_tangle", "desc": "concrete or wooden poles with heavy loose cable bundles across the street", "where": "everywhere in town", "per100m": 3, "colors": ["#6e6e66", "#1a1a1a"], "size": [0.3, 0.3, 9], "priority": 1 },
+    { "id": "billboard", "desc": "large roadside billboards: beer, telecom, churches, politicians", "where": "main roads, junctions", "per100m": 0.4, "colors": ["#ffcc00", "#d52b1e", "#ffffff"], "size": [6, 0.4, 5], "priority": 2 },
+    { "id": "pharmacy_sign", "desc": "green cross lightbox over 'Pharmacie' fascia, lit at night", "where": "every few blocks", "per100m": 0.3, "colors": ["#00a651", "#ffffff"], "size": [0.8, 0.2, 0.8], "priority": 1 },
+    { "id": "fuel_bottle_stand", "desc": "table of glass bottles and jerrycans of smuggled fuel ('zoua-zoua')", "where": "Douala outskirts, the north, village roadsides", "per100m": 0.5, "colors": ["#e3b04b", "#8a5a2b"], "size": [1.0, 0.5, 0.8], "priority": 2 },
+    { "id": "street_lamp", "desc": "grey steel pole with one curved arm, many dark", "where": "main roads", "per100m": 2, "colors": ["#8a8a8a"], "size": [0.2, 0.2, 9], "priority": 2 },
+    { "id": "kiosk", "desc": "small sheet-metal kiosk painted in an operator or brand colour", "where": "pavements, junctions", "per100m": 0.5, "colors": ["#ffcc00", "#ff6600"], "size": [2, 1.5, 2.4], "priority": 2 },
+    { "id": "water_sachet_seller", "desc": "head pan or cool box with water sachets and soft drinks", "where": "traffic jams, markets", "per100m": 1, "colors": ["#2a6fd6", "#ffffff"], "size": [0.5, 0.5, 0.4], "priority": 3 },
+    { "id": "water_tank", "desc": "black plastic water tanks on roofs and stands", "where": "residential roofs", "per100m": 1, "colors": ["#1a1a1a"], "size": [1.2, 1.2, 1.5], "priority": 3 }
+  ],
+  "vehicles": {
+    "taxi": "#f5c400 (all-yellow shared taxis, old Toyota saloons, door numbers)",
+    "bus": "intercity agency coaches (Coaster minibuses and big buses) with painted company names; few city buses",
+    "twoWheelers": 0.5,
+    "iconic": ["yellow shared taxis", "benskin motorbike taxis in swarms", "agence de voyage coaches", "overloaded timber trucks"],
+    "plate": "black characters on orange, 520x110 mm, CEMAC emblem and CMR at left, e.g. 'LT 1234 AB' (LT Littoral, CE Centre, NW, SW...); state white, police white on red, military black on yellow"
+  },
+  "lively": [
+    { "id": "parked_scooters", "desc": "benskin moto-taxis waiting at junctions, riders in vests", "where": "junctions, markets", "per100m": 8 },
+    { "id": "plastic_chairs", "desc": "plastic chairs and beer crates outside bars and cabarets", "where": "bars, evenings", "per100m": 3 },
+    { "id": "head_porters", "desc": "women and children carrying basins of fruit, groundnuts, water sachets", "where": "markets, traffic", "per100m": 2 },
+    { "id": "hand_painted_signs", "desc": "hand-painted shop boards and wall adverts, Pidgin and French slogans", "where": "small shops", "per100m": 4 },
+    { "id": "market_crowd", "desc": "dense stalls under tarps and umbrellas (Mokolo, Marché Central, Sandaga Douala)", "where": "market quarters", "per100m": 10 }
+  ],
+  "groundFloor": { "shutters": 0.5, "awnings": 0.3, "grilles": 0.4, "notes": "Concrete blocks with painted fascias and roll-up steel shutters; folding grilles; corrugated awnings; plank houses in poor quarters; unfinished upper floors with rebar." },
+  "palette": ["#b5562b", "#f5c400", "#ffcc00", "#ff6600", "#4d8b3a", "#9a9a92", "#7d4a2a"],
+  "flag": ["#007a5e", "#ce1126", "#fcd116"],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Cameroon",
+    "https://www.bkps-cm.com/index.php/produits-et-services",
+    "https://www.sciencemuseum.org.uk/objects-and-stories/connecting-cameroon-mobile-phones-and-call-boxes",
+    "https://blogs.ucl.ac.uk/assa/tag/cameroon/page/2/",
+    "https://thingstodoincameroon.com/transportation/taxi-rideshare/",
+    "http://www.camer.be/62854/11:1/cameroun-adressage-de-la-ville-de-yaounde-10-000-plaques-en-cours-de-fabrication-cameroon.html",
+    "https://www.ronperrier.net/2017/02/28/cameroon-the-trip/",
+    "https://fr.wiktionary.org/wiki/tournedos",
+    "https://commons.wikimedia.org/wiki/Category:Road_signs_in_Cameroon"
+  ]
+}

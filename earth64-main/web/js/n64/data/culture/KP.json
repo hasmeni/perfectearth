@@ -1,0 +1,37 @@
+{
+  "v": 1, "iso2": "KP", "name": "North Korea",
+  "languages": [ { "code": "ko-KP", "name": "Korean (Munhwaŏ)", "script": "Kore", "dir": "ltr", "role": "primary" } ],
+  "scripts": ["Kore"],
+  "textFeatures": ["hangul"],
+  "fontFeel": { "Kore": "bold plain gothic and brush-like slogan lettering; no Latin" },
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": { "bg": "#1d3f8a", "fg": "#ffffff", "border": "#ffffff", "shape": "rect", "mount": "wall plate", "pattern": "{name}{suffix}", "prefixes": [], "suffixes": ["거리", "동", "길"],
+    "notes": "Street-name signs are rare; colour not verified." },
+  "traffic": { "convention": "mixed", "stop": "섯", "warning": "triangle", "speedUnit": "kmh", "drivingSide": "right", "centreLine": "white", "crosswalk": "zebra",
+    "notes": "Traffic police on round platforms at junctions; very light traffic. Warning-sign colours not verified." },
+  "shops": { "density": 0.15, "styles": ["plain fascia band with product name", "red slogan banner", "propaganda poster board"], "blade": 0.0, "neon": 0.0,
+    "colors": ["#c8102e", "#ffffff", "#1d3f8a", "#d4a017"] },
+  "vocab": {
+    "pharmacy": ["약국"], "restaurant": ["식당", "료리"], "supermarket": ["상점", "식료품"], "hotel": ["려관", "호텔"], "post": ["체신소"],
+    "hospital": ["병원"], "school": ["학교"], "barber": ["리발소"], "hairdresser": ["미용실"], "market": ["시장"], "station": ["역"],
+    "clothes": ["옷"], "shoes": ["신발"], "kiosk": ["매대"], "museum": ["박물관"], "department_store": ["백화점"]
+  },
+  "shopNames": ["평양제1백화점", "옥류식료품상점", "대동강리발소", "창광식당", "모란봉약국", "보통강려관", "개선청년공원매대", "락원식당"],
+  "streetNames": ["승리거리", "통일거리", "영광거리", "창전거리", "려명거리", "미래과학자거리", "천리마거리", "혁신거리"],
+  "brandsGeneric": ["state shop with plain product-name fascia", "drinks kiosk booth"],
+  "props": [
+    { "id": "slogan_board", "desc": "large red board or banner with white/gold slogan lettering on building tops and roadsides", "where": "rooftops, walls, road edges", "per100m": 0.6, "colors": ["#c8102e", "#ffffff", "#d4a017"], "size": [8.0, 0.3, 1.5], "priority": 1 },
+    { "id": "mural", "desc": "propaganda poster board or mosaic mural in socialist-realist style", "where": "squares, factory gates, roadsides", "per100m": 0.2, "colors": ["#c8102e", "#1d3f8a", "#ffffff", "#d4a017"], "size": [6.0, 0.3, 4.0], "priority": 1 },
+    { "id": "kiosk", "desc": "small drinks/snack booth in pale blue or white", "where": "pavements, parks", "per100m": 0.3, "colors": ["#a9c9e0", "#ffffff"], "size": [2.0, 1.5, 2.3], "priority": 2 },
+    { "id": "traffic_platform", "desc": "round platform for a traffic officer at junctions", "where": "major junctions", "per100m": 0.05, "colors": ["#ffffff", "#c8102e"], "size": [1.2, 1.2, 0.3], "priority": 2 },
+    { "id": "flag_pole", "desc": "national and party flags on poles", "where": "buildings, squares", "per100m": 0.4, "colors": ["#024fa2", "#c8102e", "#ffffff"], "size": [0.1, 0.1, 8.0], "priority": 2 },
+    { "id": "tree_whitewash", "desc": "whitewashed tree trunks and kerbs", "where": "avenues, villages", "per100m": 10, "colors": ["#f2f2ee"], "size": [0.3, 0.3, 1.2], "priority": 2 }
+  ],
+  "vehicles": { "taxi": "several colours (not verified)", "bus": "trolleybuses and trams green/cream or red in Pyongyang", "twoWheelers": 0.15, "iconic": ["trolleybus", "tram", "bicycle", "ox cart", "military truck"], "plate": "colours encode ownership (not verified)" },
+  "lively": [ { "id": "pedestrians", "desc": "people walking along wide avenues, few vehicles", "where": "cities", "per100m": 3 }, { "id": "bicycles", "desc": "cyclists and parked bikes", "where": "towns and countryside", "per100m": 1 } ],
+  "groundFloor": { "shutters": 0.05, "awnings": 0.0, "grilles": 0.1, "notes": "Plain apartment ground floors; very few shop fronts." },
+  "palette": ["#e8b7b0", "#b8d8c4", "#ece0a8", "#a9a9a4", "#c8102e", "#f2f2ee", "#024fa2"],
+  "flag": ["#024fa2", "#ffffff", "#ed1c27"],
+  "sources": ["https://en.wikipedia.org/wiki/Stop_sign", "https://en.wikipedia.org/wiki/North%E2%80%93South_differences_in_the_Korean_language", "https://en.wikipedia.org/wiki/Propaganda_in_North_Korea", "https://en.wikipedia.org/wiki/Trolleybuses_in_Pyongyang"]
+}

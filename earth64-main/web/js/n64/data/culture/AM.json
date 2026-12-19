@@ -1,0 +1,679 @@
+{
+ "v": 1,
+ "iso2": "AM",
+ "name": "Armenia",
+ "languages": [
+  {
+   "code": "hy",
+   "name": "Armenian",
+   "script": "Armn",
+   "dir": "ltr",
+   "role": "primary"
+  },
+  {
+   "code": "en",
+   "name": "English",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "secondary"
+  },
+  {
+   "code": "ru",
+   "name": "Russian",
+   "script": "Cyrl",
+   "dir": "ltr",
+   "role": "secondary"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Gyumri",
+   "bbox": [
+    43.8,
+    40.76,
+    43.88,
+    40.82
+   ],
+   "languages": [
+    "hy",
+    "ru"
+   ],
+   "bilingual": "stacked",
+   "notes": "black and red tuff 19th-century houses"
+  },
+  {
+   "name": "Yerevan centre (Kentron)",
+   "bbox": [
+    44.49,
+    40.17,
+    44.53,
+    40.2
+   ],
+   "languages": [
+    "hy",
+    "en",
+    "ru"
+   ],
+   "bilingual": "stacked",
+   "notes": "pink tuff Tamanyan buildings; old cast-iron street plaques kept; pulpulak fountains"
+  }
+ ],
+ "bilingual": "stacked",
+ "numerals": "western",
+ "streetSign": {
+  "bg": "#3b8fd0",
+  "fg": "#ffffff",
+  "border": "#ffffff",
+  "shape": "rect",
+  "mount": "wall",
+  "pattern": "{name} {suffix}",
+  "prefixes": [],
+  "suffixes": [
+   "փողոց",
+   "պողոտա",
+   "հրապարակ",
+   "նրբանցք",
+   "փակուղի",
+   "թաղամաս"
+  ],
+  "size": [
+   0.6,
+   0.3
+  ],
+  "font": "Armenian sans (often capitals) over a Latin sans",
+  "notes": "Yerevan new sky-blue address signs (2024 rollout), Armenian with English; old cast-iron plaques stay in the centre. Some boards Armenian only.",
+  "houseNumber": {
+   "bg": "#3b8fd0",
+   "fg": "#ffffff",
+   "shape": "rect"
+  }
+ },
+ "traffic": {
+  "convention": "vienna",
+  "warning": "triangle",
+  "speedUnit": "kmh",
+  "drivingSide": "right",
+  "centreLine": "white",
+  "crosswalk": "zebra",
+  "stop": "ԿԱՆԳ",
+  "stopSecond": "STOP",
+  "notes": "Vienna, GOST basis (GOST 32945-2014); Armenian and English on signs. Mountain roads, rock-fall signs, Soviet concrete bus shelters."
+ },
+ "shops": {
+  "density": 0.55,
+  "styles": [
+   "lightbox",
+   "big Armenian letters",
+   "painted sign"
+  ],
+  "blade": 0.1,
+  "neon": 0.08,
+  "colors": [
+   "#d90012",
+   "#0033a0",
+   "#f2a800",
+   "#ffffff",
+   "#2f7d4a"
+  ]
+ },
+ "vocab": {
+  "pharmacy": [
+   "Դեղատուն"
+  ],
+  "bakery": [
+   "Հացատուն",
+   "Լավաշ"
+  ],
+  "butcher": [
+   "Միս"
+  ],
+  "restaurant": [
+   "Ռեստորան"
+  ],
+  "cafe": [
+   "Սրճարան"
+  ],
+  "bar": [
+   "Բար"
+  ],
+  "supermarket": [
+   "Սուպերմարկետ"
+  ],
+  "convenience": [
+   "Մթերային խանութ",
+   "Մթերք"
+  ],
+  "hotel": [
+   "Հյուրանոց"
+  ],
+  "bank": [
+   "Բանկ"
+  ],
+  "atm": [
+   "Բանկոմատ"
+  ],
+  "post": [
+   "Փոստ"
+  ],
+  "police": [
+   "Ոստիկանություն"
+  ],
+  "hospital": [
+   "Հիվանդանոց",
+   "Բժշկական կենտրոն"
+  ],
+  "school": [
+   "Դպրոց"
+  ],
+  "toilet": [
+   "Զուգարան"
+  ],
+  "exit": [
+   "Ելք"
+  ],
+  "entrance": [
+   "Մուտք"
+  ],
+  "open": [
+   "Բաց է"
+  ],
+  "closed": [
+   "Փակ է"
+  ],
+  "parking": [
+   "Ավտոկայանատեղի"
+  ],
+  "taxi": [
+   "Տաքսի"
+  ],
+  "bus_stop": [
+   "Կանգառ"
+  ],
+  "metro": [
+   "Մետրո"
+  ],
+  "station": [
+   "Կայարան"
+  ],
+  "market": [
+   "Շուկա"
+  ],
+  "barber": [
+   "Վարսավիրանոց"
+  ],
+  "hairdresser": [
+   "Գեղեցկության սրահ"
+  ],
+  "clothes": [
+   "Հագուստ"
+  ],
+  "shoes": [
+   "Կոշիկ"
+  ],
+  "kiosk": [
+   "Կրպակ"
+  ],
+  "pub": [
+   "Գարեջրատուն"
+  ],
+  "fast_food": [
+   "Շաուրմա",
+   "Խորոված"
+  ],
+  "laundry": [
+   "Լվացքատուն",
+   "Քիմմաքրում"
+  ],
+  "phone_shop": [
+   "Հեռախոսներ"
+  ],
+  "car_repair": [
+   "Ավտոսպասարկում",
+   "Վուլկանացում"
+  ],
+  "fuel": [
+   "Բենզալցակայան",
+   "Գազալցակայան"
+  ],
+  "mosque": [
+   "Մզկիթ"
+  ],
+  "church": [
+   "Եկեղեցի"
+  ],
+  "temple": [
+   "Տաճար"
+  ],
+  "town_hall": [
+   "Քաղաքապետարան"
+  ],
+  "museum": [
+   "Թանգարան"
+  ],
+  "no_parking": [
+   "Կայանելն արգելված է"
+  ],
+  "one_way": [
+   "Միակողմանի երթևեկություն"
+  ],
+  "sale": [
+   "Զեղչ"
+  ],
+  "for_rent": [
+   "Վարձով է տրվում"
+  ],
+  "wine": [
+   "Գինի"
+  ],
+  "exchange": [
+   "Փոխանակում"
+  ]
+ },
+ "translit": {
+  "pharmacy": [
+   "Deghatun"
+  ],
+  "bakery": [
+   "Hatsatun",
+   "Lavash"
+  ],
+  "butcher": [
+   "Mis"
+  ],
+  "restaurant": [
+   "Restoran"
+  ],
+  "cafe": [
+   "Srcharan"
+  ],
+  "convenience": [
+   "Mterayin khanut",
+   "Mterk"
+  ],
+  "hotel": [
+   "Hyuranots"
+  ],
+  "atm": [
+   "Bankomat"
+  ],
+  "post": [
+   "Post"
+  ],
+  "police": [
+   "Vostikanutyun"
+  ],
+  "hospital": [
+   "Hivandanots"
+  ],
+  "school": [
+   "Dprots"
+  ],
+  "toilet": [
+   "Zugaran"
+  ],
+  "exit": [
+   "Yelk"
+  ],
+  "entrance": [
+   "Mutk"
+  ],
+  "open": [
+   "Bats e"
+  ],
+  "closed": [
+   "Pak e"
+  ],
+  "parking": [
+   "Avtokayanategi"
+  ],
+  "bus_stop": [
+   "Kangar"
+  ],
+  "station": [
+   "Kayaran"
+  ],
+  "market": [
+   "Shuka"
+  ],
+  "barber": [
+   "Varsaviranots"
+  ],
+  "kiosk": [
+   "Krpak"
+  ],
+  "fast_food": [
+   "Shaurma",
+   "Khorovats"
+  ],
+  "car_repair": [
+   "Avtospasarkum",
+   "Vulkanatsum"
+  ],
+  "fuel": [
+   "Benzaltsakayan",
+   "Gazaltsakayan"
+  ],
+  "church": [
+   "Yekeghetsi"
+  ],
+  "town_hall": [
+   "Kaghakapetaran"
+  ],
+  "museum": [
+   "Tangaran"
+  ],
+  "sale": [
+   "Zeghch"
+  ],
+  "for_rent": [
+   "Vardzov e trvum"
+  ],
+  "wine": [
+   "Gini"
+  ],
+  "exchange": [
+   "Pokhanakum"
+  ]
+ },
+ "shopNames": [
+  "Դեղատուն Նատալի",
+  "Լավաշի տոնիր",
+  "Մթերային խանութ Արարատ",
+  "Սրճարան Աբովյան",
+  "Շաուրմա Գյումրի",
+  "Խորովածանոց Սևան",
+  "Գինու տուն",
+  "Չիր և չամիչ",
+  "Վարսավիրանոց Արամ",
+  "Ավտոսպասարկում Գևորգյան",
+  "Վուլկանացում",
+  "Գազալցակայան",
+  "Փոխանակում",
+  "Հյուրանոց Երևան",
+  "Հագուստ Լուսինե",
+  "Ծաղիկներ"
+ ],
+ "shopNamesTranslit": [
+  "Deghatun Natali",
+  "Lavashi Tonir",
+  "Mterayin Khanut Ararat",
+  "Srcharan Abovyan",
+  "Shaurma Gyumri",
+  "Khorovatsanots Sevan",
+  "Ginu Tun",
+  "Chir yev Chamich",
+  "Varsaviranots Aram",
+  "Avtospasarkum Gevorgyan",
+  "Vulkanatsum",
+  "Gazaltsakayan",
+  "Pokhanakum",
+  "Hyuranots Yerevan",
+  "Hagust Lusine",
+  "Tsaghikner"
+ ],
+ "streetNames": [
+  "Աբովյան փողոց",
+  "Թումանյան փողոց",
+  "Թամանյան փողոց",
+  "Սայաթ-Նովայի պողոտա",
+  "Մաշտոցի պողոտա",
+  "Բաղրամյան պողոտա",
+  "Հյուսիսային պողոտա",
+  "Հանրապետության հրապարակ",
+  "Կոմիտասի պողոտա",
+  "Արամի փողոց",
+  "Պուշկինի փողոց",
+  "Տերյան փողոց",
+  "Նալբանդյան փողոց",
+  "Ամիրյան փողոց",
+  "Զաքյան փողոց",
+  "Կասյան փողոց"
+ ],
+ "brandsGeneric": [
+  "pulpulak drinking fountain",
+  "khachkar cross-stone",
+  "pink tuff facade",
+  "CNG gas station",
+  "lavash bakery with tonir oven"
+ ],
+ "props": [
+  {
+   "id": "drinking_fountain",
+   "desc": "pulpulak: small basalt or tuff column with a constant water jet",
+   "where": "Yerevan street corners and parks",
+   "per100m": 0.5,
+   "colors": [
+    "#4a4442",
+    "#d9a596"
+   ],
+   "size": [
+    0.4,
+    0.4,
+    1
+   ],
+   "priority": 1
+  },
+  {
+   "id": "shrine",
+   "desc": "khachkar: carved cross-stone slab on a plinth, at churches, roadsides and memorials",
+   "where": "churches, roadsides, village entries",
+   "per100m": 0.1,
+   "colors": [
+    "#c98a5e",
+    "#7a6a5a"
+   ],
+   "size": [
+    1,
+    0.3,
+    2
+   ],
+   "priority": 1
+  },
+  {
+   "id": "gas_pipe",
+   "desc": "yellow-painted steel gas pipe (50-100 mm) on wall brackets at 2-3 m, arching over gateways and crossing streets on posts",
+   "where": "facades, courtyard gates, over lanes",
+   "per100m": 5,
+   "colors": [
+    "#e8b400"
+   ],
+   "size": [
+    0.08,
+    10,
+    2.5
+   ],
+   "priority": 1
+  },
+  {
+   "id": "kiosk",
+   "desc": "metal kiosks for cigarettes and lottery; container shops at markets",
+   "where": "stops, markets",
+   "per100m": 0.3,
+   "colors": [
+    "#d9d9d6",
+    "#0033a0"
+   ],
+   "size": [
+    2,
+    2,
+    2.5
+   ],
+   "priority": 2
+  },
+  {
+   "id": "memorial",
+   "desc": "WWII and Karabakh war memorials, statues on plinths",
+   "where": "squares, village centres",
+   "per100m": 0.05,
+   "colors": [
+    "#8a8580",
+    "#d9a596"
+   ],
+   "size": [
+    2,
+    2,
+    4
+   ],
+   "priority": 2
+  },
+  {
+   "id": "flag_pole",
+   "desc": "red-blue-orange tricolour on public buildings",
+   "where": "public buildings, roundabouts, lamp posts",
+   "per100m": 0.3,
+   "colors": [
+    "#d90012",
+    "#0033a0",
+    "#f2a800"
+   ],
+   "size": [
+    0.15,
+    0.15,
+    8
+   ],
+   "priority": 2
+  },
+  {
+   "id": "bench",
+   "desc": "wooden slat benches in Yerevan parks and around the Cascade",
+   "where": "parks",
+   "per100m": 0.5,
+   "colors": [
+    "#6b4a2b",
+    "#333333"
+   ],
+   "size": [
+    1.8,
+    0.6,
+    0.8
+   ],
+   "priority": 3
+  },
+  {
+   "id": "utility_pole",
+   "desc": "concrete poles with sagging wires and pole transformers",
+   "where": "roadsides",
+   "per100m": 2,
+   "colors": [
+    "#a8a49c"
+   ],
+   "size": [
+    0.3,
+    0.3,
+    9
+   ],
+   "priority": 2
+  },
+  {
+   "id": "whitewashed_trunk",
+   "desc": "street tree or palm trunks painted white up to 1-1.5 m",
+   "where": "avenues, medians",
+   "per100m": 2,
+   "colors": [
+    "#f4f4f0"
+   ],
+   "size": [
+    0.4,
+    0.4,
+    1.3
+   ],
+   "priority": 3
+  }
+ ],
+ "vehicles": {
+  "taxi": "no single colour; white and yellow most common with company branding; app taxis dominate",
+  "bus": "GAZelle marshrutkas being replaced by new city buses; Yerevan metro",
+  "twoWheelers": 0.02,
+  "iconic": [
+   "Lada 2106/2107 and Niva",
+   "Toyota Camry and Prius (US imports)",
+   "Opel",
+   "Mercedes",
+   "cars on CNG with boot tanks",
+   "GAZelle minibus"
+  ],
+  "plate": "white with black '12 AB 345', 'AM' code with small flag on the left and a silver band; hologram and Data Matrix"
+ },
+ "lively": [
+  {
+   "id": "benches_babushka",
+   "desc": "benches by block entrances with older residents",
+   "where": "Soviet blocks",
+   "per100m": 1
+  },
+  {
+   "id": "garages_row",
+   "desc": "rows of metal lock-up garages",
+   "where": "courtyards of microdistricts",
+   "per100m": 0.5
+  },
+  {
+   "id": "glazed_balconies",
+   "desc": "balconies closed in with mismatched glazing and extensions",
+   "where": "Soviet blocks",
+   "per100m": 4
+  },
+  {
+   "id": "laundry_line",
+   "desc": "washing on balcony railings, roof terraces and lines across alleys",
+   "where": "balconies, roofs",
+   "per100m": 3
+  },
+  {
+   "id": "vine_pergola",
+   "desc": "grape vines on metal frames over courtyards and lanes",
+   "where": "old towns, villages",
+   "per100m": 1
+  },
+  {
+   "id": "street_animals",
+   "desc": "stray dogs",
+   "where": "everywhere",
+   "per100m": 0.5
+  },
+  {
+   "id": "cafe_tables",
+   "desc": "café terraces",
+   "where": "Northern Avenue, Kentron",
+   "per100m": 3
+  },
+  {
+   "id": "shop_display",
+   "desc": "apricot, fruit and dried-fruit stalls",
+   "where": "shopping streets, markets",
+   "per100m": 1
+  }
+ ],
+ "groundFloor": {
+  "shutters": 0.2,
+  "awnings": 0.2,
+  "grilles": 0.3,
+  "notes": "Yerevan pink, orange and black tuff facades (Tamanyan style, arches, carved details); Gyumri black tuff; Soviet blocks of tuff or panels with enclosed balconies; tuff houses with metal gates and vines."
+ },
+ "palette": [
+  "#d9a596",
+  "#c98a5e",
+  "#4a4442",
+  "#b2ada4",
+  "#f0a35e",
+  "#e8b400",
+  "#d90012",
+  "#0033a0",
+  "#f2a800"
+ ],
+ "flag": [
+  "#d90012",
+  "#0033a0",
+  "#f2a800"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Road_signs_in_Armenia",
+  "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Armenia",
+  "https://en.wikipedia.org/wiki/Stop_sign",
+  "https://hetq.am/en/article/169063",
+  "https://hetq.am/en/article/73087",
+  "https://en.wikipedia.org/wiki/Tamanyan_Street",
+  "https://en.wikipedia.org/wiki/Northern_Avenue,_Yerevan",
+  "https://www.welcomepickups.com/yerevan/taxi/"
+ ]
+}

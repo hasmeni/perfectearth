@@ -1,0 +1,121 @@
+{
+  "v": 1,
+  "iso2": "SK",
+  "name": "Slovakia",
+  "languages": [
+    {"code": "sk", "name": "Slovak", "script": "Latn", "dir": "ltr", "role": "primary"},
+    {"code": "hu", "name": "Hungarian", "script": "Latn", "dir": "ltr", "role": "co-official"},
+    {"code": "rue", "name": "Rusyn", "script": "Cyrl", "dir": "ltr", "role": "co-official"},
+    {"code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "tourist"}
+  ],
+  "regions": [
+    {"name": "Hungarian-minority south (Komárno, Dunajská Streda, Rožňava...)", "bbox": [17.1, 47.73, 22.5, 48.6], "languages": ["sk", "hu"], "bilingual": "stacked", "notes": "rough strip; bilingual town entry signs Slovak / Hungarian (Komárno / Komárom); Hungarian shop signs"},
+    {"name": "Rusyn north-east", "bbox": [21.5, 48.9, 22.6, 49.4], "languages": ["sk", "rue"], "bilingual": "stacked", "notes": "Slovak / Rusyn Cyrillic village signs; wooden Greek-Catholic churches"}
+  ],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": {
+    "shape": "rect",
+    "mount": "wall",
+    "pattern": "{name}",
+    "prefixes": ["námestie", "nábrežie", "ulica"],
+    "suffixes": ["ulica", "námestie", "cesta", "nábrežie"],
+    "notes": "Names like 'Obchodná', 'Hlavná', 'Námestie SNP'; Bratislava keeps some historic Hungarian/German plates. Colours not verified.",
+    "houseNumber": {"shape": "rect", "notes": "two numbers like CZ: súpisné (conscription) and orientačné (street), e.g. '1234/5'"}
+  },
+  "traffic": {
+    "convention": "vienna",
+    "stop": "STOP",
+    "warning": "triangle",
+    "speedUnit": "kmh",
+    "drivingSide": "right",
+    "centreLine": "white",
+    "crosswalk": "zebra",
+    "notes": "Tern font; motorway green."
+  },
+  "shops": {
+    "density": 0.45,
+    "styles": ["painted fascia", "lightbox", "individual letters"],
+    "blade": 0.15,
+    "neon": 0.03,
+    "colors": ["#0b4ea2", "#ee1c24", "#ffffff", "#2e8b57"]
+  },
+  "vocab": {
+    "pharmacy": ["Lekáreň"],
+    "bakery": ["Pekáreň", "Cukráreň"],
+    "butcher": ["Mäsiarstvo", "Mäso údeniny"],
+    "restaurant": ["Reštaurácia", "Koliba", "Hostinec"],
+    "cafe": ["Kaviareň"],
+    "bar": ["Bar"],
+    "supermarket": ["Supermarket"],
+    "convenience": ["Potraviny", "Večierka"],
+    "hotel": ["Hotel", "Penzión"],
+    "bank": ["Banka"],
+    "atm": ["Bankomat"],
+    "post": ["Pošta"],
+    "police": ["Polícia", "Mestská polícia"],
+    "hospital": ["Nemocnica", "Poliklinika"],
+    "school": ["Základná škola"],
+    "toilet": ["WC"],
+    "exit": ["Východ"],
+    "entrance": ["Vchod"],
+    "open": ["Otvorené"],
+    "closed": ["Zatvorené"],
+    "parking": ["Parkovisko"],
+    "taxi": ["Taxi"],
+    "bus_stop": ["Zastávka"],
+    "station": ["Stanica", "Hlavná stanica"],
+    "market": ["Trhovisko", "Tržnica"],
+    "barber": ["Holičstvo", "Barbershop"],
+    "hairdresser": ["Kaderníctvo"],
+    "clothes": ["Odevy", "Second hand"],
+    "shoes": ["Obuv"],
+    "kiosk": ["Trafika"],
+    "pub": ["Krčma", "Piváreň"],
+    "fast_food": ["Rýchle občerstvenie", "Langoše", "Bistro"],
+    "laundry": ["Práčovňa", "Čistiareň"],
+    "car_repair": ["Autoservis", "Pneuservis"],
+    "fuel": ["Čerpacia stanica"],
+    "church": ["Kostol", "Chrám"],
+    "town_hall": ["Mestský úrad", "Obecný úrad", "Radnica"],
+    "museum": ["Múzeum"],
+    "sale": ["Výpredaj", "Zľava", "Akcia"],
+    "for_rent": ["Na prenájom", "Prenájom"]
+  },
+  "shopNames": ["Potraviny", "Večierka", "Pekáreň", "Lekáreň U Zlatého hada", "Reštaurácia Koliba", "Krčma U Jána", "Piváreň", "Kaviareň", "Trafika", "Kaderníctvo Zuzana", "Mäsiarstvo", "Langoše", "Autoservis", "Second hand", "Kvetinárstvo"],
+  "streetNames": ["Hlavná", "Školská", "Záhradná", "Štúrova", "Hviezdoslavova", "Kollárova", "Námestie SNP", "Obchodná", "Mierová", "Jesenského", "Partizánska", "Komenského", "Družstevná", "Lipová", "Krátka"],
+  "brandsGeneric": ["green cross 'Lekáreň'", "yellow post sign", "white-blue-red flag with shield"],
+  "props": [
+    {"id": "post_box", "desc": "yellow letter box with the post emblem", "where": "post offices, corners, estate shops", "per100m": 0.1, "colors": ["#ffd200", "#1f4e9c"], "size": [0.4, 0.3, 0.55], "priority": 2},
+    {"id": "village_loudspeaker", "desc": "grey horn loudspeakers of the village radio (obecný rozhlas) on poles", "where": "villages", "per100m": 0.3, "colors": ["#9a9a9a"], "size": [0.4, 0.4, 0.5], "priority": 2},
+    {"id": "shrine", "desc": "wayside crosses and small chapels", "where": "village roads", "per100m": 0.05, "colors": ["#ffffff", "#7a5230"], "size": [0.8, 0.6, 2.5], "priority": 2},
+    {"id": "recycling_container", "desc": "row of coloured recycling containers: glass green, paper blue, plastic yellow", "where": "estate roads, car-park edges, small squares", "per100m": 0.15, "colors": ["#2f7d32", "#1f4e9c", "#f2c200"], "size": [1.5, 1.5, 1.7], "priority": 2},
+    {"id": "street_lamp", "desc": "grey steel lamp posts 8-10 m; ornate cast-iron lanterns in old towns", "where": "streets every 30 m", "per100m": 3, "colors": ["#6d6d6d", "#1e1e1e"], "size": [0.3, 0.3, 8], "priority": 1},
+    {"id": "bench", "desc": "wooden slat bench on steel or concrete legs", "where": "estates, parks, squares", "per100m": 0.6, "colors": ["#7a5230", "#3c3c3c"], "size": [1.8, 0.6, 0.8], "priority": 3},
+    {"id": "tram_pole", "desc": "tram catenary poles with span wires over the street", "where": "Bratislava, Košice", "per100m": 2, "colors": ["#8a8a8a"], "size": [0.3, 0.3, 9], "priority": 2},
+    {"id": "kiosk", "desc": "trafika kiosk", "where": "stops", "per100m": 0.1, "colors": ["#d9d9d9"], "size": [2, 1.5, 2.5], "priority": 3}
+  ],
+  "vehicles": {
+    "taxi": "mixed, roof TAXI",
+    "bus": "city buses, Bratislava trams and trolleybuses",
+    "twoWheelers": 0.05,
+    "iconic": ["Škoda", "Kia/VW/Peugeot (built locally)", "Karosa bus"],
+    "plate": "EU 'SK' plate, 'BA 123AB' (since 2023 'AA 000 AA' series), district code first"
+  },
+  "lively": [
+    {"id": "parked_bikes", "desc": "bikes on railings and racks", "where": "city centres, estates", "per100m": 2},
+    {"id": "glazed_balconies", "desc": "balconies of panel blocks, some glazed, with satellite dishes and plants", "where": "housing estates", "per100m": 3},
+    {"id": "garages_row", "desc": "rows of lock-up garages behind the blocks", "where": "housing estates", "per100m": 0.3},
+    {"id": "graffiti", "desc": "tags on ground floors and garages", "where": "cities", "per100m": 2},
+    {"id": "flower_boxes", "desc": "window boxes and front gardens in villages", "where": "villages", "per100m": 2}
+  ],
+  "groundFloor": {
+    "shutters": 0.2,
+    "awnings": 0.1,
+    "grilles": 0.05,
+    "notes": "Baroque old towns, sídliská of paneláky (Petržalka), village houses gable to street."
+  },
+  "palette": ["#efe6cf", "#c9c3b5", "#b5402a", "#6b8f71", "#0b4ea2", "#ffffff"],
+  "flag": ["#ffffff", "#0b4ea2", "#ee1c24"],
+  "sources": ["https://en.wikipedia.org/wiki/Hungarians_in_Slovakia", "https://en.wikipedia.org/wiki/Street_name_sign", "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Slovakia", "https://en.wikipedia.org/wiki/Post_box", "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Europe", "https://en.wikipedia.org/wiki/Comparison_of_European_road_signs"]
+}

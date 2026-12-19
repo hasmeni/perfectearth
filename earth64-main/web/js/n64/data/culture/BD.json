@@ -1,0 +1,62 @@
+{
+  "v": 1, "iso2": "BD", "name": "Bangladesh",
+  "languages": [
+    { "code": "bn", "name": "Bengali", "script": "Beng", "dir": "ltr", "role": "primary" },
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "secondary" }
+  ],
+  "scripts": ["Beng", "Latn"],
+  "textFeatures": ["indic-shaping", "stacked-bilingual"],
+  "fontFeel": { "Beng": "bold Bengali sans on flex boards (SutonnyMJ-like); hand-painted on rickshaws", "Latn": "Arial-like" },
+  "bilingual": "stacked",
+  "numerals": "bengali",
+  "streetSign": { "shape": "rect", "mount": "pole", "pattern": "{suffix} {n}", "prefixes": ["রোড", "Road"], "suffixes": ["রোড", "সড়ক", "লেন", "এভিনিউ", "Road", "Lane", "Avenue"],
+                  "notes": "Dhaka planned areas use numbered roads and blocks ('Road 5, Block C'). Colours are not documented.",
+                  "houseNumber": { "bg": "#ffffff", "fg": "#000000", "shape": "painted or tile plate, 'বাড়ি ১২'" } },
+  "traffic": { "convention": "uk-derived", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh", "drivingSide": "left", "centreLine": "white", "crosswalk": "zebra",
+               "notes": "BRTA Traffic Signs Manual 2000. Signs are sparse; traffic police at junctions; footbridges over main roads." },
+  "shops": { "density": 0.9, "styles": ["printed flex banner", "hand-painted board", "painted shutter"], "blade": 0.05, "neon": 0.02,
+             "colors": ["#006a4e", "#f42a41", "#e2136e", "#1d4ed8", "#f7c600"] },
+  "vocab": {
+    "pharmacy": ["ফার্মেসী", "ঔষধালয়"], "bakery": ["বেকারী"], "butcher": ["মাংসের দোকান"], "restaurant": ["হোটেল", "রেস্টুরেন্ট"], "cafe": ["চা"],
+    "supermarket": ["সুপার শপ"], "convenience": ["জেনারেল স্টোর", "মুদি দোকান"], "hotel": ["আবাসিক হোটেল"], "bank": ["ব্যাংক", "Bank"], "atm": ["এটিএম", "ATM"],
+    "post": ["ডাকঘর"], "police": ["থানা", "পুলিশ"], "hospital": ["হাসপাতাল"], "school": ["বিদ্যালয়", "স্কুল"], "toilet": ["শৌচাগার"], "exit": ["বাহির"], "entrance": ["প্রবেশ"],
+    "open": ["খোলা"], "closed": ["বন্ধ"], "parking": ["পার্কিং"], "bus_stop": ["বাস স্টপ"], "metro": ["মেট্রো রেল"], "station": ["স্টেশন"], "market": ["বাজার", "মার্কেট"],
+    "barber": ["সেলুন"], "hairdresser": ["বিউটি পার্লার"], "clothes": ["বস্ত্রালয়"], "shoes": ["জুতা", "সুজ"], "laundry": ["লন্ড্রি"], "phone_shop": ["মোবাইল", "টেলিকম"],
+    "car_repair": ["ওয়ার্কশপ"], "fuel": ["ফিলিং স্টেশন"], "mosque": ["মসজিদ"], "church": ["গির্জা"], "temple": ["মন্দির"], "museum": ["জাদুঘর"],
+    "for_rent": ["টু-লেট", "বাসা ভাড়া"], "sweets": ["মিষ্টান্ন ভাণ্ডার"], "mobile_money": ["বিকাশ", "নগদ"]
+  },
+  "translit": { "pharmacy": "pharmesi", "hospital": "hashpatal", "market": "bajar", "post": "dakghor", "sweets": "mishtanno bhandar", "for_rent": "tu-let" },
+  "shopNames": ["মা ফার্মেসী", "নিউ মরণচাঁদ মিষ্টান্ন ভাণ্ডার", "বিসমিল্লাহ হোটেল", "আল-আমিন জেনারেল স্টোর", "রহমান টেলিকম", "জননী বস্ত্রালয়", "স্টার বেকারী", "মায়ের দোয়া স্টোর",
+                "হাসান সেলুন", "ভাই ভাই ওয়ার্কশপ", "নূর লন্ড্রি", "মদিনা সুজ"],
+  "streetNames": ["রোড ৫", "মিরপুর রোড", "সাত মসজিদ রোড", "বেইলি রোড", "নবাবপুর রোড", "লালবাগ রোড", "Road 27", "Kemal Ataturk Avenue", "Shahid Tajuddin Ahmed Sarani", "Elephant Road"],
+  "brandsGeneric": ["pink mobile-money board with white Bengali text", "orange mobile-money board", "green cross pharmacy board"],
+  "props": [
+    { "id": "mobile_money_kiosk", "desc": "small pink board 'বিকাশ' (and orange 'নগদ') hung at nearly every small shop for mobile money", "where": "shop fronts", "per100m": 6, "colors": ["#e2136e", "#f97316", "#ffffff"], "size": [0.6, 0.02, 0.4], "priority": 1 },
+    { "id": "utility_pole", "desc": "concrete pole with an extreme cable tangle", "where": "kerbs", "per100m": 4, "colors": ["#a8a29a", "#111111"], "size": [0.25, 0.2, 9], "priority": 1 },
+    { "id": "cable_bundle", "desc": "dense black cable spaghetti", "where": "over streets", "per100m": 8, "colors": ["#111111"], "size": [0.4, 0.4, 30], "priority": 1 },
+    { "id": "food_stall", "desc": "tea stall: wooden box counter, kettle, glass jars, bread in plastic bags, bench", "where": "corners", "per100m": 2, "colors": ["#7a4a2a", "#c0c0c0"], "size": [1.4, 1.0, 2.0], "priority": 1 },
+    { "id": "rooftop_water_tank", "desc": "plastic tanks on roofs", "where": "roofs", "per100m": 5, "colors": ["#1c1c1c", "#1d4ed8"], "size": [1.0, 1.0, 1.2], "priority": 2 },
+    { "id": "tin_shed", "desc": "corrugated iron shop or house, rusted, with a painted board", "where": "town edges, markets", "per100m": 3, "colors": ["#8a8f94", "#7b4a2a"], "size": [4, 4, 3], "priority": 2 },
+    { "id": "banner_string", "desc": "political or festival banners strung across streets", "where": "main streets", "per100m": 1, "colors": ["#006a4e", "#f42a41", "#ffffff"], "size": [6, 0.02, 1], "priority": 3 }
+  ],
+  "vehicles": { "taxi": "CNG auto-rickshaw: green three-wheeler with a steel mesh cage", "bus": "battered colourful private buses with dents and scrapes; red BRTC double-deckers",
+                "twoWheelers": 0.3, "iconic": ["painted cycle-rickshaw with art panels and tassels", "green CNG auto-rickshaw", "battery e-rickshaw", "Leguna shared van", "wooden country boat"],
+                "plate": "white private, green commercial; two-line Bengali text 'ঢাকা মেট্রো-গ / ১১-৯৯৯৯'" },
+  "lively": [
+    { "id": "cycle_rickshaw_stream", "desc": "dozens of painted rickshaws queued and moving", "where": "side streets", "per100m": 10 },
+    { "id": "hawker", "desc": "vendors with baskets or carts (jhalmuri, fruit)", "where": "pavements", "per100m": 3 },
+    { "id": "laundry_line", "desc": "clothes on balconies and roofs", "where": "upper floors", "per100m": 4 },
+    { "id": "crow", "desc": "house crows on wires", "where": "wires", "per100m": 3 },
+    { "id": "goat", "desc": "goats, especially before Eid", "where": "residential lanes", "per100m": 0.5 }
+  ],
+  "groundFloor": { "shutters": 0.8, "awnings": 0.5, "grilles": 0.6, "notes": "Shutters, tarp awnings, grilles; tin sheds; pastel concrete." },
+  "palette": ["#006a4e", "#f42a41", "#e2136e", "#8a8f94", "#d8c3a0", "#ffffff", "#7b4a2a"],
+  "flag": ["#006a4e", "#f42a41"],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Road_signs_in_Bangladesh",
+    "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Bangladesh",
+    "https://en.wikipedia.org/wiki/Rickshaw_art_in_Bangladesh",
+    "https://en.wikipedia.org/wiki/Bengali_Language_Movement",
+    "https://en.wikipedia.org/wiki/BKash"
+  ]
+}

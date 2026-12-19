@@ -1,0 +1,396 @@
+{
+ "v": 1,
+ "iso2": "SX",
+ "name": "Sint Maarten",
+ "languages": [
+  {
+   "code": "en",
+   "name": "English",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "primary"
+  },
+  {
+   "code": "nl",
+   "name": "Dutch",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "co-official"
+  }
+ ],
+ "scripts": [
+  "Latn"
+ ],
+ "regions": [],
+ "bilingual": "side",
+ "numerals": "western",
+ "streetSign": {
+  "bg": "#ffffff",
+  "fg": "#1c1c1c",
+  "shape": "rect",
+  "mount": "plates on posts at corners",
+  "pattern": "{prefix} {name}",
+  "prefixes": [],
+  "suffixes": [
+   "Road",
+   "Street"
+  ],
+  "houseNumber": {
+   "bg": "#ffffff",
+   "fg": "#1c1c1c",
+   "shape": "rect",
+   "notes": "painted numbers"
+  },
+  "notes": "Small plates."
+ },
+ "traffic": {
+  "convention": "vienna",
+  "stop": "STOP",
+  "warning": "triangle",
+  "speedUnit": "kmh",
+  "drivingSide": "right",
+  "centreLine": "white",
+  "crosswalk": "zebra",
+  "notes": "Dutch-style Vienna signs, white-on-blue direction signs, roundabouts."
+ },
+ "shops": {
+  "density": 0.5,
+  "styles": [
+   "painted fascia",
+   "lightbox",
+   "hand-painted snèk boards"
+  ],
+  "blade": 0.05,
+  "neon": 0.05,
+  "colors": [
+   "#c8102e",
+   "#ffd100",
+   "#1f5aa6",
+   "#ffffff"
+  ]
+ },
+ "vocab": {
+  "pharmacy": [
+   "Pharmacy",
+   "Apotheek"
+  ],
+  "bakery": [
+   "Bakery"
+  ],
+  "butcher": [
+   "Meat Market",
+   "Butcher"
+  ],
+  "restaurant": [
+   "Restaurant"
+  ],
+  "cafe": [
+   "Cafe",
+   "Coffee"
+  ],
+  "bar": [
+   "Bar",
+   "Tavern",
+   "Lounge"
+  ],
+  "supermarket": [
+   "Supermarket"
+  ],
+  "convenience": [
+   "Mini Mart",
+   "Shop"
+  ],
+  "hotel": [
+   "Hotel",
+   "Motel",
+   "Inn"
+  ],
+  "bank": [
+   "Bank"
+  ],
+  "atm": [
+   "ATM"
+  ],
+  "post": [
+   "Post Office",
+   "G.P.O."
+  ],
+  "police": [
+   "Police",
+   "Politie"
+  ],
+  "hospital": [
+   "Hospital",
+   "Emergency"
+  ],
+  "school": [
+   "School",
+   "Elementary School"
+  ],
+  "toilet": [
+   "Toilets",
+   "Restrooms"
+  ],
+  "exit": [
+   "Exit"
+  ],
+  "entrance": [
+   "Entrance"
+  ],
+  "open": [
+   "Open"
+  ],
+  "closed": [
+   "Closed"
+  ],
+  "parking": [
+   "Parking"
+  ],
+  "taxi": [
+   "Taxi"
+  ],
+  "bus_stop": [
+   "Bus Stop"
+  ],
+  "station": [
+   "Station"
+  ],
+  "market": [
+   "Market",
+   "Farmers' Market"
+  ],
+  "barber": [
+   "Barber Shop"
+  ],
+  "hairdresser": [
+   "Hair Salon",
+   "Beauty Salon"
+  ],
+  "clothes": [
+   "Clothing",
+   "Boutique"
+  ],
+  "shoes": [
+   "Shoes"
+  ],
+  "kiosk": [
+   "Kiosk"
+  ],
+  "pub": [
+   "Rum Shop",
+   "Bar"
+  ],
+  "fast_food": [
+   "Fried Chicken",
+   "Take Out"
+  ],
+  "laundry": [
+   "Laundry",
+   "Laundromat"
+  ],
+  "phone_shop": [
+   "Wireless",
+   "Cell Phones"
+  ],
+  "car_repair": [
+   "Auto Repairs",
+   "Garage",
+   "Tyre Shop"
+  ],
+  "fuel": [
+   "Gas Station",
+   "Service Station"
+  ],
+  "mosque": [
+   "Masjid",
+   "Islamic Center"
+  ],
+  "church": [
+   "Church",
+   "Anglican Church",
+   "Methodist Church"
+  ],
+  "temple": [
+   "Temple"
+  ],
+  "town_hall": [
+   "Town Hall"
+  ],
+  "museum": [
+   "Museum"
+  ],
+  "no_parking": [
+   "NO PARKING"
+  ],
+  "one_way": [
+   "ONE WAY"
+  ],
+  "sale": [
+   "SALE"
+  ],
+  "for_rent": [
+   "FOR RENT",
+   "TO LET"
+  ]
+ },
+ "shopNames": [
+  "Front Street Jewelry",
+  "Philipsburg Pharmacy",
+  "Lolo Grill",
+  "Chinese Supermarket",
+  "Island Rum Shop"
+ ],
+ "streetNames": [
+  "Front Street",
+  "Back Street",
+  "Walter Nisbeth Road",
+  "Airport Road",
+  "Welfare Road"
+ ],
+ "brandsGeneric": [
+  "Front Street duty-free shops"
+ ],
+ "props": [
+  {
+   "id": "dutch_gable_house",
+   "desc": "Dutch-colonial house with curved gable, painted strong pastel (yellow, pink, blue, green) with white trim and red-tile roof",
+   "where": "Willemstad Punda/Otrobanda, Oranjestad, Kralendijk",
+   "per100m": 3,
+   "colors": [
+    "#f2c14e",
+    "#e6007e",
+    "#1f9ad6",
+    "#7fbf4f",
+    "#ffffff",
+    "#b0503a"
+   ],
+   "size": [
+    7,
+    12,
+    10
+   ],
+   "priority": 1
+  },
+  {
+   "id": "cunucu_house",
+   "desc": "cunucu (country) house: low whitewashed or pastel house with red-tile roof",
+   "where": "outside towns",
+   "per100m": 3,
+   "colors": [
+    "#ffffff",
+    "#f2c14e",
+    "#b0503a"
+   ],
+   "size": [
+    8,
+    8,
+    4
+   ],
+   "priority": 2
+  },
+  {
+   "id": "cactus_fence",
+   "desc": "fence of tall columnar cacti",
+   "where": "country plots",
+   "per100m": 6,
+   "colors": [
+    "#4a7a3a"
+   ],
+   "size": [
+    10,
+    0.4,
+    2.2
+   ],
+   "priority": 2
+  },
+  {
+   "id": "divi_divi_tree",
+   "desc": "wind-bent divi-divi tree leaning south-west",
+   "where": "open land",
+   "per100m": 0.3,
+   "colors": [
+    "#5a4632",
+    "#4a7a3a"
+   ],
+   "size": [
+    4,
+    4,
+    4
+   ],
+   "priority": 2
+  },
+  {
+   "id": "utility_pole",
+   "desc": "wooden or concrete utility pole with sagging lines, street light arm",
+   "where": "roadside every 40 m",
+   "per100m": 2.5,
+   "colors": [
+    "#5a4632",
+    "#a8a59c"
+   ],
+   "size": [
+    0.3,
+    0.3,
+    9
+   ],
+   "priority": 2
+  }
+ ],
+ "vehicles": {
+  "taxi": "taxis with TX plates (unverified detail)",
+  "bus": "minibuses (bus with \"BUS\" plates) and public buses",
+  "twoWheelers": 0.03,
+  "iconic": [
+   "minibus",
+   "pickup"
+  ],
+  "plate": "unverified"
+ },
+ "lively": [
+  {
+   "id": "goats",
+   "desc": "free-roaming goats and donkeys (Bonaire)",
+   "where": "countryside",
+   "per100m": 1
+  },
+  {
+   "id": "iguana",
+   "desc": "iguanas",
+   "where": "everywhere",
+   "per100m": 0.5
+  },
+  {
+   "id": "music",
+   "desc": "tumba music from snèks",
+   "where": "roadsides",
+   "per100m": 0.3
+  }
+ ],
+ "groundFloor": {
+  "shutters": 0.3,
+  "awnings": 0.3,
+  "grilles": 0.3,
+  "notes": "Arcaded or plain pastel ground floors, shutters, tile roofs; arid climate (no lush gardens, cactus and kibrahacha trees)."
+ },
+ "palette": [
+  "#f2c14e",
+  "#e6007e",
+  "#1f9ad6",
+  "#7fbf4f",
+  "#ffffff",
+  "#b0503a",
+  "#d8c8a8"
+ ],
+ "flag": [
+  "#ed2939",
+  "#002395",
+  "#ffffff"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic",
+  "https://en.wikipedia.org/wiki/Stop_sign",
+  "https://en.wikipedia.org/wiki/Papiamento",
+  "https://en.wikipedia.org/wiki/Sint_Maarten",
+  "https://en.wikipedia.org/wiki/Willemstad"
+ ]
+}

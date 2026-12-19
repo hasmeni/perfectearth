@@ -1,0 +1,57 @@
+{
+  "v": 1, "iso2": "CL", "name": "Chile",
+  "languages": [ { "code": "es", "name": "Spanish", "script": "Latn", "dir": "ltr", "role": "primary" } ],
+  "scripts": ["Latn"],
+  "regions": [
+    { "name": "Rapa Nui (Easter Island)", "bbox": [-109.47, -27.21, -109.22, -27.05], "languages": ["es", "rap"], "bilingual": "side", "notes": "greeting 'Iorana'; moai, lava-stone walls, palms, horses", "vocab": { "welcome": ["Iorana"] } },
+    { "name": "Araucanía", "admin1": ["Araucanía"], "languages": ["es", "arn"], "bilingual": "stacked", "notes": "some Mapudungun on municipal signs; German-settler timber towns further south" },
+    { "name": "Chiloé", "bbox": [-74.4, -43.5, -73.2, -41.75], "languages": ["es"], "bilingual": "none", "notes": "wooden shingle churches, palafitos on stilts" },
+    { "name": "Altiplano north", "admin1": ["Arica y Parinacota", "Tarapacá"], "languages": ["es"], "bilingual": "none", "notes": "Aymara villages, adobe churches with white towers" }
+  ],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": { "bg": "#2f5d3a", "fg": "#ffffff", "border": "#2f5d3a", "shape": "rect", "mount": "short post at corners or wall",
+    "pattern": "{name}", "prefixes": ["Av.", "Pasaje", "Pje.", "Camino", "Calle"], "suffixes": [],
+    "notes": "design varies by comuna (Santiago grey with reddish letters, Las Condes moss green/white, Maipú blue/yellow)" },
+  "traffic": { "convention": "latam", "stop": "PARE", "warning": "diamond", "speedUnit": "kmh", "drivingSide": "right", "centreLine": "yellow", "crosswalk": "continental",
+    "notes": "'CEDA EL PASO'; 'LOMO DE TORO' speed humps; tsunami evacuation signs along the coast (VÍA DE EVACUACIÓN, ZONA SEGURA)" },
+  "shops": { "density": 0.6, "styles": ["painted fascia", "lightbox", "printed banner", "house-front negocio with barred window"], "blade": 0.15, "neon": 0.03, "colors": ["#d52b1e", "#0039a6", "#ffffff", "#ffcc00", "#2e7d32"] },
+  "vocab": {
+    "pharmacy": ["Farmacia"], "bakery": ["Panadería", "Amasandería"], "butcher": ["Carnicería"], "restaurant": ["Restaurant", "Picada", "Fuente de Soda"], "cafe": ["Café", "Cafetería"], "bar": ["Bar"],
+    "supermarket": ["Supermercado"], "convenience": ["Minimarket", "Almacén", "Botillería"], "hotel": ["Hotel", "Hostal", "Residencial"], "bank": ["Banco"], "atm": ["Cajero Automático"],
+    "post": ["Correos"], "police": ["Carabineros", "Comisaría"], "hospital": ["Hospital", "Consultorio", "CESFAM"], "school": ["Escuela", "Liceo", "Colegio"], "toilet": ["Baños"],
+    "exit": ["Salida"], "entrance": ["Entrada"], "open": ["Abierto"], "closed": ["Cerrado"], "parking": ["Estacionamiento"], "taxi": ["Taxi", "Colectivo"], "bus_stop": ["Paradero"],
+    "metro": ["Metro"], "station": ["Estación"], "market": ["Mercado", "Feria"], "barber": ["Barbería", "Peluquería"], "hairdresser": ["Peluquería"], "clothes": ["Ropa", "Tienda"], "shoes": ["Zapatería", "Calzado"],
+    "kiosk": ["Kiosco"], "pub": ["Bar", "Schopería"], "fast_food": ["Completos", "Sanguchería", "Empanadas"], "laundry": ["Lavandería", "Lavaseco"], "phone_shop": ["Celulares"], "car_repair": ["Taller Mecánico", "Vulcanización"],
+    "fuel": ["Estación de Servicio", "Bencinera"], "church": ["Iglesia", "Parroquia"], "temple": ["Templo"], "town_hall": ["Municipalidad"], "museum": ["Museo"],
+    "no_parking": ["No Estacionar"], "sale": ["Oferta", "Liquidación"], "for_rent": ["Se Arrienda"]
+  },
+  "shopNames": ["Botillería El Roble", "Minimarket Don Pedro", "Almacén La Esquina", "Panadería Santa Rosa", "Amasandería Doña Juana", "Fuente de Soda Los Andes", "Sanguchería El Guatón",
+    "Completos El Paso", "Carnicería La Vaca", "Farmacia Popular", "Ferretería San Pablo", "Bazar Las Rosas", "Librería El Estudiante", "Peluquería Unisex Karen", "Vulcanización Sur",
+    "Picada Doña Rosa", "Empanadas del Puerto", "Lavaseco Express", "Botica Central", "Restaurant El Rincón"],
+  "streetNames": ["Av. Libertador Bernardo O'Higgins", "Arturo Prat", "Manuel Rodríguez", "Pedro de Valdivia", "Los Carrera", "Baquedano", "Freire", "Av. Providencia", "Los Aromos",
+    "San Martín", "Balmaceda", "Independencia", "Av. Matta", "Esmeralda", "Serrano", "Bulnes", "Pasaje Los Copihues", "Pasaje Las Acacias", "Av. Costanera", "Colón"],
+  "brandsGeneric": ["black-and-yellow-roof taxi", "black colectivo with roof route board", "blue tsunami evacuation sign", "white plate BB·CD·12 with shield"],
+  "props": [
+    { "id": "tsunami_sign", "desc": "evacuation route sign: running figure, wave, arrow, 'VÍA DE EVACUACIÓN'", "where": "every coastal street, every 100-200 m", "per100m": 0.6, "colors": ["#1565c0", "#ffffff", "#2e7d32"], "size": [0.6, 0.05, 2.5], "priority": 1 },
+    { "id": "shrine", "desc": "animita: miniature house or church on a post with candles, flowers, plaques", "where": "roadsides, corners", "per100m": 0.1, "colors": ["#ffffff", "#1565c0", "#d32f2f"], "size": [0.6, 0.5, 1.2], "priority": 1 },
+    { "id": "kiosk", "desc": "green steel quiosco selling papers and sweets", "where": "centre corners", "per100m": 0.3, "colors": ["#2e5e3a"], "size": [2.0, 1.5, 2.3], "priority": 2 },
+    { "id": "bus_stop_pole", "desc": "paradero with code plate (PA123) and shelter", "where": "avenues", "per100m": 0.5, "colors": ["#d32f2f", "#ffffff"], "size": [3, 1.4, 2.6], "priority": 2 },
+    { "id": "bin", "desc": "wire basket on a post in front of houses", "where": "residential streets", "per100m": 4, "colors": ["#333333"], "size": [0.5, 0.4, 1.3], "priority": 2 },
+    { "id": "utility_pole", "desc": "concrete pole with bundles of cables and shoes hanging from wires", "where": "all streets", "per100m": 3, "colors": ["#9e9e9e"], "size": [0.3, 0.3, 10], "priority": 2 },
+    { "id": "flag_pole", "desc": "Chilean flags hung on every house in September", "where": "house fronts (Sept.)", "per100m": 5, "colors": ["#d52b1e", "#ffffff", "#0039a6"], "size": [1.0, 0.05, 2.5], "priority": 3 },
+    { "id": "food_stall", "desc": "sopaipilla/completos cart with frying pan and umbrella", "where": "metro exits, corners", "per100m": 0.4, "colors": ["#ffcc00", "#d52b1e"], "size": [1.5, 0.8, 2], "priority": 2 }
+  ],
+  "vehicles": { "taxi": "#111111 body with #ffd400 roof; colectivos black with roof route board", "bus": "Santiago Red: white with red", "twoWheelers": 0.05,
+    "iconic": ["colectivo", "micro bus", "Valparaíso trolleybus and funicular", "pickup truck", "horse rider (south)"],
+    "plate": "white, black characters, 'CHILE', format BB·CD·12 with small coat of arms" },
+  "lively": [
+    { "id": "street_dog", "desc": "quiltros (street dogs), often in knitted coats, sleeping in plazas", "where": "everywhere", "per100m": 1 },
+    { "id": "street_vendors", "desc": "coleros with cloths of goods on the pavement", "where": "centre streets", "per100m": 1 },
+    { "id": "mural", "desc": "murals on every wall (Valparaíso)", "where": "Valparaíso hills", "per100m": 4 }
+  ],
+  "groundFloor": { "shutters": 0.7, "awnings": 0.2, "grilles": 0.7, "notes": "high iron fences and gates on houses, roll-up shutters on shops; corrugated-iron cladding in Valparaíso and the south" },
+  "palette": ["#d8cfc0", "#9e9e9e", "#ffcc00", "#1565c0", "#d52b1e", "#7cb342", "#f4f4f4"],
+  "flag": ["#0039a6", "#ffffff", "#d52b1e"],
+  "sources": ["http://revistapasodecebra.blogspot.com/2007/11/sealtica-en-santiago-el-fin-del-blanco.html", "https://en.wikipedia.org/wiki/Stop_sign", "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Chile", "https://en.wikipedia.org/wiki/Animita", "https://en.wikipedia.org/wiki/Rapa_Nui_language"]
+}

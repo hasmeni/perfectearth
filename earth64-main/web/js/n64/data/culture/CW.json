@@ -1,0 +1,363 @@
+{
+ "v": 1,
+ "iso2": "CW",
+ "name": "Curaçao",
+ "languages": [
+  {
+   "code": "pap",
+   "name": "Papiamentu",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "primary"
+  },
+  {
+   "code": "nl",
+   "name": "Dutch",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "co-official"
+  },
+  {
+   "code": "en",
+   "name": "English",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "secondary"
+  },
+  {
+   "code": "es",
+   "name": "Spanish",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "secondary"
+  }
+ ],
+ "scripts": [
+  "Latn"
+ ],
+ "regions": [
+  {
+   "name": "Willemstad Punda/Otrobanda",
+   "bbox": [
+    -68.94,
+    12.1,
+    -68.92,
+    12.12
+   ],
+   "languages": [
+    "pap",
+    "nl"
+   ],
+   "bilingual": "side",
+   "notes": "UNESCO waterfront Handelskade of tall pastel Dutch gables, floating Queen Emma pontoon bridge, Marshe Bieuw."
+  }
+ ],
+ "bilingual": "side",
+ "numerals": "western",
+ "streetSign": {
+  "bg": "#ffffff",
+  "fg": "#1c1c1c",
+  "shape": "rect",
+  "mount": "plates on posts at corners",
+  "pattern": "{prefix} {name}",
+  "prefixes": [
+   "Kaya"
+  ],
+  "suffixes": [
+   "weg",
+   "straat"
+  ],
+  "houseNumber": {
+   "bg": "#ffffff",
+   "fg": "#1c1c1c",
+   "shape": "rect",
+   "notes": "painted numbers"
+  },
+  "notes": "\"Kaya\" (Curaçao/Bonaire) or \"Caya\" (Aruba) = street, placed before the name."
+ },
+ "traffic": {
+  "convention": "vienna",
+  "stop": "STOP",
+  "warning": "triangle",
+  "speedUnit": "kmh",
+  "drivingSide": "right",
+  "centreLine": "white",
+  "crosswalk": "zebra",
+  "notes": "Dutch-style Vienna signs, white-on-blue direction signs, roundabouts."
+ },
+ "shops": {
+  "density": 0.5,
+  "styles": [
+   "painted fascia",
+   "lightbox",
+   "hand-painted snèk boards"
+  ],
+  "blade": 0.05,
+  "neon": 0.05,
+  "colors": [
+   "#c8102e",
+   "#ffd100",
+   "#1f5aa6",
+   "#ffffff"
+  ]
+ },
+ "vocab": {
+  "pharmacy": [
+   "Botika",
+   "Apotheek"
+  ],
+  "bakery": [
+   "Panaderia",
+   "Bakkerij"
+  ],
+  "restaurant": [
+   "Restaurant"
+  ],
+  "cafe": [
+   "Snèk",
+   "Snack"
+  ],
+  "bar": [
+   "Bar"
+  ],
+  "supermarket": [
+   "Supermercado",
+   "Supermarket"
+  ],
+  "convenience": [
+   "Mini Market",
+   "Toko"
+  ],
+  "hotel": [
+   "Hotel"
+  ],
+  "bank": [
+   "Banko",
+   "Bank"
+  ],
+  "police": [
+   "Polis",
+   "Politie"
+  ],
+  "hospital": [
+   "Hospital",
+   "Ziekenhuis"
+  ],
+  "school": [
+   "Skol",
+   "School"
+  ],
+  "market": [
+   "Marshe",
+   "Markt"
+  ],
+  "exit": [
+   "Salida",
+   "Uitgang"
+  ],
+  "parking": [
+   "Parkeerplaats",
+   "Parking"
+  ],
+  "taxi": [
+   "Taxi"
+  ],
+  "bus_stop": [
+   "Bushalte"
+  ],
+  "church": [
+   "Iglesia",
+   "Kerk"
+  ],
+  "toilet": [
+   "Baño",
+   "Toilet"
+  ],
+  "post": [
+   "Post"
+  ],
+  "car_repair": [
+   "Garage"
+  ],
+  "fuel": [
+   "Pomp"
+  ],
+  "one_way": [
+   "Eenrichtingsverkeer"
+  ],
+  "sale": [
+   "Oferta",
+   "Uitverkoop"
+  ],
+  "for_rent": [
+   "Te Huur",
+   "Pa hür"
+  ]
+ },
+ "shopNames": [
+  "Snèk Mi Kas",
+  "Botika Punda",
+  "Panaderia Otrobanda",
+  "Toko Chun",
+  "Supermercado Mi Bario",
+  "Barberia Bon Stail",
+  "Marshe Bieuw"
+ ],
+ "streetNames": [
+  "Kaya Grandi",
+  "Kaya Flamboyan",
+  "Handelskade",
+  "Breedestraat",
+  "Heerenstraat",
+  "Kaya Gob. N. Debrot",
+  "Schottegatweg"
+ ],
+ "brandsGeneric": [
+  "\"Bon bini\" (welcome) painted signs",
+  "snèk: small roadside snack bar with a serving window",
+  "Chinese-run toko/supermarket"
+ ],
+ "props": [
+  {
+   "id": "dutch_gable_house",
+   "desc": "Dutch-colonial house with curved gable, painted strong pastel (yellow, pink, blue, green) with white trim and red-tile roof",
+   "where": "Willemstad Punda/Otrobanda, Oranjestad, Kralendijk",
+   "per100m": 3,
+   "colors": [
+    "#f2c14e",
+    "#e6007e",
+    "#1f9ad6",
+    "#7fbf4f",
+    "#ffffff",
+    "#b0503a"
+   ],
+   "size": [
+    7,
+    12,
+    10
+   ],
+   "priority": 1
+  },
+  {
+   "id": "cunucu_house",
+   "desc": "cunucu (country) house: low whitewashed or pastel house with red-tile roof",
+   "where": "outside towns",
+   "per100m": 3,
+   "colors": [
+    "#ffffff",
+    "#f2c14e",
+    "#b0503a"
+   ],
+   "size": [
+    8,
+    8,
+    4
+   ],
+   "priority": 2
+  },
+  {
+   "id": "cactus_fence",
+   "desc": "fence of tall columnar cacti",
+   "where": "country plots",
+   "per100m": 6,
+   "colors": [
+    "#4a7a3a"
+   ],
+   "size": [
+    10,
+    0.4,
+    2.2
+   ],
+   "priority": 2
+  },
+  {
+   "id": "divi_divi_tree",
+   "desc": "wind-bent divi-divi tree leaning south-west",
+   "where": "open land",
+   "per100m": 0.3,
+   "colors": [
+    "#5a4632",
+    "#4a7a3a"
+   ],
+   "size": [
+    4,
+    4,
+    4
+   ],
+   "priority": 2
+  },
+  {
+   "id": "utility_pole",
+   "desc": "wooden or concrete utility pole with sagging lines, street light arm",
+   "where": "roadside every 40 m",
+   "per100m": 2.5,
+   "colors": [
+    "#5a4632",
+    "#a8a59c"
+   ],
+   "size": [
+    0.3,
+    0.3,
+    9
+   ],
+   "priority": 2
+  }
+ ],
+ "vehicles": {
+  "taxi": "taxis with TX plates (unverified detail)",
+  "bus": "minibuses (bus with \"BUS\" plates) and public buses",
+  "twoWheelers": 0.03,
+  "iconic": [
+   "minibus",
+   "pickup"
+  ],
+  "plate": "unverified"
+ },
+ "lively": [
+  {
+   "id": "goats",
+   "desc": "free-roaming goats and donkeys (Bonaire)",
+   "where": "countryside",
+   "per100m": 1
+  },
+  {
+   "id": "iguana",
+   "desc": "iguanas",
+   "where": "everywhere",
+   "per100m": 0.5
+  },
+  {
+   "id": "music",
+   "desc": "tumba music from snèks",
+   "where": "roadsides",
+   "per100m": 0.3
+  }
+ ],
+ "groundFloor": {
+  "shutters": 0.3,
+  "awnings": 0.3,
+  "grilles": 0.3,
+  "notes": "Arcaded or plain pastel ground floors, shutters, tile roofs; arid climate (no lush gardens, cactus and kibrahacha trees)."
+ },
+ "palette": [
+  "#f2c14e",
+  "#e6007e",
+  "#1f9ad6",
+  "#7fbf4f",
+  "#ffffff",
+  "#b0503a",
+  "#d8c8a8"
+ ],
+ "flag": [
+  "#002b7f",
+  "#f9e814",
+  "#ffffff"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic",
+  "https://en.wikipedia.org/wiki/Stop_sign",
+  "https://en.wikipedia.org/wiki/Papiamento",
+  "https://en.wikipedia.org/wiki/Curaçao",
+  "https://en.wikipedia.org/wiki/Willemstad"
+ ]
+}

@@ -1,0 +1,32 @@
+{
+  "v": 1, "iso2": "MZ", "name": "Mozambique",
+  "languages": [ { "code": "pt", "name": "Portuguese", "script": "Latn", "dir": "ltr", "role": "primary" } ],
+  "scripts": ["Latn"],
+  "regions": [ { "name": "Ilha de Moçambique", "bbox": [40.72, -15.05, 40.75, -15.02], "languages": ["pt"], "bilingual": "none", "notes": "stone town and macuti palm-thatch town, mosques" } ],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": { "bg": "#1f5fae", "fg": "#ffffff", "border": "#ffffff", "shape": "rect", "mount": "wall corner or post", "pattern": "{type} {name}", "prefixes": ["Av.", "Rua", "Travessa", "Praça"], "suffixes": [], "notes": "colours not verified" },
+  "traffic": { "convention": "sadc", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh", "drivingSide": "left", "centreLine": "white", "crosswalk": "zebra", "notes": "SADC Portuguese variant" },
+  "shops": { "density": 0.6, "styles": ["brand-colour painted wall", "hand-painted lettering", "barraca stall"], "blade": 0.05, "neon": 0.01, "colors": ["#009a44", "#fce100", "#d21034", "#000000", "#ffffff"] },
+  "vocab": {
+    "pharmacy": ["Farmácia"], "bakery": ["Padaria", "Pastelaria"], "butcher": ["Talho"], "restaurant": ["Restaurante"], "cafe": ["Café", "Pastelaria"], "bar": ["Bar", "Barraca"], "supermarket": ["Supermercado"],
+    "convenience": ["Cantina", "Mercearia", "Loja"], "hotel": ["Hotel", "Pensão"], "bank": ["Banco"], "post": ["Correios"], "police": ["Polícia", "Esquadra"], "hospital": ["Hospital", "Centro de Saúde"],
+    "school": ["Escola Primária", "Escola Secundária"], "toilet": ["Casa de Banho"], "exit": ["Saída"], "entrance": ["Entrada"], "open": ["Aberto"], "closed": ["Fechado"], "parking": ["Estacionamento"],
+    "taxi": ["Táxi"], "bus_stop": ["Paragem"], "market": ["Mercado"], "barber": ["Barbearia"], "hairdresser": ["Salão", "Cabeleireiro"], "car_repair": ["Oficina"], "fuel": ["Bomba de Combustível"],
+    "mosque": ["Mesquita"], "church": ["Igreja"], "town_hall": ["Conselho Municipal"], "museum": ["Museu"], "no_parking": ["Proibido Estacionar"], "for_rent": ["Arrenda-se"]
+  },
+  "shopNames": ["Barraca Boa Vida", "Cantina Esperança", "Talho Central", "Padaria Nova", "Pastelaria Continental", "Farmácia Maputo", "Salão Beleza Africana", "Mercearia do Povo", "Oficina Irmãos Unidos"],
+  "streetNames": ["Av. Karl Marx", "Av. Vladimir Lenine", "Av. Mao Tsé Tung", "Av. Ho Chi Min", "Av. Kim Il Sung", "Av. Julius Nyerere", "Av. Eduardo Mondlane", "Av. Samora Machel", "Av. 24 de Julho", "Av. 25 de Setembro", "Av. Marginal", "Rua da Mesquita"],
+  "brandsGeneric": ["chapa minibus", "capulana cloth"],
+  "props": [
+    { "id": "market_tarp", "desc": "barracas: market stalls with corrugated roofs and capulana cloths", "where": "markets, roadsides", "per100m": 6, "colors": ["#d21034", "#fce100", "#1e88e5", "#8d6e63"], "size": [2.5, 2, 2.3], "priority": 1 },
+    { "id": "painted_wall", "desc": "walls painted in telecom/brand colours", "where": "shop rows", "per100m": 2, "colors": ["#d21034", "#fce100", "#1e88e5"], "size": [6, 0.05, 3.5], "priority": 2 },
+    { "id": "modernist_block", "desc": "1950-70s modernist apartment block with balconies and brise-soleil", "where": "Maputo centre", "per100m": 2, "colors": ["#e0d6c3", "#9e9e9e"], "size": [20, 12, 25], "priority": 2 }
+  ],
+  "vehicles": { "taxi": "chapas and tuk-tuks (txopela)", "bus": "chapa minibuses; open 'my love' pickups", "twoWheelers": 0.15, "iconic": ["chapa", "my-love pickup", "txopela tuk-tuk"], "plate": "white, black characters, province suffix (e.g. MC)" },
+  "lively": [ { "id": "capulana_women", "desc": "women in capulana cloth with loads on heads", "where": "everywhere", "per100m": 3 } ],
+  "groundFloor": { "shutters": 0.5, "awnings": 0.4, "grilles": 0.6, "notes": "" },
+  "palette": ["#d8c9a7", "#e0d6c3", "#c62828", "#2e7d32", "#9e9e9e"],
+  "flag": ["#009a44", "#000000", "#fce100", "#d21034", "#ffffff"],
+  "sources": ["https://en.wikipedia.org/wiki/Road_signs_in_South_Africa", "https://en.wikipedia.org/wiki/Maputo", "https://en.wikipedia.org/wiki/Chapa_(minibus)", "https://en.wikipedia.org/wiki/Capulana"]
+}

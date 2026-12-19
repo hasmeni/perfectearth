@@ -1,0 +1,478 @@
+{
+ "v": 1,
+ "iso2": "TD",
+ "name": "Chad",
+ "languages": [
+  {
+   "code": "fr",
+   "name": "French",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "primary"
+  },
+  {
+   "code": "ar",
+   "name": "Arabic",
+   "script": "Arab",
+   "dir": "rtl",
+   "role": "co-official"
+  }
+ ],
+ "regions": [
+  {
+   "name": "N'Djamena",
+   "bbox": [
+    14.9,
+    12.0,
+    15.2,
+    12.25
+   ],
+   "languages": [
+    "fr",
+    "ar"
+   ],
+   "bilingual": "none",
+   "notes": "French signs; Arabic only on some official buildings, mosques and Islamic schools; yellow taxis, clandos in yellow vests"
+  },
+  {
+   "name": "South (Moundou, Sarh)",
+   "bbox": [
+    15.0,
+    7.4,
+    19.5,
+    10.0
+   ],
+   "languages": [
+    "fr"
+   ],
+   "bilingual": "none",
+   "notes": "greener, more churches, clandos common"
+  },
+  {
+   "name": "Saharan north (Borkou, Ennedi, Tibesti)",
+   "bbox": [
+    15.0,
+    16.0,
+    24.0,
+    23.5
+   ],
+   "languages": [
+    "fr",
+    "ar"
+   ],
+   "bilingual": "none",
+   "notes": "desert oases, camels, few signs"
+  }
+ ],
+ "bilingual": "none",
+ "numerals": "western",
+ "streetSign": {
+  "shape": "rect",
+  "mount": "pole",
+  "pattern": "{prefix} {name}",
+  "prefixes": [
+   "Avenue",
+   "Rue",
+   "Boulevard",
+   "Place"
+  ],
+  "suffixes": [],
+  "notes": "few name signs; no verified colour. Quarters (Moursal, Chagoua, Farcha) are the real address."
+ },
+ "traffic": {
+  "convention": "vienna",
+  "stop": "STOP",
+  "warning": "triangle",
+  "speedUnit": "kmh",
+  "drivingSide": "right",
+  "centreLine": "white",
+  "crosswalk": "zebra",
+  "notes": "French-style white direction signs with black text and roundabout diagrams; wide N'Djamena boulevards with tall twin-arm lamps; sand and laterite side streets; police checkpoints."
+ },
+ "shops": {
+  "density": 0.45,
+  "styles": [
+   "painted fascia",
+   "hand-painted board",
+   "steel-door shop"
+  ],
+  "blade": 0.03,
+  "neon": 0.01,
+  "colors": [
+   "#ffffff",
+   "#2a6fb8",
+   "#00a651",
+   "#f5c400",
+   "#c8102e"
+  ],
+  "notes": "French wording; Arabic religious phrases on trucks and some shops."
+ },
+ "vocab": {
+  "pharmacy": [
+   "Pharmacie"
+  ],
+  "bakery": [
+   "Boulangerie"
+  ],
+  "butcher": [
+   "Boucherie"
+  ],
+  "restaurant": [
+   "Restaurant"
+  ],
+  "cafe": [
+   "Café"
+  ],
+  "bar": [
+   "Bar"
+  ],
+  "supermarket": [
+   "Supermarché"
+  ],
+  "convenience": [
+   "Alimentation Générale",
+   "Boutique"
+  ],
+  "hotel": [
+   "Hôtel",
+   "Auberge"
+  ],
+  "bank": [
+   "Banque"
+  ],
+  "atm": [
+   "Guichet automatique"
+  ],
+  "post": [
+   "Poste"
+  ],
+  "police": [
+   "Police",
+   "Gendarmerie",
+   "شرطة"
+  ],
+  "hospital": [
+   "Hôpital",
+   "مستشفى"
+  ],
+  "school": [
+   "École",
+   "Lycée"
+  ],
+  "toilet": [
+   "Toilettes"
+  ],
+  "exit": [
+   "Sortie"
+  ],
+  "entrance": [
+   "Entrée"
+  ],
+  "open": [
+   "Ouvert"
+  ],
+  "closed": [
+   "Fermé"
+  ],
+  "parking": [
+   "Parking"
+  ],
+  "taxi": [
+   "Taxi"
+  ],
+  "bus_stop": [
+   "Arrêt"
+  ],
+  "metro": [],
+  "station": [
+   "Gare routière"
+  ],
+  "market": [
+   "Marché"
+  ],
+  "barber": [
+   "Coiffure Hommes"
+  ],
+  "hairdresser": [
+   "Salon de coiffure"
+  ],
+  "clothes": [
+   "Boutique",
+   "Couture"
+  ],
+  "shoes": [
+   "Chaussures"
+  ],
+  "kiosk": [
+   "Kiosque"
+  ],
+  "pub": [
+   "Bar"
+  ],
+  "fast_food": [
+   "Snack"
+  ],
+  "laundry": [
+   "Pressing"
+  ],
+  "phone_shop": [
+   "Transfert d'argent",
+   "Téléphonie"
+  ],
+  "car_repair": [
+   "Garage"
+  ],
+  "fuel": [
+   "Station-service"
+  ],
+  "mosque": [
+   "Mosquée",
+   "مسجد"
+  ],
+  "church": [
+   "Église",
+   "Paroisse"
+  ],
+  "temple": [
+   "Temple"
+  ],
+  "town_hall": [
+   "Mairie"
+  ],
+  "museum": [
+   "Musée"
+  ],
+  "no_parking": [
+   "Stationnement interdit"
+  ],
+  "one_way": [
+   "Sens unique"
+  ],
+  "sale": [
+   "Promo"
+  ],
+  "for_rent": [
+   "À louer"
+  ]
+ },
+ "translit": {
+  "police": [
+   "shurta"
+  ],
+  "mosque": [
+   "masjid"
+  ],
+  "hospital": [
+   "mustashfa"
+  ]
+ },
+ "shopNames": [
+  "Alimentation Générale Al-Nour",
+  "Boutique Moursal",
+  "Pharmacie du Marché",
+  "Boulangerie du Chari",
+  "Quincaillerie Moderne",
+  "Restaurant La Paix",
+  "Salon de coiffure Le Prestige",
+  "Transfert d'argent Express",
+  "Ets Mahamat et Frères",
+  "Garage du Sahel",
+  "Couture Élégance",
+  "Boucherie Halal"
+ ],
+ "streetNames": [
+  "Avenue Charles de Gaulle",
+  "Avenue Mobutu",
+  "Avenue Félix Éboué",
+  "Rue de Bessada",
+  "Rue du Marché",
+  "Avenue Jacques Nadingar",
+  "Rue de Kousseri",
+  "Rue de Farcha",
+  "Boulevard du Sao",
+  "Place de la Nation",
+  "Rue de Chagoua",
+  "Rue 4000"
+ ],
+ "brandsGeneric": [
+  "green cross pharmacy",
+  "operator-coloured shop paint",
+  "yellow taxi"
+ ],
+ "props": [
+  {
+   "id": "fuel_bottle_stand",
+   "desc": "table of glass bottles and jerrycans of fuel",
+   "where": "roadsides",
+   "per100m": 0.6,
+   "colors": [
+    "#e3b04b",
+    "#8a5a2b"
+   ],
+   "size": [
+    1.0,
+    0.5,
+    0.8
+   ],
+   "priority": 1
+  },
+  {
+   "id": "tea_stall",
+   "desc": "tea seller with charcoal stove, small teapots and glasses, mats and stools",
+   "where": "corners, shade",
+   "per100m": 1,
+   "colors": [
+    "#2f6b3a",
+    "#c8102e"
+   ],
+   "size": [
+    1.5,
+    1.5,
+    0.8
+   ],
+   "priority": 1
+  },
+  {
+   "id": "whitewashed_trunk",
+   "desc": "neem trees with whitewashed trunks",
+   "where": "boulevards",
+   "per100m": 3,
+   "colors": [
+    "#ffffff",
+    "#5a7a3a"
+   ],
+   "size": [
+    0.4,
+    0.4,
+    9
+   ],
+   "priority": 2
+  },
+  {
+   "id": "minaret_speaker",
+   "desc": "loudspeakers on minarets",
+   "where": "mosques",
+   "per100m": 0.1,
+   "colors": [
+    "#d0d0c8"
+   ],
+   "size": [
+    0.6,
+    0.6,
+    15
+   ],
+   "priority": 2
+  },
+  {
+   "id": "street_lamp",
+   "desc": "grey steel pole with one or two curved arms",
+   "where": "main roads",
+   "per100m": 2,
+   "colors": [
+    "#8a8a8a"
+   ],
+   "size": [
+    0.2,
+    0.2,
+    10
+   ],
+   "priority": 2
+  },
+  {
+   "id": "umbrella_stall",
+   "desc": "table under a big parasol selling phone credit, snacks or cigarettes",
+   "where": "junctions, markets",
+   "per100m": 2,
+   "colors": [
+    "#ffcc00",
+    "#2a6fd6"
+   ],
+   "size": [
+    2.0,
+    2.0,
+    2.2
+   ],
+   "priority": 1
+  },
+  {
+   "id": "pharmacy_sign",
+   "desc": "green cross lightbox over the pharmacy fascia",
+   "where": "every few blocks",
+   "per100m": 0.3,
+   "colors": [
+    "#00a651",
+    "#ffffff"
+   ],
+   "size": [
+    0.8,
+    0.2,
+    0.8
+   ],
+   "priority": 1
+  }
+ ],
+ "vehicles": {
+  "taxi": "#f5c400 (yellow cars, estates with roof racks)",
+  "bus": "minibuses, tuk-tuks",
+  "twoWheelers": 0.45,
+  "iconic": [
+   "clando motorbike taxis with riders in yellow vests",
+   "yellow taxis",
+   "camels and donkey carts",
+   "overloaded motorbikes"
+  ],
+  "plate": "12A3456B (18 = N'Djamena, V = car), black on white; taxis white on blue; state/military black on yellow; police white on red"
+ },
+ "lively": [
+  {
+   "id": "street_animals",
+   "desc": "goats, donkeys with water-barrel carts, camels in the north",
+   "where": "residential streets",
+   "per100m": 2
+  },
+  {
+   "id": "parked_scooters",
+   "desc": "clandos waiting at junctions",
+   "where": "junctions, markets",
+   "per100m": 4
+  },
+  {
+   "id": "plastic_chairs",
+   "desc": "mats and stools around tea sellers",
+   "where": "corners",
+   "per100m": 2
+  },
+  {
+   "id": "market_crowd",
+   "desc": "Grand Marché stalls under tarps",
+   "where": "market quarter",
+   "per100m": 8
+  }
+ ],
+ "groundFloor": {
+  "shutters": 0.5,
+  "awnings": 0.2,
+  "grilles": 0.3,
+  "notes": "Mud-brick and plastered compounds with painted metal gates, flat roofs; shops with steel doors; arcades in the centre."
+ },
+ "palette": [
+  "#dcc79e",
+  "#b88a5c",
+  "#efeae0",
+  "#f5c400",
+  "#2a6fb8",
+  "#5a7a3a"
+ ],
+ "flag": [
+  "#002664",
+  "#fecb00",
+  "#c60c30"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Chad",
+  "https://www.axl.cefan.ulaval.ca/afrique/tchad.htm",
+  "https://fr.wikivoyage.org/wiki/Tchad",
+  "https://tchadinfos.com/2026/06/07/transport-urbain-a-ndjamena-les-nouvelles-mesures-pour-moderniser-et-securiser-le-secteur/",
+  "https://commons.wikimedia.org/wiki/Category:Taxis_in_Chad"
+ ]
+}

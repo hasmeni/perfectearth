@@ -1,0 +1,34 @@
+{
+  "v": 1, "iso2": "MU", "name": "Mauritius",
+  "languages": [
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "fr", "name": "French", "script": "Latn", "dir": "ltr", "role": "co-official" },
+    { "code": "mfe", "name": "Mauritian Kreol", "script": "Latn", "dir": "ltr", "role": "secondary" }
+  ],
+  "scripts": ["Latn", "Deva"],
+  "regions": [],
+  "bilingual": "side",
+  "numerals": "western",
+  "streetSign": { "bg": "#ffffff", "fg": "#111111", "border": "#111111", "shape": "rect", "mount": "post or wall", "pattern": "{type} {name}", "prefixes": ["Rue", "Route", "Avenue", "Royal Road"], "suffixes": [], "notes": "colours not verified" },
+  "traffic": { "convention": "uk-derived", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh", "drivingSide": "left", "centreLine": "white", "crosswalk": "zebra", "notes": "" },
+  "shops": { "density": 0.5, "styles": ["painted fascia", "lightbox"], "blade": 0.1, "neon": 0.02, "colors": ["#ea2839", "#1a206d", "#ffd500", "#00a551"] },
+  "vocab": {
+    "pharmacy": ["Pharmacie"], "bakery": ["Boulangerie"], "restaurant": ["Restaurant", "Snack"], "supermarket": ["Supermarché", "Supermarket"], "convenience": ["Boutik", "Tabagie"], "hotel": ["Hotel"], "bank": ["Bank"],
+    "police": ["Police Station"], "hospital": ["Hospital"], "school": ["School", "College"], "market": ["Bazar", "Market"], "hardware": ["Quincaillerie"], "temple": ["Kovil", "Mandir"], "mosque": ["Mosque"], "church": ["Église"]
+  },
+  "shopNames": ["Boutik Ah-Chuen", "Tabagie Ramdin", "Quincaillerie Ramtohul", "Snack Dholl Puri Rajen", "Pharmacie du Port", "Boutique Chez Line"],
+  "streetNames": ["Rue Royale", "Rue La Bourdonnais", "Rue Sir William Newton", "Route Royale", "Avenue des Manguiers", "Royal Road", "Rue Desforges"],
+  "brandsGeneric": ["Sino-Mauritian boutik", "red Hanuman jhandi flag"],
+  "props": [
+    { "id": "prayer_flags", "desc": "red triangular Hanuman flag on a bamboo pole in front yards", "where": "Hindu homes", "per100m": 2, "colors": ["#e53935"], "size": [0.6, 0.05, 5], "priority": 1 },
+    { "id": "shrine", "desc": "small bright-painted Hindu wayside shrine", "where": "roadsides, fields", "per100m": 0.3, "colors": ["#ff7043", "#ffeb3b", "#ec407a"], "size": [1.2, 1.2, 1.8], "priority": 1 },
+    { "id": "basalt_pile", "desc": "pyramids of black basalt stones in cane fields", "where": "fields", "per100m": 0.5, "colors": ["#2b2b2b"], "size": [4, 4, 2], "priority": 2 },
+    { "id": "rebar_roof", "desc": "concrete flat-roof houses with rebar for the next floor", "where": "villages", "per100m": 4, "colors": ["#bdbdbd"], "size": [0.3, 0.3, 1], "priority": 2 }
+  ],
+  "vehicles": { "taxi": "not verified", "bus": "assorted operator liveries", "twoWheelers": 0.2, "iconic": ["bus", "motorbike"], "plate": "not verified" },
+  "lively": [ { "id": "street_dog", "desc": "dogs", "where": "villages", "per100m": 0.7 } ],
+  "groundFloor": { "shutters": 0.5, "awnings": 0.3, "grilles": 0.5, "notes": "" },
+  "palette": ["#7cb342", "#2b2b2b", "#ff7043", "#40c4c4", "#f5f5f5"],
+  "flag": ["#ea2839", "#1a206d", "#ffd500", "#00a551"],
+  "sources": ["https://en.wikipedia.org/wiki/Languages_of_Mauritius", "https://en.wikipedia.org/wiki/Hinduism_in_Mauritius", "https://en.wikipedia.org/wiki/Port_Louis"]
+}

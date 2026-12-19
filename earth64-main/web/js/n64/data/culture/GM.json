@@ -1,0 +1,67 @@
+{
+  "v": 1, "iso2": "GM", "name": "The Gambia",
+  "languages": [
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "wo", "name": "Wolof", "script": "Latn", "dir": "ltr", "role": "secondary", "notes": "slogans on minibuses and painted signs" },
+    { "code": "ar", "name": "Arabic", "script": "Arab", "dir": "rtl", "role": "secondary", "notes": "mosques, madrassas" }
+  ],
+  "regions": [
+    { "name": "Kombo urban area (Serrekunda, Kanifing, Bakau)", "bbox": [-16.82, 13.38, -16.60, 13.50], "languages": ["en"], "bilingual": "none", "notes": "dense shops along Kairaba Avenue; tourist strip at Kololi/Senegambia with green tourist taxis" }
+  ],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": {
+    "shape": "rect", "mount": "pole",
+    "pattern": "{name} {suffix}", "prefixes": [], "suffixes": ["Avenue", "Street", "Road", "Highway", "Drive"],
+    "notes": "Colours not documented."
+  },
+  "traffic": {
+    "convention": "vienna", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh", "drivingSide": "right",
+    "notes": "Few traffic lights; police checkpoints on highways; sandy shoulders; speed bumps."
+  },
+  "shops": {
+    "density": 0.55,
+    "styles": ["painted wall lettering", "painted metal board", "operator-coloured shop"],
+    "blade": 0.03, "neon": 0.01,
+    "colors": ["#ffffff", "#ce1126", "#0c1c8c", "#3a7728", "#ff7900", "#f2c200"]
+  },
+  "vocab": {
+    "pharmacy": ["Pharmacy"], "bakery": ["Bakery"], "butcher": ["Butcher"], "restaurant": ["Restaurant"],
+    "bar": ["Bar"], "supermarket": ["Supermarket"], "convenience": ["Shop"], "hotel": ["Hotel", "Lodge"], "bank": ["Bank"],
+    "post": ["Post Office"], "police": ["Police"], "hospital": ["Hospital", "Health Centre"], "school": ["School", "Lower Basic School"],
+    "market": ["Market"], "barber": ["Barber Shop"], "hairdresser": ["Hair Salon"], "clothes": ["Tailoring"],
+    "car_repair": ["Garage"], "fuel": ["Filling Station"], "mosque": ["Mosque"], "church": ["Church"], "taxi": ["Taxi"],
+    "phone_shop": ["Mobile Money"]
+  },
+  "shopNames": ["Kairaba Supermarket", "Serrekunda Pharmacy", "Alhamdulillah Shop", "Banjul Bakery", "Fatou Tailoring", "Kombo Barber Shop", "Bakau Car Wash", "Mama Fatou Restaurant", "Jollof Restaurant", "Allah Akbar Spare Parts"],
+  "streetNames": ["Kairaba Avenue", "Liberation Avenue", "Independence Drive", "Marina Parade", "Bertil Harding Highway", "Kombo Coastal Road", "Sayerr Jobe Avenue", "Clarkson Street", "Mosque Road", "Garba Jahumpa Road"],
+  "brandsGeneric": ["operator-coloured shop wall", "painted Wolof minibus slogans"],
+  "props": [
+    { "id": "tea_stall", "desc": "attaya: small brazier, teapot, glasses, benches", "where": "compound gates, shops", "per100m": 1.5, "colors": ["#2a6db0", "#c0c0c0"], "size": [1.5, 1.5, 0.9], "priority": 1 },
+    { "id": "bench", "desc": "bantaba: raised shaded platform of wood or concrete under a big tree or thatch roof", "where": "village centres, compounds", "per100m": 0.2, "colors": ["#7a5a3a", "#c2a878"], "size": [4, 3, 2.8], "priority": 2 },
+    { "id": "umbrella_stall", "desc": "umbrella table with credit or snacks", "where": "corners", "per100m": 1.5, "colors": ["#ff7900", "#f2c200"], "size": [1.2, 0.8, 2.2], "priority": 2 },
+    { "id": "whitewashed_trunk", "desc": "white-painted tree trunks", "where": "roadsides, compounds", "per100m": 2, "colors": ["#f2f2f2"], "size": [0.4, 0.4, 8], "priority": 3 },
+    { "id": "speed_bump", "desc": "concrete humps", "where": "main roads in villages", "per100m": 0.3, "colors": ["#8a8a8a"], "size": [6, 1.5, 0.15], "priority": 3 }
+  ],
+  "vehicles": {
+    "taxi": "yellow #f2c200 with a green stripe on sides and bonnet; tourist taxis green with a white diamond",
+    "bus": "gele-gele minibuses (Mercedes 508 type)",
+    "twoWheelers": 0.15,
+    "iconic": ["yellow green-stripe taxis", "green tourist taxis", "gele-gele", "donkey carts upcountry"],
+    "plate": "black on white (private), black on yellow (commercial); flag top-left, GPF below; 'BJL-0123-A'"
+  },
+  "lively": [
+    { "id": "street_animals", "desc": "sheep and goats in compounds and on verges", "where": "residential", "per100m": 2 },
+    { "id": "plastic_chairs", "desc": "attaya benches and plastic chairs", "where": "shop fronts", "per100m": 2 },
+    { "id": "hand_painted_signs", "desc": "painted shop walls and barber boards", "where": "shop fronts", "per100m": 1.5 }
+  ],
+  "groundFloor": { "shutters": 0.5, "awnings": 0.2, "grilles": 0.3, "notes": "One-storey cement compounds, corrugated roofs, walls painted green/blue/pink, steel gates." },
+  "palette": ["#d9bf8f", "#b0603a", "#4f9a5a", "#4a7fb5", "#f2c200", "#1e8a3a", "#8c8070"],
+  "flag": ["#ce1126", "#ffffff", "#0c1c8c", "#3a7728"],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_Gambia",
+    "https://www.accessgambia.com/information/taxis.html",
+    "https://en.wikipedia.org/wiki/Ndiaga_Ndiaye",
+    "https://en.wikipedia.org/wiki/Latri_Kunda"
+  ]
+}

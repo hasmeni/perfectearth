@@ -1,0 +1,61 @@
+{
+  "v": 1, "iso2": "LK", "name": "Sri Lanka",
+  "languages": [
+    { "code": "si", "name": "Sinhala", "script": "Sinh", "dir": "ltr", "role": "primary" },
+    { "code": "ta", "name": "Tamil", "script": "Taml", "dir": "ltr", "role": "co-official" },
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "secondary" }
+  ],
+  "scripts": ["Sinh", "Taml", "Latn"],
+  "textFeatures": ["indic-shaping", "stacked-trilingual"],
+  "fontFeel": { "Sinh": "rounded bold Sinhala (FM Abhaya-like)", "Taml": "plain sans Tamil", "Latn": "Arial-like" },
+  "regions": [
+    { "name": "Northern and Eastern Tamil areas", "admin1": ["Northern", "Eastern"], "bbox": [79.6, 6.5, 82.0, 9.9], "languages": ["ta", "si", "en"], "bilingual": "stacked",
+      "notes": "Tamil first on many boards; Hindu kovils with gopurams; Tamil shop boards." }
+  ],
+  "bilingual": "stacked",
+  "numerals": "western",
+  "streetSign": { "shape": "rect", "mount": "pole", "pattern": "{name} {suffix}", "prefixes": [], "suffixes": ["Mawatha", "Road", "Street", "Lane", "මාවත", "පාර", "වීදිය", "வீதி", "மாவத்தை"],
+                  "notes": "Trilingual Sinhala, Tamil, English. Colour not verified.",
+                  "houseNumber": { "bg": "#ffffff", "fg": "#000000", "shape": "painted 'No. 45'" } },
+  "traffic": { "convention": "mixed", "stop": "STOP", "warning": "diamond", "speedUnit": "kmh", "drivingSide": "left", "centreLine": "white", "crosswalk": "zebra",
+               "notes": "Yellow diamond warning signs (unlike India); orange for temporary works; downward triangle GIVE WAY; trilingual direction boards; expressway boards green." },
+  "shops": { "density": 0.7, "styles": ["painted board", "flex banner", "veranda shop"], "blade": 0.05, "neon": 0.02, "colors": ["#8d153a", "#e5ab22", "#00534e", "#1d4ed8", "#ffffff"] },
+  "vocab": {
+    "pharmacy": ["ෆාමසිය", "மருந்தகம்", "Pharmacy"], "bakery": ["බේකරිය", "Bakery"], "restaurant": ["හෝටලය", "Hotel"], "cafe": ["තේ කඩේ"],
+    "hotel": ["හෝටලය", "Hotel"], "bank": ["බැංකුව", "வங்கி", "Bank"], "post": ["තැපැල් කාර්යාලය", "தபால் அலுவலகம்", "Post Office"], "police": ["පොලිසිය", "பொலிஸ்", "Police"],
+    "hospital": ["රෝහල", "வைத்தியசாலை", "Hospital"], "school": ["පාසල", "பாடசாலை", "School"], "toilet": ["වැසිකිළිය", "மலசலகூடம்", "Toilet"], "market": ["පොළ", "சந்தை", "Market"],
+    "temple": ["විහාරය", "கோவில்", "Temple"], "bus_stop": ["බස් නැවතුම්පොළ", "Bus Halt"], "station": ["දුම්රිය ස්ථානය", "புகையிரத நிலையம்", "Railway Station"],
+    "open": ["විවෘතයි", "Open"], "closed": ["වසා ඇත", "Closed"], "mosque": ["පල්ලිය", "பள்ளிவாசல்", "Mosque"], "church": ["දේවස්ථානය", "Church"]
+  },
+  "translit": { "pharmacy": "pharmasiya", "restaurant": "hotalaya", "bank": "bankuwa", "post": "thapal karyalaya", "police": "polisiya", "hospital": "rohala", "school": "pasala", "temple": "viharaya", "market": "pola" },
+  "shopNames": ["New Lanka Bakery", "Sri Lak Hotel", "Saman Pharmacy", "ආයුබෝවන් ස්ටෝර්ස්", "Perera & Sons Hardware", "Ruwan Communication", "Nimal Textiles", "රන්දිව බේකරිය", "Jaffna Cool Bar", "Sithumina Grocery"],
+  "streetNames": ["Galle Road", "Duplication Road", "Kandy Road", "Temple Road", "Station Road", "Main Street", "Dharmapala Mawatha", "Hospital Road", "Kovil Road", "Sea Street", "1st Cross Street", "Baseline Road"],
+  "brandsGeneric": ["state pharmacy board", "red SLTB bus", "orange king coconut pile"],
+  "props": [
+    { "id": "shrine", "desc": "Buddha statue in a glass-fronted roadside shrine, white or gold, often under a Bo tree on a whitewashed platform with flags", "where": "junctions", "per100m": 0.3, "colors": ["#ffffff", "#e5ab22", "#0066cc"], "size": [1.5, 1.5, 2.5], "priority": 1 },
+    { "id": "prayer_flags", "desc": "Buddhist flags (blue, yellow, red, white, orange stripes) strung on lines", "where": "temples, streets at Vesak", "per100m": 2, "colors": ["#0066cc", "#ffcc00", "#cc0000", "#ffffff", "#ff8800"], "size": [10, 0.01, 0.3], "priority": 2 },
+    { "id": "post_box", "desc": "red British-style pillar box", "where": "post offices, junctions", "per100m": 0.1, "colors": ["#c8102e", "#111111"], "size": [0.5, 0.5, 1.4], "priority": 2 },
+    { "id": "food_stall", "desc": "king coconut stall: pile of orange thambili coconuts with a machete", "where": "roadsides", "per100m": 0.5, "colors": ["#f39c12", "#2e7d32"], "size": [1.5, 1.0, 1.8], "priority": 2 },
+    { "id": "bus_shelter", "desc": "concrete bus halt with a sponsor's painted name", "where": "main roads", "per100m": 0.2, "colors": ["#e0e0e0", "#c62828"], "size": [4, 2, 2.6], "priority": 2 },
+    { "id": "utility_pole", "desc": "concrete pole with cables", "where": "kerbs", "per100m": 3, "colors": ["#a8a29a"], "size": [0.25, 0.2, 9], "priority": 2 }
+  ],
+  "vehicles": { "taxi": "tuk-tuk (Bajaj three-wheeler) in maroon, red, blue or green", "bus": "SLTB red buses; private buses with bright paint", "twoWheelers": 0.4,
+                "iconic": ["tuk-tuk", "red SLTB bus", "bread tuk-tuk playing music"], "plate": "white with black text, province code, e.g. 'WP CAB-1234'" },
+  "lively": [
+    { "id": "street_dog", "desc": "dogs asleep on the road", "where": "everywhere", "per100m": 2 },
+    { "id": "prayer_flags", "desc": "Buddhist flags and Vesak lanterns", "where": "temples, homes", "per100m": 1 },
+    { "id": "monkey", "desc": "toque macaques", "where": "temples, rural", "per100m": 0.3 },
+    { "id": "banana_bunches", "desc": "banana bunches hanging in shop fronts", "where": "kade shops", "per100m": 2 }
+  ],
+  "groundFloor": { "shutters": 0.4, "awnings": 0.4, "grilles": 0.3, "notes": "Veranda shops with tiled roofs, wooden folding doors, colonial arcades in Galle and Fort." },
+  "palette": ["#8d153a", "#e5ab22", "#00534e", "#b5563b", "#ffffff", "#2e7d32", "#f39c12"],
+  "flag": ["#8d153a", "#e5ab22", "#00534e", "#eb7400"],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Road_signs_in_Sri_Lanka",
+    "https://induwara.lk/tools/sri-lanka-road-signs-finder",
+    "https://english.siyathanews.lk/local-news/street-name-boards-allowed-to-carry-only-sinhala-tamil-english-pm/",
+    "https://www.aa.com.tr/en/asia-pacific/sri-lanka-bans-use-of-arabic-in-street-names/1500466",
+    "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Sri_Lanka",
+    "https://en.wikipedia.org/wiki/Buddhist_flag"
+  ]
+}

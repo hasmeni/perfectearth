@@ -1,0 +1,629 @@
+{
+ "v": 1,
+ "iso2": "PS",
+ "name": "Palestine",
+ "languages": [
+  {
+   "code": "ar",
+   "name": "Arabic",
+   "script": "Arab",
+   "dir": "rtl",
+   "role": "primary"
+  },
+  {
+   "code": "en",
+   "name": "English",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "secondary"
+  },
+  {
+   "code": "he",
+   "name": "Hebrew",
+   "script": "Hebr",
+   "dir": "rtl",
+   "role": "secondary"
+  }
+ ],
+ "regions": [
+  {
+   "name": "West Bank (PA areas)",
+   "bbox": [
+    34.88,
+    31.34,
+    35.57,
+    32.56
+   ],
+   "languages": [
+    "ar",
+    "en"
+   ],
+   "bilingual": "stacked",
+   "notes": "default of this file; Israeli-signed main roads and settlements use IL.json (trilingual, raised-hand STOP)"
+  },
+  {
+   "name": "Gaza Strip",
+   "bbox": [
+    34.21,
+    31.21,
+    34.57,
+    31.6
+   ],
+   "languages": [
+    "ar"
+   ],
+   "bilingual": "none",
+   "notes": "grey concrete blocks, heavy war damage; generators; white plates starting with 3 and flag; Škoda Octavia taxis"
+  },
+  {
+   "name": "East Jerusalem",
+   "bbox": [
+    35.21,
+    31.75,
+    35.27,
+    31.82
+   ],
+   "languages": [
+    "ar",
+    "he",
+    "en"
+   ],
+   "bilingual": "stacked",
+   "notes": "Israeli municipal trilingual signs, Israeli yellow plates; Arabic shops; Old City souqs"
+  },
+  {
+   "name": "Bethlehem / Qalandiya wall",
+   "bbox": [
+    35.18,
+    31.69,
+    35.22,
+    31.73
+   ],
+   "languages": [
+    "ar",
+    "en"
+   ],
+   "bilingual": "stacked",
+   "notes": "8 m concrete separation wall with graffiti and murals"
+  }
+ ],
+ "bilingual": "stacked",
+ "numerals": "mixed",
+ "streetSign": {
+  "bg": "#1d4f91",
+  "fg": "#ffffff",
+  "shape": "rect",
+  "mount": "wall",
+  "pattern": "شارع {name}",
+  "prefixes": [
+   "شارع",
+   "دوار",
+   "حارة",
+   "ميدان"
+  ],
+  "suffixes": [],
+  "notes": "PA municipalities added named signs since the 2010s, Arabic over English, often blue or green with white text (photo-based); 'دوار' (roundabout) is the key landmark word"
+ },
+ "traffic": {
+  "convention": "vienna",
+  "warning": "triangle",
+  "speedUnit": "kmh",
+  "drivingSide": "right",
+  "centreLine": "white",
+  "crosswalk": "zebra",
+  "stop": "قف",
+  "notes": "PA STOP 'قف'; Israeli-signed roads: raised-hand STOP. Checkpoints with concrete blocks, turnstiles, watchtowers and yellow village gates; red Area A warning signs; black-white or yellow-black kerbs."
+ },
+ "shops": {
+  "density": 0.7,
+  "styles": [
+   "lightbox",
+   "painted shutter",
+   "flex banner"
+  ],
+  "blade": 0.1,
+  "neon": 0.1,
+  "colors": [
+   "#007a3d",
+   "#ce1126",
+   "#000000",
+   "#ffffff"
+  ]
+ },
+ "vocab": {
+  "pharmacy": [
+   "صيدلية",
+   "Pharmacy"
+  ],
+  "bakery": [
+   "فرن",
+   "مخبز"
+  ],
+  "butcher": [
+   "ملحمة"
+  ],
+  "restaurant": [
+   "مطعم",
+   "Restaurant"
+  ],
+  "cafe": [
+   "مقهى",
+   "كافيه"
+  ],
+  "bar": [],
+  "supermarket": [
+   "سوبر ماركت"
+  ],
+  "convenience": [
+   "بقالة",
+   "ميني ماركت"
+  ],
+  "hotel": [
+   "فندق",
+   "Hotel"
+  ],
+  "bank": [
+   "بنك",
+   "مصرف",
+   "Bank"
+  ],
+  "atm": [
+   "صراف آلي"
+  ],
+  "post": [
+   "بريد"
+  ],
+  "police": [
+   "شرطة"
+  ],
+  "hospital": [
+   "مستشفى"
+  ],
+  "school": [
+   "مدرسة"
+  ],
+  "toilet": [
+   "دورة مياه",
+   "حمامات"
+  ],
+  "exit": [
+   "خروج",
+   "مخرج"
+  ],
+  "entrance": [
+   "دخول",
+   "مدخل"
+  ],
+  "open": [
+   "مفتوح"
+  ],
+  "closed": [
+   "مغلق"
+  ],
+  "parking": [
+   "موقف سيارات"
+  ],
+  "taxi": [
+   "تاكسي",
+   "أجرة"
+  ],
+  "bus_stop": [
+   "موقف حافلات"
+  ],
+  "metro": [
+   "مترو"
+  ],
+  "station": [
+   "محطة"
+  ],
+  "market": [
+   "سوق"
+  ],
+  "barber": [
+   "حلاق",
+   "صالون حلاقة"
+  ],
+  "hairdresser": [
+   "صالون تجميل",
+   "كوافير"
+  ],
+  "clothes": [
+   "ملابس",
+   "ألبسة"
+  ],
+  "shoes": [
+   "أحذية"
+  ],
+  "kiosk": [
+   "كشك"
+  ],
+  "pub": [],
+  "fast_food": [
+   "فلافل",
+   "شاورما",
+   "كنافة"
+  ],
+  "laundry": [
+   "دراي كلين",
+   "مصبغة"
+  ],
+  "phone_shop": [
+   "موبايلات",
+   "خلوي"
+  ],
+  "car_repair": [
+   "ورشة",
+   "ميكانيك"
+  ],
+  "fuel": [
+   "محطة وقود"
+  ],
+  "mosque": [
+   "مسجد",
+   "جامع"
+  ],
+  "church": [
+   "كنيسة"
+  ],
+  "temple": [
+   "معبد"
+  ],
+  "town_hall": [
+   "البلدية"
+  ],
+  "museum": [
+   "متحف"
+  ],
+  "no_parking": [
+   "ممنوع الوقوف"
+  ],
+  "one_way": [
+   "اتجاه واحد"
+  ],
+  "sale": [
+   "تنزيلات",
+   "عروض"
+  ],
+  "for_rent": [
+   "للإيجار"
+  ]
+ },
+ "translit": {
+  "pharmacy": [
+   "saydaliyya"
+  ],
+  "bakery": [
+   "furn",
+   "makhbaz"
+  ],
+  "butcher": [
+   "malhama"
+  ],
+  "restaurant": [
+   "mat'am"
+  ],
+  "cafe": [
+   "maqha",
+   "kafeh"
+  ],
+  "supermarket": [
+   "super market"
+  ],
+  "convenience": [
+   "baqala"
+  ],
+  "hotel": [
+   "funduq"
+  ],
+  "bank": [
+   "bank",
+   "masraf"
+  ],
+  "atm": [
+   "sarraf ali"
+  ],
+  "post": [
+   "barid"
+  ],
+  "police": [
+   "shurta"
+  ],
+  "hospital": [
+   "mustashfa"
+  ],
+  "school": [
+   "madrasa"
+  ],
+  "toilet": [
+   "dawrat miyah",
+   "hammamat"
+  ],
+  "exit": [
+   "khuruj",
+   "makhraj"
+  ],
+  "entrance": [
+   "dukhul",
+   "madkhal"
+  ],
+  "open": [
+   "maftuh"
+  ],
+  "closed": [
+   "mughlaq"
+  ],
+  "parking": [
+   "mawqif sayyarat"
+  ],
+  "taxi": [
+   "taksi",
+   "ujra"
+  ],
+  "bus_stop": [
+   "mawqif hafilat"
+  ],
+  "market": [
+   "suq"
+  ],
+  "barber": [
+   "hallaq",
+   "salun hilaqa"
+  ],
+  "kiosk": [
+   "kushk"
+  ],
+  "mosque": [
+   "masjid",
+   "jami'"
+  ],
+  "town_hall": [
+   "al-baladiyya"
+  ],
+  "museum": [
+   "mathaf"
+  ],
+  "no_parking": [
+   "mamnu' al-wuquf"
+  ],
+  "one_way": [
+   "ittijah wahid"
+  ],
+  "sale": [
+   "takhfidat",
+   "'urud"
+  ],
+  "for_rent": [
+   "lil-ijar"
+  ],
+  "fast_food": [
+   "falafel",
+   "shawarma",
+   "knafeh"
+  ]
+ },
+ "shopNames": [
+  "كنافة نابلسية الأقصى",
+  "فلافل أبو شكري",
+  "حلويات جعفر",
+  "صيدلية القدس",
+  "مخبز الأمل",
+  "ملحمة الخليل",
+  "معرض الزيتون",
+  "سوبر ماركت فلسطين",
+  "مقهى رام الله",
+  "صابون نابلس"
+ ],
+ "streetNames": [
+  "شارع الإرسال",
+  "شارع ركب",
+  "دوار المنارة",
+  "شارع القدس",
+  "شارع فيصل",
+  "شارع عمان",
+  "شارع النجمة",
+  "شارع صلاح الدين",
+  "شارع الشهداء",
+  "شارع عمر المختار",
+  "حارة الياسمينة",
+  "ميدان الشهداء"
+ ],
+ "brandsGeneric": [
+  "green-on-white P plate",
+  "yellow service van",
+  "martyr posters",
+  "separation wall murals"
+ ],
+ "props": [
+  {
+   "id": "checkpoint",
+   "desc": "concrete blocks, turnstile corridors, watchtower and barrier; yellow iron gates at village entrances",
+   "where": "town and village entrances",
+   "per100m": 0.05,
+   "colors": [
+    "#9c978c",
+    "#f2c300"
+   ],
+   "size": [
+    4,
+    3,
+    3
+   ],
+   "priority": 1
+  },
+  {
+   "id": "water_tank",
+   "desc": "black plastic tanks, many per roof",
+   "where": "flat roofs",
+   "per100m": 5,
+   "colors": [
+    "#222222",
+    "#e8e4da"
+   ],
+   "size": [
+    1.1,
+    1.1,
+    1.4
+   ],
+   "priority": 1
+  },
+  {
+   "id": "solar_heater",
+   "desc": "tilted flat solar collector with a white horizontal tank on a steel frame",
+   "where": "flat roofs",
+   "per100m": 2,
+   "colors": [
+    "#2a3440",
+    "#f0efe9"
+   ],
+   "size": [
+    2,
+    1.2,
+    1.5
+   ],
+   "priority": 2
+  },
+  {
+   "id": "satellite_dish",
+   "desc": "white or grey dishes 0.6-1.2 m on roofs, balconies and facades, many per building",
+   "where": "roofs, balconies",
+   "per100m": 3,
+   "colors": [
+    "#e8e8e4",
+    "#9a9a96"
+   ],
+   "size": [
+    0.9,
+    0.4,
+    0.9
+   ],
+   "priority": 1
+  },
+  {
+   "id": "flag_bunting",
+   "desc": "Palestinian flags and party flags across streets; martyr and prisoner posters",
+   "where": "streets, lamp posts",
+   "per100m": 2,
+   "colors": [
+    "#000000",
+    "#ffffff",
+    "#007a3d",
+    "#ce1126"
+   ],
+   "size": [
+    0.6,
+    8,
+    0.4
+   ],
+   "priority": 2
+  },
+  {
+   "id": "street_vendor_cart",
+   "desc": "ka'ak carts, corn, coffee sellers",
+   "where": "old cities, roundabouts",
+   "per100m": 0.4,
+   "colors": [
+    "#c0a060"
+   ],
+   "size": [
+    1.4,
+    0.7,
+    1.2
+   ],
+   "priority": 2
+  },
+  {
+   "id": "kerb_paint",
+   "desc": "black-white or yellow-black kerbs",
+   "where": "kerbs, medians, junction corners",
+   "per100m": 4,
+   "colors": [
+    "#111111",
+    "#ffffff",
+    "#f2c300"
+   ],
+   "size": [
+    1,
+    0.15,
+    0.2
+   ],
+   "priority": 1
+  },
+  {
+   "id": "minaret_speaker",
+   "desc": "four-way horn loudspeakers on the minaret balcony or a pole by the mosque",
+   "where": "mosques",
+   "per100m": 0.3,
+   "colors": [
+    "#d8d8d0"
+   ],
+   "size": [
+    0.6,
+    0.6,
+    0.5
+   ],
+   "priority": 3
+  }
+ ],
+ "vehicles": {
+  "taxi": "#f2c300 yellow (West Bank; black-white stripes in some places); yellow 7-seat service vans (Ford Transit, Mercedes Vito); Gaza: Škoda Octavia wagons and Hyundai Verna",
+  "twoWheelers": 0.05,
+  "iconic": [
+   "yellow Ford Transit service van",
+   "Hyundai and Kia saloons",
+   "tractor and donkey in villages"
+  ],
+  "plate": "West Bank: green on white, 5 digits + governorate letter, 'P' with 'ف' on a strip at the right; public/taxi green with white digits (ending 30). Gaza: white with flag, starting with 3, black/green/blue/red by class. East Jerusalem: Israeli yellow."
+ },
+ "lively": [
+  {
+   "id": "shisha_corner",
+   "desc": "low stools, plastic chairs and water pipes outside a coffee house; backgammon boards",
+   "where": "cafés, corners",
+   "per100m": 1
+  },
+  {
+   "id": "shop_display",
+   "desc": "produce and goods spilling onto pavements",
+   "where": "shopping streets, markets",
+   "per100m": 3
+  },
+  {
+   "id": "street_animals",
+   "desc": "goats, sheep, cats",
+   "where": "town edges",
+   "per100m": 1
+  },
+  {
+   "id": "graffiti",
+   "desc": "political graffiti and murals on the separation wall",
+   "where": "walls",
+   "per100m": 2
+  }
+ ],
+ "groundFloor": {
+  "shutters": 0.85,
+  "awnings": 0.3,
+  "grilles": 0.4,
+  "notes": "cream limestone cladding, 3-6 storey blocks with rebar on roofs and arched windows; Nablus and Hebron stone vaults and souqs; Gaza grey concrete"
+ },
+ "palette": [
+  "#e3d6bc",
+  "#6b7a3a",
+  "#a7a39b",
+  "#ce1126",
+  "#007a3d",
+  "#000000"
+ ],
+ "flag": [
+  "#000000",
+  "#ffffff",
+  "#007a3d",
+  "#ce1126"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_Palestinian_National_Authority",
+  "https://en.wikipedia.org/wiki/Taxis_by_country",
+  "https://en.wikipedia.org/wiki/Stop_sign",
+  "https://en.wikipedia.org/wiki/Israeli_West_Bank_barrier"
+ ]
+}

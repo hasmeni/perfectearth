@@ -1,0 +1,32 @@
+{
+  "v": 1, "iso2": "ZW", "name": "Zimbabwe",
+  "languages": [
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "sn", "name": "Shona", "script": "Latn", "dir": "ltr", "role": "secondary" },
+    { "code": "nd", "name": "Ndebele", "script": "Latn", "dir": "ltr", "role": "secondary" }
+  ],
+  "scripts": ["Latn"],
+  "regions": [ { "name": "Matabeleland (Ndebele)", "admin1": ["Bulawayo", "Matabeleland North", "Matabeleland South"], "languages": ["en", "nd"], "bilingual": "none", "vocab": { "welcome": ["Siyalemukela", "Welcome"] } } ],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": { "bg": "#ffffff", "fg": "#111111", "border": "#111111", "shape": "rect", "mount": "post", "pattern": "{name} {suffix}", "prefixes": [], "suffixes": ["Avenue", "Street", "Road", "Way", "Drive"] },
+  "traffic": { "convention": "sadc", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh", "drivingSide": "left", "centreLine": "white", "crosswalk": "zebra", "notes": "disc stop sign until 2016" },
+  "shops": { "density": 0.5, "styles": ["painted signboard", "goods on cloths"], "blade": 0.05, "neon": 0.01, "colors": ["#006400", "#ffd200", "#d40000", "#000000"] },
+  "vocab": {
+    "butcher": ["Butchery"], "bar": ["Bottle Store", "Bar"], "supermarket": ["Supermarket"], "convenience": ["Tuck Shop"], "hotel": ["Hotel", "Lodge"], "bank": ["Bank"], "police": ["Police Station"],
+    "hospital": ["Hospital", "Clinic"], "school": ["Primary School", "High School"], "market": ["Market", "Musika"], "hairdresser": ["Salon"], "church": ["Church"], "welcome": ["Mauya", "Welcome"]
+  },
+  "shopNames": ["Tatenda Tuck Shop", "Chipo Salon", "Tendai Butchery", "Rufaro Bottle Store", "Nyasha Hardware", "Mbare Fresh Produce"],
+  "streetNames": ["Samora Machel Avenue", "Julius Nyerere Way", "Jason Moyo Avenue", "Nelson Mandela Avenue", "Leopold Takawira Street", "Robert Mugabe Road", "Kwame Nkrumah Avenue", "Herbert Chitepo Avenue"],
+  "brandsGeneric": ["kombi minibus"],
+  "props": [
+    { "id": "kopje_boulders", "desc": "granite balancing-rock boulders on hills", "where": "around Harare, Matopos", "per100m": 0.5, "colors": ["#9e9e9e", "#8d8378"], "size": [6, 6, 5], "priority": 1 },
+    { "id": "street_vendor_cart", "desc": "vendors with goods on cloths and small tables", "where": "town centres", "per100m": 3, "colors": ["#ffd200", "#d40000"], "size": [1.5, 1, 0.8], "priority": 2 }
+  ],
+  "vehicles": { "taxi": "mushikashika unlicensed taxis", "bus": "kombi minibuses", "twoWheelers": 0.05, "iconic": ["kombi", "old Peugeot 404"], "plate": "not verified" },
+  "lively": [ { "id": "street_vendors", "desc": "vendors everywhere", "where": "centres", "per100m": 3 } ],
+  "groundFloor": { "shutters": 0.4, "awnings": 0.4, "grilles": 0.6, "notes": "" },
+  "palette": ["#9e9e9e", "#a0522d", "#9575cd", "#c8a96e", "#2e7d32"],
+  "flag": ["#006400", "#ffd200", "#d40000", "#000000", "#ffffff"],
+  "sources": ["https://en.wikipedia.org/wiki/Stop_sign", "https://en.wikipedia.org/wiki/Harare", "https://en.wikipedia.org/wiki/Balancing_rocks", "https://en.wikipedia.org/wiki/Bulawayo"]
+}

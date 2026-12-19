@@ -1,0 +1,91 @@
+{
+  "v": 1, "iso2": "HK", "name": "Hong Kong",
+  "languages": [
+    { "code": "zh-Hant-HK", "name": "Chinese (traditional, Cantonese)", "script": "Hant", "dir": "ltr", "role": "primary" },
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "co-official" }
+  ],
+  "scripts": ["Hant", "Latn"],
+  "textFeatures": ["vertical-cjk", "stacked-bilingual"],
+  "fontFeel": { "Hant": "heavy 黑體 on road and street signs; calligraphy and Ming on shop plaques", "Latn": "UK Transport on road signs" },
+  "bilingual": "stacked",
+  "numerals": "western",
+  "streetSign": {
+    "bg": "#ffffff", "fg": "#111111", "border": "#111111", "shape": "rect", "mount": "lamp post, railing or building corner at 2.5 m",
+    "pattern": "{english} / {chinese}", "prefixes": [], "suffixes": ["Road", "Street", "Lane", "Path", "Terrace", "Avenue", "道", "街", "里", "巷", "徑", "臺", "大道"],
+    "notes": "English on top, traditional Chinese below. English names are not romanisations (Nathan Road / 彌敦道).",
+    "houseNumber": { "bg": "#ffffff", "fg": "#111111", "shape": "rect" }
+  },
+  "traffic": {
+    "convention": "uk-derived", "stop": "STOP 停", "warning": "triangle", "speedUnit": "kmh", "drivingSide": "left",
+    "centreLine": "white", "crosswalk": "zebra",
+    "notes": "Red octagon reading STOP and 停. Yellow kerb-side lines for restrictions; LOOK RIGHT 望右 painted at crossings; zebra crossings with yellow Belisha beacons; grey/green pedestrian railings along kerbs."
+  },
+  "shops": {
+    "density": 0.95, "styles": ["projecting signs over the road", "LED lightbox", "historic neon", "calligraphy plaque", "window menus"],
+    "blade": 0.7, "neon": 0.1,
+    "colors": ["#d0021b", "#e1b12c", "#ffffff", "#111111", "#00a651", "#1f4ea3", "#ff4fa0"]
+  },
+  "vocab": {
+    "pharmacy": ["藥房", "Pharmacy"], "bakery": ["餅店", "麵包"], "butcher": ["肉檔", "鮮肉"], "restaurant": ["酒家", "餐廳", "茶餐廳"],
+    "cafe": ["咖啡", "冰室"], "bar": ["酒吧", "Bar"], "supermarket": ["超級市場", "超市"], "convenience": ["便利店", "士多"],
+    "hotel": ["酒店", "賓館", "Hotel"], "bank": ["銀行", "Bank"], "atm": ["自動櫃員機", "ATM"], "post": ["郵政局", "Post Office"],
+    "police": ["警署", "Police Station"], "hospital": ["醫院", "Hospital"], "school": ["學校", "小學", "中學"], "toilet": ["公廁", "Toilet"],
+    "exit": ["出口", "Exit"], "entrance": ["入口", "Entrance"], "open": ["營業中"], "closed": ["休息"], "parking": ["停車場", "Car Park"],
+    "taxi": ["的士站", "Taxi Stand"], "bus_stop": ["巴士站", "Bus Stop"], "metro": ["港鐵", "MTR"], "station": ["站", "Station"],
+    "market": ["街市", "Market"], "barber": ["理髮", "飛髮"], "hairdresser": ["髮型屋", "Salon"], "clothes": ["時裝"], "shoes": ["鞋"],
+    "kiosk": ["報攤"], "pub": ["酒吧"], "fast_food": ["快餐", "燒臘", "雲吞麵", "粥麵"], "laundry": ["洗衣", "乾洗"], "phone_shop": ["手機"],
+    "car_repair": ["車房"], "fuel": ["油站"], "mosque": ["清真寺", "Mosque"], "church": ["教堂", "Church"], "temple": ["廟"],
+    "town_hall": ["大會堂", "City Hall"], "museum": ["博物館", "Museum"], "no_parking": ["不准停車"], "one_way": ["單程路"],
+    "sale": ["大減價", "Sale"], "for_rent": ["吉舖出租", "招租"], "pawn": ["押", "大押"], "estate_agent": ["地產"], "money_changer": ["找換"]
+  },
+  "shopNames": [
+    "興記茶餐廳", "金華冰廳", "祥記雲吞麵", "大新燒臘", "富豪酒家", "永康藥房", "德成大押", "利源地產", "華興士多",
+    "百和堂涼茶", "美華餅店", "時代髮型屋", "新記粥麵", "恒豐找換", "九龍五金", "金城珠寶金行", "好運手機", "明記海味",
+    "合興鮮肉", "陳記車房"
+  ],
+  "streetNames": [
+    "Nathan Road / 彌敦道", "Shanghai Street / 上海街", "Temple Street / 廟街", "Reclamation Street / 新填地街",
+    "Queen's Road Central / 皇后大道中", "Hennessy Road / 軒尼詩道", "Fa Yuen Street / 花園街", "Portland Street / 砵蘭街",
+    "Sai Yeung Choi Street / 西洋菜街", "Canton Road / 廣東道", "Kweilin Street / 桂林街", "Pei Ho Street / 北河街",
+    "Ki Lung Street / 基隆街", "Hollywood Road / 荷李活道", "Electric Road / 電氣道"
+  ],
+  "brandsGeneric": ["bat-and-coin pawn shop sign 押", "cha chaan teng with window menus", "roast-meat shop with hanging ducks", "green dai pai dong stall", "herbal tea shop with gourd sign"],
+  "props": [
+    { "id": "post_box", "desc": "Hongkong Post green pillar or box with gold/white lettering", "where": "street corners, post offices", "per100m": 0.15, "colors": ["#00754a", "#e1b12c"], "size": [0.5, 0.5, 1.4], "priority": 2 },
+    { "id": "pedestrian_railing", "desc": "grey/green steel railing along the kerb", "where": "nearly every pavement edge", "per100m": 60, "colors": ["#6f8a7b", "#9fa3a4"], "size": [2.0, 0.05, 1.0], "priority": 1 },
+    { "id": "blade_sign", "desc": "projecting sign boxes on steel brackets over the road, vertical and horizontal, stacked several floors", "where": "Kowloon shopping streets, 1st-6th floors", "per100m": 12, "colors": ["#d0021b", "#ffffff", "#e1b12c", "#1f4ea3"], "size": [2.0, 0.4, 3.0], "priority": 1 },
+    { "id": "bamboo_scaffolding", "desc": "bamboo scaffold with green or blue netting covering a facade", "where": "buildings under repair (common)", "per100m": 0.3, "colors": ["#c9a86a", "#2f7d4f", "#2f5fa8"], "size": [12.0, 1.0, 20.0], "priority": 2 },
+    { "id": "street_lamp", "desc": "tall grey lamp post with numbered plate, street sign attached", "where": "every 30 m", "per100m": 3, "colors": ["#8c9294"], "size": [0.25, 1.5, 9.0], "priority": 2 },
+    { "id": "aircon_unit", "desc": "window aircon units and split units on every floor", "where": "tenement facades", "per100m": 30, "colors": ["#ecebe7"], "size": [0.6, 0.6, 0.45], "priority": 1 },
+    { "id": "kiosk", "desc": "green newspaper/magazine stand with magazines on clips", "where": "street corners, MTR exits", "per100m": 0.3, "colors": ["#2c6e49"], "size": [2.0, 1.2, 2.2], "priority": 2 },
+    { "id": "food_stall", "desc": "green steel dai pai dong with folding tables and plastic stools", "where": "few streets in Central, Sham Shui Po", "per100m": 0.2, "colors": ["#2c6e49", "#d0021b"], "size": [3.0, 2.0, 2.5], "priority": 3 },
+    { "id": "shrine", "desc": "small red earth-god altar on the floor by the shop door, incense and oranges", "where": "shop and tenement doorways", "per100m": 2, "colors": ["#d0021b", "#e1b12c"], "size": [0.3, 0.2, 0.4], "priority": 2 },
+    { "id": "bin", "desc": "orange-and-green litter bin; three-colour recycling bins (blue, yellow, brown)", "where": "pavements", "per100m": 1, "colors": ["#f39200", "#2c6e49"], "size": [0.5, 0.4, 1.0], "priority": 3 },
+    { "id": "laundry_line", "desc": "laundry on bamboo poles out of tenement windows", "where": "older residential blocks", "per100m": 5, "colors": ["#ffffff", "#5a7fbf"], "size": [2.0, 0.1, 1.0], "priority": 2 }
+  ],
+  "vehicles": {
+    "taxi": "#c8102e red with silver roof (urban); #2e8b57 green with white roof (New Territories); #6fb7e9 light blue (Lantau)",
+    "bus": "double-decker buses in operator liveries; trams green double-deckers; minibuses cream with green or red roof",
+    "twoWheelers": 0.03,
+    "iconic": ["double-decker tram", "red taxi", "16-seat minibus", "double-decker bus", "hand trolley"],
+    "plate": "white front, yellow rear, black characters, AB 1234"
+  },
+  "lively": [
+    { "id": "wet_market_lamps", "desc": "red-shaded lamps over meat and produce stalls", "where": "market streets", "per100m": 6 },
+    { "id": "hanging_roast_ducks", "desc": "roast geese and char siu hanging in shop windows", "where": "roast-meat shops", "per100m": 0.5 },
+    { "id": "hand_trolley", "desc": "delivery men with loaded hand trolleys", "where": "pavements", "per100m": 1 },
+    { "id": "cat", "desc": "shop cats in dry-goods stores", "where": "old shops", "per100m": 0.2 }
+  ],
+  "groundFloor": { "shutters": 0.7, "awnings": 0.25, "grilles": 0.3, "notes": "Narrow fronts with roller shutters, tiled tenement facades, gilt building names over stair entrances, steel gates." },
+  "palette": ["#9fa3a4", "#e5dccb", "#c9d9cc", "#d0021b", "#e1b12c", "#c8102e", "#2c6e49", "#00754a", "#6f8a7b"],
+  "flag": ["#de2910", "#ffffff"],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Road_signs_in_Hong_Kong",
+    "https://en.wikipedia.org/wiki/Stop_sign",
+    "https://en.wikipedia.org/wiki/Taxicabs_of_Hong_Kong",
+    "https://en.wikipedia.org/wiki/Public_light_bus",
+    "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Hong_Kong",
+    "https://en.wikipedia.org/wiki/Hongkong_Post",
+    "https://en.wikipedia.org/wiki/Bamboo_scaffolding"
+  ]
+}

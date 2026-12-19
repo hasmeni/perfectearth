@@ -1,0 +1,73 @@
+{
+  "v": 1, "iso2": "PK", "name": "Pakistan",
+  "languages": [
+    { "code": "ur", "name": "Urdu", "script": "Arab", "dir": "rtl", "role": "primary" },
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "co-official" }
+  ],
+  "scripts": ["Arab", "Latn"],
+  "textFeatures": ["rtl", "arabic-joining", "nastaliq", "stacked-bilingual", "bidi-mixed"],
+  "fontFeel": { "Arab": "Nastaliq calligraphy (Jameel Noori-like) on shop boards; Naskh on some government signs", "Latn": "Arial or Transport on road signs" },
+  "regions": [
+    { "name": "Sindh", "admin1": ["Sindh"], "bbox": [66.6, 23.6, 71.2, 28.6], "languages": ["ur", "sd", "en"], "bilingual": "stacked", "notes": "Sindhi in Naskh appears on government boards. Ajrak (block-printed red and indigo cloth) motifs are common." },
+    { "name": "Khyber Pakhtunkhwa", "admin1": ["Khyber Pakhtunkhwa"], "bbox": [69.2, 31.2, 74.0, 36.9], "languages": ["ur", "ps", "en"], "bilingual": "stacked", "notes": "Some Pashto on boards. Peshawar has carved wooden balconies." },
+    { "name": "Islamabad", "admin1": ["Islamabad Capital Territory"], "bbox": [72.8, 33.5, 73.3, 33.8], "languages": ["en", "ur"], "bilingual": "stacked", "notes": "Sector grid addresses such as 'F-7/2, Street 12'. Green, planned, wide roads." }
+  ],
+  "bilingual": "stacked",
+  "numerals": "western",
+  "streetSign": { "shape": "rect", "mount": "pole", "pattern": "{name} {suffix}", "prefixes": ["Street No."], "suffixes": ["Road", "Bazaar", "Chowk", "Street", "Gali", "روڈ", "بازار", "چوک", "گلی"],
+                  "notes": "English and Urdu. Colour varies by city (blue or green common, unverified).",
+                  "houseNumber": { "bg": "#ffffff", "fg": "#000000", "shape": "painted or marble plaque" } },
+  "traffic": { "convention": "uk-derived", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh", "drivingSide": "left", "centreLine": "white", "crosswalk": "zebra",
+               "notes": "Manual of Signs, Signals and Markings 1989 (Vienna/UK style). Motorway direction boards are green. Kerbs are painted black and yellow. Police checkpoint signs." },
+  "shops": { "density": 0.85, "styles": ["printed flex banner", "hand-painted board with Urdu calligraphy", "lightbox", "painted shutter"], "blade": 0.05, "neon": 0.03,
+             "colors": ["#01411c", "#d62828", "#1d4ed8", "#f7c600", "#ffffff"] },
+  "vocab": {
+    "pharmacy": ["میڈیکل اسٹور", "Medical Store"], "bakery": ["بیکری", "Bakery"], "butcher": ["قصائی", "گوشت"], "restaurant": ["ہوٹل", "ریسٹورنٹ", "Restaurant"],
+    "cafe": ["چائے", "Tea Shop"], "supermarket": ["سپر مارکیٹ", "Super Store"], "convenience": ["جنرل اسٹور", "کریانہ اسٹور", "General Store"], "hotel": ["ہوٹل", "Hotel"],
+    "bank": ["بینک", "Bank"], "atm": ["اے ٹی ایم", "ATM"], "post": ["ڈاک خانہ", "Post Office"], "police": ["پولیس", "تھانہ", "Police Station"], "hospital": ["ہسپتال", "Hospital"],
+    "school": ["اسکول", "School"], "toilet": ["بیت الخلا", "Toilet"], "exit": ["خارجی راستہ", "Exit"], "entrance": ["داخلی راستہ", "Entrance"], "open": ["کھلا"], "closed": ["بند"],
+    "parking": ["پارکنگ", "Parking"], "taxi": ["ٹیکسی", "Taxi"], "bus_stop": ["بس اسٹاپ", "Bus Stop"], "station": ["اسٹیشن", "Railway Station"], "market": ["بازار", "Market"],
+    "barber": ["حجام", "ہیئر کٹنگ سیلون", "Hair Salon"], "clothes": ["کلاتھ ہاؤس", "Cloth House"], "shoes": ["جوتے", "Shoes"], "kiosk": ["پان شاپ"], "fast_food": ["فاسٹ فوڈ", "Fast Food"],
+    "laundry": ["ڈرائی کلینرز", "Dry Cleaners"], "phone_shop": ["موبائل شاپ", "Mobile Shop"], "car_repair": ["پنکچر", "ورکشاپ", "Auto Workshop"], "fuel": ["پٹرول پمپ", "Petrol Pump"],
+    "mosque": ["مسجد", "Masjid"], "church": ["گرجا گھر", "Church"], "temple": ["مندر"], "museum": ["عجائب گھر", "Museum"], "no_parking": ["نو پارکنگ", "No Parking"],
+    "for_rent": ["برائے کرایہ", "To Let"], "sweets": ["مٹھائی", "Sweets"]
+  },
+  "translit": { "pharmacy": "medical store", "butcher": "qasai", "post": "dak khana", "hospital": "haspatal", "market": "bazaar", "museum": "ajaib ghar", "for_rent": "baraye kiraya" },
+  "shopNames": ["الحمد میڈیکل اسٹور", "Bismillah General Store", "مدینہ بیکری", "Shah Jee Tea Stall", "Al-Rehman Cloth House", "نیو مکہ موبائل", "Khan Auto Workshop",
+                "Lahori Tikka House", "فیصل حجام", "Karachi Sweets", "Pak Hotel & Restaurant", "Ghulam Rasool Tyre Shop", "Al-Habib Shoes", "Madni Dry Cleaners", "Butt Karahi"],
+  "streetNames": ["Mall Road", "Jinnah Road", "Liaquat Bazaar", "Iqbal Road", "Ferozepur Road", "Saddar Bazaar", "Tariq Road", "Street No. 5", "Main Boulevard", "Chowk Yadgar",
+                  "Allama Iqbal Town Road", "Shahrah-e-Faisal", "Kashmir Road", "Railway Road", "Circular Road"],
+  "brandsGeneric": ["green-and-white Urdu calligraphy board", "truck-art painted panels", "red cola-sponsored shop fascia"],
+  "props": [
+    { "id": "utility_pole", "desc": "concrete or steel pole with transformer and black cable tangles", "where": "kerbs", "per100m": 4, "colors": ["#a8a29a", "#111111"], "size": [0.25, 0.2, 9], "priority": 1 },
+    { "id": "rooftop_water_tank", "desc": "black or blue plastic water tank on flat roofs", "where": "roofs", "per100m": 6, "colors": ["#1c1c1c", "#1d4ed8"], "size": [1.0, 1.0, 1.2], "priority": 1 },
+    { "id": "charpai", "desc": "rope bed used as seating at roadside tea dhabas", "where": "dhabas", "per100m": 1, "colors": ["#a87b4f", "#e0c9a6"], "size": [1.9, 0.9, 0.5], "priority": 1 },
+    { "id": "food_stall", "desc": "tandoor naan shop and tea stall with a kettle, a blackened pot and a steel counter", "where": "corners", "per100m": 1.5, "colors": ["#b0b0b0", "#7a4a2a"], "size": [1.6, 1.0, 2.0], "priority": 1 },
+    { "id": "shrine", "desc": "roadside Sufi shrine (dargah) with green cloth, green and red flags and a small dome", "where": "corners, graveyards", "per100m": 0.1, "colors": ["#0b8a3b", "#ffffff", "#c1121f"], "size": [2, 2, 3], "priority": 2 },
+    { "id": "mosque", "desc": "neighbourhood mosque with a white or green minaret and loudspeakers", "where": "every few blocks", "per100m": 0.1, "colors": ["#ffffff", "#0b8a3b"], "size": [8, 8, 15], "priority": 1 },
+    { "id": "water_jar", "desc": "sabeel public water cooler: steel tank with taps on a stand, donated", "where": "pavements", "per100m": 0.3, "colors": ["#c0c0c0", "#0b8a3b"], "size": [1.0, 0.5, 1.4], "priority": 3 },
+    { "id": "tree_whitewash", "desc": "whitewashed trunks with a red band", "where": "road edges", "per100m": 2, "colors": ["#ffffff", "#c1121f"], "size": [0.4, 0.4, 1.0], "priority": 2 },
+    { "id": "parked_motorbikes", "desc": "CD70-type motorbikes parked along shop fronts", "where": "shop fronts", "per100m": 10, "colors": ["#c1121f", "#111111"], "size": [1.9, 0.7, 1.1], "priority": 1 },
+    { "id": "flag_pole", "desc": "Pakistani flags and green bunting on roofs", "where": "roofs, especially in August", "per100m": 1, "colors": ["#01411c", "#ffffff"], "size": [0.9, 0.05, 3], "priority": 3 }
+  ],
+  "vehicles": { "taxi": "yellow and black taxis are largely gone; ride-hailing white cars", "bus": "decorated Hino and Isuzu buses with chrome and painted panels; Lahore and Islamabad Metrobus red and green articulated",
+                "twoWheelers": 0.55, "iconic": ["truck-art Bedford truck with crown and chains", "Qingqi motorcycle rickshaw", "blue and green CNG auto-rickshaw", "Suzuki Carry wagon", "donkey cart"],
+                "plate": "Punjab and Islamabad white with black text (Islamabad with a blue side strip); Sindh cars yellow; government green with white" },
+  "lively": [
+    { "id": "kite", "desc": "paper kites on rooftops and caught in wires", "where": "rooftops (Lahore)", "per100m": 1 },
+    { "id": "goat", "desc": "goats tethered at doors, especially before Eid al-Adha", "where": "residential streets", "per100m": 1 },
+    { "id": "lantern_string", "desc": "wedding light strings on facades and green bunting", "where": "houses", "per100m": 1 },
+    { "id": "plastic_chairs", "desc": "plastic chairs and charpai around tea stalls", "where": "stalls", "per100m": 3 },
+    { "id": "street_dog", "desc": "stray dogs", "where": "everywhere", "per100m": 1 }
+  ],
+  "groundFloor": { "shutters": 0.75, "awnings": 0.4, "grilles": 0.6, "notes": "Roll-up shutters; steel sheet gates to houses; brick and concrete; Old Lahore and Peshawar wooden balconies." },
+  "palette": ["#d8c3a0", "#a0522d", "#ffffff", "#01411c", "#f7c600", "#d62828", "#1d4ed8", "#9e9e9e"],
+  "flag": ["#01411c", "#ffffff"],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Road_signs_in_Pakistan",
+    "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Pakistan",
+    "https://en.wikipedia.org/wiki/Truck_art_in_South_Asia",
+    "https://en.wikipedia.org/wiki/Islamabad",
+    "https://en.wikipedia.org/wiki/Qingqi"
+  ]
+}

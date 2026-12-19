@@ -1,0 +1,894 @@
+{
+ "v": 1,
+ "iso2": "EG",
+ "name": "Egypt",
+ "languages": [
+  {
+   "code": "ar",
+   "name": "Arabic",
+   "script": "Arab",
+   "dir": "rtl",
+   "role": "primary"
+  },
+  {
+   "code": "en",
+   "name": "English",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "secondary"
+  },
+  {
+   "code": "fr",
+   "name": "French",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "tourist"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Alexandria",
+   "bbox": [
+    29.7,
+    31,
+    30.1,
+    31.35
+   ],
+   "languages": [
+    "ar",
+    "en"
+   ],
+   "bilingual": "stacked",
+   "notes": "taxis yellow and black; Mediterranean corniche; Belle-Époque facades"
+  },
+  {
+   "name": "Red Sea and South Sinai resorts (Hurghada, Sharm el-Sheikh, Dahab)",
+   "bbox": [
+    33.5,
+    26.9,
+    34.6,
+    28.6
+   ],
+   "languages": [
+    "ar",
+    "en",
+    "ru",
+    "de"
+   ],
+   "bilingual": "stacked",
+   "notes": "English, Russian and German on shop signs; tourist bazaars"
+  },
+  {
+   "name": "Downtown Cairo / Zamalek",
+   "bbox": [
+    31.22,
+    30.03,
+    31.26,
+    30.07
+   ],
+   "languages": [
+    "ar",
+    "en",
+    "fr"
+   ],
+   "bilingual": "stacked",
+   "notes": "French-era facades, old shop names in French, blue street plates"
+  },
+  {
+   "name": "Nubia / Aswan",
+   "bbox": [
+    32.7,
+    23.9,
+    33.1,
+    24.25
+   ],
+   "languages": [
+    "ar",
+    "en"
+   ],
+   "bilingual": "stacked",
+   "notes": "brightly painted Nubian houses (blue, yellow, ochre) with domes and painted motifs"
+  }
+ ],
+ "bilingual": "stacked",
+ "numerals": "eastern-arabic",
+ "numeralsNotes": "Eastern Arabic digits on plates, house numbers, bus numbers and Arabic lines; western on English lines and chain shops",
+ "streetSign": {
+  "bg": "#1d4f91",
+  "fg": "#ffffff",
+  "border": "#ffffff",
+  "shape": "rect",
+  "mount": "wall",
+  "pattern": "شارع {name}",
+  "prefixes": [
+   "شارع",
+   "ميدان",
+   "حارة",
+   "عطفة",
+   "درب",
+   "كورنيش"
+  ],
+  "suffixes": [],
+  "size": [
+   0.7,
+   0.35
+  ],
+  "font": "Naskh (1980s Cairo redesign font) over a Latin sans",
+  "notes": "Blue plate, white Arabic on top and white English below ('... St.', '... Sq.'), on walls or two posts. Photo-based, not a published standard. Many streets have no sign; date names are common (شارع ٢٦ يوليو).",
+  "houseNumber": {
+   "bg": "#1d4f91",
+   "fg": "#ffffff",
+   "shape": "rect",
+   "notes": "small blue enamel plate with white eastern digits, or painted on the wall; building names painted over doors ('عمارة ١٢')"
+  }
+ },
+ "traffic": {
+  "convention": "vienna",
+  "warning": "triangle",
+  "speedUnit": "kmh",
+  "drivingSide": "right",
+  "centreLine": "white",
+  "crosswalk": "zebra",
+  "stop": "قف",
+  "notes": "Red octagon 'قف' (often with 'STOP'). Kerbs and medians painted black-white or black-yellow. Steel pedestrian footbridges with billboards, flyovers, U-turn gaps (دوران). Traffic police kiosks at junctions. Zebras rare and ignored."
+ },
+ "shops": {
+  "density": 0.85,
+  "styles": [
+   "flex-face lightbox",
+   "printed vinyl banner with photos",
+   "hand-painted Ruq'a board",
+   "painted shutter",
+   "vertical doctor and lawyer boards on balconies",
+   "LED strip outline"
+  ],
+  "blade": 0.3,
+  "neon": 0.15,
+  "colors": [
+   "#f2c300",
+   "#d62828",
+   "#1d4f91",
+   "#00843d",
+   "#ffffff",
+   "#111111"
+  ],
+  "notes": "Every ground floor is a shop or workshop. Doctors' boards (white with red or blue letters) stack up building fronts. Pharmacies with green cross lightboxes, open late."
+ },
+ "vocab": {
+  "pharmacy": [
+   "صيدلية",
+   "Pharmacy"
+  ],
+  "bakery": [
+   "مخبز",
+   "Bakery"
+  ],
+  "butcher": [
+   "جزارة",
+   "جزار"
+  ],
+  "restaurant": [
+   "مطعم",
+   "Restaurant"
+  ],
+  "cafe": [
+   "قهوة",
+   "كافيه",
+   "Cafe"
+  ],
+  "bar": [],
+  "supermarket": [
+   "سوبر ماركت",
+   "Supermarket"
+  ],
+  "convenience": [
+   "بقالة",
+   "سوبر ماركت"
+  ],
+  "hotel": [
+   "فندق",
+   "Hotel"
+  ],
+  "bank": [
+   "بنك",
+   "مصرف",
+   "Bank"
+  ],
+  "atm": [
+   "ماكينة صراف آلي",
+   "ATM"
+  ],
+  "post": [
+   "بريد"
+  ],
+  "police": [
+   "شرطة",
+   "Police"
+  ],
+  "hospital": [
+   "مستشفى",
+   "Hospital"
+  ],
+  "school": [
+   "مدرسة",
+   "School"
+  ],
+  "toilet": [
+   "دورة مياه",
+   "Toilets"
+  ],
+  "exit": [
+   "خروج",
+   "مخرج",
+   "Exit"
+  ],
+  "entrance": [
+   "دخول",
+   "مدخل",
+   "Entrance"
+  ],
+  "open": [
+   "مفتوح",
+   "Open"
+  ],
+  "closed": [
+   "مغلق",
+   "Closed"
+  ],
+  "parking": [
+   "جراج",
+   "انتظار",
+   "Parking"
+  ],
+  "taxi": [
+   "تاكسي",
+   "أجرة",
+   "Taxi"
+  ],
+  "bus_stop": [
+   "محطة أتوبيس",
+   "Bus Stop"
+  ],
+  "metro": [
+   "مترو",
+   "Metro"
+  ],
+  "station": [
+   "محطة"
+  ],
+  "market": [
+   "سوق",
+   "Market"
+  ],
+  "barber": [
+   "حلاق",
+   "كوافير رجالي"
+  ],
+  "hairdresser": [
+   "كوافير"
+  ],
+  "clothes": [
+   "ملابس جاهزة"
+  ],
+  "shoes": [
+   "أحذية"
+  ],
+  "kiosk": [
+   "كشك"
+  ],
+  "pub": [],
+  "fast_food": [
+   "فول وطعمية",
+   "كشري",
+   "شاورما"
+  ],
+  "laundry": [
+   "مكوجي",
+   "دراي كلين",
+   "Laundry"
+  ],
+  "phone_shop": [
+   "موبايلات",
+   "هواتف",
+   "Mobile Phones"
+  ],
+  "car_repair": [
+   "ورشة ميكانيكا",
+   "ورشة"
+  ],
+  "fuel": [
+   "بنزينة",
+   "محطة وقود",
+   "Petrol"
+  ],
+  "mosque": [
+   "مسجد",
+   "جامع"
+  ],
+  "church": [
+   "كنيسة"
+  ],
+  "temple": [
+   "معبد"
+  ],
+  "town_hall": [
+   "حي",
+   "مجلس مدينة"
+  ],
+  "museum": [
+   "متحف",
+   "Museum"
+  ],
+  "no_parking": [
+   "ممنوع الانتظار",
+   "ممنوع الوقوف"
+  ],
+  "one_way": [
+   "اتجاه واحد"
+  ],
+  "sale": [
+   "أوكازيون",
+   "تخفيضات",
+   "Sale"
+  ],
+  "for_rent": [
+   "للإيجار",
+   "For Rent"
+  ]
+ },
+ "translit": {
+  "pharmacy": [
+   "saydaliyya"
+  ],
+  "bakery": [
+   "makhbaz"
+  ],
+  "butcher": [
+   "gezara",
+   "gazzar"
+  ],
+  "restaurant": [
+   "mat'am"
+  ],
+  "cafe": [
+   "ahwa",
+   "kafeh"
+  ],
+  "supermarket": [
+   "super market"
+  ],
+  "convenience": [
+   "baqala"
+  ],
+  "hotel": [
+   "funduq"
+  ],
+  "bank": [
+   "bank",
+   "masraf"
+  ],
+  "atm": [
+   "sarraf ali"
+  ],
+  "post": [
+   "barid"
+  ],
+  "police": [
+   "shurta"
+  ],
+  "hospital": [
+   "mustashfa"
+  ],
+  "school": [
+   "madrasa"
+  ],
+  "toilet": [
+   "dawrat miyah",
+   "hammamat"
+  ],
+  "exit": [
+   "khuruj",
+   "makhraj"
+  ],
+  "entrance": [
+   "dukhul",
+   "madkhal"
+  ],
+  "open": [
+   "maftuh"
+  ],
+  "closed": [
+   "mughlaq"
+  ],
+  "parking": [
+   "garage",
+   "intizar"
+  ],
+  "taxi": [
+   "taksi",
+   "ujra"
+  ],
+  "bus_stop": [
+   "mahattet otobis"
+  ],
+  "market": [
+   "suq"
+  ],
+  "barber": [
+   "hallaq",
+   "salun hilaqa"
+  ],
+  "kiosk": [
+   "kushk"
+  ],
+  "mosque": [
+   "masjid",
+   "jami'"
+  ],
+  "town_hall": [
+   "al-baladiyya"
+  ],
+  "museum": [
+   "mathaf"
+  ],
+  "no_parking": [
+   "mamnu' al-intizar"
+  ],
+  "one_way": [
+   "ittijah wahid"
+  ],
+  "sale": [
+   "okazyon"
+  ],
+  "for_rent": [
+   "lil-ijar"
+  ],
+  "fast_food": [
+   "ful we ta'miyya",
+   "koshari",
+   "shawerma"
+  ],
+  "laundry": [
+   "makwagi",
+   "dry clean"
+  ],
+  "fuel": [
+   "benzina"
+  ]
+ },
+ "shopNames": [
+  "صيدلية النور",
+  "صيدلية د. أحمد",
+  "مخبز السعادة",
+  "فرن عيش بلدي",
+  "جزارة الحاج محمود",
+  "كشري التحرير",
+  "فول وطعمية أبو علي",
+  "عصير قصب الأمل",
+  "حلواني الشروق",
+  "مكوجي الأمانة",
+  "بقالة البركة",
+  "موبايلات النجمة",
+  "كوافير ليالي",
+  "ورشة الإيمان",
+  "عطارة الحرمين",
+  "قهوة المعلم",
+  "مطعم الأصدقاء",
+  "سوبر ماركت الفردوس",
+  "ملابس جاهزة الهدى",
+  "مكتبة النهضة"
+ ],
+ "shopNamesTranslit": [
+  "Saydaliyyat al-Nour",
+  "Saydaliyyat Dr. Ahmed",
+  "Makhbaz al-Sa'ada",
+  "Forn 'Eish Baladi",
+  "Gezaret al-Hagg Mahmoud",
+  "Koshari al-Tahrir",
+  "Ful we Ta'miyya Abu Ali",
+  "'Asir Asab al-Amal",
+  "Halawani al-Shorouk",
+  "Makwagi al-Amana",
+  "Ba'alet al-Baraka",
+  "Mobilat al-Negma",
+  "Coiffeur Layali",
+  "Warshet al-Iman",
+  "'Itaret al-Haramein",
+  "Ahwet al-Me'allem",
+  "Mat'am al-Asdiqa'",
+  "Super Market al-Firdaws",
+  "Malabis Gahza al-Hoda",
+  "Maktabat al-Nahda"
+ ],
+ "streetNames": [
+  "شارع التحرير",
+  "شارع ٢٦ يوليو",
+  "شارع الجمهورية",
+  "شارع رمسيس",
+  "شارع الهرم",
+  "شارع فيصل",
+  "شارع الجيش",
+  "شارع النيل",
+  "شارع المعز",
+  "شارع طلعت حرب",
+  "شارع قصر النيل",
+  "شارع عباس العقاد",
+  "شارع مصطفى النحاس",
+  "شارع ٩",
+  "شارع السودان",
+  "ميدان التحرير",
+  "ميدان رمسيس",
+  "شارع الثورة",
+  "شارع المحطة",
+  "شارع المدارس",
+  "كورنيش النيل",
+  "شارع سعد زغلول",
+  "شارع محمد فريد",
+  "شارع ١٥ مايو"
+ ],
+ "brandsGeneric": [
+  "green cross pharmacy lightbox",
+  "white-with-chequered-stripe Cairo taxi",
+  "foul cart with a copper pot",
+  "sugar-cane juice shop with green cane bundles",
+  "kiosk crammed with cigarettes and a drinks fridge",
+  "red, blue and green pillar post boxes",
+  "white Toyota microbus with stripes"
+ ],
+ "props": [
+  {
+   "id": "kiosk",
+   "desc": "the كشك: a small metal box crammed with cigarettes, sweets, phone cards and a glass-door drinks fridge, striped awning",
+   "where": "every street corner",
+   "per100m": 1,
+   "colors": [
+    "#d62828",
+    "#f2c300",
+    "#ffffff"
+   ],
+   "size": [
+    1.5,
+    1.5,
+    2.3
+   ],
+   "priority": 1
+  },
+  {
+   "id": "street_vendor_cart",
+   "desc": "foul cart: wheeled wooden cart with a big copper or steel bean pot (qidra), bread and salads; also sweet-potato ovens and corn",
+   "where": "corners, outside offices, mornings",
+   "per100m": 0.6,
+   "colors": [
+    "#b87333",
+    "#5a3d22",
+    "#d9d4c5"
+   ],
+   "size": [
+    1.6,
+    0.8,
+    1.3
+   ],
+   "priority": 1
+  },
+  {
+   "id": "post_box",
+   "desc": "free-standing pillar post box with the post-horn emblem: red, blue or green (commonly read as ordinary, airmail and express; meaning not source-verified)",
+   "where": "near post offices and main streets",
+   "per100m": 0.1,
+   "colors": [
+    "#c8102e",
+    "#1d4f91",
+    "#00843d"
+   ],
+   "size": [
+    0.5,
+    0.5,
+    1.3
+   ],
+   "priority": 3
+  },
+  {
+   "id": "security_booth",
+   "desc": "police kiosk or guard hut with metal barriers, at junctions, banks, churches and embassies",
+   "where": "main junctions, public buildings",
+   "per100m": 0.2,
+   "colors": [
+    "#e6e2d6",
+    "#1b1b1b"
+   ],
+   "size": [
+    1.5,
+    1.5,
+    2.4
+   ],
+   "priority": 2
+  },
+  {
+   "id": "kerb_paint",
+   "desc": "black-and-white or black-and-yellow striped kerbs on medians and corners",
+   "where": "kerbs, medians, junction corners",
+   "per100m": 6,
+   "colors": [
+    "#111111",
+    "#ffffff",
+    "#f2c300"
+   ],
+   "size": [
+    1,
+    0.15,
+    0.2
+   ],
+   "priority": 1
+  },
+  {
+   "id": "satellite_dish",
+   "desc": "white or grey dishes 0.6-1.2 m on roofs, balconies and facades, many per building",
+   "where": "roofs, balconies",
+   "per100m": 5,
+   "colors": [
+    "#e8e8e4",
+    "#9a9a96"
+   ],
+   "size": [
+    0.9,
+    0.4,
+    0.9
+   ],
+   "priority": 1
+  },
+  {
+   "id": "ac_unit",
+   "desc": "split or window AC boxes on facades, rust streaks and drip stains below",
+   "where": "facades, every flat",
+   "per100m": 3,
+   "colors": [
+    "#e6e4de",
+    "#a8a49a"
+   ],
+   "size": [
+    0.8,
+    0.3,
+    0.6
+   ],
+   "priority": 2
+  },
+  {
+   "id": "water_tank",
+   "desc": "black or white plastic tanks and pigeon towers (tall wooden lattice lofts) on flat roofs",
+   "where": "flat roofs",
+   "per100m": 2,
+   "colors": [
+    "#222222",
+    "#e8e4da"
+   ],
+   "size": [
+    1.1,
+    1.1,
+    1.4
+   ],
+   "priority": 1
+  },
+  {
+   "id": "gas_cylinders",
+   "desc": "butane bottles (أنبوبة) on carts and bikes; sellers bang them with a spanner",
+   "where": "outside groceries, on balconies, on delivery carts",
+   "per100m": 0.8,
+   "colors": [
+    "#2f6db5",
+    "#9a9a9a"
+   ],
+   "size": [
+    0.3,
+    0.3,
+    0.6
+   ],
+   "priority": 2
+  },
+  {
+   "id": "pharmacy_sign",
+   "desc": "green cross lightbox with green neon edge, 'صيدلية' and 'Pharmacy'",
+   "where": "pharmacy fronts",
+   "per100m": 0.4,
+   "colors": [
+    "#00a651",
+    "#ffffff"
+   ],
+   "size": [
+    0.7,
+    0.15,
+    0.7
+   ],
+   "priority": 1
+  },
+  {
+   "id": "drinking_fountain",
+   "desc": "sabil: a clay water jar (zir) or a cooler with a chained cup outside houses, shops and mosques",
+   "where": "doorways, mosques",
+   "per100m": 0.3,
+   "colors": [
+    "#a0522d",
+    "#d9d4c5"
+   ],
+   "size": [
+    0.6,
+    0.6,
+    1.2
+   ],
+   "priority": 2
+  },
+  {
+   "id": "footbridge",
+   "desc": "steel pedestrian footbridge with stairs and billboard panels across main roads",
+   "where": "wide Cairo roads",
+   "per100m": 0.1,
+   "colors": [
+    "#7a7a7a",
+    "#1d4f91"
+   ],
+   "size": [
+    3,
+    25,
+    6
+   ],
+   "priority": 2
+  },
+  {
+   "id": "whitewashed_trunk",
+   "desc": "street tree or palm trunks painted white up to 1-1.5 m",
+   "where": "avenues, medians",
+   "per100m": 2,
+   "colors": [
+    "#f4f4f0"
+   ],
+   "size": [
+    0.4,
+    0.4,
+    1.3
+   ],
+   "priority": 3
+  },
+  {
+   "id": "minaret_speaker",
+   "desc": "four-way horn loudspeakers on the minaret balcony or a pole by the mosque",
+   "where": "mosques",
+   "per100m": 0.3,
+   "colors": [
+    "#d8d8d0"
+   ],
+   "size": [
+    0.6,
+    0.6,
+    0.5
+   ],
+   "priority": 3
+  },
+  {
+   "id": "speed_bump",
+   "desc": "asphalt hump, often painted yellow and black",
+   "where": "residential streets, near schools and mosques",
+   "per100m": 0.4,
+   "colors": [
+    "#f2c300",
+    "#111111"
+   ],
+   "size": [
+    4,
+    1.2,
+    0.12
+   ],
+   "priority": 3
+  },
+  {
+   "id": "lantern_string",
+   "desc": "Ramadan: fanous lanterns and coloured paper bunting strung across alleys",
+   "where": "alleys in Ramadan",
+   "per100m": 2,
+   "colors": [
+    "#d62828",
+    "#f2c300",
+    "#00843d"
+   ],
+   "size": [
+    0.3,
+    6,
+    0.4
+   ],
+   "priority": 3
+  }
+ ],
+ "vehicles": {
+  "taxi": "Cairo: #f4f4f2 white with a black-and-white chequered stripe along the sides (since 2009); old taxis black with white wings. Alexandria: yellow and black. Varies by governorate.",
+  "bus": "CTA red/white/blue public buses; white Toyota Hiace microbuses with blue or green stripes and Arabic route boards",
+  "twoWheelers": 0.2,
+  "iconic": [
+   "tuk-tuk (Bajaj RE) in red, blue or black with stickers",
+   "white Toyota microbus",
+   "old black-and-white Fiat 128 / Lada taxi",
+   "donkey cart",
+   "Suzuki and Toyota pickup 'box' taxis",
+   "Hyundai Verna and Chevrolet Lanos"
+  ],
+  "plate": "about 0.35 x 0.17 m white plate, black eastern digits and Arabic letters, coloured top band with 'EGYPT' and 'مصر': light blue private, orange taxi, red truck, grey bus/government, beige tourist, green diplomatic, yellow customs"
+ },
+ "lively": [
+  {
+   "id": "shisha_corner",
+   "desc": "low stools, plastic chairs and water pipes outside a coffee house; backgammon boards",
+   "where": "cafés, corners",
+   "per100m": 2
+  },
+  {
+   "id": "plastic_chairs",
+   "desc": "white or red plastic chairs outside shops and cafés",
+   "where": "shop fronts, cafés",
+   "per100m": 2
+  },
+  {
+   "id": "laundry_line",
+   "desc": "washing on balcony railings, roof terraces and lines across alleys",
+   "where": "balconies, roofs",
+   "per100m": 4
+  },
+  {
+   "id": "street_animals",
+   "desc": "street cats on steps, bins and car bonnets",
+   "where": "everywhere",
+   "per100m": 2
+  },
+  {
+   "id": "street_animals",
+   "desc": "donkey carts, goats and sheep in poorer districts and villages",
+   "where": "side streets, villages",
+   "per100m": 0.5
+  },
+  {
+   "id": "shop_display",
+   "desc": "fruit pyramids, carcasses hung outside butchers, sugar cane bundles, sacks of spices",
+   "where": "shopping streets, markets",
+   "per100m": 3
+  },
+  {
+   "id": "hand_painted_signs",
+   "desc": "Ruq'a lettering on shutters, walls and microbus windows",
+   "where": "shop fronts",
+   "per100m": 2
+  },
+  {
+   "id": "market_crowd",
+   "desc": "dense stalls under tarps and umbrellas (souqs, Ataba, Khan el-Khalili)",
+   "where": "markets",
+   "per100m": 4
+  }
+ ],
+ "groundFloor": {
+  "shutters": 0.9,
+  "awnings": 0.3,
+  "grilles": 0.5,
+  "notes": "Concrete-frame blocks with unrendered red brick infill in informal districts; rendered ochre or dusty pink in older districts; Downtown stone facades with French ironwork. Steel roll shutters (blue, grey, green) on almost every shop; tile or marble steps. Everything dusty."
+ },
+ "palette": [
+  "#cbb995",
+  "#a45a3a",
+  "#a9a296",
+  "#d4a96a",
+  "#4f7a5a",
+  "#3b5f8a",
+  "#f4f4f2",
+  "#c9c7b8"
+ ],
+ "flag": [
+  "#ce1126",
+  "#ffffff",
+  "#000000",
+  "#c09300"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Egypt",
+  "https://en.wikipedia.org/wiki/Taxi_livery",
+  "https://en.wikipedia.org/wiki/Taxis_by_country",
+  "https://www.dailynewsegypt.com/2009/05/20/new-taxis-gain-speed-on-cairos-streets/",
+  "https://www.academia.edu/42017732/Wayfinding_Systems_and_Street_Sign_Design_for_the_public_streets_and_pedestrian_areas_of_Egypt",
+  "https://www.alamy.com/stock-photo-blue-mar-girgis-street-sign-on-wall-coptic-cairo-egypt-24254492.html",
+  "https://en.wikipedia.org/wiki/Stop_sign"
+ ]
+}

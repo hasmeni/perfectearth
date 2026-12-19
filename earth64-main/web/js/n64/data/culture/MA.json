@@ -1,0 +1,852 @@
+{
+ "v": 1,
+ "iso2": "MA",
+ "name": "Morocco",
+ "languages": [
+  {
+   "code": "ar",
+   "name": "Arabic",
+   "script": "Arab",
+   "dir": "rtl",
+   "role": "primary"
+  },
+  {
+   "code": "zgh",
+   "name": "Standard Moroccan Tamazight",
+   "script": "Tfng",
+   "dir": "ltr",
+   "role": "co-official"
+  },
+  {
+   "code": "fr",
+   "name": "French",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "secondary"
+  },
+  {
+   "code": "es",
+   "name": "Spanish",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "secondary"
+  },
+  {
+   "code": "en",
+   "name": "English",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "tourist"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Northern Morocco (Tangier, Tetouan, Larache, Al Hoceima, Nador)",
+   "bbox": [
+    -6.1,
+    34.9,
+    -1.9,
+    35.95
+   ],
+   "languages": [
+    "ar",
+    "fr",
+    "es"
+   ],
+   "bilingual": "stacked",
+   "notes": "Spanish on old signs and shop names (Farmacia, Panadería, Calle); Andalusian white medinas; Tangier light-blue and Tetouan light-yellow petit taxis"
+  },
+  {
+   "name": "Western Sahara (Moroccan-administered: Laayoune, Dakhla, Smara, Boujdour)",
+   "bbox": [
+    -17.2,
+    20.7,
+    -8.6,
+    27.7
+   ],
+   "languages": [
+    "ar",
+    "fr",
+    "es"
+   ],
+   "bilingual": "stacked",
+   "notes": "same Moroccan signs and plates; Spanish remnants; flags on every lamp post; desert towns (see EH.json)"
+  },
+  {
+   "name": "Marrakech",
+   "bbox": [
+    -8.1,
+    31.55,
+    -7.9,
+    31.7
+   ],
+   "languages": [
+    "ar",
+    "fr",
+    "en"
+   ],
+   "bilingual": "stacked",
+   "notes": "all walls ochre-pink; ochre/beige petit taxis; tourist souqs with English"
+  },
+  {
+   "name": "Chefchaouen",
+   "bbox": [
+    -5.29,
+    35.16,
+    -5.25,
+    35.18
+   ],
+   "languages": [
+    "ar",
+    "fr",
+    "es"
+   ],
+   "bilingual": "stacked",
+   "notes": "medina walls and steps painted blue (#5a8fc8 to #2f5fa8); blue petit taxis"
+  },
+  {
+   "name": "Atlas and Souss Amazigh areas",
+   "bbox": [
+    -9.9,
+    29.5,
+    -4,
+    32.6
+   ],
+   "languages": [
+    "ar",
+    "zgh",
+    "fr"
+   ],
+   "bilingual": "stacked",
+   "notes": "Tifinagh more visible on schools and town halls; rammed-earth kasbahs and ksour"
+  }
+ ],
+ "bilingual": "stacked",
+ "numerals": "western",
+ "streetSign": {
+  "bg": "#1c4f9c",
+  "fg": "#ffffff",
+  "border": "#ffffff",
+  "shape": "rect",
+  "mount": "wall",
+  "pattern": "{prefix} {name}",
+  "prefixes": [
+   "شارع",
+   "زنقة",
+   "درب",
+   "ساحة",
+   "زقاق",
+   "طريق",
+   "Avenue",
+   "Rue",
+   "Derb",
+   "Place",
+   "Impasse",
+   "Boulevard",
+   "Route"
+  ],
+  "suffixes": [],
+  "size": [
+   0.6,
+   0.3
+  ],
+  "font": "Naskh over French capitals (sans)",
+  "notes": "Corner wall plate: Arabic on the upper half, French in capitals below, split by a thin line. Old (colonial-era) names white on blue; post-independence names often blue on white (#ffffff field, #1c4f9c text). Medina: small painted or tiled 'درب / DERB' plaques. Small towns often have none.",
+  "houseNumber": {
+   "bg": "#1c4f9c",
+   "fg": "#ffffff",
+   "shape": "rect",
+   "notes": "small blue enamel or painted plate, western digits; medina numbers painted on door frames"
+  }
+ },
+ "traffic": {
+  "convention": "vienna",
+  "warning": "triangle",
+  "speedUnit": "kmh",
+  "drivingSide": "right",
+  "centreLine": "white",
+  "crosswalk": "zebra",
+  "stop": "قف",
+  "notes": "Red octagon with 'قف' (Arabic only on many signs; some 'قف STOP'). Direction signs Arabic over French, Tifinagh added on new motorway signs; motorways green. Kerbs red-white (no stopping) and black-white. Gendarmerie checkpoints with orange 'قف / STOP' panels and stingers. Roundabouts with fountains or symbols at town entries."
+ },
+ "shops": {
+  "density": 0.7,
+  "styles": [
+   "lightbox",
+   "painted board",
+   "French-Arabic fascia",
+   "hanout counter-front",
+   "goods hung on walls (souq)"
+  ],
+  "blade": 0.2,
+  "neon": 0.1,
+  "colors": [
+   "#c1272d",
+   "#006233",
+   "#ffffff",
+   "#1c4f9c",
+   "#f2c300"
+  ],
+  "notes": "Arabic and French on most signs; green crescent/cross neon pharmacies; souq shops have no sign, only goods."
+ },
+ "vocab": {
+  "pharmacy": [
+   "صيدلية",
+   "Pharmacie"
+  ],
+  "bakery": [
+   "مخبزة",
+   "Boulangerie"
+  ],
+  "butcher": [
+   "مجزرة",
+   "Boucherie"
+  ],
+  "restaurant": [
+   "مطعم",
+   "Restaurant"
+  ],
+  "cafe": [
+   "مقهى",
+   "Café"
+  ],
+  "bar": [],
+  "supermarket": [
+   "سوبر ماركت",
+   "Supermarché"
+  ],
+  "convenience": [
+   "مواد غذائية عامة",
+   "Alimentation Générale"
+  ],
+  "hotel": [
+   "فندق",
+   "Hôtel"
+  ],
+  "bank": [
+   "بنك",
+   "مصرف",
+   "Banque"
+  ],
+  "atm": [
+   "الشباك الأوتوماتيكي",
+   "Guichet automatique"
+  ],
+  "post": [
+   "بريد",
+   "Poste"
+  ],
+  "police": [
+   "الأمن الوطني",
+   "شرطة",
+   "Sûreté Nationale",
+   "Police"
+  ],
+  "hospital": [
+   "مستشفى",
+   "Hôpital"
+  ],
+  "school": [
+   "مدرسة",
+   "École"
+  ],
+  "toilet": [
+   "مراحيض",
+   "Toilettes"
+  ],
+  "exit": [
+   "خروج",
+   "مخرج",
+   "Sortie"
+  ],
+  "entrance": [
+   "دخول",
+   "مدخل",
+   "Entrée"
+  ],
+  "open": [
+   "مفتوح",
+   "Ouvert"
+  ],
+  "closed": [
+   "مغلق",
+   "Fermé"
+  ],
+  "parking": [
+   "موقف السيارات",
+   "Parking"
+  ],
+  "taxi": [
+   "طاكسي",
+   "سيارة الأجرة",
+   "Taxi"
+  ],
+  "bus_stop": [
+   "محطة الحافلات",
+   "Arrêt de bus"
+  ],
+  "metro": [
+   "الترامواي",
+   "Tramway"
+  ],
+  "station": [
+   "محطة",
+   "Gare"
+  ],
+  "market": [
+   "سوق",
+   "Marché"
+  ],
+  "barber": [
+   "حلاق",
+   "صالون حلاقة",
+   "Coiffeur"
+  ],
+  "hairdresser": [
+   "حلاقة السيدات",
+   "Coiffure Dames"
+  ],
+  "clothes": [
+   "ملابس",
+   "ألبسة",
+   "Prêt-à-porter"
+  ],
+  "shoes": [
+   "أحذية",
+   "Chaussures"
+  ],
+  "kiosk": [
+   "كشك",
+   "Kiosque"
+  ],
+  "pub": [],
+  "fast_food": [
+   "سناك",
+   "Snack",
+   "Fast Food"
+  ],
+  "laundry": [
+   "مصبنة",
+   "Pressing"
+  ],
+  "phone_shop": [
+   "هواتف",
+   "Téléphonie"
+  ],
+  "car_repair": [
+   "ميكانيك",
+   "Garage",
+   "Mécanique"
+  ],
+  "fuel": [
+   "محطة الوقود",
+   "Station-service"
+  ],
+  "mosque": [
+   "مسجد",
+   "جامع",
+   "Mosquée"
+  ],
+  "church": [
+   "كنيسة",
+   "Église"
+  ],
+  "temple": [
+   "معبد"
+  ],
+  "town_hall": [
+   "الجماعة",
+   "Commune"
+  ],
+  "museum": [
+   "متحف",
+   "Musée"
+  ],
+  "no_parking": [
+   "ممنوع الوقوف",
+   "Stationnement interdit"
+  ],
+  "one_way": [
+   "اتجاه واحد",
+   "Sens interdit"
+  ],
+  "sale": [
+   "تخفيضات",
+   "عروض",
+   "Soldes"
+  ],
+  "for_rent": [
+   "للكراء",
+   "À louer"
+  ]
+ },
+ "vocabTifinagh": {
+  "kingdom": [
+   "ⵜⴰⴳⵍⴷⵉⵜ ⵏ ⵍⵎⵖⵔⵉⴱ"
+  ],
+  "school": [
+   "ⵜⵉⵏⵎⵍ"
+  ]
+ },
+ "translit": {
+  "pharmacy": [
+   "saydaliyya"
+  ],
+  "bakery": [
+   "makhbaza"
+  ],
+  "butcher": [
+   "majzara"
+  ],
+  "restaurant": [
+   "mat'am"
+  ],
+  "cafe": [
+   "maqha",
+   "kafeh"
+  ],
+  "supermarket": [
+   "super market"
+  ],
+  "convenience": [
+   "mawad ghidha'iya 'amma"
+  ],
+  "hotel": [
+   "funduq"
+  ],
+  "bank": [
+   "bank",
+   "masraf"
+  ],
+  "atm": [
+   "ach-chubbak al-otomatiki"
+  ],
+  "post": [
+   "barid"
+  ],
+  "police": [
+   "al-amn al-watani"
+  ],
+  "hospital": [
+   "mustashfa"
+  ],
+  "school": [
+   "madrasa"
+  ],
+  "toilet": [
+   "dawrat miyah",
+   "hammamat"
+  ],
+  "exit": [
+   "khuruj",
+   "makhraj"
+  ],
+  "entrance": [
+   "dukhul",
+   "madkhal"
+  ],
+  "open": [
+   "maftuh"
+  ],
+  "closed": [
+   "mughlaq"
+  ],
+  "parking": [
+   "mawqif sayyarat"
+  ],
+  "taxi": [
+   "taksi"
+  ],
+  "bus_stop": [
+   "mawqif hafilat"
+  ],
+  "market": [
+   "suq"
+  ],
+  "barber": [
+   "hallaq",
+   "salun hilaqa"
+  ],
+  "kiosk": [
+   "kushk"
+  ],
+  "mosque": [
+   "masjid",
+   "jami'"
+  ],
+  "town_hall": [
+   "al-jama'a"
+  ],
+  "museum": [
+   "mathaf"
+  ],
+  "no_parking": [
+   "mamnu' al-wuquf"
+  ],
+  "one_way": [
+   "ittijah wahid"
+  ],
+  "sale": [
+   "takhfidat",
+   "'urud"
+  ],
+  "for_rent": [
+   "lil-kira'"
+  ],
+  "laundry": [
+   "masbana"
+  ]
+ },
+ "shopNames": [
+  "صيدلية ابن سينا",
+  "مخبزة الأمل",
+  "مجزرة الوفاء",
+  "مقهى الأندلس",
+  "مواد غذائية عامة البركة",
+  "سناك الشباب",
+  "حلاقة النجاح",
+  "مصبنة الياسمين",
+  "مطعم السعادة",
+  "حمام النخيل",
+  "Pharmacie Ibn Sina",
+  "Boulangerie Pâtisserie Al Amal",
+  "Boucherie El Wafa",
+  "Café Al Andalous",
+  "Alimentation Générale Al Baraka",
+  "Snack Chabab",
+  "Pressing Yasmine",
+  "Hammam Nakhil",
+  "Téléboutique Najah",
+  "Droguerie Atlas",
+  "Quincaillerie Moderne",
+  "Café Restaurant Marrakech"
+ ],
+ "shopNamesTranslit": [
+  "Saydaliyyat Ibn Sina",
+  "Makhbazat al-Amal",
+  "Majzarat al-Wafa'",
+  "Maqha al-Andalus",
+  "Mawad Ghidha'iya 'Amma al-Baraka",
+  "Snack ach-Chabab",
+  "Hilaqat an-Najah",
+  "Masbanat al-Yasmin",
+  "Mat'am as-Sa'ada",
+  "Hammam an-Nakhil"
+ ],
+ "streetNames": [
+  "شارع محمد الخامس",
+  "شارع الحسن الثاني",
+  "شارع علال بن عبد الله",
+  "شارع مولاي يوسف",
+  "زنقة ابن بطوطة",
+  "زنقة فاس",
+  "زنقة طنجة",
+  "درب السلطان",
+  "ساحة الاستقلال",
+  "شارع الجيش الملكي",
+  "شارع محمد السادس",
+  "زنقة الأطلس",
+  "شارع الزرقطوني",
+  "زنقة المسجد",
+  "شارع الحرية",
+  "Avenue Mohammed V",
+  "Avenue Hassan II",
+  "Rue Ibn Batouta",
+  "Boulevard Zerktouni",
+  "Place de la Liberté",
+  "Rue de Fès",
+  "Derb Moulay Chrif"
+ ],
+ "brandsGeneric": [
+  "green crescent or cross pharmacy neon",
+  "hanout corner shop stacked to the ceiling",
+  "city-coloured petit taxi with a roof box",
+  "cream Mercedes grand taxi",
+  "yellow post box",
+  "zellige wall fountain",
+  "red flag with green star on public buildings",
+  "trilingual Arabic/Tifinagh/French public building sign"
+ ],
+ "props": [
+  {
+   "id": "drinking_fountain",
+   "desc": "medina wall fountain: zellige-tiled niche with a basin and brass tap under a carved cedar-wood canopy",
+   "where": "medina lanes, near mosques",
+   "per100m": 0.2,
+   "colors": [
+    "#1f7a4d",
+    "#f4f1ea",
+    "#7a4b2a",
+    "#1c4f9c"
+   ],
+   "size": [
+    1.5,
+    0.5,
+    2.5
+   ],
+   "priority": 1
+  },
+  {
+   "id": "post_box",
+   "desc": "yellow wall or pillar post box with the post logo (yellow and blue; photo-based)",
+   "where": "near post offices, main streets",
+   "per100m": 0.1,
+   "colors": [
+    "#f7c600",
+    "#1c4f9c"
+   ],
+   "size": [
+    0.4,
+    0.3,
+    0.5
+   ],
+   "priority": 3
+  },
+  {
+   "id": "gas_cylinders",
+   "desc": "blue-grey butane bottles, 3 kg and 12 kg, stacked at hanouts and delivered by tricycle",
+   "where": "outside groceries, on balconies, on delivery carts",
+   "per100m": 0.8,
+   "colors": [
+    "#7c8fa6",
+    "#c1272d"
+   ],
+   "size": [
+    0.3,
+    0.3,
+    0.6
+   ],
+   "priority": 2
+  },
+  {
+   "id": "satellite_dish",
+   "desc": "white or grey dishes 0.6-1.2 m on roofs, balconies and facades, many per building",
+   "where": "roofs, balconies",
+   "per100m": 5,
+   "colors": [
+    "#e8e8e4",
+    "#9a9a96"
+   ],
+   "size": [
+    0.9,
+    0.4,
+    0.9
+   ],
+   "priority": 1
+  },
+  {
+   "id": "kerb_paint",
+   "desc": "red-white (no stopping) and black-white kerbs",
+   "where": "kerbs, medians, junction corners",
+   "per100m": 4,
+   "colors": [
+    "#c1272d",
+    "#ffffff",
+    "#111111"
+   ],
+   "size": [
+    1,
+    0.15,
+    0.2
+   ],
+   "priority": 1
+  },
+  {
+   "id": "flag_pole",
+   "desc": "red Moroccan flags (green pentagram) on public buildings, long rows on avenues; portraits of the King in offices",
+   "where": "public buildings, roundabouts, lamp posts",
+   "per100m": 0.5,
+   "colors": [
+    "#c1272d",
+    "#006233"
+   ],
+   "size": [
+    0.15,
+    0.15,
+    8
+   ],
+   "priority": 2
+  },
+  {
+   "id": "pharmacy_sign",
+   "desc": "green crescent or green cross neon with 'صيدلية / PHARMACIE'",
+   "where": "pharmacy fronts",
+   "per100m": 0.4,
+   "colors": [
+    "#00a651",
+    "#ffffff"
+   ],
+   "size": [
+    0.7,
+    0.15,
+    0.7
+   ],
+   "priority": 1
+  },
+  {
+   "id": "street_lamp",
+   "desc": "ornate dark green or black lamp posts in centres; tall grey poles on avenues",
+   "where": "both sides",
+   "per100m": 3,
+   "colors": [
+    "#1f3a2a",
+    "#6b6b6b"
+   ],
+   "size": [
+    0.3,
+    0.3,
+    7
+   ],
+   "priority": 2
+  },
+  {
+   "id": "market_stall",
+   "desc": "souq stall with cloth awning; weekly rural souq under white tarps",
+   "where": "medinas, souq days",
+   "per100m": 2,
+   "colors": [
+    "#e8e2d0",
+    "#c1272d",
+    "#7a4b2a"
+   ],
+   "size": [
+    2,
+    2,
+    2.3
+   ],
+   "priority": 2
+  },
+  {
+   "id": "street_vendor_cart",
+   "desc": "carts with snail soup, corn, prickly pears, msemen and grilled sardines; donkey carts",
+   "where": "medina gates, squares at night",
+   "per100m": 0.5,
+   "colors": [
+    "#7a4b2a",
+    "#d9c29a"
+   ],
+   "size": [
+    1.5,
+    0.8,
+    1
+   ],
+   "priority": 2
+  },
+  {
+   "id": "whitewashed_trunk",
+   "desc": "street tree or palm trunks painted white up to 1-1.5 m",
+   "where": "avenues, medians",
+   "per100m": 2,
+   "colors": [
+    "#f4f4f0"
+   ],
+   "size": [
+    0.4,
+    0.4,
+    1.3
+   ],
+   "priority": 3
+  },
+  {
+   "id": "minaret_speaker",
+   "desc": "four-way horn loudspeakers on the minaret balcony or a pole by the mosque",
+   "where": "mosques",
+   "per100m": 0.2,
+   "colors": [
+    "#d8d8d0"
+   ],
+   "size": [
+    0.6,
+    0.6,
+    0.5
+   ],
+   "priority": 3
+  }
+ ],
+ "vehicles": {
+  "taxi": "petit taxi colour per city: red Casablanca/Fez/Oujda/Nador/Agadir, blue Rabat/Chefchaouen/Al Hoceima, light blue Tangier/Meknes, ochre Marrakech, light yellow Tetouan, yellow Salé/Beni Mellal, white Ouarzazate/El Jadida/Kenitra, green Ifrane/Azrou, light green Mohammedia; roof box 'petit taxi' with licence number. Grand taxis: old cream Mercedes W123, now Dacia Lodgy and vans.",
+  "bus": "city buses in company colours; Casablanca and Rabat trams",
+  "twoWheelers": 0.25,
+  "iconic": [
+   "Mercedes W123 grand taxi",
+   "Dacia Logan",
+   "small mopeds",
+   "motor tricycles (triporteurs)",
+   "donkey and mule carts",
+   "Peugeot Partner"
+  ],
+  "plate": "520 x 110 mm white, black characters, '12345 | أ | 6' (number, Arabic letter between bars, prefecture code), no band"
+ },
+ "lively": [
+  {
+   "id": "cafe_tables",
+   "desc": "café terraces with rows of plastic or aluminium chairs all facing the street, mint tea glasses",
+   "where": "main streets, squares",
+   "per100m": 3
+  },
+  {
+   "id": "street_animals",
+   "desc": "street cats on steps, bins and car bonnets",
+   "where": "everywhere",
+   "per100m": 2
+  },
+  {
+   "id": "parked_scooters",
+   "desc": "mopeds and motorbikes leaning on walls",
+   "where": "everywhere",
+   "per100m": 3
+  },
+  {
+   "id": "hanging_carpets",
+   "desc": "carpets, lanterns, babouches and leather goods hung on souq walls",
+   "where": "tourist souqs",
+   "per100m": 4
+  },
+  {
+   "id": "street_animals",
+   "desc": "donkeys and mules carrying gas bottles and goods in medinas; sheep before Eid",
+   "where": "medinas, villages",
+   "per100m": 0.5
+  },
+  {
+   "id": "laundry_line",
+   "desc": "washing on balcony railings, roof terraces and lines across alleys",
+   "where": "balconies, roofs",
+   "per100m": 2
+  },
+  {
+   "id": "potted_plants",
+   "desc": "pots and bougainvillea at doors, Chefchaouen blue pots on walls",
+   "where": "medina lanes",
+   "per100m": 2
+  }
+ ],
+ "groundFloor": {
+  "shutters": 0.7,
+  "awnings": 0.3,
+  "grilles": 0.5,
+  "notes": "Medina: blank lime-plaster walls, few small barred windows, studded wooden doors, zellige door frames, horseshoe arches. Ville nouvelle: French art-deco and 3-5 storey concrete blocks with wrought-iron balconies; roll-down shop shutters."
+ },
+ "palette": [
+  "#c8745a",
+  "#d9c29a",
+  "#4f84c4",
+  "#f4f1ea",
+  "#1f7a4d",
+  "#c1272d",
+  "#7a4b2a"
+ ],
+ "flag": [
+  "#c1272d",
+  "#006233"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Taxis_of_Morocco",
+  "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Morocco",
+  "https://life-in-morocco.com/finding-your-address-in-morocco",
+  "https://commons.wikimedia.org/wiki/Category:Bilingual_Arabic-French_signs_in_Morocco",
+  "https://www.tamazghastudiesjournal.org/articles-fall2023-issue-01-article11",
+  "https://www.moroccoworldnews.com/2015/07/117327/morocco-amazigh-language-replaces-french-in-road-signalization/",
+  "https://en.wikipedia.org/wiki/Stop_sign"
+ ]
+}

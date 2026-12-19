@@ -1,0 +1,1262 @@
+{
+ "v": 1,
+ "iso2": "US",
+ "name": "United States",
+ "languages": [
+  {
+   "code": "en",
+   "name": "English",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "primary"
+  },
+  {
+   "code": "es",
+   "name": "Spanish",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "secondary"
+  }
+ ],
+ "scripts": [
+  "Latn"
+ ],
+ "textFeatures": [],
+ "fontFeel": {
+  "Latn": "Highway Gothic (FHWA Series C/D/E(M)) on all road and street signs, mixed case; shop signs anything from neon script to plastic-letter pylon signs"
+ },
+ "regions": [
+  {
+   "name": "New York City",
+   "bbox": [
+    -74.26,
+    40.49,
+    -73.7,
+    40.92
+   ],
+   "languages": [
+    "en"
+   ],
+   "bilingual": "none",
+   "notes": "Green blades with white text on lamp/signal poles at every corner, e.g. \"W 42 St\", \"Broadway\"; brown blades in historic districts; extra co-named honorary blades below (\"Joe Smith Way\"). Chinatown/Flushing shop signs in traditional and simplified Chinese, Jackson Heights in Spanish and Bengali, Brighton Beach in Russian, Williamsburg in Yiddish (Hebrew script).",
+   "streetSign": {
+    "bg": "#00704a",
+    "fg": "#ffffff",
+    "mount": "lamp post or traffic-signal mast, crossed pair",
+    "pattern": "{prefix} {name} {suffix}"
+   }
+  },
+  {
+   "name": "San Francisco Chinatown",
+   "bbox": [
+    -122.411,
+    37.79,
+    -122.403,
+    37.799
+   ],
+   "languages": [
+    "en",
+    "zh-Hant"
+   ],
+   "bilingual": "stacked",
+   "scripts": [
+    "Latn",
+    "Hant"
+   ],
+   "notes": "Street blades carry the Chinese name under the English (e.g. Grant Ave 都板街); dense vertical and horizontal Chinese shop signs, red lanterns overhead."
+  },
+  {
+   "name": "Miami-Dade (Cuban and Latin American Spanish)",
+   "bbox": [
+    -80.9,
+    25.1,
+    -80.0,
+    26.1
+   ],
+   "languages": [
+    "en",
+    "es"
+   ],
+   "bilingual": "side",
+   "notes": "Shop signs very often Spanish-first (\"Cafetería\", \"Farmacia\", \"Mueblería\"); \"Calle Ocho\" co-named SW 8 St in Little Havana; walk-up coffee windows (ventanita). Street signs English (numbered SW/NW/NE/SE grid).",
+   "vocab": {
+    "pharmacy": [
+     "Farmacia",
+     "Pharmacy"
+    ],
+    "bakery": [
+     "Panadería",
+     "Bakery"
+    ],
+    "butcher": [
+     "Carnicería"
+    ],
+    "restaurant": [
+     "Restaurante",
+     "Taquería"
+    ],
+    "cafe": [
+     "Cafetería",
+     "Ventanita"
+    ],
+    "market": [
+     "Mercado",
+     "Supermercado"
+    ],
+    "convenience": [
+     "Tienda",
+     "Mini Market"
+    ],
+    "laundry": [
+     "Lavandería",
+     "Laundromat"
+    ],
+    "car_repair": [
+     "Llantera",
+     "Taller",
+     "Tire Shop"
+    ],
+    "barber": [
+     "Barbería",
+     "Barber Shop"
+    ],
+    "hairdresser": [
+     "Salón de Belleza",
+     "Beauty Salon"
+    ],
+    "clothes": [
+     "Ropa",
+     "Boutique"
+    ],
+    "phone_shop": [
+     "Celulares",
+     "Envíos de dinero"
+    ],
+    "church": [
+     "Iglesia",
+     "Templo"
+    ],
+    "open": [
+     "Abierto",
+     "Open"
+    ],
+    "for_rent": [
+     "SE RENTA",
+     "FOR RENT"
+    ],
+    "sale": [
+     "OFERTA",
+     "SALE"
+    ]
+   }
+  },
+  {
+   "name": "Southwest Spanish-speaking areas (Rio Grande, El Paso, Southern NM/AZ)",
+   "bbox": [
+    -117.2,
+    25.8,
+    -97.1,
+    33.8
+   ],
+   "languages": [
+    "en",
+    "es"
+   ],
+   "bilingual": "side",
+   "notes": "Spanish street names (Calle, Camino, Paseo, Avenida) on English-style green blades; shop signs bilingual or Spanish-only, hand-painted; \"Se habla español\".",
+   "vocab": {
+    "pharmacy": [
+     "Farmacia",
+     "Pharmacy"
+    ],
+    "bakery": [
+     "Panadería",
+     "Bakery"
+    ],
+    "butcher": [
+     "Carnicería"
+    ],
+    "restaurant": [
+     "Restaurante",
+     "Taquería"
+    ],
+    "cafe": [
+     "Cafetería"
+    ],
+    "market": [
+     "Mercado",
+     "Supermercado"
+    ],
+    "convenience": [
+     "Tienda",
+     "Mini Market"
+    ],
+    "laundry": [
+     "Lavandería",
+     "Laundromat"
+    ],
+    "car_repair": [
+     "Llantera",
+     "Taller",
+     "Tire Shop"
+    ],
+    "barber": [
+     "Barbería",
+     "Barber Shop"
+    ],
+    "hairdresser": [
+     "Salón de Belleza",
+     "Beauty Salon"
+    ],
+    "clothes": [
+     "Ropa",
+     "Boutique"
+    ],
+    "phone_shop": [
+     "Celulares",
+     "Envíos de dinero"
+    ],
+    "church": [
+     "Iglesia",
+     "Templo"
+    ],
+    "open": [
+     "Abierto",
+     "Open"
+    ],
+    "for_rent": [
+     "SE RENTA",
+     "FOR RENT"
+    ],
+    "sale": [
+     "OFERTA",
+     "SALE"
+    ]
+   }
+  },
+  {
+   "name": "East Los Angeles / Southern California Latino neighbourhoods",
+   "bbox": [
+    -118.3,
+    33.9,
+    -118.0,
+    34.1
+   ],
+   "languages": [
+    "en",
+    "es"
+   ],
+   "bilingual": "side",
+   "vocab": {
+    "pharmacy": [
+     "Farmacia",
+     "Pharmacy"
+    ],
+    "bakery": [
+     "Panadería",
+     "Bakery"
+    ],
+    "butcher": [
+     "Carnicería"
+    ],
+    "restaurant": [
+     "Restaurante",
+     "Taquería"
+    ],
+    "cafe": [
+     "Cafetería"
+    ],
+    "market": [
+     "Mercado",
+     "Supermercado"
+    ],
+    "convenience": [
+     "Tienda",
+     "Mini Market"
+    ],
+    "laundry": [
+     "Lavandería",
+     "Laundromat"
+    ],
+    "car_repair": [
+     "Llantera",
+     "Taller",
+     "Tire Shop"
+    ],
+    "barber": [
+     "Barbería",
+     "Barber Shop"
+    ],
+    "hairdresser": [
+     "Salón de Belleza",
+     "Beauty Salon"
+    ],
+    "clothes": [
+     "Ropa",
+     "Boutique"
+    ],
+    "phone_shop": [
+     "Celulares",
+     "Envíos de dinero"
+    ],
+    "church": [
+     "Iglesia",
+     "Templo"
+    ],
+    "open": [
+     "Abierto",
+     "Open"
+    ],
+    "for_rent": [
+     "SE RENTA",
+     "FOR RENT"
+    ],
+    "sale": [
+     "OFERTA",
+     "SALE"
+    ]
+   },
+   "notes": "Hand-painted shop fascias in Spanish, paleteria and taquería signs, murals; LA street blades are white on blue with the city name small."
+  },
+  {
+   "name": "Hawaii",
+   "bbox": [
+    -160.3,
+    18.9,
+    -154.8,
+    22.3
+   ],
+   "languages": [
+    "en",
+    "haw"
+   ],
+   "bilingual": "none",
+   "notes": "Most street names are Hawaiian, written with ʻokina and kahakō on newer signs (Kalākaua Ave, Kapiʻolani Blvd, Ala Moana Blvd); older signs drop the diacritics. Restroom doors marked Kāne (men) and Wahine (women). \"KAPU\" = keep out. Tsunami-evacuation route signs (blue/white wave).",
+   "vocab": {
+    "toilet": [
+     "Restrooms",
+     "Kāne",
+     "Wahine"
+    ],
+    "open": [
+     "Open"
+    ],
+    "closed": [
+     "Closed"
+    ]
+   },
+   "streetSign": {
+    "bg": "#00704a",
+    "fg": "#ffffff",
+    "mount": "pole, crossed pair"
+   }
+  },
+  {
+   "name": "Alaska",
+   "bbox": [
+    -179.2,
+    51.2,
+    -129.9,
+    71.4
+   ],
+   "languages": [
+    "en"
+   ],
+   "bilingual": "none",
+   "notes": "Moose-crossing diamonds, studded-tyre and avalanche warnings, plug-in heater outlets on parking-lot posts, float planes, log cabins, raised caches; Yup'ik/Iñupiaq place names in villages."
+  },
+  {
+   "name": "Acadiana and New Orleans (Louisiana)",
+   "bbox": [
+    -93.9,
+    29.0,
+    -89.0,
+    31.0
+   ],
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "bilingual": "stacked",
+   "notes": "Lafayette area has some bilingual street signs (rue); New Orleans has street names inlaid in ceramic tile letters in the sidewalk at corners, plus wrought-iron galleries in the French Quarter."
+  },
+  {
+   "name": "New England",
+   "bbox": [
+    -73.73,
+    40.98,
+    -66.9,
+    47.46
+   ],
+   "languages": [
+    "en"
+   ],
+   "bilingual": "none",
+   "notes": "Town greens, white clapboard churches with steeples, granite kerbs, brick sidewalks (Boston), dry-stone walls, triple-decker houses in mill cities, black or green street blades, carved wooden town signs."
+  },
+  {
+   "name": "The South",
+   "bbox": [
+    -95.0,
+    24.4,
+    -75.4,
+    37.0
+   ],
+   "languages": [
+    "en"
+   ],
+   "bilingual": "none",
+   "notes": "Span-wire traffic lights swinging across intersections, live oaks with Spanish moss (coast), porches, many churches with marquee letter signs, BBQ joints, brick courthouse squares."
+  },
+  {
+   "name": "Midwest",
+   "bbox": [
+    -104.1,
+    36.0,
+    -80.5,
+    49.4
+   ],
+   "languages": [
+    "en"
+   ],
+   "bilingual": "none",
+   "notes": "Section-line grid roads every mile, grain elevators, town-name water towers, red barns, brick main streets with angle parking."
+  },
+  {
+   "name": "California",
+   "bbox": [
+    -124.5,
+    32.5,
+    -114.1,
+    42.0
+   ],
+   "languages": [
+    "en",
+    "es"
+   ],
+   "bilingual": "none",
+   "notes": "Painted kerbs (red/yellow/white/green/blue), Washingtonia fan palms, stucco bungalows with red tile roofs, El Camino Real mission-bell guideposts, Caltrans signs; LA blades white-on-blue, much of the state green."
+  }
+ ],
+ "bilingual": "none",
+ "numerals": "western",
+ "streetSign": {
+  "bg": "#00704a",
+  "fg": "#ffffff",
+  "border": "#ffffff",
+  "shape": "rect",
+  "mount": "two blades crossed at 90 deg on top of the STOP-sign pole, 2.1-2.4 m up; overhead lit blades on signal mast arms on arterials",
+  "pattern": "{dir} {name} {suffix}",
+  "prefixes": [
+   "N",
+   "S",
+   "E",
+   "W",
+   "NE",
+   "NW",
+   "SE",
+   "SW"
+  ],
+  "suffixes": [
+   "St",
+   "Ave",
+   "Blvd",
+   "Rd",
+   "Dr",
+   "Ln",
+   "Ct",
+   "Pl",
+   "Way",
+   "Cir",
+   "Pkwy",
+   "Hwy",
+   "Ter",
+   "Trl"
+  ],
+  "houseNumber": {
+   "bg": "#000000",
+   "fg": "#ffffff",
+   "shape": "rect",
+   "notes": "brass or black stick-on digits beside the door or on the mailbox; often painted on the kerb"
+  }
+ },
+ "traffic": {
+  "convention": "mutcd",
+  "stop": "STOP",
+  "warning": "diamond",
+  "speedUnit": "mph",
+  "drivingSide": "right",
+  "centreLine": "double-yellow",
+  "crosswalk": "continental",
+  "notes": "STOP 0.76 m octagon, \"ALL WAY\" plaque at 4-way stops; speed signs \"SPEED LIMIT 25\" black on white; school zones fluorescent yellow-green; vertical 3-lamp signals on mast arms or span wires; Puerto Rico and Spanish signs: see PR. See regions/mutcd-us.md."
+ },
+ "shops": {
+  "density": 0.45,
+  "styles": [
+   "plastic-letter fascia",
+   "internally lit box sign",
+   "neon in windows (\"OPEN\")",
+   "pylon sign at the curb",
+   "painted ghost sign on brick side wall",
+   "projecting blade on main streets",
+   "awning with lettering"
+  ],
+  "blade": 0.1,
+  "neon": 0.25,
+  "colors": [
+   "#c8102e",
+   "#ffffff",
+   "#002868",
+   "#ffcc00",
+   "#00704a",
+   "#000000"
+  ]
+ },
+ "vocab": {
+  "pharmacy": [
+   "Pharmacy",
+   "Drug Store"
+  ],
+  "bakery": [
+   "Bakery"
+  ],
+  "butcher": [
+   "Meat Market",
+   "Butcher"
+  ],
+  "restaurant": [
+   "Restaurant"
+  ],
+  "cafe": [
+   "Cafe",
+   "Coffee"
+  ],
+  "bar": [
+   "Bar",
+   "Tavern",
+   "Lounge"
+  ],
+  "supermarket": [
+   "Supermarket",
+   "Grocery"
+  ],
+  "convenience": [
+   "Food Mart",
+   "Convenience Store"
+  ],
+  "hotel": [
+   "Hotel",
+   "Motel",
+   "Inn"
+  ],
+  "bank": [
+   "Bank"
+  ],
+  "atm": [
+   "ATM"
+  ],
+  "post": [
+   "Post Office",
+   "U.S. Post Office"
+  ],
+  "police": [
+   "Police"
+  ],
+  "hospital": [
+   "Hospital",
+   "Emergency"
+  ],
+  "school": [
+   "School",
+   "Elementary School"
+  ],
+  "toilet": [
+   "Restrooms"
+  ],
+  "exit": [
+   "Exit"
+  ],
+  "entrance": [
+   "Entrance"
+  ],
+  "open": [
+   "Open"
+  ],
+  "closed": [
+   "Closed"
+  ],
+  "parking": [
+   "Parking"
+  ],
+  "taxi": [
+   "Taxi"
+  ],
+  "bus_stop": [
+   "Bus Stop"
+  ],
+  "metro": [
+   "Subway"
+  ],
+  "station": [
+   "Station"
+  ],
+  "market": [
+   "Market",
+   "Farmers' Market"
+  ],
+  "barber": [
+   "Barber Shop"
+  ],
+  "hairdresser": [
+   "Hair Salon",
+   "Beauty Salon"
+  ],
+  "clothes": [
+   "Clothing",
+   "Boutique"
+  ],
+  "shoes": [
+   "Shoes"
+  ],
+  "kiosk": [
+   "Newsstand"
+  ],
+  "pub": [
+   "Pub",
+   "Bar & Grill"
+  ],
+  "fast_food": [
+   "Drive-Thru",
+   "Burgers"
+  ],
+  "laundry": [
+   "Laundromat",
+   "Coin Laundry"
+  ],
+  "phone_shop": [
+   "Wireless",
+   "Cell Phones"
+  ],
+  "car_repair": [
+   "Auto Repair",
+   "Tire & Auto"
+  ],
+  "fuel": [
+   "Gas"
+  ],
+  "mosque": [
+   "Masjid",
+   "Islamic Center"
+  ],
+  "church": [
+   "Church",
+   "Baptist Church"
+  ],
+  "temple": [
+   "Temple"
+  ],
+  "town_hall": [
+   "City Hall",
+   "Town Hall"
+  ],
+  "museum": [
+   "Museum"
+  ],
+  "no_parking": [
+   "NO PARKING",
+   "NO PARKING ANY TIME"
+  ],
+  "one_way": [
+   "ONE WAY"
+  ],
+  "sale": [
+   "SALE"
+  ],
+  "for_rent": [
+   "FOR RENT",
+   "FOR LEASE"
+  ]
+ },
+ "shopNames": [
+  "Main Street Diner",
+  "Corner Deli & Grocery",
+  "Joe's Pizza",
+  "Sunrise Laundromat",
+  "First National Bank",
+  "Family Dental",
+  "Golden Dragon Chinese Restaurant",
+  "Lucky Nails",
+  "Discount Liquors",
+  "Hometown Hardware & Supply",
+  "Downtown Barber Shop",
+  "Taquería El Gallo",
+  "Quick Stop Food Mart",
+  "Mike's Auto Repair",
+  "Hometown Pharmacy",
+  "Bagels & Coffee",
+  "Smoke Shop",
+  "Dollar Discount",
+  "Rite Price Cleaners",
+  "Grace Baptist Church",
+  "Thrift Store",
+  "Pawn & Gold",
+  "Antiques",
+  "BBQ Smokehouse",
+  "Bait & Tackle",
+  "Tire & Lube Express"
+ ],
+ "streetNames": [
+  "Main St",
+  "Oak St",
+  "Maple Ave",
+  "2nd St",
+  "Park Ave",
+  "Elm St",
+  "Washington St",
+  "Lincoln Ave",
+  "Church St",
+  "Pine St",
+  "Cedar Ln",
+  "Lake Dr",
+  "Highland Ave",
+  "Jefferson St",
+  "Broadway",
+  "Market St",
+  "Sunset Blvd",
+  "Mill Rd",
+  "Ridge Rd",
+  "Walnut St",
+  "Hillside Dr",
+  "Spring St",
+  "Center St",
+  "Railroad Ave"
+ ],
+ "brandsGeneric": [
+  "red-and-white \"OPEN\" neon in shop window",
+  "green cross / Rx pharmacy sign",
+  "barber pole (red, white, blue spiral, often rotating, lit)",
+  "gas-station canopy with tall price pylon (digits in red LED)",
+  "drive-thru menu board",
+  "motel neon \"VACANCY / NO VACANCY\"",
+  "church marquee with changeable black plastic letters",
+  "diner with chrome trim and pie case",
+  "liquor store with barred windows (city)",
+  "bodega with yellow awning listing \"DELI GROCERY BEER LOTTO\" (NYC)"
+ ],
+ "props": [
+  {
+   "id": "fire_hydrant",
+   "desc": "squat cast-iron hydrant with pentagon nut and side caps; body colour per city (red, yellow, silver; NYC often silver or red with coloured caps)",
+   "where": "kerb every 90-150 m, near corners",
+   "per100m": 0.8,
+   "colors": [
+    "#c8102e",
+    "#ffcc00",
+    "#b8b8b8"
+   ],
+   "size": [
+    0.35,
+    0.35,
+    0.75
+   ],
+   "priority": 1
+  },
+  {
+   "id": "post_box",
+   "desc": "USPS collection box: dark blue domed steel box on four short legs, eagle logo, pull-down chute",
+   "where": "corners of commercial streets, outside post offices",
+   "per100m": 0.2,
+   "colors": [
+    "#1f3a6e",
+    "#ffffff",
+    "#c8102e"
+   ],
+   "size": [
+    0.53,
+    0.51,
+    1.25
+   ],
+   "priority": 1
+  },
+  {
+   "id": "mailbox_kerb",
+   "desc": "curbside mailbox: rounded-top steel tunnel on a wooden post, red flag on the side, house number on it",
+   "where": "one per house at the road edge in suburbs and rural areas",
+   "per100m": 6,
+   "colors": [
+    "#2a2a2a",
+    "#c8102e",
+    "#7a5a3a"
+   ],
+   "size": [
+    0.18,
+    0.48,
+    1.1
+   ],
+   "priority": 1
+  },
+  {
+   "id": "utility_pole",
+   "desc": "creosoted brown wooden pole, crossarms with glass/polymer insulators, grey transformer cans, sagging cables and cable-TV bundles, streetlight arm",
+   "where": "one side of most non-downtown streets every 40 m",
+   "per100m": 2.5,
+   "colors": [
+    "#5a4632",
+    "#8a8a8a"
+   ],
+   "size": [
+    0.3,
+    0.3,
+    12
+   ],
+   "priority": 1
+  },
+  {
+   "id": "street_name_post",
+   "desc": "green blade pair crossed on the STOP-sign pole (see streetSign)",
+   "where": "every intersection corner",
+   "per100m": 1,
+   "colors": [
+    "#00704a",
+    "#ffffff"
+   ],
+   "size": [
+    0.9,
+    0.05,
+    2.6
+   ],
+   "priority": 1
+  },
+  {
+   "id": "traffic_light",
+   "desc": "vertical 3-lamp heads on a curved galvanised mast arm (West/South: span wire, North-East: posts), black or yellow housings, pedestrian heads with white man / orange hand",
+   "where": "arterial intersections",
+   "per100m": 0.5,
+   "colors": [
+    "#202020",
+    "#ffcc00",
+    "#9a9a9a"
+   ],
+   "size": [
+    0.35,
+    0.3,
+    1.1
+   ],
+   "priority": 1
+  },
+  {
+   "id": "street_lamp",
+   "desc": "cobra-head luminaire on a tall grey pole; downtown cast-iron acorn posts painted black or green",
+   "where": "every 30-40 m",
+   "per100m": 2.5,
+   "colors": [
+    "#9a9a9a",
+    "#1c1c1c"
+   ],
+   "size": [
+    0.6,
+    0.3,
+    9
+   ],
+   "priority": 2
+  },
+  {
+   "id": "newspaper_box",
+   "desc": "row of coin-op newspaper boxes in white, blue, red and yellow",
+   "where": "downtown corners, outside diners",
+   "per100m": 0.3,
+   "colors": [
+    "#ffffff",
+    "#1f3a6e",
+    "#c8102e",
+    "#ffcc00"
+   ],
+   "size": [
+    0.45,
+    0.4,
+    1.1
+   ],
+   "priority": 2
+  },
+  {
+   "id": "parking_meter",
+   "desc": "single-head grey meter on a post, or a pay station per block",
+   "where": "downtown kerbs, every car length",
+   "per100m": 4,
+   "colors": [
+    "#6a6a6a",
+    "#1c1c1c"
+   ],
+   "size": [
+    0.25,
+    0.2,
+    1.4
+   ],
+   "priority": 2
+  },
+  {
+   "id": "bin",
+   "desc": "wheeled refuse carts (green, black, blue for recycling) on the curb on pickup day; downtown green steel-slat litter bins",
+   "where": "curbside in front of houses",
+   "per100m": 4,
+   "colors": [
+    "#1e5631",
+    "#1c1c1c",
+    "#1f5aa6"
+   ],
+   "size": [
+    0.6,
+    0.7,
+    1.05
+   ],
+   "priority": 2
+  },
+  {
+   "id": "flag_pole",
+   "desc": "US flag on a porch bracket or a white pole in the yard; big flags at car dealers and post offices",
+   "where": "houses (1 in 5), public buildings",
+   "per100m": 1,
+   "colors": [
+    "#b22234",
+    "#ffffff",
+    "#3c3b6e"
+   ],
+   "size": [
+    0.15,
+    0.15,
+    7
+   ],
+   "priority": 1
+  },
+  {
+   "id": "bus_stop_pole",
+   "desc": "small vertical rectangle sign with transit logo and route numbers; shelters with ad panels and a bench in cities",
+   "where": "arterials every 300 m",
+   "per100m": 0.3,
+   "colors": [
+    "#ffffff",
+    "#1f5aa6"
+   ],
+   "size": [
+    0.45,
+    0.05,
+    2.6
+   ],
+   "priority": 3
+  },
+  {
+   "id": "fire_escape",
+   "desc": "black iron fire escapes zig-zagging down façades of 4-6 storey brick tenements, drop ladder at the bottom",
+   "where": "NYC, Boston, Chicago, Philadelphia older blocks",
+   "per100m": 4,
+   "colors": [
+    "#1c1c1c"
+   ],
+   "size": [
+    4,
+    1.2,
+    15
+   ],
+   "priority": 1,
+   "region": "NYC and north-eastern cities"
+  },
+  {
+   "id": "water_tower",
+   "desc": "wooden rooftop water tank on a steel stand with conical roof (NYC); elevated steel tank with the town name (Midwest/South)",
+   "where": "NYC rooftops; one per small town",
+   "per100m": 0.3,
+   "colors": [
+    "#7a5a3a",
+    "#c8c8c8"
+   ],
+   "size": [
+    4,
+    4,
+    6
+   ],
+   "priority": 1
+  },
+  {
+   "id": "stoop",
+   "desc": "brownstone/limestone stoop: 6-10 steps up to the parlour floor with iron railings",
+   "where": "Brooklyn/Manhattan row houses",
+   "per100m": 8,
+   "colors": [
+    "#6e4a36",
+    "#1c1c1c"
+   ],
+   "size": [
+    2,
+    3,
+    2
+   ],
+   "priority": 1,
+   "region": "NYC"
+  },
+  {
+   "id": "guard_rail",
+   "desc": "galvanised W-beam guard rail",
+   "where": "rural roads, ramps",
+   "per100m": 1,
+   "colors": [
+    "#a8a8a8"
+   ],
+   "size": [
+    4,
+    0.3,
+    0.8
+   ],
+   "priority": 3
+  },
+  {
+   "id": "rooftop_billboard",
+   "desc": "billboard on a steel monopole or rooftop frame",
+   "where": "highways and strips",
+   "per100m": 0.3,
+   "colors": [
+    "#ffffff",
+    "#1c1c1c"
+   ],
+   "size": [
+    14.6,
+    1,
+    4.3
+   ],
+   "priority": 2
+  },
+  {
+   "id": "basketball_hoop",
+   "desc": "portable or garage-mounted basketball hoop with white backboard",
+   "where": "suburban driveways",
+   "per100m": 1.5,
+   "colors": [
+    "#ffffff",
+    "#ff6600",
+    "#1c1c1c"
+   ],
+   "size": [
+    1.1,
+    1.2,
+    3.05
+   ],
+   "priority": 2
+  },
+  {
+   "id": "picket_fence",
+   "desc": "white wooden picket fence 1 m high",
+   "where": "older suburbs, New England, the South",
+   "per100m": 3,
+   "colors": [
+    "#f5f5f0"
+   ],
+   "size": [
+    10,
+    0.05,
+    1
+   ],
+   "priority": 3
+  },
+  {
+   "id": "school_zone_beacon",
+   "desc": "fluorescent yellow-green school sign with flashing amber beacons, \"SCHOOL SPEED LIMIT 20 WHEN FLASHING\"",
+   "where": "near schools",
+   "per100m": 0.1,
+   "colors": [
+    "#c8e600",
+    "#1c1c1c",
+    "#ffb000"
+   ],
+   "size": [
+    0.9,
+    0.1,
+    3.5
+   ],
+   "priority": 2
+  },
+  {
+   "id": "bench",
+   "desc": "green or black steel bench, or a bus bench with an ad painted on the backrest (LA, Florida)",
+   "where": "bus stops, main streets",
+   "per100m": 0.5,
+   "colors": [
+    "#1e5631",
+    "#1c1c1c"
+   ],
+   "size": [
+    1.8,
+    0.6,
+    0.85
+   ],
+   "priority": 3
+  },
+  {
+   "id": "food_stall",
+   "desc": "NYC street cart: stainless-steel hot-dog/halal cart with colour umbrella or bright printed box truck-cart",
+   "where": "Manhattan corners",
+   "per100m": 0.5,
+   "colors": [
+    "#c0c0c0",
+    "#ffcc00",
+    "#c8102e"
+   ],
+   "size": [
+    2.4,
+    1.4,
+    2.3
+   ],
+   "priority": 2,
+   "region": "NYC"
+  },
+  {
+   "id": "steam_stack",
+   "desc": "orange-and-white striped plastic steam chimney over a manhole venting steam",
+   "where": "Manhattan streets",
+   "per100m": 0.05,
+   "colors": [
+    "#f47b20",
+    "#ffffff"
+   ],
+   "size": [
+    0.6,
+    0.6,
+    2.4
+   ],
+   "priority": 3,
+   "region": "NYC"
+  },
+  {
+   "id": "sidewalk_shed",
+   "desc": "dark green plywood-and-steel scaffold shed over the sidewalk, 3 m high, with lights",
+   "where": "Manhattan, very common",
+   "per100m": 0.5,
+   "colors": [
+    "#2f4f2f"
+   ],
+   "size": [
+    20,
+    3,
+    3.2
+   ],
+   "priority": 2,
+   "region": "NYC"
+  },
+  {
+   "id": "mission_bell",
+   "desc": "cast bell hanging from a shepherd-crook pole, El Camino Real marker",
+   "where": "along US-101 / El Camino Real in California",
+   "per100m": 0.05,
+   "colors": [
+    "#556b2f"
+   ],
+   "size": [
+    0.5,
+    0.5,
+    3.4
+   ],
+   "priority": 3,
+   "region": "California"
+  }
+ ],
+ "vehicles": {
+  "taxi": "#f6b800 yellow (NYC medallion taxis, Chicago varies); elsewhere ride-hail cars, few taxis",
+  "bus": "city buses white with route colour stripes (NYC MTA: white with blue stripe); yellow school buses #ffd800 with black stripes and STOP arm",
+  "twoWheelers": 0.02,
+  "iconic": [
+   "yellow school bus",
+   "full-size pickup truck",
+   "SUV",
+   "Ford-style police cruiser black-and-white",
+   "red fire engine",
+   "semi truck",
+   "NYC yellow cab",
+   "Chicago L train",
+   "San Francisco cable car"
+  ],
+  "plate": "state-specific: 12x6 in (305x152 mm), usually white with coloured state graphics and the state name; rear plate only in ~20 states"
+ },
+ "lively": [
+  {
+   "id": "lawn_flag_and_decor",
+   "desc": "seasonal yard decor: pumpkins in autumn, inflatables, lights in December, US flags",
+   "where": "suburban front yards",
+   "per100m": 3
+  },
+  {
+   "id": "cars_parked_driveway",
+   "desc": "pickups and SUVs in driveways, cars on both kerbs",
+   "where": "residential streets",
+   "per100m": 10
+  },
+  {
+   "id": "porch_life",
+   "desc": "rocking chairs, porch swings, hanging ferns on the porch",
+   "where": "the South, older suburbs",
+   "per100m": 4
+  },
+  {
+   "id": "people_sidewalk",
+   "desc": "joggers, dog walkers, kids on bikes",
+   "where": "suburbs",
+   "per100m": 2
+  },
+  {
+   "id": "food_trucks",
+   "desc": "food trucks parked at the kerb with an awning and menu board",
+   "where": "downtowns, office districts",
+   "per100m": 0.3
+  },
+  {
+   "id": "pigeon",
+   "desc": "pigeons on sidewalks and ledges",
+   "where": "downtowns",
+   "per100m": 4
+  },
+  {
+   "id": "squirrel",
+   "desc": "grey squirrels on lawns and trees",
+   "where": "East and Midwest",
+   "per100m": 2
+  },
+  {
+   "id": "graffiti",
+   "desc": "tags on shutters and freight cars, large murals in arts districts",
+   "where": "city industrial areas",
+   "per100m": 1
+  }
+ ],
+ "groundFloor": {
+  "shutters": 0.15,
+  "awnings": 0.3,
+  "grilles": 0.1,
+  "notes": "Main streets: large plate-glass display windows, recessed entrances, transom windows, cloth awnings. NYC: roll-down steel gates painted with graffiti or shop name; cellar doors (steel hatches) in the sidewalk. Suburbs: no ground-floor shops, garage doors and porches face the street."
+ },
+ "palette": [
+  "#8b3a2b",
+  "#f5f5f0",
+  "#7a7a7a",
+  "#2f4f2f",
+  "#c8b49a",
+  "#1f3a6e",
+  "#b22234"
+ ],
+ "flag": [
+  "#b22234",
+  "#ffffff",
+  "#3c3b6e"
+ ],
+ "sources": [
+  "https://mutcd.fhwa.dot.gov/",
+  "https://en.wikipedia.org/wiki/Road_signs_in_the_United_States",
+  "https://en.wikipedia.org/wiki/Street_name_sign",
+  "https://en.wikipedia.org/wiki/Highway_Gothic",
+  "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_United_States",
+  "https://en.wikipedia.org/wiki/School_bus_yellow",
+  "https://en.wikipedia.org/wiki/Taxicabs_of_New_York_City",
+  "https://en.wikipedia.org/wiki/Hawaiian_language",
+  "https://en.wikipedia.org/wiki/El_Camino_Real_(California)",
+  "https://en.wikipedia.org/wiki/Water_tower",
+  "https://en.wikipedia.org/wiki/Fire_escape",
+  "https://en.wikipedia.org/wiki/Little_Havana",
+  "https://en.wikipedia.org/wiki/Chinatown,_San_Francisco"
+ ]
+}

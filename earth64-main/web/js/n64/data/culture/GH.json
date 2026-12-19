@@ -1,0 +1,94 @@
+{
+  "v": 1, "iso2": "GH", "name": "Ghana",
+  "languages": [
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "ak", "name": "Akan (Twi, Fante)", "script": "Latn", "dir": "ltr", "role": "secondary", "notes": "proverbs and religious phrases in shop names (Gye Nyame, Onyame Ye); ɛ ɔ often written e o" },
+    { "code": "gaa", "name": "Ga", "script": "Latn", "dir": "ltr", "role": "secondary", "notes": "Accra personal names on streets (Nii, Naa)" },
+    { "code": "ee", "name": "Ewe", "script": "Latn", "dir": "ltr", "role": "secondary", "notes": "Volta region names" }
+  ],
+  "regions": [
+    { "name": "Greater Accra", "bbox": [-0.5, 5.5, 0.5, 5.95], "languages": ["en", "ak", "gaa"], "bilingual": "none", "notes": "addressing-programme street plates on posts; Makola market; Teshie fantasy-coffin workshops; colonial Jamestown" },
+    { "name": "Ashanti (Kumasi)", "bbox": [-2.6, 6.0, -0.9, 7.6], "languages": ["en", "ak"], "bilingual": "none", "notes": "Kejetia market, Twi everywhere on shop names, funerals with red and black cloth" },
+    { "name": "Volta", "bbox": [-0.2, 5.8, 1.2, 8.8], "languages": ["en", "ee"], "bilingual": "none", "notes": "Ewe names, posters" },
+    { "name": "Muslim north (Tamale, Bolgatanga, Wa)", "bbox": [-3.3, 8.0, 0.6, 11.2], "languages": ["en", "ha", "ar"], "bilingual": "none", "notes": "Sahel fabric (sahel_markets.md): mosques with Arabic, passenger tricycles 'pragya', cargo tricycles 'aboboyaa', round mud houses with conical thatch, cattle, donkey carts" }
+  ],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": {
+    "shape": "rect", "mount": "pole",
+    "pattern": "{name} {suffix}", "prefixes": [],
+    "suffixes": ["Street", "Road", "Avenue", "Close", "Link", "Lane", "Crescent"],
+    "notes": "National street-naming programme plates on single posts at junctions (Accra 12,952 signs by 2015); policy sets colours but none found in sources, so colours left out. Nicknames ('Oxford Street') rule in speech.",
+    "houseNumber": { "shape": "rect", "notes": "programme plates in Accra; elsewhere 'H/No. 12' painted on the wall" }
+  },
+  "traffic": {
+    "convention": "vienna", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh",
+    "drivingSide": "right", "centreLine": "white", "crosswalk": "zebra",
+    "notes": "Right-hand since 1974. 50 km/h built-up, 90 outside, 100 motorway, 30 in school zones with yellow 'SCHOOL' road markings; bus lanes yellow. Regulatory circles red border, warning triangles red border, info blue or green."
+  },
+  "shops": {
+    "density": 0.75,
+    "styles": ["hand-painted wall and board", "vinyl banner", "wooden kiosk on stilts", "container shop", "lightbox (centre)"],
+    "blade": 0.05, "neon": 0.01,
+    "colors": ["#ffffff", "#ffcc00", "#ce1126", "#006b3f", "#1f4e9c", "#1a1a1a"],
+    "notes": "Akan proverb or Bible verse + trade + 'Enterprise'. 'Chemical Seller' drug shops are separate from pharmacies. Mobile-money kiosks and umbrellas everywhere."
+  },
+  "vocab": {
+    "pharmacy": ["Pharmacy", "Chemical Seller", "Licensed Chemical Seller"], "bakery": ["Bakery"], "butcher": ["Meat Shop", "Cold Store"],
+    "restaurant": ["Restaurant", "Chop Bar"], "cafe": ["Cafe"], "bar": ["Spot", "Drinking Spot", "Bar"],
+    "supermarket": ["Supermarket"], "convenience": ["Provision Store"], "hotel": ["Hotel", "Guest House", "Lodge"],
+    "bank": ["Bank"], "atm": ["ATM"], "post": ["Ghana Post", "Post Office"], "police": ["Police Station"],
+    "hospital": ["Hospital", "Clinic", "Health Centre"], "school": ["Basic School", "Senior High School", "Int'l School"],
+    "toilet": ["Toilet", "Public Toilet"], "exit": ["Exit"], "entrance": ["Entrance"], "open": ["Open"], "closed": ["Closed"],
+    "parking": ["Car Park"], "taxi": ["Taxi"], "bus_stop": ["Bus Stop"], "metro": [], "station": ["Station", "Lorry Station", "Trotro Station"],
+    "market": ["Market"], "barber": ["Barbering Shop", "Barber Shop"], "hairdresser": ["Hair Salon", "Beauty Salon"],
+    "clothes": ["Fashion Home", "Boutique"], "shoes": ["Shoes"], "kiosk": ["Kiosk"], "pub": ["Spot"],
+    "fast_food": ["Waakye", "Kenkey", "Fast Food"], "laundry": ["Laundry", "Dry Cleaners"], "phone_shop": ["Mobile Money", "MoMo", "Phone Accessories"],
+    "car_repair": ["Fitting Shop", "Vulcanizer", "Spare Parts"], "fuel": ["Filling Station"],
+    "mosque": ["Mosque", "Central Mosque"], "church": ["Church", "Chapel"], "temple": [],
+    "town_hall": ["Municipal Assembly", "District Assembly"], "museum": ["Museum"], "no_parking": ["No Parking"],
+    "one_way": ["One Way"], "sale": ["Sale"], "for_rent": ["To Let"]
+  },
+  "shopNames": ["Gye Nyame Spare Parts", "Onyame Ye Chop Bar", "Nyame Bekyere Enterprise", "Fie Ne Fie Provision Store", "God Is King Hair Salon", "Psalm 23 Fashion Home", "Sweet Mother Chop Bar", "Blood of Jesus Barbering Shop", "Hope Licensed Chemical Seller", "Auntie Ama Waakye", "Kofi Brokeman Spot", "Adom Mobile Money", "Asomdwee Cold Store", "God First Fitting Shop", "Peace Vulcanizer", "Nii Ayi Enterprise", "Grace Provision Store", "Abusua Enterprise"],
+  "streetNames": ["Kwame Nkrumah Avenue", "Independence Avenue", "Liberation Road", "Cantonments Road", "Ring Road Central", "Akko Street", "Akko Link", "Amarh Amartey Road", "Osei Akoto Street", "Naa Adoley Adotey Street", "Nii Nmai Abebrese Street", "Kakramadu Road", "Station Road", "Hospital Road", "Market Street", "Church Street", "Palace Road", "Asafo Road", "1st Norla Street", "School Junction Road"],
+  "brandsGeneric": ["taxi with yellow-orange painted fender corners", "trotro covered in decals and proverbs", "A2 funeral poster ('CALL TO GLORY')", "yellow mobile-money umbrella", "Gye Nyame symbol on gates", "hand-painted barber board"],
+  "props": [
+    { "id": "umbrella_stall", "desc": "mobile-money and credit table under an operator umbrella, most often yellow", "where": "junctions, markets, every few shops", "per100m": 3, "colors": ["#ffcc00", "#e40000", "#1f4e9c"], "size": [2.0, 2.0, 2.2], "priority": 1 },
+    { "id": "phone_credit_kiosk", "desc": "wooden kiosk on short stilts painted in operator yellow or a drink brand's colours", "where": "roadsides, corners", "per100m": 1.5, "colors": ["#ffcc00", "#ce1126"], "size": [2.0, 1.5, 2.4], "priority": 1 },
+    { "id": "water_tank", "desc": "black or blue plastic tank on a steel stand or roof", "where": "compounds", "per100m": 2, "colors": ["#1a1a1a", "#1f5aa6"], "size": [1.2, 1.2, 1.5], "priority": 2 },
+    { "id": "utility_pole", "desc": "wooden or concrete pole with heavy cable bundles and transformers", "where": "all streets", "per100m": 3, "colors": ["#6b4a2b", "#8f8f8a"], "size": [0.3, 0.3, 9], "priority": 1 },
+    { "id": "container_shop", "desc": "shipping container shop or office, painted", "where": "roadsides", "per100m": 0.5, "colors": ["#ffcc00", "#006b3f"], "size": [6, 2.4, 2.6], "priority": 2 },
+    { "id": "water_sachet_seller", "desc": "head pan or cool box of 'pure water' sachets", "where": "traffic, stations", "per100m": 2, "colors": ["#1f5aa6", "#ffffff"], "size": [0.6, 0.6, 0.3], "priority": 2 },
+    { "id": "market_stall", "desc": "timber stall with tin roof, kenkey or waakye sellers with a table and bowls", "where": "markets, stations", "per100m": 2, "colors": ["#6b4a2b", "#b8bcbf"], "size": [2.5, 2.0, 2.3], "priority": 2 },
+    { "id": "speed_bump", "desc": "asphalt hump, some painted", "where": "schools, side streets", "per100m": 0.5, "colors": ["#333333", "#ffffff"], "size": [6, 1.5, 0.15], "priority": 3 }
+  ],
+  "vehicles": {
+    "taxi": "any body colour with all four fender corners painted yellow/orange #f7a600 and a roof TAXI sign; shared or 'dropping'",
+    "bus": "trotro minibuses (Nissan Urvan, Sprinter, Mercedes 207/309) with no livery, covered in decals, flags and proverbs; Metro Mass Transit big buses",
+    "twoWheelers": 0.3,
+    "iconic": ["trotro with a mate in the door", "yellow-corner taxi", "okada motorbikes", "pragya passenger tricycles (north)", "aboboyaa cargo tricycles", "Toyota Corolla/Vitz taxis"],
+    "plate": "black on white (private) or black on yellow (commercial), 'GR 1234-20' = region, number, year; motorcycles white on blue"
+  },
+  "lively": [
+    { "id": "posters", "desc": "A2 funeral posters with a photo and 'CALL TO GLORY' / 'CELEBRATION OF LIFE' / 'HOME CALL', plus church and election posters", "where": "walls, poles, kiosks, gates", "per100m": 6 },
+    { "id": "plastic_chairs", "desc": "Saturday funeral: rented canopies and rows of plastic chairs closing a side street, loudspeakers; also outside spots", "where": "residential streets (weekends)", "per100m": 3 },
+    { "id": "hand_painted_signs", "desc": "barber boards with painted hairstyles, chop bar and spot boards with outlined letters", "where": "every street", "per100m": 4 },
+    { "id": "head_porters", "desc": "kayayei women carrying loads in basins on their heads", "where": "markets, stations", "per100m": 4 },
+    { "id": "market_crowd", "desc": "Makola (Accra) and Kejetia (Kumasi) dense stalls", "where": "markets", "per100m": 10 },
+    { "id": "street_animals", "desc": "goats and chickens; cattle and donkeys in the north", "where": "residential streets", "per100m": 1 }
+  ],
+  "groundFloor": { "shutters": 0.4, "awnings": 0.3, "grilles": 0.6, "notes": "Lock-up stores with roll shutters or wooden doors, kiosks on stilts in front, burglar bars, compound walls with painted gates; colonial two-storey houses with wooden balconies in Jamestown and Cape Coast." },
+  "palette": ["#b5562b", "#f7a600", "#9a9a92", "#7d4a2a", "#ce1126", "#fcd116", "#006b3f", "#a01c1c", "#1a1a1a"],
+  "flag": ["#ce1126", "#fcd116", "#006b3f", "#000000"],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Ghana",
+    "https://en.wikipedia.org/wiki/Accra",
+    "https://nyonkopaecotours.com/2022/04/01/taxis-in-ghana/",
+    "https://mrh.gov.gh/wp-content/uploads/2022/09/Ghana-Drivers-Guide-_Final_Signed.pdf",
+    "https://www.dvlaexams.com/road-markings-and-lines-in-ghana/",
+    "https://blogs.worldbank.org/en/sustainablecities/road-any-other-name-street-naming-and-property-addressing-system-accra-ghana",
+    "https://commons.wikimedia.org/wiki/Category:Street_signs_in_Ghana",
+    "https://ugspace.ug.edu.gh/server/api/core/bitstreams/b2f50871-0010-4bb6-ba7e-1e05a8f64f0e/content",
+    "https://www.ghanaweb.com/GhanaHomePage/features/The-Sudden-Death-Of-Obituaries-In-Ghana-234327"
+  ]
+}

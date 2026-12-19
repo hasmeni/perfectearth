@@ -1,0 +1,123 @@
+{
+  "v": 1, "iso2": "CN", "name": "China",
+  "languages": [
+    { "code": "zh-Hans", "name": "Chinese (simplified)", "script": "Hans", "dir": "ltr", "role": "primary" },
+    { "code": "zh-Latn-pinyin", "name": "Hanyu Pinyin", "script": "Latn", "dir": "ltr", "role": "secondary" },
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "tourist" }
+  ],
+  "scripts": ["Hans", "Latn", "Arab", "Tibt", "Mong", "Kore"],
+  "textFeatures": ["vertical-cjk", "stacked-bilingual", "rtl", "arabic-joining", "tibetan-stacking", "mongolian-vertical", "hangul", "bidi-mixed"],
+  "fontFeel": { "Hans": "heavy 黑体 gothic on street signs and fascias; brush calligraphy on restaurant/old-brand plaques", "Latn": "pinyin in a plain sans, first letter capital" },
+  "regions": [
+    { "name": "Xinjiang", "bbox": [73.5, 34.3, 96.4, 49.2], "languages": ["ug", "zh-Hans"], "bilingual": "stacked", "scripts": ["Arab", "Hans"],
+      "notes": "Uyghur (Arabic script, RTL) above Chinese on street, government and shop signs; Kazakh Arabic script in Ili/Altay. Mosques, bazaars, naan ovens (tonur), grape trellises.",
+      "vocab": { "pharmacy": ["دورىخانا", "药店"], "restaurant": ["ئاشخانا", "餐厅"], "hotel": ["مېھمانخانا", "宾馆"], "bank": ["بانكا", "银行"], "hospital": ["دوختۇرخانا", "医院"], "school": ["مەكتەپ", "学校"], "police": ["ساقچى", "公安"], "market": ["بازار", "市场"], "mosque": ["مەسچىت", "清真寺"], "toilet": ["ھاجەتخانا", "厕所"] } },
+    { "name": "Tibet and Tibetan prefectures", "bbox": [78.4, 26.8, 103.0, 38.0], "admin1": ["Tibet", "Qinghai", "Garzê", "Ngawa", "Gannan", "Dêqên"], "languages": ["bo", "zh-Hans"], "bilingual": "stacked", "scripts": ["Tibt", "Hans"],
+      "notes": "Tibetan (Uchen) above Chinese, painted boards with red/gold borders and Tibetan window frames (black trapezoid), prayer flags, white stupas (chorten), prayer wheels. bbox is generous: use admin1 where available.",
+      "vocab": { "hospital": ["སྨན་ཁང་", "医院"], "restaurant": ["ཟ་ཁང་", "餐厅"], "hotel": ["མགྲོན་ཁང་", "宾馆"], "bank": ["དངུལ་ཁང་", "银行"], "school": ["སློབ་གྲྭ་", "学校"] } },
+    { "name": "Inner Mongolia", "bbox": [97.2, 37.4, 126.1, 53.3], "admin1": ["Inner Mongolia"], "languages": ["mn-Mong", "zh-Hans"], "bilingual": "side", "scripts": ["Mong", "Hans"],
+      "notes": "Traditional Mongolian script compulsory on public and shop signs beside Chinese: vertical columns at the left of horizontal signs or a band above; columns side by side on vertical signs. Vocabulary in Mongolian script not verified here: render the business name pattern only once verified." },
+    { "name": "Yanbian Korean Autonomous Prefecture", "bbox": [127.5, 41.9, 131.3, 44.5], "languages": ["ko", "zh-Hans"], "bilingual": "stacked", "scripts": ["Kore", "Hans"],
+      "notes": "Hangul above or left of Chinese, equal or larger. North-Korean-style spelling (려관, 리발).",
+      "vocab": { "pharmacy": ["약국", "药店"], "restaurant": ["식당", "饭店"], "hotel": ["려관", "宾馆"], "bank": ["은행", "银行"], "hospital": ["병원", "医院"], "school": ["학교", "学校"], "market": ["시장", "市场"] } },
+    { "name": "Guangxi (Zhuang)", "bbox": [104.4, 20.9, 112.1, 26.4], "admin1": ["Guangxi"], "languages": ["zh-Hans", "za"], "bilingual": "stacked",
+      "notes": "Zhuang in Latin script under Chinese on government signs only; karst hills, arcaded qilou streets in older towns." },
+    { "name": "Ningxia and Hui areas", "bbox": [104.3, 35.2, 107.7, 39.4], "admin1": ["Ningxia"], "languages": ["zh-Hans", "ar"], "bilingual": "stacked",
+      "notes": "Green 清真 signs with Arabic حلال and dome motifs, mosques in Chinese or Arab style." },
+    { "name": "Guangdong (Cantonese)", "bbox": [109.6, 20.2, 117.3, 25.5], "admin1": ["Guangdong"], "languages": ["zh-Hans", "en"], "bilingual": "stacked",
+      "notes": "Arcaded qilou shophouse streets in old towns, Cantonese shop words (士多 store, 茶餐厅, 烧腊 roast meat), some traditional characters on old plaques." }
+  ],
+  "bilingual": "stacked",
+  "numerals": "western",
+  "streetSign": {
+    "bg": "#0e4c96", "fg": "#ffffff", "border": "#ffffff", "shape": "rect", "mount": "double-sided on a 3 m post at corners",
+    "pattern": "{name}{suffix} / {pinyin}", "prefixes": [], "suffixes": ["路", "街", "大街", "大道", "巷", "胡同", "弄", "里", "东路", "西路", "南路", "北路"],
+    "notes": "GB 17733: blue for east-west roads, green #00804a for north-south roads, white text; Chinese in top 3/5, Hanyu Pinyin in bottom 2/5; white bottom band with 东 E / 西 W / 南 S / 北 N and arrows in the sign colour.",
+    "houseNumber": { "bg": "#0e4c96", "fg": "#ffffff", "shape": "rect" }
+  },
+  "traffic": {
+    "convention": "china", "stop": "停", "warning": "triangle", "speedUnit": "kmh", "drivingSide": "right",
+    "centreLine": "yellow", "crosswalk": "zebra",
+    "notes": "Stop: red octagon with 停. Warning: yellow triangle, black border. Double yellow solid on main roads; median fences; red countdown displays on signals; text plates 禁止停车, 禁止鸣喇叭."
+  },
+  "shops": {
+    "density": 0.9, "styles": ["full-width backlit fascia", "3D letters on aluminium panel", "red LED scrolling text", "red cloth banner", "village wall-painted ads", "calligraphy plaque"],
+    "blade": 0.1, "neon": 0.03,
+    "colors": ["#c8102e", "#f2c14e", "#ffffff", "#0e4c96", "#00804a", "#000000", "#ff2020"]
+  },
+  "vocab": {
+    "pharmacy": ["大药房", "药店"], "bakery": ["面包", "烘焙"], "butcher": ["鲜肉", "猪肉"], "restaurant": ["饭店", "餐厅", "饭馆"],
+    "cafe": ["咖啡"], "bar": ["酒吧"], "supermarket": ["超市"], "convenience": ["便利店", "小卖部"], "hotel": ["宾馆", "酒店", "旅馆"],
+    "bank": ["银行"], "atm": ["自动取款机", "ATM"], "post": ["中国邮政", "邮局"], "police": ["公安", "派出所", "警察"],
+    "hospital": ["医院"], "school": ["小学", "中学", "学校"], "toilet": ["公厕", "厕所", "卫生间"], "exit": ["出口"], "entrance": ["入口"],
+    "open": ["营业中"], "closed": ["暂停营业", "休息中"], "parking": ["停车场", "P"], "taxi": ["出租车", "出租"], "bus_stop": ["公交站"],
+    "metro": ["地铁"], "station": ["火车站", "站"], "market": ["菜市场", "市场"], "barber": ["理发"], "hairdresser": ["美发", "美容美发"],
+    "clothes": ["服装", "服饰"], "shoes": ["鞋"], "kiosk": ["报刊亭", "小卖部"], "pub": ["酒吧"], "fast_food": ["快餐", "面馆", "包子", "烧烤"],
+    "laundry": ["干洗", "洗衣"], "phone_shop": ["手机"], "car_repair": ["汽修", "汽车维修"], "fuel": ["加油站"], "mosque": ["清真寺"],
+    "church": ["教堂"], "temple": ["寺", "庙"], "town_hall": ["人民政府"], "museum": ["博物馆"], "no_parking": ["禁止停车"],
+    "one_way": ["单行线"], "sale": ["特价", "清仓", "打折"], "for_rent": ["旺铺招租", "出租"],
+    "lottery": ["彩票"], "parcel": ["快递"], "halal": ["清真"]
+  },
+  "translit": { "pharmacy": "dà yàofáng", "restaurant": "fàndiàn", "supermarket": "chāoshì", "toilet": "gōngcè", "stop": "tíng", "exit": "chūkǒu", "entrance": "rùkǒu" },
+  "shopNames": [
+    "兴隆超市", "百姓大药房", "老王面馆", "张记包子铺", "东北饺子馆", "川味小厨", "重庆火锅", "幸福理发店", "时尚美发",
+    "金福珠宝", "鑫鑫五金", "华强手机", "家乐便利店", "红星烟酒", "老李烧烤", "兰州牛肉拉面", "永和干洗", "顺发汽修",
+    "福满楼酒家", "新华书店", "如意宾馆", "好又多水果", "阳光幼儿园", "宏达建材", "平安房产"
+  ],
+  "streetNames": [
+    "中山路", "人民路", "解放路", "建设路", "和平路", "新华路", "胜利路", "文化路", "长江路", "黄河路", "光明街", "友谊路",
+    "朝阳路", "团结路", "东风路", "学府路", "幸福街", "花园路", "迎宾大道", "前进街", "红旗路", "南京路", "北京路", "健康路"
+  ],
+  "brandsGeneric": [
+    "green-cross pharmacy fascia (大药房) in green and white", "red and blue welfare/sports lottery sign", "convenience store in 2-3 bright stripes",
+    "milk-tea shop with a cartoon mascot", "parcel pickup point with courier colours", "fried-chicken and burger shop in red"
+  ],
+  "props": [
+    { "id": "post_box", "desc": "China Post green box on a pedestal, yellow 中国邮政 lettering", "where": "outside post offices, main streets", "per100m": 0.1, "colors": ["#007f3e", "#f5c400"], "size": [0.5, 0.4, 1.2], "priority": 2 },
+    { "id": "bin", "desc": "sorted bins: blue 可回收物, red 有害垃圾, green 厨余垃圾, grey 其他垃圾; street bins two-compartment", "where": "compound entrances, pavements every 50 m", "per100m": 2, "colors": ["#0e63a6", "#e60012", "#3c8c3a", "#5f5f5f"], "size": [0.6, 0.7, 1.05], "priority": 1 },
+    { "id": "shared_bikes", "desc": "clusters of dock-less shared bikes (yellow, light blue, green)", "where": "metro exits, corners, pavement edge", "per100m": 6, "colors": ["#ffd200", "#3fa9f5", "#33b24d"], "size": [0.6, 1.7, 1.1], "priority": 1 },
+    { "id": "parked_motorbikes", "desc": "dense rows of e-bikes and scooters, some with rain covers and quilted handlebar muffs", "where": "shop fronts, compound gates", "per100m": 12, "colors": ["#1a1a1a", "#ffffff", "#2f63b0", "#c8102e"], "size": [0.7, 1.7, 1.1], "priority": 1 },
+    { "id": "lantern_string", "desc": "red round lanterns with yellow tassels, single at doors or strings across streets", "where": "restaurants, gates, old streets, Spring Festival", "per100m": 4, "colors": ["#d0021b", "#f2c14e"], "size": [0.7, 0.7, 0.9], "priority": 1 },
+    { "id": "red_banner", "desc": "red cloth banner with white or yellow characters", "where": "facades, between trees, compound gates", "per100m": 0.5, "colors": ["#d0021b", "#ffffff", "#ffd200"], "size": [8.0, 0.02, 0.8], "priority": 2 },
+    { "id": "couplets", "desc": "red paper couplet strips beside and above house doors, diamond 福 on the door", "where": "house and shop doors, village gates", "per100m": 3, "colors": ["#d0021b", "#111111", "#d4a017"], "size": [0.2, 0.01, 1.2], "priority": 1 },
+    { "id": "aircon_unit", "desc": "outdoor aircon units on every facade", "where": "all buildings", "per100m": 15, "colors": ["#ecebe7"], "size": [0.8, 0.3, 0.6], "priority": 2 },
+    { "id": "window_cage", "desc": "steel security cage over windows and balconies (防盗窗), often with plants and laundry inside", "where": "lower floors of older walk-ups", "per100m": 6, "colors": ["#9aa0a3", "#d8d8d8"], "size": [1.5, 0.4, 1.5], "priority": 2 },
+    { "id": "street_vendor_cart", "desc": "food tricycle cart: jianbing griddle, skewers, roasted sweet potato barrel, fruit", "where": "pavement near schools, metro exits, night markets", "per100m": 0.8, "colors": ["#c0c0c0", "#d0021b", "#ffd200"], "size": [1.6, 0.9, 1.8], "priority": 1 },
+    { "id": "utility_pole", "desc": "concrete pole with cable bundles", "where": "older districts, towns, villages", "per100m": 2.5, "colors": ["#a3a3a0", "#1a1a1a"], "size": [0.3, 0.3, 11.0], "priority": 2 },
+    { "id": "bus_shelter", "desc": "steel shelter with ad lightboxes and route boards", "where": "main roads every 400-600 m", "per100m": 0.2, "colors": ["#9aa0a3", "#0e4c96"], "size": [6.0, 1.8, 2.8], "priority": 2 },
+    { "id": "compound_gate", "desc": "residential compound gate with guard booth, barrier arm and big stone or steel name sign", "where": "street entrances to 小区", "per100m": 0.3, "colors": ["#a3a3a0", "#c8102e", "#d4a017"], "size": [10.0, 3.0, 4.0], "priority": 2 },
+    { "id": "slogan_board", "desc": "propaganda/value-list board in red panels with white or gold characters", "where": "walls of compounds and construction hoardings", "per100m": 0.4, "colors": ["#c8102e", "#ffffff", "#f2c14e"], "size": [3.0, 0.1, 1.5], "priority": 2 },
+    { "id": "plastic_chairs", "desc": "low plastic stools and folding tables, mahjong or chess tables", "where": "pavements outside shops, under trees", "per100m": 2, "colors": ["#d0021b", "#2f63b0", "#ffffff"], "size": [0.4, 0.4, 0.45], "priority": 2 },
+    { "id": "laundry_line", "desc": "laundry on poles pushed out of windows or lines between trees", "where": "older residential streets", "per100m": 4, "colors": ["#ffffff", "#5a7fbf", "#c8102e"], "size": [3.0, 0.1, 1.0], "priority": 2 },
+    { "id": "fire_hydrant", "desc": "red above-ground hydrant", "where": "pavement edge", "per100m": 0.5, "colors": ["#e60012"], "size": [0.4, 0.4, 0.8], "priority": 3 },
+    { "id": "police_box", "desc": "small police kiosk with blue-white-red 警察 / 公安 lightbox and police lights", "where": "busy squares, metro exits", "per100m": 0.05, "colors": ["#1f4ea3", "#ffffff", "#e60012"], "size": [3.0, 3.0, 3.0], "priority": 3 }
+  ],
+  "vehicles": {
+    "taxi": "city-specific: Beijing two-tone with yellow upper half; Shanghai turquoise/light blue and yellow; roof sign 出租 / TAXI with green 空车",
+    "bus": "city liveries, many green/white or blue electric buses, red LED destination",
+    "twoWheelers": 0.5,
+    "iconic": ["electric scooter with rain cover", "cargo tricycle", "enclosed three-wheel mini cab", "shared bike", "delivery rider with insulated box"],
+    "plate": "blue with white text (small cars), green gradient (new-energy), yellow with black (large vehicles), format 京A·12345"
+  },
+  "lively": [
+    { "id": "square_dancing", "desc": "groups of women dancing with a speaker on a plaza in the evening", "where": "plazas, compound squares", "per100m": 0.3 },
+    { "id": "mahjong_table", "desc": "elders playing mahjong or xiangqi on the pavement", "where": "under trees, outside shops", "per100m": 0.8 },
+    { "id": "delivery_riders", "desc": "riders in yellow or blue jackets on e-bikes with boxes", "where": "everywhere", "per100m": 1.5 },
+    { "id": "bird_cage", "desc": "song-bird cages hung from trees", "where": "parks, old streets", "per100m": 0.3 },
+    { "id": "drying_corn", "desc": "strings of corn and peppers drying on walls (north/villages)", "where": "village houses", "per100m": 1 },
+    { "id": "street_dog", "desc": "small pet dogs on leads, few strays", "where": "residential", "per100m": 0.5 }
+  ],
+  "groundFloor": { "shutters": 0.6, "awnings": 0.15, "grilles": 0.3, "notes": "Glass fronts with steel roll-up shutters, PVC strip or quilted door curtains, tiled facades, window cages on lower floors of walk-ups." },
+  "palette": ["#a3a3a0", "#d8cbb0", "#e8e6df", "#8a6a5a", "#c8102e", "#f2c14e", "#0e4c96", "#00804a", "#007f3e", "#c9cfd2"],
+  "flag": ["#ee1c25", "#ffff00"],
+  "sources": [
+    "https://www.sbs.edu.cn/yywz/gfbz/2949.htm",
+    "http://www.yueqing.gov.cn/art/2020/12/1/art_1229145291_1886069.html",
+    "https://en.wikipedia.org/wiki/Road_signs_in_China",
+    "https://en.wikipedia.org/wiki/Stop_sign",
+    "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_China",
+    "https://en.wikipedia.org/wiki/Uyghur_Arabic_alphabet",
+    "https://en.wikipedia.org/wiki/Mongolian_script",
+    "https://en.wikipedia.org/wiki/Yanbian_Korean_Autonomous_Prefecture"
+  ]
+}

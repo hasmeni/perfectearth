@@ -1,0 +1,122 @@
+{
+  "v": 1,
+  "iso2": "AL",
+  "name": "Albania",
+  "languages": [
+    {"code": "sq", "name": "Albanian", "script": "Latn", "dir": "ltr", "role": "primary"},
+    {"code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "secondary"},
+    {"code": "it", "name": "Italian", "script": "Latn", "dir": "ltr", "role": "secondary"},
+    {"code": "el", "name": "Greek", "script": "Grek", "dir": "ltr", "role": "secondary"}
+  ],
+  "regions": [
+    {"name": "Greek-minority south (Dropull, Gjirokastër area)", "bbox": [19.9, 39.6, 20.4, 40.1], "languages": ["sq", "el"], "bilingual": "stacked", "notes": "Albanian / Greek place signs; Greek shop signs in villages"},
+    {"name": "Tirana", "bbox": [19.75, 41.28, 19.88, 41.37], "languages": ["sq", "en"], "bilingual": "none", "notes": "brightly painted blocks (colour facades from the 2000s), Blloku café district, Skanderbeg Square"}
+  ],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": {
+    "shape": "rect",
+    "mount": "wall",
+    "pattern": "{type} {name}",
+    "prefixes": ["Rruga", "Rr.", "Bulevardi", "Blv.", "Sheshi"],
+    "suffixes": [],
+    "notes": "'Rruga e Durrësit', 'Bulevardi Dëshmorët e Kombit', 'Sheshi Skënderbej'; many streets without signs. Colours not verified."
+  },
+  "traffic": {
+    "convention": "vienna",
+    "stop": "STOP",
+    "warning": "triangle",
+    "speedUnit": "kmh",
+    "drivingSide": "right",
+    "centreLine": "white",
+    "crosswalk": "zebra",
+    "notes": "Alfabeto Normale-like font (Italian style). Chaotic city traffic; roundabouts."
+  },
+  "shops": {
+    "density": 0.6,
+    "styles": ["vinyl banner fascia", "lightbox", "painted fascia"],
+    "blade": 0.1,
+    "neon": 0.03,
+    "colors": ["#e41e20", "#000000", "#ffffff", "#2e8b57", "#ffd200"],
+    "notes": "Car washes ('Lavazh') on every road, 'Gomisteri' tyre shops, byrek bakeries, Italian-named cafés and Italian-language signs; red-black flags."
+  },
+  "vocab": {
+    "pharmacy": ["Farmaci", "Farmacia"],
+    "bakery": ["Furrë buke", "Furra", "Byrektore"],
+    "butcher": ["Mishtore", "Kasap"],
+    "restaurant": ["Restorant", "Taverna", "Zgara"],
+    "cafe": ["Kafe", "Bar Kafe"],
+    "bar": ["Bar"],
+    "supermarket": ["Supermarket", "Market"],
+    "convenience": ["Market", "Dyqan ushqimor"],
+    "hotel": ["Hotel", "Bujtinë"],
+    "bank": ["Bankë", "Banka"],
+    "atm": ["Bankomat", "ATM"],
+    "post": ["Posta Shqiptare", "Posta"],
+    "police": ["Policia"],
+    "hospital": ["Spitali", "Qendra shëndetësore"],
+    "school": ["Shkolla"],
+    "toilet": ["WC", "Tualet"],
+    "exit": ["Dalje"],
+    "entrance": ["Hyrje"],
+    "open": ["Hapur"],
+    "closed": ["Mbyllur"],
+    "parking": ["Parking"],
+    "taxi": ["Taxi"],
+    "bus_stop": ["Stacion"],
+    "market": ["Tregu"],
+    "barber": ["Berber", "Parukeri"],
+    "hairdresser": ["Parukeri", "Sallon bukurie"],
+    "clothes": ["Veshje", "Rroba"],
+    "shoes": ["Këpucë"],
+    "fast_food": ["Byrek", "Sufllaqe", "Fast food"],
+    "car_repair": ["Gomisteri", "Autoservis", "Lavazh"],
+    "fuel": ["Karburant"],
+    "mosque": ["Xhami"],
+    "church": ["Kishë", "Kisha"],
+    "town_hall": ["Bashkia"],
+    "museum": ["Muzeu"],
+    "sale": ["Ulje", "Zbritje"],
+    "for_rent": ["Jepet me qira"],
+    "car_wash": ["Lavazh"]
+  },
+  "shopNames": ["Lavazh", "Gomisteri", "Byrektore", "Furra e Bukës", "Sufllaqe", "Market Ana", "Farmaci", "Bar Kafe Roma", "Restorant Zgara", "Parukeri", "Berber", "Taverna", "Pastiçeri"],
+  "streetNames": ["Rruga e Durrësit", "Rruga e Kavajës", "Bulevardi Dëshmorët e Kombit", "Bulevardi Zogu I", "Rruga Myslym Shyri", "Rruga Ismail Qemali", "Rruga e Elbasanit", "Sheshi Skënderbej", "Rruga Sami Frashëri", "Rruga Pjetër Bogdani"],
+  "brandsGeneric": ["red flag with black double eagle", "'Lavazh' hand-painted car-wash boards", "Mercedes-Benz badges everywhere"],
+  "props": [
+    {"id": "bunker", "desc": "concrete mushroom bunker (2-3 m dome with a slit), single or in groups", "where": "fields, beaches, town edges, hills", "per100m": 0.05, "colors": ["#9a968c"], "size": [3, 3, 1.6], "priority": 2},
+    {"id": "flag_pole", "desc": "red-black Albanian flags", "where": "buildings, balconies, cars", "per100m": 0.3, "colors": ["#e41e20", "#000000"], "size": [0.1, 0.1, 6], "priority": 2},
+    {"id": "ac_unit", "desc": "split AC boxes on every flat, dripping onto the pavement", "where": "apartment facades", "per100m": 4, "colors": ["#f0f0f0"], "size": [0.8, 0.3, 0.55], "priority": 2},
+    {"id": "satellite_dish", "desc": "dishes on balconies and roofs", "where": "apartment blocks, houses", "per100m": 2, "colors": ["#e6e6e6"], "size": [0.7, 0.3, 0.7], "priority": 3},
+    {"id": "utility_pole", "desc": "concrete pole with wires and a street lamp arm", "where": "residential streets", "per100m": 2, "colors": ["#b8b4aa"], "size": [0.3, 0.3, 9], "priority": 2},
+    {"id": "dumpster", "desc": "large wheeled steel or plastic communal bins (1.1 m3) at the kerb", "where": "residential streets", "per100m": 0.4, "colors": ["#2f6b3a", "#8a8a8a"], "size": [1.4, 1.0, 1.3], "priority": 2},
+    {"id": "kiosk", "desc": "small steel-and-glass kiosk wrapped in magazine covers, cigarettes and lottery posters", "where": "corners, stops, squares", "per100m": 0.2, "colors": ["#d9d9d9", "#1f4e9c", "#c8102e"], "size": [2.0, 1.5, 2.5], "priority": 2},
+    {"id": "water_tank", "desc": "black plastic water tanks on roofs", "where": "roofs", "per100m": 0.5, "colors": ["#222222"], "size": [1.2, 1.2, 1.5], "priority": 3},
+    {"id": "solar_heater", "desc": "solar water heaters", "where": "roofs", "per100m": 0.5, "colors": ["#2b3a55", "#f4f4f4"], "size": [2, 1.2, 1.4], "priority": 3}
+  ],
+  "vehicles": {
+    "taxi": "mixed, often Mercedes with roof TAXI",
+    "bus": "furgon minibuses (Mercedes Sprinter / Ford Transit) between towns, city buses",
+    "twoWheelers": 0.05,
+    "iconic": ["Mercedes-Benz W124 and E-class (very many)", "furgon minibus", "donkeys and carts in villages"],
+    "plate": "white, black 'AA 123 AB', the national eagle above 'AL' on the left"
+  },
+  "lively": [
+    {"id": "cafe_tables", "desc": "café-bar terraces with plastic or rattan chairs and parasols, full all day", "where": "main streets, squares", "per100m": 3},
+    {"id": "posters", "desc": "black-bordered obituary notices with photo and cross or crescent on trees, poles, gates and church doors; election and concert posters", "where": "poles, trees, gates", "per100m": 2},
+    {"id": "street_animals", "desc": "stray dogs and cats", "where": "everywhere", "per100m": 1},
+    {"id": "glazed_balconies", "desc": "closed-in balconies and patchy insulated facade squares on socialist blocks", "where": "apartment blocks", "per100m": 3},
+    {"id": "laundry_line", "desc": "laundry on balcony racks and lines", "where": "apartment blocks, old quarters", "per100m": 2},
+    {"id": "plastic_chairs", "desc": "plastic chairs at roadside cafés", "where": "everywhere", "per100m": 2},
+    {"id": "shop_display", "desc": "fruit and vegetables at roadside stands", "where": "roads", "per100m": 1}
+  ],
+  "groundFloor": {
+    "shutters": 0.4,
+    "awnings": 0.3,
+    "grilles": 0.1,
+    "notes": "Tirana painted blocks; unfinished concrete frames with rebar; Ottoman stone towns (Gjirokastër, Berat) with slate roofs and white facades."
+  },
+  "palette": ["#e8e1cf", "#c9c3b5", "#f2a65a", "#7fb069", "#b5402a", "#e41e20"],
+  "flag": ["#e41e20", "#000000"],
+  "sources": ["https://en.wikipedia.org/wiki/Bunkers_in_Albania", "https://geometas.com/metas/categories/street_name/", "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Albania", "https://en.wikipedia.org/wiki/Greeks_in_Albania", "https://en.wikipedia.org/wiki/Post_box", "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Europe", "https://en.wikipedia.org/wiki/Comparison_of_European_road_signs"]
+}

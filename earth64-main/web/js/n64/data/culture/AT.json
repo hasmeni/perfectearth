@@ -1,0 +1,122 @@
+{
+  "v": 1, "iso2": "AT", "name": "Austria",
+  "languages": [
+    { "code": "de", "name": "German", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "tourist" },
+    { "code": "sl", "name": "Slovene", "script": "Latn", "dir": "ltr", "role": "co-official" },
+    { "code": "hr", "name": "Burgenland Croatian", "script": "Latn", "dir": "ltr", "role": "co-official" },
+    { "code": "hu", "name": "Hungarian", "script": "Latn", "dir": "ltr", "role": "co-official" },
+    { "code": "tr", "name": "Turkish", "script": "Latn", "dir": "ltr", "role": "secondary" }
+  ],
+  "regions": [
+    { "name": "Vienna", "bbox": [16.18, 48.12, 16.58, 48.33], "admin1": ["Wien"], "languages": ["de"], "bilingual": "none",
+      "streetSign": { "bg": "#1d3f8a", "fg": "#ffffff", "border": "#ffffff", "pattern": "{district}., {name}" },
+      "notes": "Street plates white on blue, district number first ('1., Stephansplatz'). Combined house-number plate steel blue RAL 5011 330x230 mm: district + street small on top, big number below. Red-white trams, U-Bahn white U on blue, Würstelstand, Trafik, Schanigarten, Fiaker" },
+    { "name": "Graz", "bbox": [15.35, 47.0, 15.55, 47.13], "languages": ["de"], "bilingual": "none",
+      "streetSign": { "bg": "#1f6b3a", "fg": "#ffffff" },
+      "notes": "white on green with district name and Roman numeral on top; old town (World Heritage) white plates with wine-red letters" },
+    { "name": "Innsbruck", "bbox": [11.3, 47.22, 11.45, 47.3], "languages": ["de"], "bilingual": "none",
+      "streetSign": { "bg": "#7a1f2b", "fg": "#ffffff" },
+      "notes": "since 2008 white letters on wine red with a namesake note; older pale-yellow plates with black Fraktur and a thin red edge" },
+    { "name": "Linz", "bbox": [14.22, 48.23, 14.37, 48.38], "languages": ["de"], "bilingual": "none",
+      "streetSign": { "bg": "#ffffff", "fg": "#000000" },
+      "notes": "white with black letters, orange stripes top and bottom, city arms on the left" },
+    { "name": "South Carinthia (Slovene)", "bbox": [13.7, 46.45, 14.95, 46.75], "admin1": ["Kärnten"], "languages": ["de", "sl"], "bilingual": "stacked",
+      "notes": "place-name signs only, 164 places in 24 municipalities (2011): German on top, Slovene below, same sign: Bleiburg / Pliberk, Aich / Dob, Ebersdorf / Drveša vas, Loibach / Libuče, Feistritz ob Bleiburg / Bistrica nad Pliberkom. Street signs German" },
+    { "name": "Burgenland (Croatian villages)", "bbox": [16.0, 46.83, 17.17, 48.12], "admin1": ["Burgenland"], "languages": ["de", "hr"], "bilingual": "stacked",
+      "notes": "since 2000, 47 places: German on top, Croatian below: Schachendorf / Čajta, Schandorf / Čemba, Althodis / Stari Hodas, Spitzzicken / Hrvatski Cikljin. Only in listed villages, not the whole bbox" },
+    { "name": "Oberwart / Felsőőr area (Hungarian)", "bbox": [16.1, 47.22, 16.35, 47.35], "languages": ["de", "hu"], "bilingual": "stacked",
+      "notes": "Oberwart / Felsőőr, Unterwart / Alsóőr, Siget in der Wart; also Oberpullendorf" },
+    { "name": "Tyrol, Salzburg, Vorarlberg Alps", "bbox": [9.53, 46.77, 13.9, 47.75], "languages": ["de", "en"], "bilingual": "none",
+      "notes": "Alpine village style (see regions/alpine.md): chalets with wooden balconies, Lüftlmalerei, Marterl, Maibaum, ski areas, red-white-red trail markers" }
+  ],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": {
+    "bg": "#ffffff", "fg": "#000000", "border": "#000000", "shape": "rect", "mount": "wall",
+    "pattern": "{name}", "prefixes": [],
+    "suffixes": ["straße", "gasse", "weg", "platz", "allee", "ring", "gürtel", "lände", "zeile", "steig", "promenade", "markt"],
+    "font": "varies by city; Vienna Antiqua-style white on blue; road signs Tern",
+    "notes": "Design is set by each state, so cities differ (see regions). Default: white plate with black letters on house corners at first-floor height, or on a pole. 'Straße' after adjectives/places is a separate word: 'Wiener Straße', 'Linzer Straße'. Gasse is very common.",
+    "houseNumber": { "bg": "#1d2b3e", "fg": "#ffffff", "shape": "rect", "notes": "Vienna 'Wiener Norm': steel blue RAL 5011, 330 x 230 mm, white inner frame, district and street on top, 110 mm number; other towns blue or white enamel plates" }
+  },
+  "traffic": {
+    "convention": "vienna", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh",
+    "drivingSide": "right", "centreLine": "white", "crosswalk": "zebra",
+    "font": "Tern (since 2013)",
+    "notes": "Ortstafel white with black border and black name, Ortsende with a red diagonal bar. Bus/tram stop: yellow disc with green border and green H (RAL 1023/6024), 250 mm, yellow name arm. Yellow dashed kerb line = no parking, yellow solid = no stopping. Pictograms with realistic human figures; dead end = white inverted T without red bar. Green light flashes before amber."
+  },
+  "shops": {
+    "density": 0.55,
+    "styles": ["individual letters on fascia", "lightbox", "painted fascia", "projecting nose sign", "wrought-iron guild sign (old towns)", "stainless-steel kiosk roof sign"],
+    "blade": 0.3, "neon": 0.03,
+    "colors": ["#ffffff", "#c8102e", "#1d3f8a", "#ffcc00", "#2b2b2b", "#1f6b3a"],
+    "notes": "Pharmacy: red A made of a snake and a cup on a column (Austrian logo since 1951); green cross only extra in tourist areas. Trafik (tobacco, papers, tickets, vignettes, lottery). Würstelstand stainless-steel kiosks. Heuriger: pine bundle over the door when open. Wrought-iron guild signs dense in Salzburg Getreidegasse and Tyrolean old towns."
+  },
+  "vocab": {
+    "pharmacy": ["Apotheke"], "bakery": ["Bäckerei", "Bäcker"], "butcher": ["Fleischhauerei", "Fleischerei", "Metzgerei"],
+    "restaurant": ["Restaurant", "Gasthaus", "Gasthof", "Wirtshaus"], "cafe": ["Café", "Kaffeehaus", "Konditorei"], "bar": ["Bar", "Beisl"],
+    "supermarket": ["Supermarkt"], "convenience": ["Trafik", "Greißler"], "hotel": ["Hotel", "Pension", "Gasthof"],
+    "bank": ["Bank", "Sparkasse", "Raiffeisenbank"], "atm": ["Bankomat"], "post": ["Post"], "police": ["Polizei", "Polizeiinspektion"],
+    "hospital": ["Krankenhaus", "Spital", "Klinikum"], "school": ["Volksschule", "Mittelschule", "Gymnasium"], "toilet": ["WC", "Toiletten"],
+    "exit": ["Ausgang"], "entrance": ["Eingang"], "open": ["Geöffnet"], "closed": ["Geschlossen"],
+    "parking": ["Parkplatz", "Parkgarage", "Kurzparkzone"], "taxi": ["Taxi"], "bus_stop": ["Haltestelle"], "metro": ["U-Bahn", "S-Bahn"],
+    "station": ["Hauptbahnhof", "Bahnhof"], "market": ["Markt", "Bauernmarkt"], "barber": ["Herrenfriseur", "Barbershop"],
+    "hairdresser": ["Friseur", "Frisör"], "clothes": ["Mode", "Trachten"], "shoes": ["Schuhe"], "kiosk": ["Trafik", "Kiosk", "Würstelstand"],
+    "pub": ["Beisl", "Heuriger", "Bierstube"], "fast_food": ["Würstelstand", "Imbiss", "Kebap"], "laundry": ["Putzerei", "Waschsalon"],
+    "phone_shop": ["Handyshop"], "car_repair": ["Kfz-Werkstätte", "Autowerkstatt"], "fuel": ["Tankstelle"],
+    "mosque": ["Moschee"], "church": ["Kirche", "Pfarrkirche"], "temple": ["Tempel"], "town_hall": ["Rathaus", "Gemeindeamt"], "museum": ["Museum"],
+    "no_parking": ["Parken verboten", "Halteverbot"], "one_way": ["Einbahn"], "sale": ["Abverkauf", "Aktion", "Sale"],
+    "for_rent": ["Zu vermieten"]
+  },
+  "shopNames": ["Bäckerei Huber", "Fleischhauerei Gruber", "Apotheke zum Heiligen Geist", "Stadt-Apotheke", "Café Central", "Kaffeehaus Sperl", "Konditorei Wallner", "Gasthaus zur Post", "Gasthof Goldener Hirsch", "Gasthof Krone", "Beisl am Eck", "Heuriger Hofer", "Trafik Moser", "Würstelstand am Markt", "Friseur Pichler", "Blumen Steiner", "Schuhhaus Leitner", "Optik Wimmer", "Trachten Mayr", "Eissalon Tichy", "Pizzeria Da Mario", "Kebap Haus", "Sportgeschäft Hofer", "Elektro Bauer", "Buchhandlung am Hauptplatz"],
+  "streetNames": ["Hauptstraße", "Hauptplatz", "Kirchengasse", "Schulgasse", "Bahnhofstraße", "Wiener Straße", "Linzer Straße", "Grazer Straße", "Dorfstraße", "Bergstraße", "Lindengasse", "Mühlgasse", "Feldgasse", "Gartengasse", "Mozartgasse", "Rathausplatz", "Marktplatz", "Kirchplatz", "Waldweg", "Wiesenweg", "Brunnengasse", "Neubaugasse", "Kaiserstraße", "Schlossweg", "Am Anger"],
+  "brandsGeneric": ["red snake-and-cup A pharmacy sign", "yellow post box with black horn", "green H on yellow disc (stop)", "white U on blue square (Vienna U-Bahn)", "Tabak Trafik sign", "stainless-steel Würstelstand", "red-white-red flag", "pine bundle over a Heuriger door"],
+  "props": [
+    { "id": "post_box", "desc": "yellow post box with the black post horn, on walls and grey posts", "where": "corners, post offices, village squares", "per100m": 0.3, "colors": ["#ffcc00", "#000000"], "size": [0.4, 0.3, 0.5], "priority": 1 },
+    { "id": "bus_stop_pole", "desc": "grey pole with a yellow disc, green border and green H, plus a yellow arm with the stop name in black", "where": "every 300-500 m on bus and tram routes", "per100m": 0.2, "colors": ["#f7b500", "#008351", "#9a9a9a"], "size": [0.75, 0.1, 2.6], "priority": 1 },
+    { "id": "pharmacy_sign", "desc": "projecting sign with the red A formed by a snake and a cup on a column, word Apotheke", "where": "pharmacies, one per few blocks", "per100m": 0.1, "colors": ["#c8102e", "#ffffff"], "size": [0.6, 0.1, 0.6], "priority": 1 },
+    { "id": "kiosk", "desc": "Würstelstand: stainless-steel sausage kiosk with a counter, stools and a big roof sign; or a Trafik kiosk", "where": "Vienna corners, squares, near stations", "per100m": 0.15, "colors": ["#c0c4c8", "#c8102e"], "size": [4, 2.5, 3], "priority": 2 },
+    { "id": "advertising_column", "desc": "Litfaßsäule poster column with a domed cap", "where": "Vienna squares and wide pavements", "per100m": 0.1, "colors": ["#2f4f3a", "#d9d9d9"], "size": [1.3, 1.3, 3.3], "priority": 2 },
+    { "id": "tram_pole", "desc": "tram catenary masts, Vienna/Graz/Linz/Innsbruck; Vienna also hangs street lamps on wires across the street", "where": "tram streets", "per100m": 3, "colors": ["#5e6266"], "size": [0.3, 0.3, 8], "priority": 2 },
+    { "id": "bin", "desc": "orange-red hanging bin on a lamp post (Vienna, observed); grey or green elsewhere", "where": "lamp posts, stops", "per100m": 1.5, "colors": ["#e8541c", "#6d6d6d"], "size": [0.4, 0.35, 0.8], "priority": 2 },
+    { "id": "shrine", "desc": "Marterl: wooden crucifix under a little gabled roof, or a painted Bildstock pillar with a niche", "where": "villages, field edges, crossroads, passes", "per100m": 0.05, "colors": ["#6b4a2b", "#e8e0cc"], "size": [0.8, 0.4, 2.8], "priority": 2 },
+    { "id": "fountain", "desc": "village trough fountain with a wooden or stone column and running spout", "where": "village squares, in front of the church", "per100m": 0.05, "colors": ["#8a8a84", "#6b4428"], "size": [3, 0.8, 1.8], "priority": 2 },
+    { "id": "flag_pole", "desc": "Maibaum: stripped spruce 20-30 m with a green wreath and craft emblems", "where": "village squares", "per100m": 0.02, "colors": ["#e8d8b0", "#2f5a3a"], "size": [0.4, 0.4, 25], "priority": 3 },
+    { "id": "bike_rack", "desc": "galvanised hoops", "where": "shops, stations, Vienna and Graz", "per100m": 0.8, "colors": ["#a0a0a0"], "size": [0.8, 0.05, 0.8], "priority": 3 },
+    { "id": "street_lamp", "desc": "grey poles in new streets; black wall-bracket lanterns in old towns; in Vienna lamps hung on wires (catenary) across the streets of the centre", "where": "both sides every 25-35 m", "per100m": 3, "colors": ["#5e6266", "#1e1e1e"], "size": [0.3, 0.3, 7], "priority": 2 },
+    { "id": "hiking_signpost", "desc": "yellow pointed blades with black text and a red-white-red stripe, times in hours", "where": "village edges, path junctions in the Alps", "per100m": 0.05, "colors": ["#f5c400", "#c8102e", "#ffffff"], "size": [0.6, 0.1, 2.5], "priority": 2 },
+    { "id": "trail_marker", "desc": "red-white-red paint stripes with trail number on rocks and posts", "where": "mountain paths", "per100m": 2, "colors": ["#c8102e", "#ffffff"], "size": [0.15, 0.01, 0.1], "priority": 3 }
+  ],
+  "vehicles": {
+    "taxi": "no fixed colour, mostly black, dark grey or white with a yellow 'TAXI' roof sign; plates code TX",
+    "bus": "Vienna red buses and red-white trams; ÖBB-Postbus coaches in the countryside",
+    "twoWheelers": 0.08,
+    "iconic": ["Vienna red-white tram (Bim)", "Fiaker horse cabs", "U-Bahn", "ÖBB red trains", "tractors and small Alpine transporters in villages"],
+    "plate": "white with black characters and red-white-red bands along top and bottom, EU band 'A', state arms between district code and number: 'W ∇ 12345 A'"
+  },
+  "lively": [
+    { "id": "cafe_tables", "desc": "Schanigarten: café tables on pavements and in parking lanes, April to October", "where": "squares, old towns, Vienna streets", "per100m": 2 },
+    { "id": "flower_boxes", "desc": "red geraniums in window boxes and on wooden balconies", "where": "villages, small towns, Tyrol, Salzburg", "per100m": 4 },
+    { "id": "parked_bikes", "desc": "city bikes on racks and railings", "where": "Vienna, Graz, Salzburg", "per100m": 2 },
+    { "id": "potted_plants", "desc": "tubs by Gasthaus doors and at the village fountain", "where": "villages", "per100m": 1 },
+    { "id": "graffiti", "desc": "tags on ground floors and rail walls in Vienna", "where": "Vienna outer districts, Donaukanal", "per100m": 1 }
+  ],
+  "groundFloor": { "shutters": 0.25, "awnings": 0.2, "grilles": 0.02, "notes": "Vienna Gründerzeit blocks with stucco, arched house doors to courtyards, shop portal frames. Small towns pastel plaster with painted window surrounds, arcades in Tyrol/Salzburg. Wooden shutters, red-white chevrons in Tyrol." },
+  "palette": ["#efe6d2", "#f2c14e", "#c9c4b8", "#1d3f8a", "#1d2b3e", "#a8452e", "#6b4428", "#c8102e"],
+  "flag": ["#c8102e", "#ffffff", "#c8102e"],
+  "sources": [
+    "https://de.wikipedia.org/wiki/Stra%C3%9Fennamensschild",
+    "https://www.geschichtewiki.wien.gv.at/H%C3%A4usernummerierung",
+    "https://en.wikipedia.org/wiki/Road_signs_in_Austria",
+    "https://de.wikipedia.org/wiki/Ortstafelstreit",
+    "https://www.parlament.gv.at/aktuelles/pk/jahr_2011/pk0693",
+    "http://members.chello.at/heinz.pohl/Ortsverzeichnis_164.pdf",
+    "https://www.derstandard.at/story/442799/zweisprachige-ortstafeln-im-burgenland-nema-problema",
+    "https://www.noe.gv.at/noe/P93996_NOELRU7_Bushaltestellen_Broschuere_mit_Beiblatt_15102.pdf",
+    "http://www.österreichische-spezialitäten.at/2/_Apotheke_8927,de",
+    "https://de.wikipedia.org/wiki/Tabaktrafik",
+    "https://de.wikipedia.org/wiki/W%C3%BCrstelstand",
+    "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Austria"
+  ]
+}

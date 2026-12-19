@@ -1,0 +1,118 @@
+{
+  "v": 1,
+  "iso2": "EE",
+  "name": "Estonia",
+  "languages": [
+    {"code": "et", "name": "Estonian", "script": "Latn", "dir": "ltr", "role": "primary"},
+    {"code": "ru", "name": "Russian", "script": "Cyrl", "dir": "ltr", "role": "secondary"},
+    {"code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "tourist"}
+  ],
+  "regions": [
+    {"name": "Narva and Ida-Virumaa", "bbox": [26.9, 59.0, 28.2, 59.5], "languages": ["et", "ru"], "bilingual": "none", "notes": "about 90 % Russian speakers in Narva: Russian on private signs, Soviet blocks; official signs Estonian"},
+    {"name": "Tallinn", "bbox": [24.55, 59.35, 24.95, 59.5], "languages": ["et", "en", "ru"], "bilingual": "none", "notes": "address signs coloured by district (city regulation); medieval old town; Lasnamäe Russian-speaking estate"}
+  ],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": {
+    "shape": "rect",
+    "mount": "wall",
+    "pattern": "{name} {type}",
+    "prefixes": [],
+    "suffixes": ["tänav", "tn", "maantee", "mnt", "puiestee", "pst", "tee", "väljak", "plats", "põik"],
+    "notes": "'Harju tänav', 'Pärnu maantee', 'Vabaduse väljak'. Tallinn: sign colour differs by district per city regulation (sizes, typeface fixed); exact colours not verified."
+  },
+  "traffic": {
+    "convention": "vienna",
+    "stop": "STOP",
+    "warning": "triangle",
+    "speedUnit": "kmh",
+    "drivingSide": "right",
+    "centreLine": "white",
+    "crosswalk": "zebra",
+    "notes": "Arial Narrow Bold road-sign lettering."
+  },
+  "shops": {
+    "density": 0.4,
+    "styles": ["individual letters", "lightbox"],
+    "blade": 0.1,
+    "neon": 0.02,
+    "colors": ["#0072ce", "#000000", "#ffffff"]
+  },
+  "vocab": {
+    "pharmacy": ["Apteek"],
+    "bakery": ["Pagariäri", "Kondiitriäri"],
+    "butcher": ["Lihapood"],
+    "restaurant": ["Restoran", "Söökla"],
+    "cafe": ["Kohvik"],
+    "bar": ["Baar"],
+    "supermarket": ["Supermarket", "Kaubanduskeskus"],
+    "convenience": ["Pood", "Toidupood"],
+    "hotel": ["Hotell", "Külalistemaja"],
+    "bank": ["Pank"],
+    "atm": ["Pangaautomaat", "Sularahaautomaat"],
+    "post": ["Post", "Postkontor"],
+    "police": ["Politsei"],
+    "hospital": ["Haigla"],
+    "school": ["Kool", "Gümnaasium"],
+    "toilet": ["WC", "Tualett"],
+    "exit": ["Väljapääs", "Väljumine"],
+    "entrance": ["Sissepääs"],
+    "open": ["Avatud"],
+    "closed": ["Suletud"],
+    "parking": ["Parkla"],
+    "taxi": ["Takso"],
+    "bus_stop": ["Peatus"],
+    "station": ["Jaam", "Bussijaam"],
+    "market": ["Turg"],
+    "barber": ["Barber", "Juuksur"],
+    "hairdresser": ["Juuksur", "Ilusalong"],
+    "clothes": ["Rõivad", "Kasutatud riided"],
+    "shoes": ["Jalatsid"],
+    "kiosk": ["Kiosk"],
+    "pub": ["Pubi", "Kõrts"],
+    "fast_food": ["Kiirtoit", "Kebab"],
+    "laundry": ["Pesumaja", "Keemiline puhastus"],
+    "car_repair": ["Autoremont", "Rehvitöökoda"],
+    "fuel": ["Tankla"],
+    "church": ["Kirik"],
+    "town_hall": ["Raekoda", "Linnavalitsus"],
+    "museum": ["Muuseum"],
+    "sale": ["Allahindlus", "Soodus"],
+    "for_rent": ["Üürile anda"]
+  },
+  "shopNames": ["Toidupood", "Apteek", "Pagariäri", "Kohvik", "Kõrts", "Söökla", "Pubi", "Juuksur", "Kasutatud riided", "Rehvitöökoda", "Lillepood", "Продукты"],
+  "streetNames": ["Harju tänav", "Pärnu maantee", "Narva maantee", "Tartu maantee", "Pikk tänav", "Lai tänav", "Kooli tänav", "Aia tänav", "Pargi tänav", "Vabaduse väljak", "Mere puiestee", "Pae tänav"],
+  "brandsGeneric": ["green cross 'Apteek'", "blue-black-white flags", "orange parcel-terminal lockers"],
+  "props": [
+    {"id": "post_box", "desc": "orange letter box", "where": "post offices, corners, estate shops", "per100m": 0.05, "colors": ["#f39200", "#1f4e9c"], "size": [0.4, 0.3, 0.55], "priority": 2},
+    {"id": "recycling_container", "desc": "row of coloured recycling containers: glass green, paper blue, plastic yellow", "where": "estate roads, car-park edges, small squares", "per100m": 0.15, "colors": ["#2f7d32", "#1f4e9c", "#f2c200"], "size": [1.5, 1.5, 1.7], "priority": 2},
+    {"id": "street_lamp", "desc": "grey steel lamp posts 8-10 m; ornate cast-iron lanterns in old towns", "where": "streets every 30 m", "per100m": 3, "colors": ["#6d6d6d", "#1e1e1e"], "size": [0.3, 0.3, 8], "priority": 1},
+    {"id": "bench", "desc": "wooden slat bench on steel or concrete legs", "where": "estates, parks, squares", "per100m": 0.6, "colors": ["#7a5230", "#3c3c3c"], "size": [1.8, 0.6, 0.8], "priority": 3},
+    {"id": "kiosk", "desc": "small kiosks and pavilions near stops", "where": "stops, markets", "per100m": 0.1, "colors": ["#d9d9d9"], "size": [2, 1.5, 2.5], "priority": 3},
+    {"id": "playground", "desc": "playground in Soviet microdistrict courtyards", "where": "housing estates", "per100m": 0.1, "colors": ["#d62828", "#f2c200", "#1f6fb2"], "size": [10, 10, 2.5], "priority": 3},
+    {"id": "tram_pole", "desc": "tram/trolleybus catenary poles", "where": "capitals", "per100m": 2, "colors": ["#8a8a8a"], "size": [0.3, 0.3, 9], "priority": 2}
+  ],
+  "vehicles": {
+    "taxi": "mixed, roof TAXI/TAKSO",
+    "bus": "Tallinn buses, trams and trolleybuses",
+    "twoWheelers": 0.05,
+    "iconic": ["Tallinn tram", "used German cars", "delivery robots (Tallinn)"],
+    "plate": "EU 'EST' plate, '123 ABC'"
+  },
+  "lively": [
+    {"id": "parked_bikes", "desc": "bikes on railings and racks", "where": "city centres, estates", "per100m": 2},
+    {"id": "glazed_balconies", "desc": "balconies of panel blocks, some glazed, with satellite dishes and plants", "where": "housing estates", "per100m": 3},
+    {"id": "garages_row", "desc": "rows of lock-up garages behind the blocks", "where": "housing estates", "per100m": 0.3},
+    {"id": "graffiti", "desc": "tags on ground floors and garages", "where": "cities", "per100m": 2},
+    {"id": "benches_babushka", "desc": "benches by block entrances", "where": "Lasnamäe, Narva", "per100m": 1}
+  ],
+  "groundFloor": {
+    "shutters": 0.05,
+    "awnings": 0.1,
+    "grilles": 0.03,
+    "notes": "Medieval Tallinn old town in pastel; wooden 'Tallinn houses' (stone ground floor, timber upper); Soviet panel estates."
+  },
+  "palette": ["#efe6cf", "#c9c3b5", "#a39886", "#0072ce", "#6b8f71", "#ffffff"],
+  "flag": ["#0072ce", "#000000", "#ffffff"],
+  "sources": ["https://signaal.ee/en/products-and-services/street-signs-and-house-numbers/", "https://en.wikipedia.org/wiki/List_of_streets_in_Tallinn", "https://en.wikipedia.org/wiki/Narva", "https://en.wikipedia.org/wiki/Post_box", "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Europe", "https://en.wikipedia.org/wiki/Comparison_of_European_road_signs"]
+}

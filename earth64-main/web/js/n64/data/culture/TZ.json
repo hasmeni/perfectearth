@@ -1,0 +1,46 @@
+{
+  "v": 1, "iso2": "TZ", "name": "Tanzania",
+  "languages": [
+    { "code": "sw", "name": "Swahili", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "co-official" }
+  ],
+  "scripts": ["Latn"],
+  "regions": [
+    { "name": "Zanzibar Stone Town", "bbox": [39.18, -6.17, 39.20, -6.155], "languages": ["sw", "en", "ar"], "bilingual": "side", "scripts": ["Latn", "Arab"], "notes": "alleys, carved doors with brass studs, baraza benches, balconies" },
+    { "name": "Northern safari circuit (Arusha, Moshi)", "admin1": ["Arusha", "Kilimanjaro", "Manyara"], "languages": ["sw", "en"], "bilingual": "side", "notes": "Maasai, safari vehicles, tourist English" }
+  ],
+  "bilingual": "side",
+  "numerals": "western",
+  "fontFeel": { "Latn": "hand-painted bold block letters on painted boards; DIN on SADC road signs" },
+  "streetSign": { "bg": "#ffffff", "fg": "#111111", "border": "#111111", "shape": "rect", "mount": "post at corners",
+    "pattern": "{prefix} {name}", "prefixes": ["Mtaa wa", "Barabara ya"], "suffixes": ["Street", "Road", "Avenue"], "notes": "colours not verified; new national address signs since 2021" },
+  "traffic": { "convention": "sadc", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh", "drivingSide": "left", "centreLine": "white", "crosswalk": "zebra", "notes": "speed humps (matuta) and rumble strips before villages; 'Punguza mwendo'" },
+  "shops": { "density": 0.75, "styles": ["hand-painted signboard", "brand-colour painted wall", "steel doors painted"], "blade": 0.1, "neon": 0.01, "colors": ["#1eb53a", "#fcd116", "#00a3dd", "#e30613", "#ffffff"] },
+  "vocab": {
+    "pharmacy": ["Duka la Dawa", "Pharmacy"], "bakery": ["Bakery", "Mikate"], "butcher": ["Bucha", "Butchery"], "restaurant": ["Hoteli", "Mgahawa", "Restaurant"], "cafe": ["Cafe"], "bar": ["Bar", "Grocery"],
+    "supermarket": ["Supermarket"], "convenience": ["Duka", "Kibanda"], "hotel": ["Nyumba ya Kulala Wageni", "Guest House", "Hotel"], "bank": ["Benki", "Bank"], "post": ["Posta"], "police": ["Polisi", "Kituo cha Polisi"],
+    "hospital": ["Hospitali", "Zahanati", "Kituo cha Afya"], "school": ["Shule ya Msingi", "Shule ya Sekondari"], "toilet": ["Choo", "Vyoo"], "exit": ["Njia ya Kutokea", "Exit"], "entrance": ["Njia ya Kuingia", "Entrance"],
+    "open": ["Wazi"], "closed": ["Imefungwa"], "parking": ["Maegesho", "Parking"], "taxi": ["Teksi"], "bus_stop": ["Kituo cha Daladala", "Kituo cha Basi"], "market": ["Soko"], "barber": ["Kinyozi"], "hairdresser": ["Saluni"],
+    "clothes": ["Duka la Nguo", "Mitumba"], "shoes": ["Viatu"], "phone_shop": ["Simu"], "car_repair": ["Gereji", "Fundi"], "fuel": ["Kituo cha Mafuta"], "mosque": ["Msikiti"], "church": ["Kanisa"],
+    "town_hall": ["Ofisi ya Kijiji", "Halmashauri"], "museum": ["Makumbusho"], "no_parking": ["Usiegeshe Hapa"], "for_rent": ["Nyumba Inapangishwa"], "welcome": ["Karibu"], "danger": ["Hatari"], "mobile_money": ["Wakala"]
+  },
+  "shopNames": ["Duka la Dawa Uzima", "Baraka Hoteli", "Mama Lishe Neema", "Nyumba ya Kulala Wageni Amani", "Kinyozi Bob", "Saluni Upendo", "Duka la Vifaa Msafiri", "Bucha ya Mzee Juma", "Bar & Grocery Kilimanjaro",
+    "Duka la Nguo Faraja", "Gereji Tumaini", "Stationery Elimu", "Mashine ya Kusaga Mkombozi", "Wakala Pesa Haraka"],
+  "streetNames": ["Samora Avenue", "Uhuru Street", "Bibi Titi Mohamed Road", "Morogoro Road", "Jamhuri Street", "Libya Street", "Ali Hassan Mwinyi Road", "Nyerere Road", "Msimbazi Street", "Mtaa wa Kariakoo", "Barabara ya Bagamoyo", "Mtaa wa Lumumba"],
+  "brandsGeneric": ["telecom-colour painted wall", "daladala with route bands", "white front / yellow rear plate"],
+  "props": [
+    { "id": "mobile_money_kiosk", "desc": "wakala booth or shop counter with a painted panel listing networks", "where": "every shop row", "per100m": 1.5, "colors": ["#e30613", "#fcd116", "#00a3dd", "#1eb53a"], "size": [1.5, 1.2, 2.2], "priority": 1 },
+    { "id": "food_stall", "desc": "mama lishe: woman cooking on charcoal under a tarp with wooden benches", "where": "roadsides, markets", "per100m": 1, "colors": ["#0072bc", "#8d6e63"], "size": [3, 2.5, 2.2], "priority": 1 },
+    { "id": "painted_wall", "desc": "shop walls painted in telecom/paint brand colours with lettering", "where": "shop rows", "per100m": 3, "colors": ["#e30613", "#fcd116", "#00a3dd", "#1eb53a"], "size": [6, 0.05, 3.5], "priority": 1 },
+    { "id": "jerrycan_stack", "desc": "yellow 20 l jerrycans stacked or on bicycles/carts", "where": "water points, roadsides", "per100m": 1, "colors": ["#fdd835"], "size": [0.3, 0.2, 0.4], "priority": 2 },
+    { "id": "carved_door", "desc": "Zanzibar carved wooden door with brass studs and a baraza bench beside it", "where": "Stone Town", "per100m": 6, "colors": ["#5d4037", "#c9a227"], "size": [1.8, 0.3, 3.0], "priority": 1 },
+    { "id": "charcoal_sacks", "desc": "charcoal sacks lined up on the roadside", "where": "village roads", "per100m": 0.5, "colors": ["#ffffff", "#212121"], "size": [0.5, 0.5, 1.0], "priority": 3 }
+  ],
+  "vehicles": { "taxi": "varied cars", "bus": "daladala minibuses with painted route-termini bands; DART BRT in Dar", "twoWheelers": 0.35,
+    "iconic": ["daladala", "bajaji tuk-tuk", "bodaboda", "Land Rover Defender", "safari Land Cruiser"], "plate": "white front, yellow rear, format T 123 ABC" },
+  "lively": [ { "id": "goats", "desc": "goats, chickens", "where": "everywhere", "per100m": 1 }, { "id": "cat", "desc": "cats in alleys", "where": "Zanzibar", "per100m": 2 }, { "id": "maasai", "desc": "Maasai in red shúkà cloth", "where": "north", "per100m": 0.3 } ],
+  "groundFloor": { "shutters": 0.6, "awnings": 0.5, "grilles": 0.6, "notes": "verandah shop rows, painted steel doors" },
+  "palette": ["#a0522d", "#e0d6c3", "#8a8a8a", "#1eb53a", "#fcd116", "#00a3dd", "#5d4037"],
+  "flag": ["#1eb53a", "#fcd116", "#000000", "#00a3dd"],
+  "sources": ["https://en.wikipedia.org/wiki/Road_signs_in_South_Africa", "https://en.wikipedia.org/wiki/Daladala", "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Tanzania", "https://en.wikipedia.org/wiki/Stone_Town", "https://en.wikipedia.org/wiki/Swahili_language"]
+}

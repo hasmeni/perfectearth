@@ -1,0 +1,517 @@
+{
+ "v": 1,
+ "iso2": "BJ",
+ "name": "Benin",
+ "languages": [
+  {
+   "code": "fr",
+   "name": "French",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "primary"
+  },
+  {
+   "code": "fon",
+   "name": "Fon",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "secondary",
+   "notes": "names and slogans in the south; ɖ ɛ ɔ"
+  },
+  {
+   "code": "yo",
+   "name": "Yoruba (Nago)",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "secondary",
+   "notes": "Porto-Novo, Kétou"
+  },
+  {
+   "code": "ar",
+   "name": "Arabic",
+   "script": "Arab",
+   "dir": "rtl",
+   "role": "secondary",
+   "notes": "mosques, north and Porto-Novo"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Cotonou",
+   "bbox": [
+    2.3,
+    6.33,
+    2.5,
+    6.42
+   ],
+   "languages": [
+    "fr",
+    "fon"
+   ],
+   "bilingual": "none",
+   "notes": "numbered streets 'Rue 12.048', yellow-shirted zémidjans, yellow-green taxi-ville, Dantokpa market, kpayo fuel stands"
+  },
+  {
+   "name": "Porto-Novo",
+   "bbox": [
+    2.58,
+    6.45,
+    2.66,
+    6.52
+   ],
+   "languages": [
+    "fr",
+    "yo"
+   ],
+   "bilingual": "none",
+   "notes": "zémidjan shirts red; Afro-Brazilian houses and mosque"
+  },
+  {
+   "name": "Ouidah and Abomey",
+   "bbox": [
+    1.9,
+    6.3,
+    2.15,
+    7.25
+   ],
+   "languages": [
+    "fr",
+    "fon"
+   ],
+   "bilingual": "none",
+   "notes": "vodun temples, murals; zémidjan shirts green (Ouidah), purple and yellow (Abomey)"
+  },
+  {
+   "name": "North (Parakou, Natitingou, Kandi)",
+   "bbox": [
+    1.5,
+    9.0,
+    3.9,
+    12.4
+   ],
+   "languages": [
+    "fr",
+    "ar"
+   ],
+   "bilingual": "none",
+   "notes": "Sahel fabric (sahel_markets.md), Tata Somba tower houses, mosques"
+  }
+ ],
+ "bilingual": "none",
+ "numerals": "western",
+ "streetSign": {
+  "shape": "rect",
+  "mount": "wall",
+  "pattern": "{prefix} {name}",
+  "prefixes": [
+   "Rue",
+   "Avenue",
+   "Boulevard",
+   "Carrefour"
+  ],
+  "suffixes": [],
+  "numbered": "Rue {arrondissement}.{nnn}",
+  "notes": "Cotonou: every street numbered 'Rue 12.048' (arrondissement.street); named streets keep their name; plates at corners on walls or posts; colours not documented",
+  "houseNumber": {
+   "shape": "rect",
+   "notes": "plain digits, even one side and odd the other, about the metres along the street"
+  }
+ },
+ "traffic": {
+  "convention": "vienna",
+  "stop": "STOP",
+  "warning": "triangle",
+  "speedUnit": "kmh",
+  "drivingSide": "right",
+  "centreLine": "white",
+  "crosswalk": "zebra",
+  "notes": "French-style signs; motorbike swarms at lights; Cotonou-Lagos truck corridor."
+ },
+ "shops": {
+  "density": 0.65,
+  "styles": [
+   "painted board",
+   "painted wall",
+   "vinyl banner",
+   "umbrella table"
+  ],
+  "blade": 0.03,
+  "neon": 0.01,
+  "colors": [
+   "#ffffff",
+   "#f7d117",
+   "#008751",
+   "#e8112d",
+   "#1f4e9c"
+  ],
+  "notes": "French wording; Fon first names (Mahougnon, Sèna) in shop names."
+ },
+ "vocab": {
+  "pharmacy": [
+   "Pharmacie"
+  ],
+  "bakery": [
+   "Boulangerie"
+  ],
+  "butcher": [
+   "Boucherie"
+  ],
+  "restaurant": [
+   "Restaurant",
+   "Maquis"
+  ],
+  "cafe": [
+   "Café"
+  ],
+  "bar": [
+   "Buvette",
+   "Bar",
+   "Maquis"
+  ],
+  "supermarket": [
+   "Supermarché"
+  ],
+  "convenience": [
+   "Boutique",
+   "Alimentation"
+  ],
+  "hotel": [
+   "Hôtel",
+   "Auberge"
+  ],
+  "bank": [
+   "Banque"
+  ],
+  "atm": [
+   "GAB",
+   "Distributeur"
+  ],
+  "post": [
+   "La Poste"
+  ],
+  "police": [
+   "Commissariat",
+   "Police",
+   "Gendarmerie"
+  ],
+  "hospital": [
+   "CHU",
+   "Hôpital",
+   "Centre de santé"
+  ],
+  "school": [
+   "École primaire",
+   "CEG",
+   "Lycée"
+  ],
+  "toilet": [
+   "Toilettes"
+  ],
+  "exit": [
+   "Sortie"
+  ],
+  "entrance": [
+   "Entrée"
+  ],
+  "open": [
+   "Ouvert"
+  ],
+  "closed": [
+   "Fermé"
+  ],
+  "parking": [
+   "Parking"
+  ],
+  "taxi": [
+   "Taxi"
+  ],
+  "bus_stop": [
+   "Arrêt"
+  ],
+  "metro": [],
+  "station": [
+   "Gare routière"
+  ],
+  "market": [
+   "Marché",
+   "Grand Marché"
+  ],
+  "barber": [
+   "Coiffure Hommes",
+   "Salon de coiffure"
+  ],
+  "hairdresser": [
+   "Coiffure Dames",
+   "Salon de beauté"
+  ],
+  "clothes": [
+   "Couture",
+   "Boutique"
+  ],
+  "shoes": [
+   "Chaussures"
+  ],
+  "kiosk": [
+   "Kiosque",
+   "Cabine"
+  ],
+  "pub": [
+   "Buvette"
+  ],
+  "fast_food": [
+   "Fast-Food",
+   "Snack"
+  ],
+  "laundry": [
+   "Pressing"
+  ],
+  "phone_shop": [
+   "Cabine",
+   "Transfert"
+  ],
+  "car_repair": [
+   "Garage",
+   "Mécanique",
+   "Vulcanisateur"
+  ],
+  "fuel": [
+   "Station"
+  ],
+  "mosque": [
+   "Mosquée"
+  ],
+  "church": [
+   "Église",
+   "Paroisse"
+  ],
+  "temple": [
+   "Temple"
+  ],
+  "town_hall": [
+   "Mairie"
+  ],
+  "museum": [
+   "Musée"
+  ],
+  "no_parking": [
+   "Stationnement interdit"
+  ],
+  "one_way": [
+   "Sens unique"
+  ],
+  "sale": [
+   "Promo",
+   "Soldes"
+  ],
+  "for_rent": [
+   "À louer"
+  ]
+ },
+ "shopNames": [
+  "Ets Houngbédji et Fils",
+  "Boutique La Grâce",
+  "Maquis Chez Maman Tchou",
+  "Pharmacie Camp Guézo",
+  "Couture Mahougnon",
+  "Buvette Le Bon Coin",
+  "Quincaillerie Dantokpa",
+  "Alimentation Sèna",
+  "Cabine Dieu Est Grand",
+  "Vulcanisateur Étoile Rouge",
+  "Salon de coiffure Bénédiction",
+  "Garage Agossou",
+  "Pressing Excellence",
+  "Boulangerie La Marina"
+ ],
+ "streetNames": [
+  "Boulevard Saint-Michel",
+  "Boulevard de la Marina",
+  "Avenue Steinmetz",
+  "Avenue Jean-Paul II",
+  "Avenue Clozel",
+  "Rue de Ouidah",
+  "Rue 12.048",
+  "Rue 7.031",
+  "Rue 12.102",
+  "Rue 12.154",
+  "Route des Pêches",
+  "Carrefour Étoile Rouge",
+  "Rue des Cheminots",
+  "Avenue du Renouveau"
+ ],
+ "brandsGeneric": [
+  "yellow-shirted zémidjan with number on the back",
+  "kpayo fuel bottles",
+  "yellow-green taxi-ville",
+  "Legba shrine",
+  "operator umbrella"
+ ],
+ "props": [
+  {
+   "id": "fuel_bottle_stand",
+   "desc": "kpayo: bench with 1-1.5 l glass bottles and jerrycans of petrol smuggled from Nigeria, a funnel",
+   "where": "roadsides everywhere",
+   "per100m": 1.5,
+   "colors": [
+    "#c99a2e",
+    "#8a5a2b"
+   ],
+   "size": [
+    1.0,
+    0.5,
+    0.8
+   ],
+   "priority": 1
+  },
+  {
+   "id": "shrine",
+   "desc": "Legba vodun mound or clay figure under a little roof with offerings",
+   "where": "house gates, village entrances",
+   "per100m": 0.15,
+   "colors": [
+    "#7a4a2a",
+    "#d9b48a"
+   ],
+   "size": [
+    0.6,
+    0.6,
+    0.8
+   ],
+   "priority": 1
+  },
+  {
+   "id": "umbrella_stall",
+   "desc": "credit and mobile-money table under a yellow or blue operator umbrella",
+   "where": "junctions, markets",
+   "per100m": 2.5,
+   "colors": [
+    "#ffcc00",
+    "#1f4e9c"
+   ],
+   "size": [
+    2.0,
+    2.0,
+    2.2
+   ],
+   "priority": 1
+  },
+  {
+   "id": "wire_tangle",
+   "desc": "wooden or concrete poles with cable bundles",
+   "where": "all streets",
+   "per100m": 2.5,
+   "colors": [
+    "#6e6e66",
+    "#1a1a1a"
+   ],
+   "size": [
+    0.3,
+    0.3,
+    9
+   ],
+   "priority": 1
+  },
+  {
+   "id": "market_stall",
+   "desc": "timber stall with tin roof, wax-print cloth stacks and basins",
+   "where": "markets",
+   "per100m": 3,
+   "colors": [
+    "#6b4a2b",
+    "#b8bcbf"
+   ],
+   "size": [
+    2.5,
+    2.0,
+    2.3
+   ],
+   "priority": 2
+  },
+  {
+   "id": "water_sachet_seller",
+   "desc": "head pan of water sachets",
+   "where": "traffic, stations",
+   "per100m": 1.5,
+   "colors": [
+    "#1f5aa6",
+    "#ffffff"
+   ],
+   "size": [
+    0.6,
+    0.6,
+    0.3
+   ],
+   "priority": 3
+  }
+ ],
+ "vehicles": {
+  "taxi": "taxi-ville yellow with some green (Cotonou); zémidjan motorbike taxis with riders in numbered town-colour shirts: Cotonou yellow #f7d117, Porto-Novo red, Abomey purple-yellow, Ouidah green",
+  "bus": "bush taxis and minibuses; few city buses",
+  "twoWheelers": 0.6,
+  "iconic": [
+   "yellow-shirted zémidjans",
+   "kpayo fuel bottles",
+   "pirogues of Ganvié"
+  ],
+  "plate": "black on white 'AB 1234' (two-line 'AB / 1234'); commercial red on orange; state transport white on blue; motorbikes white on red '1A / 2345'"
+ },
+ "lively": [
+  {
+   "id": "parked_scooters",
+   "desc": "yellow-shirted zémidjans waiting at a junction",
+   "where": "junctions, markets",
+   "per100m": 6
+  },
+  {
+   "id": "head_porters",
+   "desc": "women with head pans",
+   "where": "markets, roads",
+   "per100m": 3
+  },
+  {
+   "id": "hand_painted_signs",
+   "desc": "painted shop and maquis boards, vodun murals",
+   "where": "every street",
+   "per100m": 3
+  },
+  {
+   "id": "street_animals",
+   "desc": "goats and chickens",
+   "where": "residential streets",
+   "per100m": 1
+  },
+  {
+   "id": "market_crowd",
+   "desc": "Dantokpa market",
+   "where": "markets",
+   "per100m": 10
+  }
+ ],
+ "groundFloor": {
+  "shutters": 0.4,
+  "awnings": 0.2,
+  "grilles": 0.5,
+  "notes": "concrete houses behind walls; Afro-Brazilian balconied houses in Porto-Novo and Ouidah; mud tower houses in the north"
+ },
+ "palette": [
+  "#b5562b",
+  "#f7d117",
+  "#c99a2e",
+  "#9a9a92",
+  "#7d4a2a",
+  "#008751"
+ ],
+ "flag": [
+  "#008751",
+  "#fcd116",
+  "#e8112d"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Benin",
+  "https://en.wikipedia.org/wiki/Z%C3%A9midjan",
+  "https://www.afro-impact.com/taxi-moto-ou-zemidjan-au-benin-un-metier-de-subsistance/",
+  "https://panierlibre.com/bj/transport-benin-zemidjan-bus/",
+  "https://lists.openstreetmap.org/pipermail/tagging-fr/2017-September/000010.html",
+  "http://news.acotonou.com/h/18491.html"
+ ]
+}

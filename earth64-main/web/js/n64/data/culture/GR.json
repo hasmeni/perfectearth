@@ -1,0 +1,99 @@
+{
+  "v": 1, "iso2": "GR", "name": "Greece",
+  "languages": [
+    { "code": "el", "name": "Greek", "script": "Grek", "dir": "ltr", "role": "primary" },
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "secondary", "notes": "Latin transliteration under the Greek on road and street signs; English on tourist shops" }
+  ],
+  "regions": [
+    { "name": "Western Thrace (Turkish minority)", "bbox": [24.6, 40.8, 26.3, 41.6], "languages": ["el", "tr"], "bilingual": "none", "notes": "mosques and some Turkish shop signs in Komotini and Xanthi villages; official signs Greek/Latin only" },
+    { "name": "Cyclades and Aegean islands", "bbox": [24.0, 35.8, 27.0, 38.0], "languages": ["el", "en"], "bilingual": "none", "notes": "whitewashed cubic houses, blue doors and shutters, blue-domed chapels, whitewashed paving joints, 'ROOMS TO LET' / 'ΕΝΟΙΚΙΑΖΟΝΤΑΙ ΔΩΜΑΤΙΑ' signs, scooters and quads" },
+    { "name": "Athens", "bbox": [23.65, 37.9, 23.82, 38.06], "languages": ["el", "en"], "bilingual": "stacked", "notes": "dense 6-8 storey polykatoikia apartment blocks with continuous balconies and striped awnings, yellow taxis, periptera on every corner, heavy graffiti in Exarchia; bitter-orange street trees" },
+    { "name": "Thessaloniki", "bbox": [22.88, 40.57, 23.02, 40.68], "languages": ["el", "en"], "bilingual": "stacked", "notes": "dark-blue-and-white taxis; waterfront promenade" }
+  ],
+  "bilingual": "stacked",
+  "numerals": "western",
+  "streetSign": {
+    "bg": "#1b3f8b", "fg": "#ffffff", "border": "#ffffff", "shape": "rect", "mount": "wall",
+    "pattern": "{type} {name}",
+    "prefixes": ["ΟΔΟΣ", "ΟΔ.", "ΛΕΩΦΟΡΟΣ", "ΛΕΩΦ.", "ΠΛΑΤΕΙΑ", "ΠΛ.", "ΠΑΡΟΔΟΣ", "ΠΕΖΟΔΡΟΜΟΣ"],
+    "suffixes": [],
+    "size": [0.6, 0.3],
+    "font": "Greek capitals over a smaller Latin line, plain sans",
+    "notes": " Athens and many towns: blue plate with white text, Greek name in capitals (in the genitive: 'ΟΔΟΣ ΕΡΜΟΥ' = Ermou Street), the Latin transliteration below ('ODOS ERMOU' or 'ERMOU ST.'), on the corner wall at 2.5-3 m; historic quarters (Plaka) white marble plaques with carved letters; some towns white plates with blue or black text.",
+    "houseNumber": { "bg": "#1b3f8b", "fg": "#ffffff", "shape": "rect", "notes": " small blue or white plate, or painted digits over the door" }
+  },
+  "traffic": {
+    "convention": "vienna", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh",
+    "drivingSide": "right", "centreLine": "white", "crosswalk": "zebra",
+    "notes": "Warning triangles and give-way signs have an amber/yellow field (Greece is one of the five European amber countries). Typeface: modified Transport on ordinary roads, modified DIN on motorways. Direction signs give the Greek name in capitals on top and the Latin transliteration below; motorway signs green, other roads blue, local white. Kerbs painted yellow where parking is banned."
+  },
+  "shops": {
+    "density": 0.7,
+    "styles": ["lightbox fascia", "individual letters", "vinyl banner fascia", "projecting blade", "awning"],
+    "blade": 0.25, "neon": 0.08,
+    "colors": ["#00a651", "#1b3f8b", "#ffffff", "#ffd200", "#e2001a", "#2b2b2b"],
+    "notes": "Signs are mostly in Greek CAPITALS (capitals drop the accent marks), often with an English line. Every ground floor in towns is a shop. Iconic: periptero kiosks, green pharmacy crosses (ΦΑΡΜΑΚΕΙΟ), betting shops (ΠΡΑΚΤΟΡΕΙΟ), ΖΑΧΑΡΟΠΛΑΣΤΕΙΟ pastry shops, ΣΟΥΒΛΑΚΙΑ grills, ΚΑΦΕΝΕΙΟ village coffee houses. On the islands, 'ROOMS TO LET' and 'RENT A CAR / MOTO' boards."
+  },
+  "vocab": {
+    "pharmacy": ["ΦΑΡΜΑΚΕΙΟ"], "bakery": ["ΑΡΤΟΠΟΙΕΙΟ", "ΦΟΥΡΝΟΣ"], "butcher": ["ΚΡΕΟΠΩΛΕΙΟ"],
+    "restaurant": ["ΕΣΤΙΑΤΟΡΙΟ", "ΤΑΒΕΡΝΑ", "ΨΗΣΤΑΡΙΑ"], "cafe": ["ΚΑΦΕΤΕΡΙΑ", "ΚΑΦΕΝΕΙΟ"], "bar": ["ΜΠΑΡ"],
+    "supermarket": ["ΣΟΥΠΕΡ ΜΑΡΚΕΤ"], "convenience": ["ΠΑΝΤΟΠΩΛΕΙΟ", "MINI MARKET"], "hotel": ["ΞΕΝΟΔΟΧΕΙΟ"],
+    "bank": ["ΤΡΑΠΕΖΑ"], "atm": ["ATM"], "post": ["ΕΛΤΑ", "ΤΑΧΥΔΡΟΜΕΙΟ"], "police": ["ΑΣΤΥΝΟΜΙΑ"],
+    "hospital": ["ΝΟΣΟΚΟΜΕΙΟ"], "school": ["ΣΧΟΛΕΙΟ", "ΔΗΜΟΤΙΚΟ ΣΧΟΛΕΙΟ"], "toilet": ["ΤΟΥΑΛΕΤΕΣ", "WC"],
+    "exit": ["ΕΞΟΔΟΣ"], "entrance": ["ΕΙΣΟΔΟΣ"], "open": ["ΑΝΟΙΧΤΟ"], "closed": ["ΚΛΕΙΣΤΟ"], "parking": ["ΧΩΡΟΣ ΣΤΑΘΜΕΥΣΗΣ", "PARKING"],
+    "taxi": ["ΤΑΞΙ"], "bus_stop": ["ΣΤΑΣΗ"], "metro": ["ΜΕΤΡΟ"], "station": ["ΣΤΑΘΜΟΣ"], "market": ["ΑΓΟΡΑ", "ΛΑΪΚΗ ΑΓΟΡΑ"],
+    "barber": ["ΚΟΥΡΕΙΟ"], "hairdresser": ["ΚΟΜΜΩΤΗΡΙΟ"], "clothes": ["ΕΝΔΥΜΑΤΑ"], "shoes": ["ΥΠΟΔΗΜΑΤΑ"],
+    "kiosk": ["ΠΕΡΙΠΤΕΡΟ"], "pub": ["ΜΠΑΡ"], "fast_food": ["ΣΟΥΒΛΑΚΙΑ", "ΓΥΡΟΣ", "ΨΗΤΟΠΩΛΕΙΟ"], "laundry": ["ΚΑΘΑΡΙΣΤΗΡΙΟ", "ΠΛΥΝΤΗΡΙΟ"],
+    "phone_shop": ["ΚΙΝΗΤΗ ΤΗΛΕΦΩΝΙΑ"], "car_repair": ["ΣΥΝΕΡΓΕΙΟ"], "fuel": ["ΠΡΑΤΗΡΙΟ ΚΑΥΣΙΜΩΝ"],
+    "mosque": ["ΤΖΑΜΙ"], "church": ["ΙΕΡΟΣ ΝΑΟΣ", "ΕΚΚΛΗΣΙΑ"], "temple": ["ΝΑΟΣ"], "town_hall": ["ΔΗΜΑΡΧΕΙΟ"], "museum": ["ΜΟΥΣΕΙΟ"],
+    "no_parking": ["ΑΠΑΓΟΡΕΥΕΤΑΙ Η ΣΤΑΘΜΕΥΣΗ"], "one_way": ["ΜΟΝΟΔΡΟΜΟΣ"], "sale": ["ΕΚΠΤΩΣΕΙΣ"], "for_rent": ["ΕΝΟΙΚΙΑΖΕΤΑΙ"],
+    "for_sale": ["ΠΩΛΕΙΤΑΙ"], "rooms": ["ΕΝΟΙΚΙΑΖΟΝΤΑΙ ΔΩΜΑΤΙΑ", "ROOMS TO LET"], "pastry": ["ΖΑΧΑΡΟΠΛΑΣΤΕΙΟ"], "betting": ["ΠΡΑΚΤΟΡΕΙΟ"], "greengrocer": ["ΟΠΩΡΟΠΩΛΕΙΟ", "ΜΑΝΑΒΙΚΗ"]
+  },
+  "translit": { "pharmacy": ["farmakeio"], "bakery": ["artopoieio", "fournos"], "kiosk": ["periptero"], "cafe": ["kafeteria", "kafeneio"], "restaurant": ["estiatorio", "taverna"] },
+  "shopNames": ["ΦΟΥΡΝΟΣ Ο ΠΑΠΑΔΟΠΟΥΛΟΣ", "ΑΡΤΟΠΟΙΕΙΟ Η ΖΩΗ", "ΦΑΡΜΑΚΕΙΟ ΓΕΩΡΓΙΟΥ", "ΚΑΦΕΝΕΙΟ Ο ΠΛΑΤΑΝΟΣ", "ΤΑΒΕΡΝΑ Ο ΜΑΝΩΛΗΣ", "ΤΑΒΕΡΝΑ ΤΟ ΣΤΕΚΙ", "ΨΗΣΤΑΡΙΑ Ο ΝΙΚΟΣ", "ΖΑΧΑΡΟΠΛΑΣΤΕΙΟ Η ΓΛΥΚΙΑ ΖΩΗ", "ΚΡΕΟΠΩΛΕΙΟ ΔΗΜΗΤΡΙΟΥ", "ΠΑΝΤΟΠΩΛΕΙΟ Η ΚΑΛΗ ΚΑΡΔΙΑ", "ΚΟΥΡΕΙΟ ΑΝΤΩΝΗΣ", "ΚΟΜΜΩΤΗΡΙΟ ΜΑΡΙΑ", "ΚΑΦΕΤΕΡΙΑ ΑΚΡΟΠΟΛΙΣ", "ΞΕΝΟΔΟΧΕΙΟ ΑΘΗΝΑ", "ΞΕΝΟΔΟΧΕΙΟ ΕΡΜΗΣ", "ΣΟΥΒΛΑΚΙΑ Ο ΘΑΝΑΣΗΣ", "ΟΠΩΡΟΠΩΛΕΙΟ Ο ΚΗΠΟΣ", "ΣΥΝΕΡΓΕΙΟ ΑΥΤΟΚΙΝΗΤΩΝ", "ΕΝΔΥΜΑΤΑ ΕΛΕΝΗ", "ΥΠΟΔΗΜΑΤΑ ΚΩΣΤΑΣ", "MINI MARKET Ο ΓΙΩΡΓΟΣ", "ΚΑΘΑΡΙΣΤΗΡΙΟ Η ΛΕΥΚΗ"],
+  "shopNamesTranslit": ["Fournos O Papadopoulos", "Artopoieio I Zoi", "Farmakeio Georgiou", "Kafeneio O Platanos", "Taverna O Manolis", "Taverna To Steki", "Psistaria O Nikos", "Zacharoplasteio I Glykia Zoi", "Kreopoleio Dimitriou", "Pantopoleio I Kali Kardia", "Koureio Antonis", "Kommotirio Maria", "Kafeteria Akropolis", "Xenodocheio Athina", "Xenodocheio Ermis", "Souvlakia O Thanasis", "Oporopoleio O Kipos", "Synergeio Aftokiniton", "Endymata Eleni", "Ypodimata Kostas", "Mini Market O Giorgos", "Katharistirio I Lefki"],
+  "streetNames": ["Ερμού", "Αθηνάς", "Σταδίου", "Πανεπιστημίου", "Ελευθερίου Βενιζέλου", "28ης Οκτωβρίου", "25ης Μαρτίου", "Αγίου Δημητρίου", "Αγίου Νικολάου", "Μητροπόλεως", "Κολοκοτρώνη", "Αριστοτέλους", "Εγνατία", "Παπαφλέσσα", "Καραϊσκάκη", "Μιαούλη", "Κανάρη", "Πλατεία Ελευθερίας", "Ηρώων Πολυτεχνείου", "Πλατεία Συντάγματος", "Λεωφόρος Αλεξάνδρας", "Μπουμπουλίνας", "Ομήρου", "Σωκράτους", "Πλάτωνος"],
+  "brandsGeneric": ["green neon pharmacy cross with ΦΑΡΜΑΚΕΙΟ", "yellow post box with a blue Hermes-head logo", "periptero kiosk with a Greek ΠΕΡΙΠΤΕΡΟ sign", "blue betting-shop sign", "white M on blue (Athens Metro)"],
+  "props": [
+    { "id": "kiosk", "desc": "periptero: tiny kiosk, about 1.5 x 1.5 m, buried under hanging magazines, snacks, cigarettes, a drinks fridge in front, a flat awning all round", "where": "every corner and square in towns", "per100m": 0.5, "colors": ["#c9c9c9", "#e2001a", "#1b3f8b"], "size": [1.6, 1.6, 2.6], "priority": 1 },
+    { "id": "shrine", "desc": "kandylaki: a miniature church of metal and glass, with an icon and an oil lamp inside, on a 1 m post at the roadside", "where": "road edges, bends, village entrances", "per100m": 0.1, "colors": ["#e8e8e8", "#1b3f8b", "#c9a43a"], "size": [0.4, 0.35, 1.5], "priority": 1 },
+    { "id": "water_tank", "desc": "solar water heaters: tilted panel plus a white horizontal cylinder, on every flat roof, with rebar ends sticking up from unfinished top columns", "where": "all flat roofs", "per100m": 6, "colors": ["#e8e8e8", "#2b3a4a"], "size": [2, 1.5, 1.5], "priority": 1 },
+    { "id": "post_box", "desc": "yellow ELTA box on a post or wall, blue logo; red box for express mail", "where": "corners, post offices", "per100m": 0.1, "colors": ["#ffd200", "#1b3f8b", "#d2232a"], "size": [0.4, 0.3, 1.3], "priority": 2 },
+    { "id": "pharmacy_sign", "desc": "green neon cross on a bracket with ΦΑΡΜΑΚΕΙΟ fascia", "where": "pharmacies, very common", "per100m": 0.4, "colors": ["#00a651"], "size": [0.7, 0.12, 0.7], "priority": 1 },
+    { "id": "dumpster", "desc": "big green wheeled municipal bins with a lid, plus blue recycling bins, at the kerb", "where": "every block", "per100m": 2, "colors": ["#2f6b3a", "#1f4e9c"], "size": [1.4, 1.1, 1.3], "priority": 1 },
+    { "id": "ac_unit", "desc": "air-conditioner boxes on every balcony", "where": "apartment blocks", "per100m": 10, "colors": ["#e8e8e8"], "size": [0.8, 0.3, 0.55], "priority": 2 },
+    { "id": "flag_pole", "desc": "Greek flag on balconies, churches and schools", "where": "everywhere", "per100m": 0.5, "colors": ["#0d5eaf", "#ffffff"], "size": [0.03, 1.2, 0.8], "priority": 2 },
+    { "id": "bollard", "desc": "short grey or green metal posts along the kerb to stop pavement parking", "where": "city pavements", "per100m": 8, "colors": ["#6d6d6d", "#2f4f3a"], "size": [0.1, 0.1, 0.8], "priority": 2 },
+    { "id": "bench", "desc": "marble or wooden benches on squares under plane trees", "where": "village squares", "per100m": 0.5, "colors": ["#e8e4da", "#6b4a2b"], "size": [1.8, 0.6, 0.45], "priority": 3 },
+    { "id": "utility_pole", "desc": "wooden or concrete poles with overhead wires on residential streets", "where": "suburbs, villages", "per100m": 2.5, "colors": ["#6b5a45"], "size": [0.25, 0.25, 9], "priority": 2 }
+  ],
+  "vehicles": {
+    "taxi": "Athens #f4c81f (yellow); Thessaloniki dark blue and white; other cities often grey or silver with a lit ΤΑΞΙ roof sign",
+    "bus": "Athens city buses blue-white and yellow trolleybuses",
+    "twoWheelers": 0.35,
+    "iconic": ["yellow Athens taxis", "scooters and delivery motorbikes", "small pickups in villages", "quads on the islands", "three-wheel delivery vans"],
+    "plate": "white EU plate with a GR band, format ABC-1234 using only Greek letters that look Latin (A B E H I K M N O P T X Y Z)"
+  },
+  "lively": [
+    { "id": "cafe_tables", "desc": "café chairs facing the street, kafeneio tables under plane trees", "where": "squares, pavements", "per100m": 4 },
+    { "id": "street_animals", "desc": "many street cats, some dogs", "where": "everywhere, especially islands and old towns", "per100m": 1.5 },
+    { "id": "potted_plants", "desc": "pots of basil, geraniums, bougainvillea on balconies and steps; painted olive-oil tins as pots", "where": "everywhere", "per100m": 5 },
+    { "id": "graffiti", "desc": "dense graffiti and tags", "where": "Athens centre and Exarchia, Thessaloniki", "per100m": 4 },
+    { "id": "posters", "desc": "obituary notices (κηδειόσημα) on poles and church doors, political posters", "where": "towns", "per100m": 1 },
+    { "id": "laundry_line", "desc": "washing on balcony racks", "where": "apartment blocks", "per100m": 3 },
+    { "id": "parked_scooters", "desc": "scooters on pavements", "where": "towns, islands", "per100m": 6 }
+  ],
+  "groundFloor": { "shutters": 0.6, "awnings": 0.5, "grilles": 0.1, "notes": "Athens polykatoikia: concrete frame blocks with deep continuous balconies, green or striped awnings (tentes) on every balcony, aluminium sliding shutters, shops on the ground floor behind roll shutters; islands: whitewashed walls with blue (#1f5fa8) or green doors and shutters; marble steps and thresholds." },
+  "palette": ["#f2f0ea", "#e8e0cc", "#1f5fa8", "#0d5eaf", "#c9b38a", "#b5523b", "#6d6d6d"],
+  "flag": ["#0d5eaf", "#ffffff"],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Road_signs_in_Greece",
+    "https://en.wikipedia.org/wiki/Warning_sign",
+    "https://en.wikipedia.org/wiki/Comparison_of_European_road_signs",
+    "https://en.wikipedia.org/wiki/Post_box",
+    "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Greece",
+    "https://en.wikipedia.org/wiki/Periptero",
+    "https://en.wikipedia.org/wiki/Kandylakia",
+    "https://en.wikipedia.org/wiki/Polykatoikia"
+  ]
+}

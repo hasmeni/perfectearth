@@ -1,0 +1,96 @@
+{
+  "v": 1, "iso2": "VN", "name": "Vietnam",
+  "languages": [
+    { "code": "vi", "name": "Vietnamese", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "tourist" }
+  ],
+  "scripts": ["Latn", "Hant"],
+  "textFeatures": ["stacked-diacritics"],
+  "fontFeel": { "Latn": "bold condensed sans in ALL CAPS on shop boards, needs double-stacked capital diacritics (Ấ Ữ Ặ)", "Hant": "brush Hán characters on pagoda gates and Chợ Lớn shops" },
+  "regions": [
+    { "name": "North (Hanoi, Red River delta)", "bbox": [102.1, 19.5, 108.0, 23.4], "languages": ["vi"], "bilingual": "none",
+      "notes": "Phố, Ngõ, Giặt là, Hiệu, Bia hơi; narrow tube houses; colder palette, more ochre colonial villas.",
+      "vocab": { "laundry": ["Giặt là"], "pub": ["Bia hơi"] } },
+    { "name": "South (Saigon, Mekong delta)", "bbox": [104.4, 8.4, 109.5, 12.5], "languages": ["vi"], "bilingual": "none",
+      "notes": "Đường, Hẻm, Giặt ủi, Tiệm, Hủ tiếu, Cơm tấm; brighter colours; Chinese characters in Chợ Lớn (District 5).",
+      "vocab": { "laundry": ["Giặt ủi"], "fast_food": ["Cơm tấm", "Hủ tiếu", "Bánh mì"] } }
+  ],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": {
+    "bg": "#1f4fa0", "fg": "#ffffff", "border": "#ffffff", "shape": "rect", "mount": "post, lamp pole or wall at corners",
+    "pattern": "{GENERIC} {NAME} / P. {ward}, Q. {district}", "prefixes": ["Phố", "Đường", "Đại lộ", "Ngõ", "Ngách", "Hẻm", "Quảng trường"], "suffixes": [],
+    "notes": "Capitals with full diacritics; ward/district and number range below.",
+    "houseNumber": { "bg": "#1f4fa0", "fg": "#ffffff", "shape": "rect" }
+  },
+  "traffic": {
+    "convention": "vienna", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh", "drivingSide": "right",
+    "centreLine": "yellow", "crosswalk": "zebra",
+    "notes": "QCVN 41: yellow triangle with red border, round European regulatory signs, separate motorbike speed limits."
+  },
+  "shops": {
+    "density": 0.95, "styles": ["flat vinyl board across tube-house front", "vertical facade board", "karaoke neon", "red propaganda banner"],
+    "blade": 0.2, "neon": 0.08,
+    "colors": ["#da251d", "#ffff00", "#1f4fa0", "#ffffff", "#00a651", "#111111"]
+  },
+  "vocab": {
+    "pharmacy": ["Nhà thuốc", "Hiệu thuốc"], "bakery": ["Tiệm bánh", "Bánh mì"], "butcher": ["Thịt lợn", "Thịt heo"], "restaurant": ["Nhà hàng", "Quán ăn", "Cơm"],
+    "cafe": ["Cà phê", "Café"], "bar": ["Bar", "Quán nhậu"], "supermarket": ["Siêu thị"], "convenience": ["Tạp hóa", "Cửa hàng tiện lợi"],
+    "hotel": ["Khách sạn", "Nhà nghỉ"], "bank": ["Ngân hàng"], "atm": ["ATM"], "post": ["Bưu điện"], "police": ["Công an"],
+    "hospital": ["Bệnh viện"], "school": ["Trường Tiểu học", "Trường học"], "toilet": ["Nhà vệ sinh", "WC"], "exit": ["Lối ra"], "entrance": ["Lối vào"],
+    "open": ["Mở cửa"], "closed": ["Đóng cửa"], "parking": ["Trông giữ xe", "Bãi đỗ xe"], "taxi": ["Taxi"], "bus_stop": ["Điểm dừng xe buýt"],
+    "metro": ["Metro", "Đường sắt đô thị"], "station": ["Ga"], "market": ["Chợ"], "barber": ["Cắt tóc nam"], "hairdresser": ["Salon tóc", "Làm đẹp"],
+    "clothes": ["Thời trang", "Quần áo"], "shoes": ["Giày dép"], "kiosk": ["Tạp hóa"], "pub": ["Bia hơi", "Quán nhậu"],
+    "fast_food": ["Phở", "Bún chả", "Bánh mì", "Bún bò Huế", "Xôi", "Cháo"], "laundry": ["Giặt là", "Giặt ủi"], "phone_shop": ["Điện thoại di động"],
+    "car_repair": ["Sửa xe", "Rửa xe"], "fuel": ["Cây xăng", "Xăng dầu"], "mosque": ["Thánh đường Hồi giáo"], "church": ["Nhà thờ"],
+    "temple": ["Chùa", "Đền", "Đình"], "town_hall": ["Ủy ban nhân dân", "UBND"], "museum": ["Bảo tàng"], "no_parking": ["Cấm đỗ xe"],
+    "one_way": ["Đường một chiều"], "sale": ["Giảm giá", "Khuyến mãi"], "for_rent": ["Cho thuê nhà", "Cho thuê"], "karaoke": ["Karaoke"], "massage": ["Massage"]
+  },
+  "shopNames": [
+    "PHỞ GIA TRUYỀN", "BÚN CHẢ CÔ HÀ", "BÁNH MÌ BÀ HOA", "CƠM TẤM SÀI GÒN", "CÀ PHÊ PHỐ CỔ", "BIA HƠI HÀ NỘI", "NHÀ THUỐC MINH CHÂU",
+    "TẠP HÓA MINH ANH", "SỬA XE MÁY ANH TUẤN", "GIẶT LÀ HOA MAI", "SALON TÓC LINH", "KHÁCH SẠN HOÀNG GIA", "NHÀ NGHỈ BÌNH AN", "QUÁN ỐC CÔ BA",
+    "LẨU DÊ BA HOÀNG", "XÔI CÔ LAN", "THỜI TRANG NGỌC TRÂM", "ĐIỆN THOẠI DI ĐỘNG THÀNH CÔNG", "VÀNG BẠC KIM THÀNH", "KARAOKE HOÀNG KIM"
+  ],
+  "streetNames": [
+    "Phố Hàng Bạc", "Phố Hàng Gai", "Phố Huế", "Đường Lê Lợi", "Đường Trần Hưng Đạo", "Đường Nguyễn Huệ", "Đường Hai Bà Trưng", "Đường Lý Thường Kiệt",
+    "Đường Lê Duẩn", "Đường Nguyễn Trãi", "Đường Quang Trung", "Đường Phan Chu Trinh", "Ngõ 15 Phố Huế", "Hẻm 42 Lê Lợi", "Đại lộ Võ Văn Kiệt", "Đường Điện Biên Phủ"
+  ],
+  "brandsGeneric": ["convenience store with green or orange stripes", "phone-shop chain in yellow", "pharmacy chain in green", "gold and silver shop in red and gold"],
+  "props": [
+    { "id": "plastic_chairs", "desc": "tiny plastic stools (0.25-0.3 m) and low tables on the pavement", "where": "every eatery, café and bia hơi", "per100m": 15, "colors": ["#e2231a", "#1f6fbf", "#2fae4b"], "size": [0.3, 0.3, 0.28], "priority": 1 },
+    { "id": "parked_motorbikes", "desc": "rows of scooters parked on the pavement, nose in", "where": "pavements in front of all shops", "per100m": 30, "colors": ["#1a1a1a", "#ffffff", "#c8102e", "#1f6fbf", "#c0c0c0"], "size": [0.7, 1.8, 1.1], "priority": 1 },
+    { "id": "flag_pole", "desc": "national flag (red, yellow star) on a bracket on house facades", "where": "facades of houses, shops and offices", "per100m": 4, "colors": ["#da251d", "#ffff00"], "size": [1.2, 0.05, 0.8], "priority": 1 },
+    { "id": "utility_pole", "desc": "concrete pole with chaotic cable bundles and loudspeaker horns", "where": "every 30 m", "per100m": 3, "colors": ["#a8a69f", "#111111", "#8c8f91"], "size": [0.3, 0.3, 10.0], "priority": 1 },
+    { "id": "street_vendor_cart", "desc": "bánh mì glass cart or shoulder-pole vendor with two baskets and conical hat", "where": "pavements, corners", "per100m": 2, "colors": ["#c0c0c0", "#d9c38a", "#e2231a"], "size": [1.2, 0.6, 1.6], "priority": 1 },
+    { "id": "red_banner", "desc": "red banner with yellow/white text, propaganda poster boards", "where": "main streets, ward offices", "per100m": 0.5, "colors": ["#da251d", "#ffff00", "#ffffff"], "size": [6.0, 0.02, 0.8], "priority": 2 },
+    { "id": "shrine", "desc": "small earth-god altar on the floor at the shop door with incense and fruit", "where": "shop doorways", "per100m": 3, "colors": ["#c8102e", "#d4a017"], "size": [0.4, 0.3, 0.5], "priority": 2 },
+    { "id": "rooftop_water_tank", "desc": "stainless steel water tank on the roof", "where": "every tube house roof", "per100m": 8, "colors": ["#c8c8c8"], "size": [1.0, 1.0, 1.2], "priority": 2 },
+    { "id": "temple_gate", "desc": "pagoda or communal-house gate with curved roofs and Hán couplets", "where": "pagodas, đình", "per100m": 0.05, "colors": ["#c8a24a", "#8d4a2f", "#ffffff"], "size": [6.0, 2.0, 6.0], "priority": 2 },
+    { "id": "bird_cage", "desc": "song-bird cages hung from trees and awnings", "where": "cafés, residential streets", "per100m": 1, "colors": ["#c9a86a"], "size": [0.4, 0.4, 0.5], "priority": 3 },
+    { "id": "post_box", "desc": "VNPost yellow box with green trim", "where": "post offices", "per100m": 0.03, "colors": ["#ffcc00", "#00703c"], "size": [0.4, 0.3, 1.1], "priority": 3 }
+  ],
+  "vehicles": {
+    "taxi": "fleets in solid colours: green, white, teal electric; motorbike taxis with green jackets",
+    "bus": "green or yellow/red city buses", "twoWheelers": 0.9,
+    "iconic": ["scooter with a family of four", "cyclo", "bánh mì cart", "motorbike carrying huge loads"],
+    "plate": "white with black (private), blue (state), yellow (commercial), e.g. 29A-123.45"
+  },
+  "lively": [
+    { "id": "street_food_crowd", "desc": "people on low stools eating pho or drinking coffee facing the street", "where": "pavements mornings and evenings", "per100m": 10 },
+    { "id": "laundry_line", "desc": "laundry and plants on balconies behind grilles", "where": "tube houses", "per100m": 5 },
+    { "id": "conical_hat_vendor", "desc": "vendors in nón lá with shoulder poles or bicycles of fruit/flowers", "where": "old quarters", "per100m": 1 },
+    { "id": "chicken", "desc": "roosters and chickens in alleys", "where": "alleys, villages", "per100m": 0.5 },
+    { "id": "street_dog", "desc": "dogs on doorsteps", "where": "residential", "per100m": 0.6 }
+  ],
+  "groundFloor": { "shutters": 0.8, "awnings": 0.5, "grilles": 0.4, "notes": "Narrow fully open fronts with roll-up shutters or folding steel gates, retractable awnings, motorbikes parked inside at night." },
+  "palette": ["#e3b23c", "#9fd3c7", "#f2b8b5", "#8db4d9", "#a8a69f", "#8d4a2f", "#da251d", "#ffff00", "#1f4fa0", "#e2231a"],
+  "flag": ["#da251d", "#ffff00"],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Road_signs_in_Vietnam",
+    "https://en.wikipedia.org/wiki/Stop_sign",
+    "https://en.wikipedia.org/wiki/Tube_house",
+    "https://en.wikipedia.org/wiki/Vietnamese_alphabet",
+    "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Vietnam",
+    "https://en.wikipedia.org/wiki/Cyclo"
+  ]
+}

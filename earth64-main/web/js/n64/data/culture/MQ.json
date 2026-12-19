@@ -1,0 +1,437 @@
+{
+ "v": 1,
+ "iso2": "MQ",
+ "name": "Martinique",
+ "languages": [
+  {
+   "code": "fr",
+   "name": "French",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "primary"
+  },
+  {
+   "code": "gcf",
+   "name": "Antillean Creole",
+   "script": "Latn",
+   "dir": "ltr",
+   "role": "secondary"
+  }
+ ],
+ "scripts": [
+  "Latn"
+ ],
+ "regions": [],
+ "bilingual": "none",
+ "numerals": "western",
+ "streetSign": {
+  "bg": "#ffffff",
+  "fg": "#1f3a6e",
+  "border": "#1f3a6e",
+  "shape": "rect",
+  "mount": "plates on walls at corners or on short posts",
+  "pattern": "{prefix} {name}",
+  "prefixes": [
+   "Rue",
+   "Avenue",
+   "Boulevard",
+   "Route",
+   "Chemin",
+   "Impasse",
+   "Place",
+   "Allée"
+  ],
+  "suffixes": [],
+  "houseNumber": {
+   "bg": "#1f3a6e",
+   "fg": "#ffffff",
+   "shape": "rect",
+   "notes": "small enamel number plates as in France"
+  },
+  "notes": "French-style plates; colours vary by commune."
+ },
+ "traffic": {
+  "convention": "vienna",
+  "stop": "STOP",
+  "warning": "triangle",
+  "speedUnit": "kmh",
+  "drivingSide": "right",
+  "centreLine": "white",
+  "crosswalk": "zebra",
+  "notes": "Full French signage (Vienna convention): red-bordered triangles, roundabouts with white-on-blue/green direction signs, red-and-white km stones (bornes)."
+ },
+ "shops": {
+  "density": 0.5,
+  "styles": [
+   "French lightbox fascia",
+   "hand-painted Creole snack signs",
+   "green cross pharmacy (lit, flashing)"
+  ],
+  "blade": 0.15,
+  "neon": 0.05,
+  "colors": [
+   "#00843d",
+   "#c8102e",
+   "#ffd100",
+   "#1f3a6e",
+   "#ffffff"
+  ]
+ },
+ "vocab": {
+  "pharmacy": [
+   "Pharmacie"
+  ],
+  "bakery": [
+   "Boulangerie",
+   "Boulangerie-Pâtisserie"
+  ],
+  "butcher": [
+   "Boucherie"
+  ],
+  "restaurant": [
+   "Restaurant"
+  ],
+  "cafe": [
+   "Café",
+   "Snack"
+  ],
+  "bar": [
+   "Bar",
+   "Lolo"
+  ],
+  "supermarket": [
+   "Supermarché"
+  ],
+  "convenience": [
+   "Alimentation",
+   "Lolo",
+   "Épicerie"
+  ],
+  "hotel": [
+   "Hôtel"
+  ],
+  "bank": [
+   "Banque"
+  ],
+  "atm": [
+   "Distributeur",
+   "DAB"
+  ],
+  "post": [
+   "La Poste",
+   "Bureau de poste"
+  ],
+  "police": [
+   "Gendarmerie",
+   "Police municipale"
+  ],
+  "hospital": [
+   "Hôpital",
+   "Urgences"
+  ],
+  "school": [
+   "École"
+  ],
+  "toilet": [
+   "Toilettes",
+   "WC"
+  ],
+  "exit": [
+   "Sortie"
+  ],
+  "entrance": [
+   "Entrée"
+  ],
+  "open": [
+   "Ouvert"
+  ],
+  "closed": [
+   "Fermé"
+  ],
+  "parking": [
+   "Parking"
+  ],
+  "taxi": [
+   "Taxi"
+  ],
+  "bus_stop": [
+   "Arrêt de bus"
+  ],
+  "station": [
+   "Gare routière"
+  ],
+  "market": [
+   "Marché"
+  ],
+  "barber": [
+   "Coiffeur",
+   "Barbier"
+  ],
+  "hairdresser": [
+   "Coiffure",
+   "Salon de coiffure"
+  ],
+  "clothes": [
+   "Prêt-à-porter",
+   "Vêtements"
+  ],
+  "shoes": [
+   "Chaussures"
+  ],
+  "kiosk": [
+   "Kiosque"
+  ],
+  "fast_food": [
+   "Snack",
+   "Bokit"
+  ],
+  "laundry": [
+   "Laverie",
+   "Pressing"
+  ],
+  "phone_shop": [
+   "Téléphonie"
+  ],
+  "car_repair": [
+   "Garage",
+   "Pneus"
+  ],
+  "fuel": [
+   "Station-service"
+  ],
+  "church": [
+   "Église"
+  ],
+  "town_hall": [
+   "Mairie",
+   "Hôtel de Ville"
+  ],
+  "museum": [
+   "Musée"
+  ],
+  "no_parking": [
+   "Stationnement interdit"
+  ],
+  "one_way": [
+   "Sens unique"
+  ],
+  "sale": [
+   "Soldes",
+   "Promo"
+  ],
+  "for_rent": [
+   "À louer"
+  ]
+ },
+ "shopNames": [
+  "Lolo Man Yaya",
+  "Pharmacie du Centre",
+  "Boulangerie Fort-de-France",
+  "Snack Le Madras",
+  "Rhumerie du Bourg",
+  "Alimentation Générale"
+ ],
+ "streetNames": [
+  "Rue Victor Hugo",
+  "Rue de la République",
+  "Rue Schoelcher",
+  "Boulevard du Général de Gaulle",
+  "Rue Lamartine",
+  "Route de Didier"
+ ],
+ "brandsGeneric": [
+  "green flashing pharmacy cross",
+  "French supermarket hypermarché on the edge of town",
+  "lolo: tiny Creole corner shop"
+ ],
+ "props": [
+  {
+   "id": "post_box",
+   "desc": "yellow La Poste letter box on a post or wall",
+   "where": "town centres",
+   "per100m": 0.2,
+   "colors": [
+    "#ffcc00",
+    "#1f3a6e"
+   ],
+   "size": [
+    0.45,
+    0.35,
+    0.6
+   ],
+   "priority": 2
+  },
+  {
+   "id": "creole_case",
+   "desc": "case créole: wooden or block house with tôle (corrugated) roof, painted shutters, verandah, garden with crotons and banana",
+   "where": "residential",
+   "per100m": 5,
+   "colors": [
+    "#f2d16b",
+    "#8ac5c9",
+    "#f2a6a0",
+    "#b0b0b0"
+   ],
+   "size": [
+    8,
+    8,
+    5
+   ],
+   "priority": 1
+  },
+  {
+   "id": "borne",
+   "desc": "French red-and-white kilometre stone (borne) at road sides",
+   "where": "roads",
+   "per100m": 0.1,
+   "colors": [
+    "#c8102e",
+    "#ffffff"
+   ],
+   "size": [
+    0.5,
+    0.3,
+    0.8
+   ],
+   "priority": 3
+  },
+  {
+   "id": "monument",
+   "desc": "monument aux morts with obelisk in the town square",
+   "where": "bourg centre",
+   "per100m": 0,
+   "colors": [
+    "#e0dcd0"
+   ],
+   "size": [
+    3,
+    3,
+    6
+   ],
+   "priority": 3
+  },
+  {
+   "id": "utility_pole",
+   "desc": "wooden or concrete utility pole with sagging lines, street light arm",
+   "where": "roadside every 40 m",
+   "per100m": 2.5,
+   "colors": [
+    "#5a4632",
+    "#a8a59c"
+   ],
+   "size": [
+    0.3,
+    0.3,
+    9
+   ],
+   "priority": 2
+  },
+  {
+   "id": "palm_tree",
+   "desc": "coconut palms, leaning",
+   "where": "beaches, yards",
+   "per100m": 2,
+   "colors": [
+    "#6b5a45",
+    "#3d6b2f"
+   ],
+   "size": [
+    4,
+    4,
+    12
+   ],
+   "priority": 2
+  },
+  {
+   "id": "food_stall",
+   "desc": "roadside fruit/coconut stand: wooden table or truck bed with green coconuts, machete, umbrella",
+   "where": "roadsides, beaches",
+   "per100m": 0.5,
+   "colors": [
+    "#5a8f2a",
+    "#7a4a2a",
+    "#ffd100"
+   ],
+   "size": [
+    2,
+    1,
+    2.2
+   ],
+   "priority": 2
+  },
+  {
+   "id": "rum_distillery",
+   "desc": "rhum agricole distillery with steam engine and cane piles",
+   "where": "countryside",
+   "per100m": 0,
+   "colors": [
+    "#7a4a2a",
+    "#9a9a9a"
+   ],
+   "size": [
+    20,
+    30,
+    12
+   ],
+   "priority": 3
+  }
+ ],
+ "vehicles": {
+  "taxi": "taxis collectifs (minibuses) and cars with TAXI roof sign",
+  "bus": "taxis collectifs and departmental buses",
+  "twoWheelers": 0.1,
+  "iconic": [
+   "French hatchback",
+   "scooter",
+   "taxi collectif"
+  ],
+  "plate": "French SIV plates (white, EU blue band, region logo with department 972 on the right)"
+ },
+ "lively": [
+  {
+   "id": "cockfight_pit",
+   "desc": "gallodromes (cockfighting pits) and fighting cocks in cages (GP, MQ)",
+   "where": "villages",
+   "per100m": 0.05
+  },
+  {
+   "id": "market",
+   "desc": "covered market with madras-fabric vendors and spices",
+   "where": "town centres",
+   "per100m": 0
+  },
+  {
+   "id": "street_dog",
+   "desc": "dogs",
+   "where": "everywhere",
+   "per100m": 0.5
+  }
+ ],
+ "groundFloor": {
+  "shutters": 0.6,
+  "awnings": 0.3,
+  "grilles": 0.4,
+  "notes": "Two-storey Creole town houses: masonry ground floor with wooden shutters, wooden upper floor with balcony and lambrequin (scalloped eave) trim."
+ },
+ "palette": [
+  "#f2d16b",
+  "#8ac5c9",
+  "#f2a6a0",
+  "#ffffff",
+  "#b0b0b0",
+  "#2e6b3f"
+ ],
+ "flag": [
+  "#002395",
+  "#ffffff",
+  "#ed2939"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic",
+  "https://en.wikipedia.org/wiki/Stop_sign",
+  "https://en.wikipedia.org/wiki/Martinique",
+  "https://en.wikipedia.org/wiki/Antillean_Creole",
+  "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_France",
+  "https://en.wikipedia.org/wiki/Road_signs_in_France"
+ ]
+}

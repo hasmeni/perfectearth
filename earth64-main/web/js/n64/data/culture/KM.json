@@ -1,0 +1,34 @@
+{
+  "v": 1, "iso2": "KM", "name": "Comoros",
+  "languages": [
+    { "code": "fr", "name": "French", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "ar", "name": "Arabic", "script": "Arab", "dir": "rtl", "role": "co-official" },
+    { "code": "zdj", "name": "Shikomori", "script": "Latn", "dir": "ltr", "role": "co-official" }
+  ],
+  "scripts": ["Latn", "Arab"],
+  "textFeatures": ["rtl", "arabic-joining", "bidi-mixed"],
+  "regions": [],
+  "bilingual": "stacked",
+  "numerals": "western",
+  "streetSign": { "bg": "#1f5fae", "fg": "#ffffff", "border": "#ffffff", "shape": "rect", "mount": "rare", "pattern": "{type} {name}", "prefixes": ["Boulevard", "Route", "Place", "Rue"], "suffixes": [], "notes": "very few street signs" },
+  "traffic": { "convention": "vienna", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh", "drivingSide": "right", "centreLine": "white", "crosswalk": "none", "notes": "very few signs" },
+  "shops": { "density": 0.3, "styles": ["painted signboard"], "blade": 0.05, "neon": 0.01, "colors": ["#3a75c4", "#ffc61e", "#ce1126", "#3d8e33"] },
+  "vocab": {
+    "pharmacy": ["Pharmacie", "صيدلية"], "restaurant": ["Restaurant", "مطعم"], "convenience": ["Alimentation", "Boutique"], "hotel": ["Hôtel"], "bank": ["Banque"], "police": ["Police", "Gendarmerie"],
+    "hospital": ["Hôpital"], "school": ["École", "مدرسة"], "market": ["Marché"], "mosque": ["Mosquée", "مسجد"], "welcome": ["Karibu", "Bienvenue"]
+  },
+  "shopNames": ["Alimentation Al Amine", "Boutique Moroni", "Pharmacie de la Corniche", "Quincaillerie Badjanani"],
+  "streetNames": ["Boulevard de la Corniche", "Route de la Corniche", "Place de France", "Route de Mitsamiouli"],
+  "brandsGeneric": [],
+  "props": [
+    { "id": "mosque", "desc": "white arched mosque on the harbour with minaret", "where": "Moroni waterfront, every village", "per100m": 0.1, "colors": ["#ffffff", "#3d8e33"], "size": [20, 15, 18], "priority": 1 },
+    { "id": "carved_door", "desc": "carved wooden door in black-stone and lime alley", "where": "medina", "per100m": 5, "colors": ["#5d4037", "#2b2b2b"], "size": [1.5, 0.3, 2.6], "priority": 2 },
+    { "id": "outrigger_canoe", "desc": "wooden outrigger canoe on lava beach", "where": "coast", "per100m": 1, "colors": ["#8d6e63", "#1e88e5"], "size": [1.5, 6, 0.6], "priority": 2 }
+  ],
+  "vehicles": { "taxi": "shared taxis", "bus": "taxi-brousse minibuses", "twoWheelers": 0.05, "iconic": ["taxi-brousse", "pickup"], "plate": "not verified" },
+  "lively": [ { "id": "msindzano_women", "desc": "women in chiromani cloth with yellow-white msindzano face paste", "where": "streets", "per100m": 2 } ],
+  "groundFloor": { "shutters": 0.5, "awnings": 0.2, "grilles": 0.3, "notes": "" },
+  "palette": ["#2b2b2b", "#f5f5f5", "#2e7d32", "#40c4c4", "#c8b68a"],
+  "flag": ["#ffc61e", "#ffffff", "#ce1126", "#3a75c4", "#3d8e33"],
+  "sources": ["https://en.wikipedia.org/wiki/Comoros", "https://en.wikipedia.org/wiki/Moroni,_Comoros", "https://en.wikipedia.org/wiki/Comorian_language"]
+}

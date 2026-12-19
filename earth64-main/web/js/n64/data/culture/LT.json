@@ -1,0 +1,120 @@
+{
+  "v": 1,
+  "iso2": "LT",
+  "name": "Lithuania",
+  "languages": [
+    {"code": "lt", "name": "Lithuanian", "script": "Latn", "dir": "ltr", "role": "primary"},
+    {"code": "ru", "name": "Russian", "script": "Cyrl", "dir": "ltr", "role": "secondary"},
+    {"code": "pl", "name": "Polish", "script": "Latn", "dir": "ltr", "role": "secondary"},
+    {"code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "tourist"}
+  ],
+  "regions": [
+    {"name": "Polish-minority south-east (Šalčininkai, Vilnius district)", "bbox": [24.5, 54.2, 25.8, 55.0], "languages": ["lt", "pl"], "bilingual": "none", "notes": "Polish on private signs; official bilingual street signs were legally contested and largely removed"},
+    {"name": "Visaginas", "bbox": [26.3, 55.55, 26.5, 55.65], "languages": ["lt", "ru"], "bilingual": "none", "notes": "Russian-speaking Soviet nuclear town"}
+  ],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": {
+    "shape": "rect",
+    "mount": "wall",
+    "pattern": "{name} {type}",
+    "prefixes": [],
+    "suffixes": ["g.", "gatvė", "pr.", "prospektas", "al.", "alėja", "a.", "aikštė", "skg.", "skersgatvis", "pl.", "plentas", "kel."],
+    "notes": "'Gedimino pr.', 'Pilies g.', 'Katedros a.'; names of people in the genitive ('Vilniaus g.'). Colours vary; not verified."
+  },
+  "traffic": {
+    "convention": "vienna",
+    "stop": "STOP",
+    "warning": "triangle",
+    "speedUnit": "kmh",
+    "drivingSide": "right",
+    "centreLine": "white",
+    "crosswalk": "zebra",
+    "notes": "Soviet GOST font legacy; blue-backed road signs; settlement signs white."
+  },
+  "shops": {
+    "density": 0.45,
+    "styles": ["individual letters", "lightbox", "painted fascia"],
+    "blade": 0.1,
+    "neon": 0.02,
+    "colors": ["#fdb913", "#006a44", "#c1272d", "#ffffff"]
+  },
+  "vocab": {
+    "pharmacy": ["Vaistinė"],
+    "bakery": ["Kepykla", "Duona"],
+    "butcher": ["Mėsa"],
+    "restaurant": ["Restoranas", "Valgykla"],
+    "cafe": ["Kavinė"],
+    "bar": ["Baras"],
+    "supermarket": ["Prekybos centras"],
+    "convenience": ["Parduotuvė", "Maisto prekės"],
+    "hotel": ["Viešbutis", "Svečių namai"],
+    "bank": ["Bankas"],
+    "atm": ["Bankomatas"],
+    "post": ["Paštas"],
+    "police": ["Policija"],
+    "hospital": ["Ligoninė", "Poliklinika"],
+    "school": ["Mokykla", "Gimnazija"],
+    "toilet": ["WC", "Tualetas"],
+    "exit": ["Išėjimas"],
+    "entrance": ["Įėjimas"],
+    "open": ["Atidaryta"],
+    "closed": ["Uždaryta"],
+    "parking": ["Automobilių stovėjimo aikštelė", "Parkingas"],
+    "taxi": ["Taksi"],
+    "bus_stop": ["Stotelė"],
+    "station": ["Stotis", "Geležinkelio stotis"],
+    "market": ["Turgus"],
+    "barber": ["Kirpykla", "Barberis"],
+    "hairdresser": ["Kirpykla", "Grožio salonas"],
+    "clothes": ["Drabužiai", "Dėvėti drabužiai"],
+    "shoes": ["Avalynė"],
+    "kiosk": ["Spauda", "Kioskas"],
+    "pub": ["Aludė", "Baras"],
+    "fast_food": ["Kebabai", "Kibinai", "Čeburėkai"],
+    "laundry": ["Skalbykla", "Cheminis valymas"],
+    "car_repair": ["Autoservisas", "Padangos"],
+    "fuel": ["Degalinė"],
+    "church": ["Bažnyčia", "Cerkvė"],
+    "town_hall": ["Savivaldybė", "Rotušė"],
+    "museum": ["Muziejus"],
+    "sale": ["Išpardavimas", "Nuolaida"],
+    "for_rent": ["Nuomojama"]
+  },
+  "shopNames": ["Maisto prekės", "Vaistinė", "Kepykla", "Kavinė", "Aludė", "Valgykla", "Kebabai", "Kibinai", "Kirpykla", "Dėvėti drabužiai", "Autoservisas", "Padangos", "Gėlės"],
+  "streetNames": ["Gedimino pr.", "Pilies g.", "Vilniaus g.", "Didžioji g.", "Laisvės al.", "Mokyklos g.", "Sodų g.", "Liepų g.", "Ąžuolų g.", "Taikos pr.", "Žalgirio g.", "Kauno g.", "Respublikos g."],
+  "brandsGeneric": ["green cross 'Vaistinė'", "yellow-green-red flags", "roofed wooden crosses (kryžius)"],
+  "props": [
+    {"id": "post_box", "desc": "yellow letter box", "where": "post offices, corners, estate shops", "per100m": 0.1, "colors": ["#ffd200", "#1f4e9c"], "size": [0.4, 0.3, 0.55], "priority": 2},
+    {"id": "recycling_container", "desc": "row of coloured recycling containers: glass green, paper blue, plastic yellow", "where": "estate roads, car-park edges, small squares", "per100m": 0.15, "colors": ["#2f7d32", "#1f4e9c", "#f2c200"], "size": [1.5, 1.5, 1.7], "priority": 2},
+    {"id": "street_lamp", "desc": "grey steel lamp posts 8-10 m; ornate cast-iron lanterns in old towns", "where": "streets every 30 m", "per100m": 3, "colors": ["#6d6d6d", "#1e1e1e"], "size": [0.3, 0.3, 8], "priority": 1},
+    {"id": "bench", "desc": "wooden slat bench on steel or concrete legs", "where": "estates, parks, squares", "per100m": 0.6, "colors": ["#7a5230", "#3c3c3c"], "size": [1.8, 0.6, 0.8], "priority": 3},
+    {"id": "kiosk", "desc": "small kiosks and pavilions near stops", "where": "stops, markets", "per100m": 0.1, "colors": ["#d9d9d9"], "size": [2, 1.5, 2.5], "priority": 3},
+    {"id": "playground", "desc": "playground in Soviet microdistrict courtyards", "where": "housing estates", "per100m": 0.1, "colors": ["#d62828", "#f2c200", "#1f6fb2"], "size": [10, 10, 2.5], "priority": 3},
+    {"id": "tram_pole", "desc": "tram/trolleybus catenary poles", "where": "capitals", "per100m": 2, "colors": ["#8a8a8a"], "size": [0.3, 0.3, 9], "priority": 2},
+    {"id": "shrine", "desc": "Lithuanian roofed wooden cross or pole shrine (koplytstulpis), carved", "where": "village roads, farmsteads", "per100m": 0.05, "colors": ["#7a5230"], "size": [0.8, 0.8, 4], "priority": 2}
+  ],
+  "vehicles": {
+    "taxi": "mixed; taxis have yellow plates",
+    "bus": "Vilnius buses and trolleybuses",
+    "twoWheelers": 0.05,
+    "iconic": ["VW Passat and Audi 80 (imported used)", "trolleybus"],
+    "plate": "EU 'LT' plate, 'ABC 123', national coat of arms since 2023; taxis yellow"
+  },
+  "lively": [
+    {"id": "parked_bikes", "desc": "bikes on railings and racks", "where": "city centres, estates", "per100m": 2},
+    {"id": "glazed_balconies", "desc": "balconies of panel blocks, some glazed, with satellite dishes and plants", "where": "housing estates", "per100m": 3},
+    {"id": "garages_row", "desc": "rows of lock-up garages behind the blocks", "where": "housing estates", "per100m": 0.3},
+    {"id": "graffiti", "desc": "tags on ground floors and garages", "where": "cities", "per100m": 2},
+    {"id": "benches_babushka", "desc": "benches by Soviet block entrances", "where": "microdistricts", "per100m": 1}
+  ],
+  "groundFloor": {
+    "shutters": 0.1,
+    "awnings": 0.1,
+    "grilles": 0.05,
+    "notes": "Baroque Vilnius old town in pastel stucco, wooden houses in suburbs, Soviet microdistricts."
+  },
+  "palette": ["#efe6cf", "#e8d5a3", "#c9c3b5", "#b5402a", "#6b8f71", "#fdb913"],
+  "flag": ["#fdb913", "#006a44", "#c1272d"],
+  "sources": ["https://en.wikipedia.org/wiki/Poles_in_Lithuania", "https://en.wikipedia.org/wiki/Cross_crafting", "https://geotips.net/europe/", "https://en.wikipedia.org/wiki/Post_box", "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Europe", "https://en.wikipedia.org/wiki/Comparison_of_European_road_signs"]
+}

@@ -1,0 +1,96 @@
+{
+  "v": 1, "iso2": "PH", "name": "Philippines",
+  "languages": [
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "fil", "name": "Filipino", "script": "Latn", "dir": "ltr", "role": "co-official" }
+  ],
+  "scripts": ["Latn"],
+  "textFeatures": ["stacked-bilingual"],
+  "fontFeel": { "Latn": "Highway Gothic/Clearview on road signs; loud printed tarp typography; hand-painted jeepney and VULCANIZING lettering" },
+  "regions": [
+    { "name": "Bangsamoro (BARMM)", "bbox": [119.3, 4.5, 125.0, 8.5], "languages": ["en", "fil", "ar"], "bilingual": "stacked", "scripts": ["Latn", "Arab"],
+      "notes": "Mosques with Arabic lettering, madrasas, okir wood-carving motifs, Arabic lines on some signs." },
+    { "name": "Binondo (Manila Chinatown)", "bbox": [120.970, 14.595, 120.982, 14.606], "languages": ["en", "fil", "zh-Hant"], "bilingual": "stacked", "notes": "Traditional Chinese on shop signs, arches, lanterns." },
+    { "name": "Vigan and Ilocos", "bbox": [120.3, 17.0, 120.9, 18.6], "languages": ["en", "fil"], "bilingual": "none", "notes": "Spanish colonial bahay na bato streets with cobbles and kalesa horse carts." }
+  ],
+  "bilingual": "side",
+  "numerals": "western",
+  "streetSign": {
+    "bg": "#1f7a46", "fg": "#ffffff", "border": "#ffffff", "shape": "rect", "mount": "post at corners, often with a sponsor advert panel",
+    "pattern": "{name} {suffix}", "prefixes": ["Calle", "Kalye", "Purok"], "suffixes": ["St.", "Street", "Ave.", "Avenue", "Rd.", "Road", "Blvd.", "Drive", "Ext."],
+    "notes": "Colour varies by city (green or blue with white common); sponsor panels and barangay name lines are typical.",
+    "houseNumber": { "bg": "#ffffff", "fg": "#111111", "shape": "rect" }
+  },
+  "traffic": {
+    "convention": "mixed", "stop": "STOP", "warning": "triangle", "speedUnit": "kmh", "drivingSide": "right",
+    "centreLine": "white", "crosswalk": "zebra",
+    "notes": "2012 DPWH manual: red-bordered triangle warnings; older yellow diamonds still widespread. Paired Filipino/English plates (Bawal Pumarada / No Parking). MMDA yellow-blue barriers in Metro Manila."
+  },
+  "shops": {
+    "density": 0.75, "styles": ["printed tarpaulin", "sponsored painted store sign", "sari-sari window grille", "hand-painted board", "lightbox"],
+    "blade": 0.05, "neon": 0.02,
+    "colors": ["#ce1126", "#fcd116", "#0038a8", "#ffffff", "#2e9e4a", "#ff7a00"]
+  },
+  "vocab": {
+    "pharmacy": ["Botika", "Drugstore", "Pharmacy"], "bakery": ["Bakery", "Panaderya"], "butcher": ["Meat Shop", "Karnehan"], "restaurant": ["Carinderia", "Kainan", "Restaurant"],
+    "cafe": ["Coffee Shop", "Kapihan"], "bar": ["Bar", "Videoke Bar"], "supermarket": ["Supermarket", "Grocery"], "convenience": ["Sari-Sari Store", "Store"],
+    "hotel": ["Hotel", "Lodging House", "Pension House"], "bank": ["Bank"], "atm": ["ATM"], "post": ["Post Office"], "police": ["Police Station", "Pulis"],
+    "hospital": ["Hospital", "Ospital", "Clinic"], "school": ["Elementary School", "Paaralan"], "toilet": ["CR", "Comfort Room", "Palikuran"],
+    "exit": ["Exit", "Labasan"], "entrance": ["Entrance", "Pasukan"], "open": ["Open", "Bukas"], "closed": ["Closed", "Sarado"], "parking": ["Parking", "Paradahan"],
+    "taxi": ["Taxi"], "bus_stop": ["Bus Stop", "Sakayan"], "metro": ["LRT", "MRT"], "station": ["Station"], "market": ["Palengke", "Public Market"],
+    "barber": ["Barber Shop", "Barberya"], "hairdresser": ["Parlor", "Salon"], "clothes": ["Ukay-Ukay", "RTW"], "shoes": ["Shoes", "Sapatos"],
+    "kiosk": ["Sari-Sari Store"], "pub": ["Videoke", "Bar"], "fast_food": ["Lechon", "Inasal", "Barbecue", "Lugawan", "Pares"],
+    "laundry": ["Laundry Shop", "Labahan"], "phone_shop": ["Cellphone", "Load"], "car_repair": ["VULCANIZING", "Auto Repair", "Talyer"], "fuel": ["Gasoline Station", "Gasolinahan"],
+    "mosque": ["Masjid", "Mosque"], "church": ["Simbahan", "Church", "Parish"], "temple": ["Temple"], "town_hall": ["Municipal Hall", "City Hall", "Barangay Hall"],
+    "museum": ["Museo", "Museum"], "no_parking": ["Bawal Pumarada", "No Parking"], "one_way": ["One Way"], "sale": ["Sale"], "for_rent": ["For Rent", "Paupahan"],
+    "pawnshop": ["Pawnshop", "Sanglaan"], "water_refill": ["Water Refilling Station"], "no_loitering": ["Bawal ang Tambay"], "no_urinating": ["Bawal Umihi Dito"]
+  },
+  "shopNames": [
+    "Aling Nena's Sari-Sari Store", "Mang Jose Carinderia", "Lola Remy's Bakery", "JR Vulcanizing Shop", "Tita Cora's Lugawan", "Kuya Jun Barbershop",
+    "Tess Beauty Parlor", "St. Joseph Drugstore", "San Roque Pawnshop", "Crystal Clear Water Refilling Station", "Ukay-Ukay ni Ate Joy", "Toto's Inasal",
+    "Happy Night Videoke Bar", "Bagong Pag-asa Meat Shop", "D'Lucky Laundry Shop", "Holy Family Pension House", "Bebang's Lechon", "Ka Ernie Auto Repair"
+  ],
+  "streetNames": [
+    "Rizal Street", "Mabini Street", "Bonifacio Avenue", "Burgos Street", "Luna Street", "Quezon Avenue", "Del Pilar Street", "Aguinaldo Highway",
+    "Calle Real", "Magsaysay Boulevard", "Osmeña Street", "Roxas Avenue", "Purok 3", "Sampaguita Street", "Kalayaan Avenue", "Taft Avenue", "Gen. Luna St."
+  ],
+  "brandsGeneric": ["red-and-yellow fast-food chain", "sari-sari store sign sponsored by a soft-drink brand", "pawnshop chain in red and white", "drugstore chain in green"],
+  "props": [
+    { "id": "sari_sari_store", "desc": "house-front store with steel grille or wire mesh, small window, hanging snack sachets, painted sponsored sign", "where": "every 50-100 m in residential streets", "per100m": 2, "colors": ["#2e9e4a", "#ce1126", "#fcd116", "#8a8f93"], "size": [3.0, 1.5, 2.5], "priority": 1 },
+    { "id": "tarpaulin_banner", "desc": "printed vinyl tarp with greetings, politicians, birthdays, announcements", "where": "fences, walls, poles, across streets", "per100m": 4, "colors": ["#0038a8", "#ce1126", "#fcd116", "#ffffff"], "size": [2.5, 0.02, 1.2], "priority": 1 },
+    { "id": "basketball_hoop", "desc": "backboard on a steel or wooden post at the road edge or over the street", "where": "residential streets, barangay courts", "per100m": 0.6, "colors": ["#ffffff", "#ce1126", "#8a8f93"], "size": [1.8, 1.5, 3.8], "priority": 1 },
+    { "id": "lantern_string", "desc": "fiesta banderitas: strings of small triangular plastic flags zigzagging across the street", "where": "streets during the town fiesta", "per100m": 15, "colors": ["#ce1126", "#fcd116", "#0038a8", "#2e9e4a", "#ff69b4"], "size": [10.0, 0.01, 0.2], "priority": 1 },
+    { "id": "barangay_post", "desc": "small tanod/barangay outpost hut with the barangay name", "where": "barangay entrances, plazas", "per100m": 0.2, "colors": ["#0038a8", "#ffffff", "#ce1126"], "size": [2.5, 2.0, 2.6], "priority": 2 },
+    { "id": "vulcanizing_shop", "desc": "tyre repair stand with stacked tyres and a hand-painted VULCANIZING board", "where": "roadsides", "per100m": 0.4, "colors": ["#111111", "#fcd116", "#ce1126"], "size": [3.0, 2.0, 2.5], "priority": 2 },
+    { "id": "shrine", "desc": "roadside glass-box shrine with Mary or Santo Niño statue and flowers", "where": "corners, house fronts", "per100m": 0.2, "colors": ["#ffffff", "#2f63b0", "#ce1126"], "size": [0.8, 0.6, 1.8], "priority": 2 },
+    { "id": "parol", "desc": "star-shaped Christmas lantern hung on houses (Sep-Jan)", "where": "house fronts, poles", "per100m": 4, "colors": ["#ce1126", "#fcd116", "#ffffff", "#2e9e4a"], "size": [0.8, 0.1, 0.8], "priority": 2 },
+    { "id": "utility_pole", "desc": "concrete pole with tangled cables and transformer cans", "where": "every 30-40 m", "per100m": 3, "colors": ["#a8a69f", "#111111"], "size": [0.3, 0.3, 10.0], "priority": 2 },
+    { "id": "water_drum", "desc": "blue plastic water drum", "where": "house fronts, rooftops", "per100m": 3, "colors": ["#1f63b3"], "size": [0.6, 0.6, 0.9], "priority": 3 },
+    { "id": "church", "desc": "Spanish colonial stone church with bell tower facing a plaza with a Rizal monument and gazebo", "where": "town centres", "per100m": 0.02, "colors": ["#b9a88a", "#e8e0cc"], "size": [25.0, 50.0, 25.0], "priority": 2 }
+  ],
+  "vehicles": {
+    "taxi": "#ffffff white sedans in Metro Manila; yellow airport taxis",
+    "bus": "operator liveries; modern jeepneys as white/blue minibuses",
+    "twoWheelers": 0.3,
+    "iconic": ["jeepney with chrome horses and painted body", "tricycle with sidecar painted by TODA", "pedicab", "kalesa"],
+    "plate": "white with black/green characters, ABC 1234; yellow for public utility vehicles"
+  },
+  "lively": [
+    { "id": "rooster", "desc": "fighting cocks tethered to stakes or under houses", "where": "residential and villages", "per100m": 1 },
+    { "id": "street_dog", "desc": "dogs (askal) lying in the street", "where": "everywhere", "per100m": 1 },
+    { "id": "laundry_line", "desc": "laundry on lines and fences", "where": "residential", "per100m": 5 },
+    { "id": "plastic_chairs", "desc": "monobloc chairs under a tent for parties and wakes", "where": "residential streets", "per100m": 1 },
+    { "id": "grill_vendor", "desc": "street grill with barbecue skewers and isaw", "where": "evenings at corners", "per100m": 0.5 }
+  ],
+  "groundFloor": { "shutters": 0.3, "awnings": 0.5, "grilles": 0.7, "notes": "Steel grilles and gates everywhere, corrugated metal awnings, sari-sari windows; bahay na bato with stone ground floors in old towns." },
+  "palette": ["#a8a69f", "#f2b8b5", "#b5d36b", "#8db4d9", "#a7abad", "#8d4a2f", "#b9a88a", "#0038a8", "#ce1126", "#fcd116"],
+  "flag": ["#0038a8", "#ce1126", "#ffffff", "#fcd116"],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Road_signs_in_the_Philippines",
+    "https://en.wikipedia.org/wiki/Stop_sign",
+    "https://en.wikipedia.org/wiki/Jeepney",
+    "https://en.wikipedia.org/wiki/Sari-sari_store",
+    "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_Philippines",
+    "https://en.wikipedia.org/wiki/Parol"
+  ]
+}

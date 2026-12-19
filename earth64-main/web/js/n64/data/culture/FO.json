@@ -1,0 +1,61 @@
+{
+  "v": 1, "iso2": "FO", "name": "Faroe Islands",
+  "languages": [
+    { "code": "fo", "name": "Faroese", "script": "Latn", "dir": "ltr", "role": "primary" },
+    { "code": "da", "name": "Danish", "script": "Latn", "dir": "ltr", "role": "co-official" },
+    { "code": "en", "name": "English", "script": "Latn", "dir": "ltr", "role": "tourist" }
+  ],
+  "regions": [
+    { "name": "Tórshavn", "bbox": [-6.82, 61.99, -6.74, 62.04], "languages": ["fo"], "bilingual": "none", "notes": "only town with a real shopping street; turf-roofed Tinganes" }
+  ],
+  "bilingual": "none",
+  "numerals": "western",
+  "streetSign": {
+    "pattern": "{name}", "prefixes": [],
+    "suffixes": ["gøta", "vegur", "brekka", "stígur", "tún", "gerði", "torg"],
+    "notes": "Street plate design not found in a source; colours left out. Words from field knowledge (Niels Finsens gøta, Áarvegur)."
+  },
+  "traffic": {
+    "convention": "vienna", "stop": "STOP", "speedUnit": "kmh",
+    "drivingSide": "right",
+    "notes": "Danish-style signs (field knowledge). Single-lane tunnels with passing bays, undersea tunnels, one-lane roads, sheep warnings."
+  },
+  "shops": {
+    "density": 0.15,
+    "styles": ["individual letters", "painted sign"],
+    "blade": 0.1, "neon": 0.0,
+    "colors": ["#ffffff", "#9e2b25", "#00529b"],
+    "notes": "Very few shops; village co-op/supermarket, a café and a petrol station."
+  },
+  "vocab": {
+    "pharmacy": ["Apotek"], "bakery": ["Bakarí"], "restaurant": ["Matstova"], "cafe": ["Kaffistova", "Kafé"],
+    "post": ["Posta"], "church": ["Kirkja"], "open": ["Opið"], "school": ["Skúli"], "hospital": ["Sjúkrahús"], "shop": ["Handil"]
+  },
+  "shopNames": ["Bakaríið", "Kaffistovan", "Matstovan við Havnina", "Handilin", "Sethúsið", "Bókabúðin", "Fiskahandilin"],
+  "streetNames": ["Áarvegur", "Niels Finsens gøta", "Havnargøta", "Kirkjubrekka", "Undir Bakka", "Bakkavegur", "Kongabrúgvin", "Tróndargøta", "Gundadalsvegur", "Jóannesar Paturssonar gøta"],
+  "brandsGeneric": ["blue post box", "turf roof", "black tarred timber house", "Faroese flag (Merkið)"],
+  "props": [
+    { "id": "post_box", "desc": "blue post box (since 1976) with the Posta logo; older ones light blue with white ram's horn", "where": "village centres, harbours", "per100m": 0.05, "colors": ["#2a6db5", "#ffffff"], "size": [0.4, 0.3, 0.6], "priority": 1 },
+    { "id": "flag_pole", "desc": "Faroese flag: white with a blue-bordered red cross", "where": "houses, harbours", "per100m": 0.3, "colors": ["#ffffff", "#ef303e", "#005eb8"], "size": [0.1, 0.1, 7], "priority": 2 },
+    { "id": "fish_drying_rack", "desc": "wooden racks or small slatted sheds (hjallur) for drying fish and mutton", "where": "beside houses, harbours", "per100m": 0.2, "colors": ["#6b4a2b"], "size": [2, 1.5, 2], "priority": 3 }
+  ],
+  "vehicles": {
+    "twoWheelers": 0.01,
+    "iconic": ["car ferries", "rowing boats on slipways", "helicopters between islands"],
+    "plate": "white with blue characters 'AB 123', blue band with Faroese flag and 'FO'"
+  },
+  "lively": [
+    { "id": "street_animals", "desc": "sheep on roads and slopes", "where": "everywhere outside Tórshavn", "per100m": 2 },
+    { "id": "laundry_line", "desc": "washing lines in gardens", "where": "villages", "per100m": 0.5 }
+  ],
+  "groundFloor": { "shutters": 0.0, "awnings": 0.0, "grilles": 0.0, "notes": "Timber houses tarred black or painted red, white, yellow, blue, with turf or corrugated roofs and white window frames (field knowledge)." },
+  "palette": ["#22201e", "#9e2b25", "#f3f1ec", "#d9a441", "#6f9bc4", "#5f7f3a", "#4a4d4f"],
+  "flag": ["#ffffff", "#ef303e", "#005eb8"],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Posta_(company)",
+    "https://en.stamps.fo/information/postal-history/",
+    "https://www.ateeme.com/en/faroe-islands-1976-2026-50-years-faroese-postal-service/",
+    "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_Faroe_Islands",
+    "https://atlantbib.org/da/nordens-postkasser"
+  ]
+}
