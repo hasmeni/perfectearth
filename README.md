@@ -1,4 +1,4 @@
-# Perfect Earth
+# Perfect Earth _ Beta ( I know bugs exit )
 
 Perfect Earth turns real places into Combat Simulator arenas for Perfect Dark, on Android handhelds and phones. You draw a box around a street, a square or a park anywhere in the world, and the map maker builds it as an arena with buildings, cover, trees, rooftops you can climb, and day, dusk, night or fog. Then you play it against bots, or with friends over your local network (LAN), including against Windows PCs.
 
