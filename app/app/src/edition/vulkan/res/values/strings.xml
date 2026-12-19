@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Perfect Earth Vulkan (build with -Pvulkan): its own app beside Perfect Earth -->
+<resources>
+    <string name="app_name">Perfect Earth Vulkan</string>
+    <string name="add_maps_to">Add maps to Perfect Earth Vulkan</string>
+</resources>

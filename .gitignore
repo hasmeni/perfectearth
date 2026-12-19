@@ -37,3 +37,6 @@ release-work/*
 release-work/public/*
 !release-work/public/
 !release-work/public/CREDITS.txt
+
+# Built for the Vulkan edition by build-shaderc-android.ps1
+shaderc-android/

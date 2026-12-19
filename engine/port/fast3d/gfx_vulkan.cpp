@@ -58,6 +58,15 @@
 #define VK_NO_PROTOTYPES
 #include <vulkan/vulkan.h>
 #include <SDL_vulkan.h>
+#ifdef __ANDROID__
+#include <SDL_syswm.h>
+// Android reports VK_SUBOPTIMAL_KHR whenever the panel's own orientation is
+// not the swapchain's (the compositor turns the picture): a rebuild would not
+// change that, so there it is no reason to make the swapchain again each frame
+#define VK_SUBOPTIMAL_REBUILDS 0
+#else
+#define VK_SUBOPTIMAL_REBUILDS 1
+#endif
 #include <shaderc/shaderc.h>
 
 #ifndef _LANGUAGE_C
@@ -1444,7 +1453,8 @@ static void vk_run_job(const VkJob &job) {
         pi.pSwapchains = &vk_swapchain;
         pi.pImageIndices = &index;
         const VkResult pr = vkQueuePresentKHR(vk_queue, &pi);
-        if (pr == VK_ERROR_OUT_OF_DATE_KHR || pr == VK_SUBOPTIMAL_KHR || r == VK_SUBOPTIMAL_KHR) {
+        if (pr == VK_ERROR_OUT_OF_DATE_KHR || pr == VK_ERROR_SURFACE_LOST_KHR ||
+            (VK_SUBOPTIMAL_REBUILDS && (pr == VK_SUBOPTIMAL_KHR || r == VK_SUBOPTIMAL_KHR))) {
             vk_swap_dirty_async = true;
         }
     }
@@ -3486,11 +3496,54 @@ static void vk_destroy_swapchain_semaphores(void) {
     vk_swap_done.clear();
 }
 
+#ifdef __ANDROID__
+// The ANativeWindow the surface was made on. Android gives the game a new one
+// each time it comes back from the background, and the old surface is dead.
+static void *vk_native_window;
+static bool vk_surface_stale;
+
+static void *vk_current_native_window(void) {
+    SDL_SysWMinfo info;
+    SDL_VERSION(&info.version);
+    if (!SDL_GetWindowWMInfo(gfx_sdl_window(), &info)) {
+        return NULL;
+    }
+    return (void *)info.info.android.window;
+}
+#endif
+
 static bool vk_create_swapchain(void) {
     vk_drain();
     vkDeviceWaitIdle(vk_dev);
     vk_swap_dirty_async = false;
     vk_completed = vk_submitted;
+
+#ifdef __ANDROID__
+    if (vk_surface_stale) {
+        // The swapchain goes before the surface it was made on
+        vk_destroy_swapchain_semaphores();
+        if (vk_swapchain) {
+            vkDestroySwapchainKHR(vk_dev, vk_swapchain, NULL);
+            vk_swapchain = VK_NULL_HANDLE;
+        }
+        vk_swap_images.clear();
+        if (vk_surface) {
+            vkDestroySurfaceKHR(vk_instance, vk_surface, NULL);
+            vk_surface = VK_NULL_HANDLE;
+        }
+        if (!SDL_Vulkan_CreateSurface(gfx_sdl_window(), vk_instance, &vk_surface)) {
+            sysLogPrintf(LOG_WARNING, "Vulkan: could not make the surface again: %s", SDL_GetError());
+            vk_surface = VK_NULL_HANDLE;
+            return false; // tried again next frame
+        }
+        vk_native_window = vk_current_native_window();
+        vk_surface_stale = false;
+        sysLogPrintf(LOG_NOTE, "Vulkan: a new surface for Android's new window");
+    }
+    if (!vk_surface) {
+        return false;
+    }
+#endif
 
     VkSurfaceCapabilitiesKHR caps;
     if (vkGetPhysicalDeviceSurfaceCapabilitiesKHR(vk_phys, vk_surface, &caps) != VK_SUCCESS) {
@@ -3558,6 +3611,15 @@ static bool vk_create_swapchain(void) {
         vk_swapchain = VK_NULL_HANDLE;
     }
     if (r != VK_SUCCESS) {
+#ifdef __ANDROID__
+        if (r == VK_ERROR_SURFACE_LOST_KHR || r == VK_ERROR_NATIVE_WINDOW_IN_USE_KHR) {
+            // Android is between windows: a new surface, once the new one is there
+            sysLogPrintf(LOG_NOTE, "Vulkan: the surface went (%d), making it again", (int)r);
+            vk_surface_stale = true;
+            vk_swap_images.clear();
+            return false;
+        }
+#endif
         vk_fail("could not create the swapchain (%d)", (int)r);
         vk_swap_images.clear();
         return false;
@@ -3591,6 +3653,19 @@ static void vk_present(void) {
 
     int dw = 0, dh = 0;
     SDL_Vulkan_GetDrawableSize(gfx_sdl_window(), &dw, &dh);
+#ifdef __ANDROID__
+    {
+        void *nw = vk_current_native_window();
+        if (!vk_native_window) {
+            vk_native_window = nw; // the window the first surface was made on
+        } else if (nw && nw != vk_native_window) {
+            vk_surface_stale = true;
+        }
+    }
+    if (vk_surface_stale || !vk_swapchain) {
+        vk_swap_dirty = true;
+    }
+#endif
     if (vk_swap_dirty || vk_swap_dirty_async || dw != vk_swap_drawable_w || dh != vk_swap_drawable_h) {
         vk_create_swapchain();
     }

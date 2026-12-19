@@ -4,6 +4,13 @@ plugins { id 'com.android.application' }
 def mapsDir = file(project.findProperty('mapsDir') ?: "$rootDir/../maps")
 // -PnoMaps: the public build for GitHub, with no maps in it (players make their own with the map maker)
 def noMaps = project.hasProperty('noMaps')
+// -Pvulkan: Perfect Earth Vulkan, its own app beside Perfect Earth. The Vulkan renderer first (OpenGL when it
+// cannot start), with shaderc built for Android in ../shaderc-android (build-shaderc-android.ps1)
+def vulkan = project.hasProperty('vulkan')
+def shadercDir = file("$rootDir/../shaderc-android")
+if (vulkan && !file("$shadercDir/libshaderc_combined.a").isFile()) {
+    throw new GradleException("-Pvulkan needs shaderc for Android: run build-shaderc-android.ps1 first")
+}
 def abis = (project.findProperty('abis') ?: 'arm64-v8a,x86_64').split(',')
 // The release key's settings: signing/keystore.properties, kept out of backups (it holds the password)
 def keyProps = new Properties()
@@ -17,11 +24,12 @@ android {
     ndkVersion '27.0.12077973'
 
     defaultConfig {
-        applicationId 'com.perfectearth.game' // Perfect Earth, the release for friends: its own app beside PD Earth LAN
+        applicationId vulkan ? 'com.perfectearth.vulkan' : 'com.perfectearth.game' // Perfect Earth: its own app beside PD Earth LAN
         minSdk 26
         targetSdk 35
-        versionCode noMaps ? 7 : 6
-        versionName noMaps ? '0.5.1-public' : '0.5.1'
+        versionCode vulkan ? 1 : (noMaps ? 7 : 6)
+        versionName = (vulkan ? '0.5.1-vulkan' : '0.5.1') + (noMaps ? '-public' : '')
+        buildConfigField 'boolean', 'VULKAN', vulkan ? 'true' : 'false'
         ndk { abiFilters(*abis) }
         externalNativeBuild {
             cmake {
@@ -33,6 +41,7 @@ android {
                           '-DUPDATE_CHANNEL=stable',
                           // v3.15.1: what the PC release calls itself, so the two can play together
                           '-DPD_VERSION_HASH=a8c2ab2',
+                          "-DPD_ANDROID_SHADERC=${vulkan ? shadercDir.path.replace('\\', '/') : ''}",
                           "-DCMAKE_PROJECT_INCLUDE=${file("$rootDir/release-flags.cmake").path.replace('\\', '/')}"
                 targets 'pd', 'SDL2'
             }
@@ -71,6 +80,9 @@ android {
     packagingOptions { jniLibs { useLegacyPackaging true } }
     compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
     lint { checkReleaseBuilds false; abortOnError false }
+    // the app's name and its shortcut's package, one edition's or the other's
+    sourceSets.main.res.srcDir file(vulkan ? 'src/edition/vulkan/res' : 'src/edition/standard/res')
+    if (vulkan) sourceSets.main.assets.srcDir 'src/edition/vulkan/assets' // the shader compiler's licences
     if (!noMaps) sourceSets.main.assets.srcDir layout.buildDirectory.dir('generated/maps')
 }
 

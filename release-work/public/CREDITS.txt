@@ -21,6 +21,7 @@ LIBRARIES
 • ENet: Lee Salzman, Vladyslav Hrytsenko, Dominik Madarász, Stanislav Denisov (MIT licence)
 • Recast Navigation: Mikko Mononen (zlib licence)
 • HDiffPatch: housisong (MIT licence)
+• Perfect Earth Vulkan only: shaderc (Google), with glslang and SPIRV-Tools (Khronos Group). Apache 2.0 and other licences; the full texts are in shader-compiler-licences.txt, in the app's package and at github.com/hasmeni/perfectearth
 • stb_image: Sean Barrett (public domain)
 • minimp3: lieff (CC0)
 • LZMA SDK: Igor Pavlov (public domain)

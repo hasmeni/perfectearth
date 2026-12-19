@@ -58,7 +58,10 @@ final class MapInstall {
                 name = name.substring(0, MAX_NAME).trim();
             }
             Files.write(ini.toPath(),
-                    ("[Mod]\nMapMods=*\nLoadTextures=1\nUpdateNotice=0\nPatchNotesPopup=0\n[Net]\nLanName=" + name + "\n")
+                    ("[Mod]\nMapMods=*\nLoadTextures=1\nUpdateNotice=0\nPatchNotesPopup=0\n"
+                    // Perfect Earth Vulkan: Vulkan first (OpenGL if it cannot start), and the frame rate on screen to compare
+                    + (BuildConfig.VULKAN ? "[Video]\nRenderer=1\nDisplayFPS=1\n" : "")
+                    + "[Net]\nLanName=" + name + "\n")
                             .getBytes(StandardCharsets.UTF_8));
         }
     }

@@ -374,7 +374,13 @@ list(APPEND LIBS "${GL_LIBRARY}")
 # the headers and shaderc, which compiles its combiner shaders as they are
 # first seen. Without either the build goes on with OpenGL alone.
 option(PD_VULKAN "Build the Vulkan renderer" ON)
-if(PD_VULKAN AND NOT NINTENDO_SWITCH AND NOT ANDROID)
+# Android: only with -DPD_ANDROID_SHADERC=<dir> (include/ and libshaderc_combined.a,
+# built from the NDK's sources/third_party/shaderc); the headers are the NDK's own.
+if(PD_VULKAN AND NOT NINTENDO_SWITCH AND (NOT ANDROID OR PD_ANDROID_SHADERC))
+  if(ANDROID)
+    set(SHADERC_INCLUDE_DIR "${PD_ANDROID_SHADERC}/include" CACHE PATH "" FORCE)
+    set(SHADERC_LIBRARY "${PD_ANDROID_SHADERC}/libshaderc_combined.a" CACHE FILEPATH "" FORCE)
+  endif()
   find_path(VULKAN_HEADERS_DIR vulkan/vulkan.h)
   find_path(SHADERC_INCLUDE_DIR shaderc/shaderc.h)
   # Static only: a shared shaderc (or its DLL's import library) would be one
@@ -395,7 +401,7 @@ if(PD_VULKAN AND NOT NINTENDO_SWITCH AND NOT ANDROID)
     endforeach()
     # MSYS2's shaderc is built on winpthreads, which Windows links whole and
     # static below, for everything
-    if(NOT WIN32)
+    if(NOT WIN32 AND NOT ANDROID)
       list(APPEND PD_VULKAN_LIBS pthread)
     endif()
   endif()
