@@ -13,7 +13,7 @@ It's an unofficial fan project, built on the Perfect Dark PC port ([Dab's Mod](h
 | **Game** | Perfect Dark (USA) (Rev 1), the NTSC final release |
 | **MD5** | `e03b088b6ac9e0080440efed07c1e40f` |
 | **Size** | 32 MB |
- | **ROM Name** | Rom file needs to be names to this in order to work ** pd.ntsc-final.z64**
+ | **ROM Name** | Rom file needs to be names to this in order to work: pd.ntsc-final.z64
 
 - **Android:** any file name works, in `.z64`, `.n64` or `.v64` byte order. The app checks it and converts it.
 - **Windows (Dab's Mod):** it must be named `pd.ntsc-final.z64`, in `.z64` byte order, inside the game's `data` folder.
